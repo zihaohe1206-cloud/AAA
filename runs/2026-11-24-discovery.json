@@ -1,0 +1,240 @@
+[
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-24T09:44:20Z",
+    "Title": "Show HN: A PDF/DOC editor that changes text in its original font, in the browser",
+    "Url": "https://news.ycombinator.com/item?id=50625921",
+    "Project": "https://quicktou.ch/"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-24T09:35:35Z",
+    "Title": "Show HN: InterviewLint–The Thinking-First technical interview platform",
+    "Url": "https://news.ycombinator.com/item?id=50625850",
+    "Project": "https://interviewlint.com/"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-24T09:30:09Z",
+    "Title": "Show HN: AraBrief – create personal radio with your briefings between music",
+    "Url": "https://news.ycombinator.com/item?id=50625807",
+    "Project": "https://www.arabrief.com/en"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-24T09:06:12Z",
+    "Title": "Show HN: lorempdf.com updated – blank pages and text mode",
+    "Url": "https://news.ycombinator.com/item?id=50625647",
+    "Project": "https://lorempdf.com/"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-24T09:03:46Z",
+    "Title": "Show HN: Search real Mandarin film and TV dialogue for lesson prep",
+    "Url": "https://news.ycombinator.com/item?id=50625633",
+    "Project": "https://www.mandarinclips.com/search"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-24T08:57:58Z",
+    "Title": "Show HN: Weave – turn Apple Watch workouts into cards, all on-device",
+    "Url": "https://news.ycombinator.com/item?id=50625590",
+    "Project": "https://apps.apple.com/us/app/weave-workout-stories/id6798253561"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-24T08:43:23Z",
+    "Title": "Show HN: EtherPK has a new Markdown table editor",
+    "Url": "https://news.ycombinator.com/item?id=50625474",
+    "Project": "https://blog.etherpk.com/markdown-tables-you-can-edit-in-place"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-24T08:40:21Z",
+    "Title": "Show HN: Seabraid, Nvidia and AMD GPUs serving one MoE layer together",
+    "Url": "https://news.ycombinator.com/item?id=50625445",
+    "Project": "https://github.com/saltwater-research/seabraid"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-24T08:34:05Z",
+    "Title": "Show HN: Sticky Notes for the Whole Web",
+    "Url": "https://news.ycombinator.com/item?id=50625391",
+    "Project": "https://leafovers.com/"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-24T08:26:49Z",
+    "Title": "Show HN: Harny – AI coding agent for VSCodium/VS Code tuned for small/local LLMs",
+    "Url": "https://news.ycombinator.com/item?id=50625336",
+    "Project": "https://harny.dev/"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-24T08:26:48Z",
+    "Title": "Show HN: NexQ – Live call transcription with answers from your notes",
+    "Url": "https://news.ycombinator.com/item?id=50625335",
+    "Project": "https://github.com/naxhq/NexQ"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-24T08:20:45Z",
+    "Title": "Show HN: Jacket King Returns – A Dad 'n Me style HTML5 Canvas beat-em-up",
+    "Url": "https://news.ycombinator.com/item?id=50625296",
+    "Project": "https://arcadeblip.com/game/jacket-king-returns/"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-24T00:00:00Z",
+    "Title": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
+    "Url": "https://huggingface.co/papers/2611.29897",
+    "Project": "https://github.com/AIGeeksGroup/MotionMamba2.0"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-24T00:00:00Z",
+    "Title": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness",
+    "Url": "https://huggingface.co/papers/2611.31201",
+    "Project": "https://github.com/DravenALG/Embo-Harness"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-24T00:00:00Z",
+    "Title": "3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation for Diverse 3D Assets",
+    "Url": "https://huggingface.co/papers/2611.30013",
+    "Project": "https://github.com/OpenDCAI/GameFactory-3A"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-24T00:00:00Z",
+    "Title": "WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce",
+    "Url": "https://huggingface.co/papers/2611.30662",
+    "Project": "https://github.com/Tencent/WeMM-Ecom"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-24T00:00:00Z",
+    "Title": "ViDecide: Teaching Video Diffusion Models to Reason and Plan Step by Step",
+    "Url": "https://huggingface.co/papers/2611.26389",
+    "Project": "https://github.com/Kevin-thu/ViDecide"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-24T00:00:00Z",
+    "Title": "WorldLeague: Benchmarking Physical Agency",
+    "Url": "https://huggingface.co/papers/2611.30989",
+    "Project": "https://github.com/xyangzhou/WorldLeague"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-24T00:00:00Z",
+    "Title": "AutoPILOT: A Visual Agent Harness for Real-Time Gameplay",
+    "Url": "https://huggingface.co/papers/2611.28202",
+    "Project": null
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-24T00:00:00Z",
+    "Title": "Plan4D: Generative Plannable 4D Worlds",
+    "Url": "https://huggingface.co/papers/2611.26516",
+    "Project": "https://github.com/AMAP-ML/plan4d"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-24T00:00:00Z",
+    "Title": "A Glimpse of Training VLMs as Foundation Models for Robotic Manipulation",
+    "Url": "https://huggingface.co/papers/2611.29338",
+    "Project": null
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-24T00:00:00Z",
+    "Title": "RUIBench: What Makes a Good Robot-Use Interface?",
+    "Url": "https://huggingface.co/papers/2611.31115",
+    "Project": "https://github.com/showlab/RUIBench"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-24T00:00:00Z",
+    "Title": "Distilling Visual Agents from Limited Interaction Experience",
+    "Url": "https://huggingface.co/papers/2611.28618",
+    "Project": "https://github.com/elated-sawyer/visual-agent-distillation"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-24T00:00:00Z",
+    "Title": "UUBench: Understanding the Unspoken toward Full-Duplex Multimodal Interaction",
+    "Url": "https://huggingface.co/papers/2611.30157",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-24T09:40:30Z",
+    "Title": "结合自身的婚恋经历 vibe coding 了一个小网站 超级想恋爱·在线",
+    "Url": "https://www.v2ex.com/t/1259511",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-24T09:32:18Z",
+    "Title": "做了一个内容互助工具：奇伴批阅，给创作者找真实反馈",
+    "Url": "https://www.v2ex.com/t/1259509",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-24T09:25:06Z",
+    "Title": "做了个浏览器指纹收集工具 应该是全网最全的",
+    "Url": "https://www.v2ex.com/t/1259506",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-24T09:02:42Z",
+    "Title": "做了个在线 AI 照片编辑器 PomiGen，看到喜欢的图，可以直接用它的 prompt 做同款",
+    "Url": "https://www.v2ex.com/t/1259498",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-24T08:26:35Z",
+    "Title": "做了个没什么用的开源项目，让你听见家里的互联网",
+    "Url": "https://www.v2ex.com/t/1259486",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-24T08:21:54Z",
+    "Title": "[Windows/mac]搭手 2.5.0 更新：项目改为了插件基座，上架了大量高质量插件，送 20 个年度会员",
+    "Url": "https://www.v2ex.com/t/1259484",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-24T08:14:30Z",
+    "Title": "别再给 LLM 喂裸 DOM 了：视口编译浏览器 MCP 上线，Token 省 91.9%（免费）",
+    "Url": "https://www.v2ex.com/t/1259480",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-24T07:43:50Z",
+    "Title": "[20 个兑换码每 5 必送] 做了一个拟物的 ios 便签 APP—[所以便签]",
+    "Url": "https://www.v2ex.com/t/1259471",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-24T07:11:55Z",
+    "Title": "[开源自荐] Ossia：一款体验超棒的 AI 原生乐谱制作软件",
+    "Url": "https://www.v2ex.com/t/1259457",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-24T06:58:12Z",
+    "Title": "读操作系统导论读的我快忘记中文语法了，还不如 claude 的翻译，于是干脆翻译了全本",
+    "Url": "https://www.v2ex.com/t/1259448",
+    "Project": null
+  }
+]
