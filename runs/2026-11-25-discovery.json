@@ -1,0 +1,240 @@
+[
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-25T04:47:44Z",
+    "Title": "Show HN: I make open-source flight test stand",
+    "Url": "https://news.ycombinator.com/item?id=50638598",
+    "Project": "https://github.com/crocone/flying-test"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-25T04:43:20Z",
+    "Title": "Show HN: Simulusion – DreamerV3, IRIS, Genie and other world models in PyTorch",
+    "Url": "https://news.ycombinator.com/item?id=50638565",
+    "Project": "https://github.com/ParamThakkar123/simulusion"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-25T04:35:32Z",
+    "Title": "Show HN: U.S. Interstate Weather",
+    "Url": "https://news.ycombinator.com/item?id=50638523",
+    "Project": "https://www.interstateweather.com/"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-25T04:31:48Z",
+    "Title": "Show HN: Old Nvidia and ATI tech demos, running again in the browser",
+    "Url": "https://news.ycombinator.com/item?id=50638503",
+    "Project": "https://gpu-demo-gallery.pages.dev/"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-25T04:07:47Z",
+    "Title": "Show HN: Side-panel Chrome extension to match a resume against a job posting",
+    "Url": "https://news.ycombinator.com/item?id=50638345",
+    "Project": "https://chromewebstore.google.com/detail/resumefitting-ats-resume/hgliajcfchmgibmohangaflonhikgimp"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-25T03:46:40Z",
+    "Title": "Show HN: Archiver that opens every format",
+    "Url": "https://news.ycombinator.com/item?id=50638216",
+    "Project": "https://provost.unlimitedweb.space/"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-25T03:40:01Z",
+    "Title": "Show HN: Open Modeling – multidimensional modeling engine in the browser",
+    "Url": "https://news.ycombinator.com/item?id=50638169",
+    "Project": "https://om.cloudcell.nz/"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-25T03:21:47Z",
+    "Title": "Show HN: Instant Calc Hub – fast, free calculators, no sign-up",
+    "Url": "https://news.ycombinator.com/item?id=50638021",
+    "Project": "https://instantcalchub.com/"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-25T03:19:02Z",
+    "Title": "Show HN: Carry – Save every AI conversations as Markdown, in a folder you Own",
+    "Url": "https://news.ycombinator.com/item?id=50637995",
+    "Project": "https://carry.md/"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-25T03:10:18Z",
+    "Title": "Show HN: Sliding-panes React UI library (inspired by WebOS Enyo)",
+    "Url": "https://news.ycombinator.com/item?id=50637936",
+    "Project": "https://vcarl.com/sashay/"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-25T03:03:53Z",
+    "Title": "Show HN: Mergeon – A native desktop Git client written in Rust with GPUI",
+    "Url": "https://news.ycombinator.com/item?id=50637887",
+    "Project": "https://github.com/Spilveru/mergeon"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-25T02:43:07Z",
+    "Title": "Show HN: AgentKey, open source, agents log in without seeing passwords",
+    "Url": "https://news.ycombinator.com/item?id=50637749",
+    "Project": "https://github.com/edan-ais/agentkey"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-25T00:00:00Z",
+    "Title": "S-Mind: Internalizing Multi-View Geometry for Spatial Intelligence",
+    "Url": "https://huggingface.co/papers/2611.28649",
+    "Project": "https://github.com/KANABOON1/S-Mind"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-25T00:00:00Z",
+    "Title": "Antom 3-in-1 Transformer: A Payment Foundation Model",
+    "Url": "https://huggingface.co/papers/2611.25403",
+    "Project": null
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-25T00:00:00Z",
+    "Title": "ACAP: Asynchronous Coding Agents for Efficient Robot Control",
+    "Url": "https://huggingface.co/papers/2611.31205",
+    "Project": null
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-25T00:00:00Z",
+    "Title": "Rewirable Circuits in Transformers with Loom Attention",
+    "Url": "https://huggingface.co/papers/2611.30634",
+    "Project": "https://github.com/Caiyun-AI/LoomFormer"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-25T00:00:00Z",
+    "Title": "PhyCoVE: Benchmarking Physical Counterfactual Video Editing across Diverse Material Dynamics",
+    "Url": "https://huggingface.co/papers/2611.29184",
+    "Project": "https://github.com/Hammour-steak/PhyCoVE"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-25T00:00:00Z",
+    "Title": "KMed-31B Technical Report",
+    "Url": "https://huggingface.co/papers/2611.28719",
+    "Project": null
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-25T00:00:00Z",
+    "Title": "PartAgent: Agentic 3D Part Segmentation via Expert Integration and Closed-Loop Refinement",
+    "Url": "https://huggingface.co/papers/2611.32554",
+    "Project": "https://github.com/yangcaoai/PartAgent_Agent_for_3D_Part_Seg"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-25T00:00:00Z",
+    "Title": "Self-Evolving Evaluation Environments for Computer-Use Agents",
+    "Url": "https://huggingface.co/papers/2611.30962",
+    "Project": null
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-25T00:00:00Z",
+    "Title": "LeadVLA: Learning Follower-Aware Route Execution for Robot Leading",
+    "Url": "https://huggingface.co/papers/2611.30149",
+    "Project": null
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-25T00:00:00Z",
+    "Title": "RoomTokens: Masked Diffusion over Structured Tokens for Indoor Scene Synthesis",
+    "Url": "https://huggingface.co/papers/2611.30219",
+    "Project": "https://github.com/3dlg-hcvc/RoomToken"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-25T00:00:00Z",
+    "Title": "On-Policy Codec Distillation for Efficient All-in-One Video Generation",
+    "Url": "https://huggingface.co/papers/2611.31184",
+    "Project": "https://github.com/Kiteretsu77/CodecOPSD"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-25T00:00:00Z",
+    "Title": "LoopDVR: Looped Transformer for Efficient Dense Visual Recognition",
+    "Url": "https://huggingface.co/papers/2611.32067",
+    "Project": "https://github.com/Intellindust-AI-Lab/LoopDVR"
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-25T04:40:33Z",
+    "Title": "命理、占星与塔罗探索平台",
+    "Url": "https://www.v2ex.com/t/1259677",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-25T04:05:04Z",
+    "Title": "开源了一个手机版本的超级 agent 工具：agent tower",
+    "Url": "https://www.v2ex.com/t/1259673",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-25T03:54:37Z",
+    "Title": "摸鱼神器 欢迎提建议",
+    "Url": "https://www.v2ex.com/t/1259669",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-25T03:50:00Z",
+    "Title": "做了个 Claude Code / Codex 的图形界面：有个 AI 秘书替你派活，工作台也能让 agent 自己搭",
+    "Url": "https://www.v2ex.com/t/1259668",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-25T03:47:14Z",
+    "Title": "Immich + Tailscale 安卓客户端：无需额外 VPN 即可安全访问家庭 NAS 照片",
+    "Url": "https://www.v2ex.com/t/1259666",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-25T03:45:28Z",
+    "Title": "1 年多的个人 AI 作品集分享",
+    "Url": "https://www.v2ex.com/t/1259665",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-25T03:39:18Z",
+    "Title": "[更新] 3aux 地图升级：支持 3D 地形、历史影像延时播放、GPX 轨迹与实时位置共享",
+    "Url": "https://www.v2ex.com/t/1259663",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-25T03:34:38Z",
+    "Title": "做了个能跨屏会刹车的蜘蛛",
+    "Url": "https://www.v2ex.com/t/1259662",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-25T02:27:59Z",
+    "Title": "Mac 原生监控软件 Ebb 更新了磁盘清理和一波优化，再抽 10 个激活码",
+    "Url": "https://www.v2ex.com/t/1259642",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-25T02:25:18Z",
+    "Title": "我知道你几岁",
+    "Url": "https://www.v2ex.com/t/1259639",
+    "Project": null
+  }
+]

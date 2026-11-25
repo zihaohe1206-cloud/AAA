@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="aaa-daily-report" content="2026-11-25">
+  <title>AI 技术日报 · 2026 年 11 月 25 日</title>
+  <style>
+    :root { color-scheme: light; font: 17px/1.8 "Microsoft YaHei", system-ui, sans-serif; color: #172e32; background: #f4f5f0; }
+    body { max-width: 44rem; margin: auto; padding: clamp(20px, 5vw, 72px) 24px; }
+    header { border-bottom: 2px solid #275b53; padding-bottom: 1rem; }
+    h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.2; margin: .25em 0; }
+    h2 { font-size: 1.25rem; margin: 1.6em 0 .45em; }
+    p { margin: .55em 0; }
+    time, footer { color: #4d625f; font-size: .86rem; }
+    blockquote { margin: 1rem 0; border-left: 3px solid #357569; padding: .7rem 1rem; background: #e5eeea; }
+    a { color: #185b50; text-underline-offset: .16em; }
+    footer { border-top: 1px solid #bac7c0; margin-top: 2rem; padding-top: .7rem; }
+  </style>
+</head>
+<body>
+  <header><time datetime="2026-11-25">2026 年 11 月 25 日 · 悉尼</time><h1>AI 技术日报</h1></header>
+  <main>
+    <h2>让 AI 交付前，给它一份故意写错的样本</h2>
+    <p>下次让 AI 每周更新周报、报价单或客户邮件时，挑一个沿用旧模板时最容易出错的字段，例如收件人或日期。让它用一份正确副本和一份只错这个字段的副本，实际跑一次交付前的检查。</p>
+    <blockquote>用两份临时副本测试这份周报。一份把日期全部更新，另一份只改文件名、保留上周的页首日期。请展示哪份可以交付、哪份被拦下，再确认测试结束后正式文件仍是原版。</blockquote>
+    <h2>这个办法今天抓到了什么</h2>
+    <p>我们自己的日报就有这个漏洞。旧流程已经会检查文件名和内部期号，但浏览器标签仍写“11 月 24 日”时，25 日的日报照样能发布。另两份副本分别只写错了读者看到的日期和页面给程序读取的日期，也都通过了旧检查。</p>
+    <p>修正后重跑同样四份副本：正确的正常发布，三份错版全部被拦下，临时桌面保留了上一期。这次只验证日期一致性；正文里的数字和引文仍要逐项对原始来源。</p>
+    <p>这个实验受 11 月 23 日投稿的 CUA-SEE 论文启发。作者研究如何把给 agent 的要求转成能检查的结果；上面的四份日报是本站自己的实验。<a href="https://arxiv.org/abs/2611.30962">阅读作者论文</a></p>
+  </main>
+  <footer>悉尼时间 11 月 25 日 15:49 截止，查看 Show HN、Hugging Face Daily Papers 和 V2EX 共 34 条投稿，本期选取一项做本地对照。</footer>
+</body>
+</html>
