@@ -81,3 +81,4 @@
 {"date":"2026-11-26","key":"gh:alfredjeanlab/ripcloc","url":"https://github.com/alfredjeanlab/ripcloc","source":"Show HN","status":"rejected","note":"标题像 agent 编辑审计，README 主体是代码行数统计"}
 {"date":"2026-11-26","key":"fizzler.ai","url":"https://fizzler.ai/","source":"Show HN","status":"rejected","note":"远程 MCP，给开放问题塞随机联想，无对照证据"}
 {"date":"2026-11-26","key":"gh:samvallad33/vestige","url":"https://github.com/samvallad33/vestige","source":"Show HN","status":"rejected","note":"记忆引擎兼安全内核，主张很宽，所读部分没有评测"}
+{"date":"2026-11-26","key":"gh:rkkautsar/trace2rules","url":"https://github.com/rkkautsar/trace2rules","source":"Show HN","status":"rejected","changed":"不安装；中文规则文件不用它审计","note":"固定提交 a951ab7（0.3.0）读代码：规则识别全靠英文正则，audit 目录无中文；本站 16 条列表规则无一条带它认的英文祈使词或 must、never；需 Python 3.12、Node 20，且默认扫描主目录下全部会话。未安装未运行"}
