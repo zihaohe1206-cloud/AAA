@@ -1,0 +1,16 @@
+{"date":"2026-11-24","key":"gh:vercel-labs/skills","url":"https://github.com/vercel-labs/skills","source":"技能检索","status":"read","changed":"保留现有 find-skills，不更新","note":"入口文本与上游固定版本一致"}
+{"date":"2026-11-24","key":"gh:heygen-com/hyperframes","url":"https://github.com/heygen-com/hyperframes","source":"skills.sh","status":"parked","changed":"列为视频对照项","note":"HTML 到 MP4，未安装未渲染","reopen":"公共 Node 就绪后做同题短片"}
+{"date":"2026-11-24","key":"remotion.dev/docs/ai/coding-agents","url":"https://www.remotion.dev/docs/ai/coding-agents","source":"skills.sh","status":"parked","changed":"列为视频候选","note":"官方教程给出建项目到渲染的步骤，未渲染","reopen":"公共 Node 就绪后做同题短片"}
+{"date":"2026-11-24","key":"agentskills.io/home","url":"https://agentskills.io/home","source":"skills.sh","via":"remotion.dev/docs/ai/coding-agents","status":"adopted","changed":"检索改为同时查名称和描述","note":"description 字段用于发现，两个对照词各多找回 1 项"}
+{"date":"2026-11-24","key":"paper:2611.28202","url":"https://huggingface.co/papers/2611.28202","source":"HF Daily Papers","status":"read","note":"AutoPILOT，可借鉴实验设计，只有作者自述"}
+{"date":"2026-11-24","key":"gh:dravenalg/embo-harness","url":"https://github.com/DravenALG/Embo-Harness","source":"HF Daily Papers","status":"read","note":"提示、规划、执行的参数配置，可查消融"}
+{"date":"2026-11-24","key":"gh:saltwater-research/seabraid","url":"https://github.com/saltwater-research/seabraid","source":"Show HN","status":"read","note":"不同厂商 GPU 合跑 MoE 层，alpha，未复测"}
+{"date":"2026-11-24","key":"gh:boundprogress/event-horizon-mcp","url":"https://github.com/Boundprogress/Event-horizon-MCP","source":"V2EX","status":"parked","changed":"进入浏览器工具对照队列","note":"可见元素结构化，token 节省为作者自述","reopen":"用同一公开页面与现有浏览器工具对照"}
+{"date":"2026-11-24","key":"douyin.com/video/7693423690747336037","url":"https://www.douyin.com/video/7693423690747336037","source":"抖音","status":"blocked","note":"索引有提示词文案，直开零行正文，未看视频","reopen":"换可登录或可渲染的浏览器，或有具体作品线索","method":"网页工具直开"}
+{"date":"2026-11-24","key":"x.com/Remotion/status/2013626968386765291","url":"https://x.com/Remotion/status/2013626968386765291","source":"X","status":"read","changed":"用官方 oEmbed 核对已知帖子","note":"直开 403，oEmbed 可读正文与日期","method":"oEmbed"}
+{"date":"2026-11-24","key":"x.com/MistralAI/status/2122713540666806397","url":"https://x.com/MistralAI/status/2122713540666806397","source":"X","status":"rejected","note":"促销公告"}
+{"date":"2026-11-24","key":"gh:mvanhorn/last30days-skill","url":"https://github.com/mvanhorn/last30days-skill","source":"技能检索","status":"parked","note":"跨社区聚合，需 Python 3.12+，未装","reopen":"用重叠窗口与现有采样比前 12 条"}
+{"date":"2026-11-24","key":"gh:diygod/rsshub","url":"https://github.com/DIYgod/RSSHub","source":"技能检索","status":"parked","note":"网站转订阅","reopen":"某作者或栏目持续有价值且无订阅"}
+{"date":"2026-11-25","key":"carry.md","url":"https://carry.md/","source":"Show HN","status":"parked","note":"多平台 AI 对话存为 Markdown，只读官网","reopen":"出现跨平台迁移任务，用合成对话试"}
+{"date":"2026-11-25","key":"paper:2611.30962","url":"https://arxiv.org/abs/2611.30962","source":"HF Daily Papers","status":"adopted","changed":"发布器加日期检查和错误样例","note":"CUA-SEE：把要求转成可检查结果并验证检查器"}
+{"date":"2026-11-25","key":"gh:gerdr-dev/gerdr","url":"https://github.com/gerdr-dev/gerdr","source":"V2EX","status":"parked","note":"多编码 agent 桌面工作台，Windows 需自编译","reopen":"上游提供 Windows 安装包"}
