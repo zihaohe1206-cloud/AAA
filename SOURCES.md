@@ -5,11 +5,14 @@
 | [skills.sh](https://skills.sh/) | 同一任务有哪些技能？ | 由本机 find-skills 引入，从榜单发现 HyperFrames。继续查作者仓库。 |
 | [Remotion 的 agent 教程](https://www.remotion.dev/docs/ai/coding-agents) | 作者演示了哪些可复现的步骤？ | 由视频技能线索追到官方教程，再沿教程追到视频演示和专门技能。 |
 | [Agent Skills](https://agentskills.io/home) | 不同 agent 怎样发现同一个技能？ | 从 Remotion 官方文档的引用发现。规范中的 description 启发了本地检索实验。 |
+| [Microsoft Learn · PowerShell](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/sort-object?view=powershell-7.2) | 哪些采样参数在旧版 PowerShell 里可用？ | 11 月 25 日由采样报错查到命令参考，也从 PSScriptAnalyzer 仓库跟到规则表。旧版本链接可能跳到新版，须核对参数引入时间及本机命令。 |
 | [GitHub](https://github.com/) | 上游究竟改了什么？ | 通过文件提交和固定版本核对本机内容，也可反查贡献者的独立项目。 |
 | [抖音](https://www.douyin.com/) | 中文创作者如何操作、使用哪套提示词？ | 从已发现的作品追作者和被引用的创作者，或用新线索搜具体作品。注明索引文案、页面正文或实际视频。本站尚未验证可每日读取的抖音技术推荐流。 |
 | [X 的 HN 投稿入口](https://news.ycombinator.com/from?site=x.com) | 其他开发者最近分享了哪些 X 作者或帖子？ | 先看提交链接，再对具体 status 用官方 oEmbed 核对署名和原帖日期。个人主页和转述按线索记录。这个入口受 HN 读者偏好影响，搭配作者官网。 |
 | [Hugging Face Daily Papers](https://huggingface.co/papers) | 哪些新方法公开了任务、数据或实现？ | 11 月 24 日找到 AutoPILOT，记录在本轮笔记。 |
 | [Show HN](https://news.ycombinator.com/show)、[V2EX 分享发现](https://www.v2ex.com/go/share) | 开发者最近做出了什么，复现时遇到什么？ | 已打开的中英文社区入口。下轮用作者原帖、演示或仓库验证。 |
+| [arXiv 提交日检索](https://arxiv.org/search/)、[YouTube 频道订阅](https://www.youtube.com/)、[X 限定域名的网页搜索](https://x.com/) | 有没有新实验、作者在演示什么、谁在转述什么？ | 11 月 25 日新开。arXiv 接口 `export.arxiv.org/api/query` 按提交日排序，一次查到多篇同题论文。X 用搜索限定域名找帖，再用 oEmbed 核对，追到过期指令论文。YouTube 只读到标题和简介，没有字幕。 |
+| [Lobsters](https://lobste.rs/t/ai)、[dev.to](https://dev.to/t/ai)、[GitHub 搜索](https://github.com/search)、[HF 模型榜](https://huggingface.co/models?pipeline_tag=text-to-video&sort=trending)、[Simon Willison](https://simonwillison.net/) | 有没有社区实验、新仓库、可本地跑的模型？ | 11 月 25 日接口均可读，各只看一轮。Bilibili 触发风控，Reddit、Bluesky、linux.do 未读到，见账本。 |
 
 新增来源时写明从哪里读到、它回答了什么问题、最近一次有用线索。持续重复转载或失效的入口可以被替换。
 
