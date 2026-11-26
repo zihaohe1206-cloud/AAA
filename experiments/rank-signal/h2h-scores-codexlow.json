@@ -1,0 +1,117 @@
+[
+  {
+    "id": "ethanflow.com/writing/what-broke-ai-agent-team",
+    "score": 1,
+    "reason": "原链接打不开，HN 索引和转载摘录可核实 Claude Code 团队的磁盘交接与独立计时器做法，但未见可复用实现。"
+  },
+  {
+    "id": "protocolis.co/paper",
+    "score": 0,
+    "reason": "原链接和 HN 讨论页均打不开，HN 索引仅确认题目，无法核对论文的方法或复做材料。"
+  },
+  {
+    "id": "gh:rxliuli/sim-drop",
+    "score": 1,
+    "reason": "仓库公开源码和安装方式，可复做 Finder 与 iOS 模拟器间的文件操作，与编码 agent 弱相关。"
+  },
+  {
+    "id": "claude.com/resources/articles/zero-trust-for-ai-agents",
+    "score": 0,
+    "reason": "Anthropic 原页标注 2026 年 5 月 27 日，是旧版企业 agent 零信任指南再传播。"
+  },
+  {
+    "id": "gh:doors-dev/neui",
+    "score": 2,
+    "reason": "Neui 的 Show HN 原作提供 Go 框架源码和示例，可复做在应用中嵌入能操作 UI 的 agent。"
+  },
+  {
+    "id": "gh:ishqdehlvi/wavelink",
+    "score": 2,
+    "reason": "Wavelink 的 Show HN 原作提供源码、快速开始与 MCP 客户端接入步骤，可自行部署 WhatsApp 工具。"
+  },
+  {
+    "id": "aide.app/blog/self-improving-ai-agents",
+    "score": 0,
+    "reason": "Aide 的原文是客服 agent 产品发布，展示内部工作流和试用入口，未提供可独立复做的材料。"
+  },
+  {
+    "id": "jurajb.dev/coding-agents-mostly-waiting",
+    "score": 0,
+    "reason": "原链接打不开，也未找到匹配的 HN 条目，标题涉及编码 agent 等待时间，但无法核实方法或证据。"
+  },
+  {
+    "id": "dimmerswitch.app",
+    "score": 0,
+    "reason": "原链接打不开，HN 列表镜像和作者发布帖显示它是 macOS 窗口视觉调整工具，与编码 agent 无关。"
+  },
+  {
+    "id": "techstackups.com/articles/google-workspace-ai-agents-mcp",
+    "score": 0,
+    "reason": "原链接与 HN 讨论页打不开，HN 索引显示这是 Google Workspace MCP 政策及 Gmail 功能限制的新闻报道。"
+  },
+  {
+    "id": "ricapar.net/ClawDOS",
+    "score": 2,
+    "reason": "ClawDOS 原作提供 DOS 编码 agent 的源码、磁盘工件和运行说明，可在兼容环境中复做。"
+  },
+  {
+    "id": "spectrum.ieee.org/epic-games-unreal-engine-ai",
+    "score": 0,
+    "reason": "IEEE Spectrum 报道 Epic 和 Unreal 的 AI 动向及开发者案例，属于行业新闻。"
+  },
+  {
+    "id": "myscreenbreak.com",
+    "score": 0,
+    "reason": "原页是把网页排版后打印或导出的浏览器扩展，与编码 agent 无关。"
+  },
+  {
+    "id": "superlogical.com/updates/public-testing-beginning",
+    "score": 0,
+    "reason": "原站的 www 版本可读，公告发布于 2026 年 10 月 5 日，是仅限 macOS 的邀请测试旧公告。"
+  },
+  {
+    "id": "gh:wakeshift/server",
+    "score": 2,
+    "reason": "Wakeshift 的 Show HN 原作提供开源 MCP 事件服务、Docker 启动和本地事件唤醒 Claude Code 或 Codex 的验证步骤。"
+  },
+  {
+    "id": "gh:graphvein/graphvein",
+    "score": 2,
+    "reason": "Graphvein 的 Show HN 原作提供跨仓库静态分析源码、只读 MCP 服务及 Claude Code 和 Codex 的对照结果。"
+  },
+  {
+    "id": "marcvscouto.itch.io/agi-robots-awake",
+    "score": 0,
+    "reason": "itch.io 原页发布的是用 AI 辅助制作的游戏成品，未提供可复用的编码方法或 agent 工具。"
+  },
+  {
+    "id": "gh:orcaryn/apargon",
+    "score": 2,
+    "reason": "Apargon 的 Show HN 原作提供客户端源码、跨平台安装包、agent 技能和可复做的桌面应用示例。"
+  },
+  {
+    "id": "gh:harsh-1877/dev-mem",
+    "score": 2,
+    "reason": "Dev-Mem 的 Show HN 原作提供本地 SQLite 记忆工具源码、安装步骤及 Claude Code 和 Codex 的钩子配置。"
+  },
+  {
+    "id": "gh:icons8/hub",
+    "score": 2,
+    "reason": "Hub 的 Show HN 原作提供协调 Claude Code 和 Codex 会话的源码与本地部署说明。"
+  },
+  {
+    "id": "workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+    "score": 0,
+    "reason": "Google 原公告遇到访问拦截，索引摘录显示该条是 Workspace API 与 MCP 配额政策更新。"
+  },
+  {
+    "id": "gh:edan-ais/agentkey",
+    "score": 2,
+    "reason": "AgentKey 的 Show HN 原作提供开源实现、免费本地模式和受支持的 Playwright MCP 接入步骤，可验证人工批准的登录流程。"
+  },
+  {
+    "id": "kudelskisecurity.com/research/sandboxing-coding-agents",
+    "score": 1,
+    "reason": "Kudelski 的近期原测公开四种 Linux 沙箱的比较维度，但实测依赖未细列的日常任务，缺少统一可复跑的测试工件。"
+  }
+]
