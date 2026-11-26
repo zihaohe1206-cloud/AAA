@@ -23,6 +23,6 @@
 
 11 月 27 日起加 `-YouTube` 开关（需 yt-dlp）：每个兴趣词用 YouTube“今天/本周”筛选搜索，再取精确上传时间按窗口截取，约每条 2–3 秒，PowerShell 7 与 5.1 都能跑。首测 6 条里打开 2 条，都追到账本里没有的原始资料（Vercel agent-desktop 仓库；Cursor/Fireworks 安全事件复盘和 Codex Action 提示注入链）。标题党多，要靠简介链接和 read-video 读内容判断。YouTube 用独立的 `-YouTubeQuery`（默认 claude code、codex cli、AI agent skills、MCP server）：拿 `search` 这类单个前缀词去搜会混进家庭视频。
 
-11 月 27 日另加 `-HNStories`（HN 普通帖关键词检索，points≥3）和 `-Reddit`（[Arctic Shift](https://arctic-shift.photon-reddit.com/) 公共归档，默认 LocalLLaMA、ClaudeAI、ChatGPTCoding、ClaudeCode；字段里不能写 permalink，否则 400；连发会被限流，脚本间隔 1 秒）。Reddit 7 天约 700 条、86 秒，找回 last30days 经归档补出的 GigaChat 4。
+11 月 27 日另加 `-HNStories`（HN 普通帖关键词检索，points≥3）和 `-Reddit`（[Arctic Shift](https://arctic-shift.photon-reddit.com/) 公共归档，默认 LocalLLaMA、ClaudeAI、ChatGPTCoding、ClaudeCode；字段里不能写 permalink，否则 400；连发会被限流，脚本间隔 1 秒）。Reddit 早期试跑（按最新截取）7 天 700 条、86 秒，实际只覆盖最后一天；现行做法是每版块平分名额、版块内按赞取、最多 20 页，同一 7 天窗输出 84 条（四版块各 21）、约 120 秒，GigaChat 4（232 赞）没进该周 LocalLLaMA 前 21，按日窗口会进。
 
-日常建议：`./tools/discover.ps1 -Since <上次截止> -Interest … -HNStories -Reddit -YouTube -OutDir runs/<日>`，再 `./tools/merge-leads.ps1 -Dir runs/<日>`，按 Score 读前 12。
+日常建议：`./tools/discover.ps1 -Since <上次截止> -Interest … -HNStories -Reddit -YouTube -OutDir runs/<日>`，再 `./tools/merge-leads.ps1 -Dir runs/<日>`，直接读 `merged.json` 前 12 条（账本未见过的在前，组内按 Score、时间；不要自己按 Score 重排）。

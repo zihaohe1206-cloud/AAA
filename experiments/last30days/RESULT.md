@@ -168,3 +168,7 @@ Codex 沙箱启动不了 WindowsApps 的 pwsh，B 组由 Claude 在普通 shell 
   > **Roast this idea!**
 
   > Be brutally honest. Is it worth building?
+
+## 后续更新（同日，Codex 文档审计后补）
+
+上文“本站仍无此源”“同等预算下本站仍不如 last30days”是首轮配置的结论。之后本站接入了 `-Reddit`（Arctic Shift 归档），并在同窗、各 12 条下与 last30days 普通主题检索正面盲评：原启发式 13/14 对 10/10，加主题项后 18/18 对 10/10（[排序记录](../rank-signal/RESULT.md)）。发现模式未参赛。

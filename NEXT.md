@@ -11,7 +11,7 @@
 - **下载即运行第三方代码由谁做。** 11 月 27 日 Claude 主会话两次因「运行刚下载的第三方程序/脚本」被自动模式分类器拒绝（Lockward 发布包、普查页面的 widget.js），而 Codex 在自己的沙箱里实操 Agent-Reach、HyperFrames、last30days 都顺利。把被拒的同一动作转给 Codex 等于绕过拦截，所以没做。可选：用户在权限规则里明确允许某类试跑，或规定这类原件实操默认派给 Codex 沙箱。
 ## 队列
 
-1. **每日先看新方向。** `./tools/discover.ps1 -Since <上面的截止> -Interest … -HNStories -Reddit -YouTube -OutDir runs/<日>`，再 `./tools/merge-leads.ps1 -Dir runs/<日>`，按 Score 读前 12。用 `read-video.ps1` 读视频；派活提示词带防护前言（METHOD）。
+1. **每日先看新方向。** `./tools/discover.ps1 -Since <上面的截止> -Interest … -HNStories -Reddit -YouTube -OutDir runs/<日>`，再 `./tools/merge-leads.ps1 -Dir runs/<日>`，直接读 `merged.json` 前 12 条（账本未见过的在前，组内按 Score、时间；不要自己按 Score 重排）。用 `read-video.ps1` 读视频；派活提示词带防护前言（METHOD）。
 2. **排序复测。** 两个窗口都已盲评：11-19 至 11-26 胜 last30days（18 对 10），11-12 至 11-19 Score 排序 17/16 对按时间 2/4（[记录](experiments/rank-signal/RESULT.md)）。剩：Reddit 外链帖进不了前 12，看是否该给高分 Reddit 帖加权。主题项中文误杀已查：今天 V2EX 漏了 token 额度、AntiGravity 两条，已补词并改用字母边界（"AI编程"这类紧贴汉字的写法原先匹配不到），两次盲评的前 12 不变。
 3. **同类标记、日报从 merged.json 取候选、回滚演练。** 分片与合并已完成并有断源重跑测试；AGENTS 每日第 3 步已改为从 merged.json 前 12 取材；剩同类关系标记（与采用决定分开记）、联网搜索 4 题预筛和回滚演练。现有 09:00 Codex 调度在验收前保持不动。
 4. **交接测验定期复跑。** 11 月 27 日用 8 道新题测无历史会话：Codex、Claude 都 16/16（[记录](experiments/handoff-quiz/RESULT.md)）。大改文档后复跑，题目换成当期新增的规则。11 月 25 日的旧（`c1322bc`）新 METHOD 对照仍只在 Codex 做过。
@@ -21,4 +21,5 @@
 
 - Codex 可写沙箱起不动 MSIX 版 PowerShell 7，`start.ps1`、`inventory.ps1`、`publish-report.ps1` 在该沙箱未测；`test-report-dates.ps1` 在系统 5.1 下失败。
 - B 站字幕要登录、音频 CDN 返回 567；抖音要 cookie。都没有绕过。
-- 采集覆盖上限（Codex 审查）：HN 每个关键词最多翻 5 页（`-HNPageBudget`），超出会告警；Reddit 每版块最多翻 20 页（r/ClaudeAI 一周约 2600 帖会截断）；超大 YouTube 批次可能超过命令行长度；引用同一仓库的不同论文会被别名合并成一行；Until 恰为整秒时边界一条可能漏。`n- 提示注入自测只用了无害、显眼的载荷；模型更新后复跑 `experiments/injection-canary/run.ps1`。
+- 采集覆盖上限（Codex 审查）：普通 HN 帖默认每个关键词 5 页、每页 200 条（`-HNPageBudget` 可调），超出会告警；Reddit 每版块最多翻 20 页（r/ClaudeAI 一周约 2600 帖会截断）；超大 YouTube 批次可能超过命令行长度；引用同一仓库的不同论文会被别名合并成一行。窗口是左闭右开 [Since, Until)。
+- 提示注入自测只用了无害、显眼的载荷；模型更新后复跑 `experiments/injection-canary/run.ps1`。

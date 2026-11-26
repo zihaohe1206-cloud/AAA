@@ -1,15 +1,15 @@
 # 能力与推荐
 
-最近核对于 2026-11-24。磁盘库存可用 `./tools/inventory.ps1` 随时重建，下表追踪已做过取舍的项目。[首轮依据](runs/2026-11-24.md)
+首轮核对 2026-11-24，最近更新 2026-11-27。磁盘库存可用 `./tools/inventory.ps1` 随时重建，下表追踪已做过取舍的项目。[首轮依据](runs/2026-11-24.md)
 
 | 能力 | 当前决定 | 本地状态与理由 | 何时重审 |
 | --- | --- | --- | --- |
 | 发现公开技能 · find-skills | 保留个人现有版本 | 位于 `~/.codex/skills/find-skills`，入口内容与所查上游版本一致。本轮已沿其推荐的目录找到视频工具。 | 上游入口变化，或当前方法持续漏掉合适工具。 |
 | 搜寻本机已有能力 | 采用项目脚本 | `tools/inventory.ps1` 同时搜索名称和描述，支持多个同义词。11 月 25 日补扫 Claude 目录，多找回 14 个技能。不做自动翻译，中文任务仍要带英文词。 | 出现已知技能漏检、多语言查询不匹配或新增安装位置。 |
-| 读视频内容 · [read-video](tools/read-video.ps1) | 采用项目脚本 | 2026-11-27 实测：YouTube 有字幕直接取（5 秒），无字幕用本地 whisper large-v3-turbo 转写（830 秒中文 21 秒，术语常错），`-Frames` 抽帧能看到屏幕上的提示词。B 站媒体 HTTP 567、抖音要 cookie，均未绕过。Claude 冒烟通过，Codex 沙箱未测。[实验记录](runs/2026-11-27.md) | 某平台持续失败、转写质量误导结论，或出现同等免登录且更全的方案。 |
+| 读视频内容 · [read-video](tools/read-video.ps1) | 采用项目脚本 | 2026-11-27 实测：YouTube 有可用字幕直接取（5 秒；指定 `-Lang` 时只试该语言族、人工优先，不指定时依次试人工、`*-orig`、媒体语言），没有可用字幕就用本地 whisper large-v3-turbo 转写（830 秒中文 21 秒，术语常错），`-Frames` 抽帧能看到屏幕上的提示词。B 站媒体 HTTP 567、抖音要 cookie，均未绕过。Claude 冒烟通过，Codex 沙箱未测。[实验记录](runs/2026-11-27.md) | 某平台持续失败、转写质量误导结论，或出现同等免登录且更全的方案。 |
 | B 站公开搜索 · [Agent-Reach](https://github.com/Panniantong/Agent-Reach/tree/8d9ecc1f5521fe7d223cde782aaa4005695e2671) 1.6.1 | 试验件，不整体采用 | Codex 原件实操：B 站搜索和详情免登录可用（yt-dlp 搜索被 412），字幕要登录，音频 567；YouTube 字幕与 read-video 同源。固定副本在 `experiments/agent-reach/`（不进 Git，按提交号恢复）。[实测记录](experiments/agent-reach/RESULT.md) | 需要按关键词找 B 站视频时再用；或上游放开免登录字幕。 |
-| Agent 创作和渲染视频 · [Remotion](https://www.remotion.dev/docs/ai/skills) 4.0.547 | 首选（按需在项目里装） | 2026-11-27 同题实测通过：`create-video --blank --skills` 一条命令带 14 个官方技能；无头 Claude Code 读技能一次写对布局和 2 秒切点；改标题一行，二次渲染 3.5 秒；依赖 654 MB（含无头 Chrome）。技能只装在试验项目 `experiments/video-remotion/film/`，未装进本站加载目录。[实测记录](experiments/video-remotion/RESULT.md) | 要做视频时；或无头 agent 配好 PowerShell 权限规则后复测“全程自己渲染”。 |
-| HTML 创作与 MP4 导出 · [HyperFrames](https://github.com/heygen-com/hyperframes) 0.9.96 | 备选 | Codex 同题实测通过：一个 HTML 用 `data-start`/`data-duration` 表达切点，改标题一行，渲染约 8.5 秒；浏览器 284 MB + FFmpeg + 102 MB npm。Codex 沙箱里 Chrome GPU 进程崩溃，靠单进程启动参数才出片。[实测记录](experiments/video-hyperframes/RESULT.md) | 在沙箱外用多进程 Chrome 复测；需要纯 HTML 工作流时再比。 |
+| Agent 创作和渲染视频 · [Remotion](https://www.remotion.dev/docs/ai/skills) 4.0.547 | 首选（按需在项目里装） | 2026-11-27 同题实测通过：`create-video --blank --skills` 一条命令带 14 个官方技能；无头 Claude Code 读技能一次写对布局和 2 秒切点；改标题一行，二次渲染 3.5 秒；依赖 654 MB（含无头 Chrome）。技能只装在试验项目 `experiments/video-remotion/film/`，未装进本站加载目录。[实测记录](experiments/video-remotion/RESULT.md) | 要做视频时。已复测：无头 Claude 用 `PowerShell(npx remotion:*)` 规则全程自己改字、渲染、验收（32.6 秒）。 |
+| HTML 创作与 MP4 导出 · [HyperFrames](https://github.com/heygen-com/hyperframes) 0.9.96 | 备选 | Codex 同题实测通过：一个 HTML 用 `data-start`/`data-duration` 表达切点，改标题时画面标题与网页 `<title>` 各改一行，渲染约 8.5 秒；浏览器 284 MB + FFmpeg + 102 MB npm。Codex 沙箱里 Chrome GPU 进程崩溃，靠单进程启动参数才出片；Claude 在普通 shell 复测不加参数、硬件 GPU 出片（CLI 5.9 秒）。[实测记录](experiments/video-hyperframes/RESULT.md) | 需要纯 HTML 工作流时再比。 |
 
 本站管理的第三方技能当前为零。之后每个采用项记录上游提交、技能子目录、实际安装路径、冒烟样例和可恢复版本。已退役条目保留在表内，防止下轮重复安装。
 
@@ -22,5 +22,5 @@
 | 方法 | 决定和依据 | 复查条件 |
 | --- | --- | --- |
 | [公开动态采样](tools/discover.ps1) + [分片合并排序](tools/merge-leads.ps1) | 采用。11 月 27 日加 `-HNStories`、`-Reddit`（Arctic Shift 公共归档）、`-YouTube`、`-OutDir`，合并按“主题相关 + 作者原作 + 亲历标题”排序。同窗 12 条预算盲评：两位评委都给 18 分，last30days 10 分；只看原作的排序比按时间/热度高 4–7 分，加主题项再高 4–5 分。[对比记录](experiments/rank-signal/RESULT.md) | 换窗口复测；离题 Show HN 偏多时加主题约束。 |
-| [last30days 4.6.0](https://github.com/mvanhorn/last30days-skill/tree/ed7ec6752b766ea3eb62239b374900764e9b5453) | 不整体接入，只借发现模式的 Reddit 公共归档思路。Codex 原件实操：免费免密钥，单次 5–17 秒；普通检索同窗不如本站，发现模式经 Reddit 归档补出 GigaChat 4 权重等本站没有的线索。[实测记录](experiments/last30days/RESULT.md) | Reddit 归档补源实验后决定；或上游发布明显改进。 |
+| [last30days 4.6.0](https://github.com/mvanhorn/last30days-skill/tree/ed7ec6752b766ea3eb62239b374900764e9b5453) | 不整体接入，只借发现模式的 Reddit 公共归档思路。Codex 原件实操：免费免密钥，单次 5–17 秒；普通主题检索同窗盲评不如本站（10 对 18，发现模式未参赛）；其 Reddit 归档思路已接入本站 `-Reddit`。[实测记录](experiments/last30days/RESULT.md) | 上游发布明显改进，或要比较发现模式时。 |
 | [RSSHub](https://github.com/DIYgod/RSSHub) | 备选。能把网站变为订阅源，适合持续跟踪已经证明有价值的作者或栏目。 | 当网页跟踪出现具体缺口时，对该路由核对更新时间、覆盖与维护成本，再决定部署。 |
