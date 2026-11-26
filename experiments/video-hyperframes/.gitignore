@@ -1,0 +1,10 @@
+/.hf-cache/
+/.hf-config/
+/.npm-cache/
+/.tmp/
+/composition/.hyperframes/
+/node_modules/
+/tools/
+/upstream/
+/hyperframes-0.9.96.tgz
+/hyperframes-pack.json

@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>每日技术观察 · 第二版</title>
+  <style>
+    html, body { margin: 0; }
+    #main {
+      position: relative;
+      display: grid;
+      place-items: center;
+      width: 1280px;
+      height: 720px;
+      overflow: hidden;
+      background: #10254a;
+      color: #fff;
+      font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    }
+    #gold {
+      position: absolute;
+      inset: 0;
+      background: #dba62e;
+    }
+    #title {
+      position: relative;
+      margin: 0;
+      padding: 16px 32px;
+      background: #10254a;
+      font-size: 80px;
+      line-height: 1.2;
+      text-align: center;
+    }
+    #subtitle {
+      position: absolute;
+      top: 450px;
+      left: 0;
+      width: 100%;
+      margin: 0;
+      color: #10254a;
+      font-size: 44px;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <main id="main" data-composition-id="main" data-start="0"
+        data-width="1280" data-height="720" data-duration="5" data-fps="30">
+    <div id="gold" class="clip" data-start="2" data-duration="3" data-track-index="0"></div>
+    <h1 id="title" class="clip" data-start="0" data-duration="5" data-track-index="1">每日技术观察 · 第二版</h1>
+    <p id="subtitle" class="clip" data-start="2" data-duration="3" data-track-index="2">今天试了两个视频工具</p>
+  </main>
+</body>
+</html>
