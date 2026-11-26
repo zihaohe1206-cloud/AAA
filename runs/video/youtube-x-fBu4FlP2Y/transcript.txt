@@ -1,0 +1,145 @@
+A few weeks ago, we covered that the
+official Claude code extension on the
+Cursor marketplace was compromised. They
+most likely did not go in aiming to hit
+Anthropic. Anthropic was just a bonus.
+Cursor has finally released a postmortem
+talking about how this happened. The
+intrusion started with Fireworks.ai.
+Fireworks is an AI inference and
+deployment platform. Curser is a
+customer of Fireworks. This past week, I
+was actually chatting about Red Teaming
+Basics with my friend Graham Hton. He
+said something that fundamentally
+changed the way that I think about
+stories here on ThreatWire. The fact
+that it's really easy to hack anyone,
+but it's really hard to hack someone.
+I'm Ally Diamond and this is Threatwire.
+Fireworks detected an incident early
+October where bad actors were able to
+get access to environment variables for
+a small number of customers. Using the
+API key, attackers got into a storage
+containing limited tracing data used for
+training models which contained
+unredacted credentials. These
+credentials were for an internal SAS
+tool at cursor which then led them to
+non-production source code. Eventually,
+attackers were able to place malicious
+versions of the anthropic extension into
+a cache serving the cursor marketplace.
+The malicious version was served via the
+poisoned cache for 11 hours. According
+to fireworks.ai,
+the goal of this attack originally was
+LLM jacking, the aim of getting
+enterprise AI access to utilize
+foundational models. Curser says that
+they have not seen malicious activity
+since November 1st. The attackers who
+were able to get access to firework.ai
+and then chain it to Anthropic were so
+lucky.
+The team over at DB was able to chain
+together several traversals in order to
+access the npm publishing info for
+OpenAI projects. The chain starts with a
+prompt injection in the OpenAI codeex
+action for labeling GitHub issues. They
+failed to sanitize the user input,
+meaning that the attacker controlled
+inputs that happen to contain prompt
+injection were not moderated or
+prevented properly. Attackers could
+escalate a GitHub issue body to be
+executed as arbitrary shell instructions
+inside the action runner. Yes, this is a
+form of a shell, but it was still
+limited to the sandbox. Unfettered
+shells can lead to the next big thing,
+though. Using the lack of authentication
+in the Linux-based debugging session of
+core CLR, they were able to traverse
+through memory locations to dump process
+memory, which includes sensitive runtime
+tokens. These tokens were able to be
+used to poison the cache of the OpenAI
+codeex repository and create a fake
+codeex release. This then was able to be
+used to kick off the transfer of an open
+ID token and the use of GitHub actions
+to get the signed JWT token for npm
+publishing from OpenAI. OpenAI did
+accept this vulnerability as true, but
+paid an initial bounty of 1,000 USD.
+They did fix the core bug that enabled
+this exploit path and apparently OpenAI
+does pay out 100K for critical findings.
+and the team is waiting to see what
+their final assessment and payout will
+be.
+A post-mortem has been released talking
+about how Emra ended up making the
+private key for their certificates to
+the number four. The import code for
+reading back one of the private keys
+ended up truncating the value causing
+the certified public key to be below the
+expected range. I gave the postmortem
+info to OpenAI and I asked the chatbot
+to explain what happened as if it were
+explaining it to a sentient carrot. This
+is what it said. A magic locked box made
+a secret number. A computer copied the
+number but accidentally kept only a
+teeny tiny bit of it. The certificate
+was made using that teeny tiny bit.
+Anyone could try the small handful of
+possible numbers and find the secret.
+The box did its job. The computer made
+the secret too small.
+I thought this was really funny and
+wanted to include this for you. I'm just
+a sentient carrot. I guess
+this week's throwback story is from
+November 18th, 2024. The NVD is coming
+back. For those unfamiliar, the NVD or
+National Vulnerability Database was the
+de facto library of information for
+software and hardware vulnerabilities
+run by the NIST or National Institute
+for Standards and Technology. It was
+highly active in cataloging this
+information in early 2024 and then it
+went silent and essentially stopped
+processing CVES. We now have an exciting
+update. The NVD is back. The first major
+update came on November 13, 2024,
+announcing that they've brought on a
+whole team of analysts who have
+processed all backlogged known exploited
+vulnerabilities, KEVs, and ready to
+process more. In that same November
+13th, 2024 announcement, they announced
+that there will be a new system for
+authorized data providers being released
+in the near future that would help them
+process data from providers in a more
+timely manner. CVE records within the
+NVD data set will contain more
+information from additional sources.
+Thank you so much for watching
+Threatwire for the week of November
+16th, 2026. If you enjoyed this show,
+please be sure to like, comment,
+subscribe, let your friends know, let
+everyone else know because uh we're
+going to be publishing part two soon.
+So, look forward to part two of the week
+of November 16th, 2026. If you want to
+find me online, you can find me
+everywhere at all. And remember, good
+luck, have fun, and don't get caught.

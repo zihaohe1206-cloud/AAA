@@ -1,0 +1,391 @@
+Agents can use the apps on your computer
+for you, but the way they do it right
+now is broken. They're really slow and
+they use up a lot of tokens. That's why
+most people never get the most out of
+computer use. So, Versil released a tool
+called Agent Desktop that fixes both of
+those problems. It works completely
+differently from the built-in version,
+and that's exactly why it's so much
+better. We tested the two against each
+other, and Agent Desktop used about 18%
+fewer tokens. It also found more
+problems in our app than the built-in
+version did. and it has a feature that
+stops your agent from doing damage you
+can't undo, which the built-in version
+doesn't have. But there's still one kind
+of check where the built-in version does
+a better job. If this is your first
+time, we're a software company, and this
+is our channel, AI Labs. And in this
+video, we're going to show you how Agent
+Desktop works, how to set it up, and how
+to use it to test your own app. We're
+going to be using it in Claude Code, but
+it works the same way in any other
+coding agent, so you can use it with
+whichever one you already have. So to
+see why computer use is broken, you
+first need to know how it works.
+Computer use basically lets an agent
+like Claude Code open the apps that
+you've installed on your system and use
+them the way you would. And most of the
+time the way it does that is by looking
+at screenshots. Whenever you give your
+agent a task that needs another app, it
+takes a screenshot of the app and
+figures out from that picture where to
+click. Then it clicks with your actual
+mouse and takes another screenshot just
+to see if the click worked. And it keeps
+doing that for every single step.
+Computer use is really helpful when
+you're testing your app because a lot of
+what your users do actually happens
+outside the browser. For example, when
+your user has to upload a file, the
+system opens its own window for them to
+pick it. The browser testing tools you'd
+normally use can't see that file window
+because they only work inside the web
+page. So, computer use is the only way
+your agent can check steps like those.
+But the way Claude Code does it has a
+problem. It's really slow because it has
+to take a screenshot before and after
+every click. Even Anthropic's own docs
+actually say that computer use is the
+slowest tool Claude has. And there's
+another problem that's even bigger,
+which is that it uses your own mouse to
+do its work. As soon as it starts, it
+takes over your mouse until the task is
+done. So, while Claude is testing your
+app, you can't use your system for
+anything else, and you're just waiting
+on Claude until it finishes. But before
+we see what solved it, it would be great
+if you subscribe to the channel and hit
+the hype button. This small gesture of
+support goes a long way for us. So to
+fix the problems with computer use,
+Verscell just released a tool called
+agent desktop. It works differently from
+the built-in computer use in two ways.
+It doesn't work from screenshots like
+most tools do, and it doesn't even need
+your mouse. So your agent can use your
+apps in the background while you keep
+working on the same system. And the good
+thing is that it gives computer use to
+agents that don't have it built in at
+all. This means it works with whatever
+agent you already use, even if that
+agent can't control your apps on its
+own. It also comes with a few features.
+the built-in computer use doesn't have.
+The first one is a sandbox, which is
+basically another computer running
+inside yours that's completely separate
+from whatever you're doing. Your agent
+can do its work inside that sandbox, so
+it can't change any of your real files.
+Right now, the sandbox only works on
+newer Macs. Agent desktop can also run
+more than one agent at the same time,
+and each agent can get its own cursor on
+the screen. That means two agents can
+work on two different apps at once,
+while the built-in computer use only
+lets one agent use your system at a
+time. You can watch each agent work by
+following its cursor because you can see
+exactly where it's clicking while your
+own mouse stays free. An agent desktop
+also has a safety check built in. Every
+click it makes comes back with a
+delivery status, which basically tells
+your agent whether the click actually
+reached the app. So, when a click fails,
+it only tries again if the status says
+the click never got there. If it's not
+sure, it checks the app first, so it
+can't end up pressing the same button
+twice. You can add it to your agent as a
+skill or as an MCP server. But since it
+doesn't work from screenshots, you might
+be wondering how it knows what's on your
+screen. The answer is that it doesn't
+need to look because most apps on your
+system already describe themselves. They
+keep a list of all their buttons, text
+boxes, and menus along with their names.
+And that list is called the
+accessibility tree. This list is
+actually there for screen readers, which
+are tools that read everything in an app
+out loud. Agent desktop reads that list
+and gives every button on it a short
+label that your agent can use to press
+it. So let's say your agent wants to
+send a message, it finds the button
+called send in the list and presses it
+using its label. And because agent
+desktop presses buttons through that
+list, it doesn't need your mouse to
+press them. The app doesn't even have to
+be in front of your other windows. So
+agent desktop can work in the background
+while you use the same system without
+any problem. And after every press,
+agent desktop reads the list again to
+check that the press worked. But reading
+the whole list again and again would be
+slow for an app with a lot on screen. So
+for a big app, Agent Desktop first reads
+a short outline and then opens only the
+part of the list it needs. All of this
+sounds like it should be faster than the
+built-in computer use, but Versel never
+actually says that anywhere. So we set
+it up and tested it ourselves. So to set
+it up, you first need to open its GitHub
+repo from the link in the description
+and copy the commands from the install
+section. Then you need to paste them
+into your terminal. The first command
+installs agent desktop on your system
+and the second one shows you which
+permissions it already has. The third
+one opens your system settings with a
+small guide on screen. That guide helps
+you turn on the accessibility permission
+which lets Agent Desktop click and type
+in your apps. The guide also helps you
+turn on screen recording, which Agent
+Desktop only needs for the few times it
+takes a screenshot. Agent Desktop can
+also ask for one more permission called
+automation, which lets it send commands
+to the systems own apps. That permission
+didn't turn on by itself, so we just
+asked Claude to set it up for us, and it
+did. Once the permissions are on,
+there's one more thing to install, which
+is the skill that comes with agent
+desktop and teaches your agent how to
+use it. To install it, you need to run
+the command from the repo and it asks
+which agents you want it for. You can
+pick as many agents as you want. Then
+you need to pick whether it works in
+just this project or everywhere on your
+system. After that, you need to go
+through the last few steps and then the
+skill gets installed. Inside the skills
+folder, there's a skill.md file that
+tells your agent how to use the tool and
+which commands to use for different
+kinds of tasks. Next to it are four
+reference files. Two of them cover how
+to read what's on the screen and how to
+act on it. The third covers system
+commands like opening apps and managing
+windows. And the fourth has a set of
+examples. So with this in place, you're
+ready to use the tool. But before we use
+it, let's have a word by our sponsor,
+Paradev. If you already build with
+coding agents, you know how much of the
+day is spent waiting. Claude Code works
+through one task at a time, so every
+other idea waits its turn or you end up
+juggling terminals and branches by hand.
+Paradev is a Mac and Linux app with a
+mobile companion that runs many coding
+agents in parallel, whether that's
+Claude Code, Codeex, Open Code, or any
+other AI subscription you already use.
+Each agent gets its own Git branch and
+work tree, so their files stay separate.
+Now, open a real project and hand out
+five tasks at once, like a bug fix, a
+new settings page, and a round of tests,
+and they all move together in one
+window. On paid plans, they can even
+keep running with your laptop closed.
+When one finishes, you review its diff
+and merge it right there. You bring your
+own agent subscription or API key, so
+Paradev never sits between you and your
+model. It's open- source with over
+15,000 stars on GitHub, and it's free to
+get started. Download Paradev with the
+link in the description. Once Agent
+Desktop is set up, you just need to open
+a new Claude Code session and give it a
+prompt. To test Agent Desktop, we built
+a study planner app with features like
+lecture recording, calendar sync, and a
+focus timer. A lot of what a student
+does in the app happens outside the
+browser. So, we told Claude to use Agent
+Desktop and go through the app like a
+brand new user would. And in the prompt,
+we listed every feature it should check.
+That included uploading a file from the
+documents folder, adding the schedule to
+the calendar, and recording a lecture.
+You also need to tell Claude in your
+prompt to turn on agent desktop's own
+cursor. This puts a second cursor on
+your screen that only the agent uses, so
+you can see exactly where it's clicking
+while your own cursor stays free. When
+we gave Claude that prompt, it loaded
+the skill first and then looked through
+the project. Then it turned on its
+cursor and opened a separate Chrome
+window, so our own browser wasn't
+touched. From there, it went through the
+features one by one. On the signup page,
+it first pressed create account with the
+form still empty just to see what the
+app would do. The app didn't let it
+through, which showed us the form stops
+empty signups. Then it filled the form
+in, signed up, and confirmed the email.
+After that, it went into the documents
+folder through the systems file window
+and uploaded our file. Next, it tested
+the lecture recording by blocking the
+mic first and then allowing it from
+Chrome's own settings for the site and
+the app started recording by itself. And
+Claude checked the rest really
+carefully. It switched the whole system
+to light mode and found that the app
+turned light within about 4 seconds
+without reloading, then switched the
+system back. It also found that turning
+on reminders took two clicks because the
+first click only asks for permission to
+send notifications and the second one
+actually turns them on. It even checked
+the app's own records for the calendar
+and found that the calendar app never
+asked our app for the schedule. At the
+end, it gave us a full report of
+everything it found. Three tests failed,
+which were the deadlines it pulled from
+the file, the calendar link, and turning
+the lecture into text. Two more tests
+only partly passed. The whole run took
+around 15 minutes and it used around 15
+million tokens. To see how Agent Desktop
+compares, we tested the same thing with
+Claude Code's built-in computer use.
+It's actually off by default. So, we
+just turned it on first with the MCP
+command. Then, we gave it the exact same
+prompt that we gave agent desktop. But
+there's a problem with Claude's computer
+use, which is that it can't click
+anything inside your browser. It can see
+the browser, but to click and type on a
+web page, it needs a separate browser
+tool. Our test needed both. So for the
+web page, we told Claude to control the
+browser using code. Computer use handled
+everything else. Then it gives you a
+list of the apps it needs for the task
+and you have to allow each one of them.
+You need to allow those apps even if
+you're on skip permissions mode.
+Computer use also asks for more
+permissions as it goes. So you need to
+keep allowing them or it keeps getting
+blocked. After that, Claude went through
+every feature and it found the same
+problems in our app. But it couldn't
+actually go through the system steps the
+way a real user would. When it tried to
+drag the file from Finder into the
+browser, the drag was blocked. So, it
+used code to attach it instead. It
+couldn't click Chrome's mic pop-up
+either. So, it just switched the mic to
+block and then allow in the background.
+And when the app's calendar button made
+Chrome ask to open the calendar app, it
+couldn't click that either. So, it
+opened the calendar app itself and added
+the calendar a different way. The whole
+run took more than 15 minutes, but it
+only finished that fast because it
+controlled the browser using code. Code
+runs way faster than Claude's own
+browser tool, which has to go through
+each page one click at a time. So, if
+Claude had used that tool instead, the
+same test would have taken even longer.
+And this run used around 18 million
+tokens. So, if we put the two side by
+side, both runs took around 15 minutes.
+But Claude's built-in computer use
+skipped the steps a real user would go
+through because it used code for the
+browser. Agent Desktop went through all
+of those steps and it only needed our
+actual mouse for the file window. But
+when it comes to tokens, there's a clear
+difference between the two runs. Agent
+Desktop used around 15 million against
+Claude's 18 million, which is about 18%
+fewer for the same test. But since it
+reads each app's list of buttons instead
+of looking at the screen, there's a
+downside, which is that it can't see
+what your app looks like. For example,
+if a pop-up covers a button, the list
+still says the button is there. So,
+Agent Desktop says it's fine even though
+nobody could click it. That's why you
+still want the built-in computer use for
+anything about how your app looks
+because that one looks at the screen.
+You also need the built-in computer use
+for apps that barely describe
+themselves. Some apps like games and a
+few design tools only list a handful of
+buttons or none at all. In those apps,
+Agent Desktop has to go back to using
+screenshots as well. So, there's really
+no benefit to using it over the built-in
+computer use. There are also a few moves
+Agent Desktop can't do without your
+actual mouse, like double clicking and
+dragging. It won't do those moves
+without asking first. So, for that one
+step, you can either let it use your
+actual mouse or just do it yourself. And
+it also gets a lot slower on very long
+lists, like an inbox with hundreds of
+emails. That's why it's better to run
+your tests on a small test account. Now,
+all the skills and workflows that you
+see in our videos are all available in
+AIABS Pro, which is our community. So,
+if you found value in what we do and
+want to support the channel, this is the
+best way to do it. The links in the
+description. That brings us to the end
+of this video. If you'd like to support
+the channel and help us keep making
+videos like this, you can do so by using
+the super thanks button below. As
+always, thank you for watching and I'll
+see you in the next one.

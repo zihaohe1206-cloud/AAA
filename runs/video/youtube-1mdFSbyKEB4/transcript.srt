@@ -1,0 +1,3905 @@
+1
+00:00:00,080 --> 00:00:02,149
+ 
+Agents can use the apps on your computer
+
+2
+00:00:02,149 --> 00:00:02,159
+Agents can use the apps on your computer
+ 
+
+3
+00:00:02,159 --> 00:00:03,909
+Agents can use the apps on your computer
+for you, but the way they do it right
+
+4
+00:00:03,909 --> 00:00:03,919
+for you, but the way they do it right
+ 
+
+5
+00:00:03,919 --> 00:00:05,910
+for you, but the way they do it right
+now is broken. They're really slow and
+
+6
+00:00:05,910 --> 00:00:05,920
+now is broken. They're really slow and
+ 
+
+7
+00:00:05,920 --> 00:00:07,990
+now is broken. They're really slow and
+they use up a lot of tokens. That's why
+
+8
+00:00:07,990 --> 00:00:08,000
+they use up a lot of tokens. That's why
+ 
+
+9
+00:00:08,000 --> 00:00:09,910
+they use up a lot of tokens. That's why
+most people never get the most out of
+
+10
+00:00:09,910 --> 00:00:09,920
+most people never get the most out of
+ 
+
+11
+00:00:09,920 --> 00:00:12,150
+most people never get the most out of
+computer use. So, Versil released a tool
+
+12
+00:00:12,150 --> 00:00:12,160
+computer use. So, Versil released a tool
+ 
+
+13
+00:00:12,160 --> 00:00:14,629
+computer use. So, Versil released a tool
+called Agent Desktop that fixes both of
+
+14
+00:00:14,629 --> 00:00:14,639
+called Agent Desktop that fixes both of
+ 
+
+15
+00:00:14,639 --> 00:00:16,470
+called Agent Desktop that fixes both of
+those problems. It works completely
+
+16
+00:00:16,470 --> 00:00:16,480
+those problems. It works completely
+ 
+
+17
+00:00:16,480 --> 00:00:18,070
+those problems. It works completely
+differently from the built-in version,
+
+18
+00:00:18,070 --> 00:00:18,080
+differently from the built-in version,
+ 
+
+19
+00:00:18,080 --> 00:00:19,830
+differently from the built-in version,
+and that's exactly why it's so much
+
+20
+00:00:19,830 --> 00:00:19,840
+and that's exactly why it's so much
+ 
+
+21
+00:00:19,840 --> 00:00:21,590
+and that's exactly why it's so much
+better. We tested the two against each
+
+22
+00:00:21,590 --> 00:00:21,600
+better. We tested the two against each
+ 
+
+23
+00:00:21,600 --> 00:00:24,390
+better. We tested the two against each
+other, and Agent Desktop used about 18%
+
+24
+00:00:24,390 --> 00:00:24,400
+other, and Agent Desktop used about 18%
+ 
+
+25
+00:00:24,400 --> 00:00:26,310
+other, and Agent Desktop used about 18%
+fewer tokens. It also found more
+
+26
+00:00:26,310 --> 00:00:26,320
+fewer tokens. It also found more
+ 
+
+27
+00:00:26,320 --> 00:00:28,150
+fewer tokens. It also found more
+problems in our app than the built-in
+
+28
+00:00:28,150 --> 00:00:28,160
+problems in our app than the built-in
+ 
+
+29
+00:00:28,160 --> 00:00:29,910
+problems in our app than the built-in
+version did. and it has a feature that
+
+30
+00:00:29,910 --> 00:00:29,920
+version did. and it has a feature that
+ 
+
+31
+00:00:29,920 --> 00:00:31,910
+version did. and it has a feature that
+stops your agent from doing damage you
+
+32
+00:00:31,910 --> 00:00:31,920
+stops your agent from doing damage you
+ 
+
+33
+00:00:31,920 --> 00:00:33,750
+stops your agent from doing damage you
+can't undo, which the built-in version
+
+34
+00:00:33,750 --> 00:00:33,760
+can't undo, which the built-in version
+ 
+
+35
+00:00:33,760 --> 00:00:35,430
+can't undo, which the built-in version
+doesn't have. But there's still one kind
+
+36
+00:00:35,430 --> 00:00:35,440
+doesn't have. But there's still one kind
+ 
+
+37
+00:00:35,440 --> 00:00:37,190
+doesn't have. But there's still one kind
+of check where the built-in version does
+
+38
+00:00:37,190 --> 00:00:37,200
+of check where the built-in version does
+ 
+
+39
+00:00:37,200 --> 00:00:38,869
+of check where the built-in version does
+a better job. If this is your first
+
+40
+00:00:38,869 --> 00:00:38,879
+a better job. If this is your first
+ 
+
+41
+00:00:38,879 --> 00:00:40,790
+a better job. If this is your first
+time, we're a software company, and this
+
+42
+00:00:40,790 --> 00:00:40,800
+time, we're a software company, and this
+ 
+
+43
+00:00:40,800 --> 00:00:42,790
+time, we're a software company, and this
+is our channel, AI Labs. And in this
+
+44
+00:00:42,790 --> 00:00:42,800
+is our channel, AI Labs. And in this
+ 
+
+45
+00:00:42,800 --> 00:00:44,549
+is our channel, AI Labs. And in this
+video, we're going to show you how Agent
+
+46
+00:00:44,549 --> 00:00:44,559
+video, we're going to show you how Agent
+ 
+
+47
+00:00:44,559 --> 00:00:46,630
+video, we're going to show you how Agent
+Desktop works, how to set it up, and how
+
+48
+00:00:46,630 --> 00:00:46,640
+Desktop works, how to set it up, and how
+ 
+
+49
+00:00:46,640 --> 00:00:48,549
+Desktop works, how to set it up, and how
+to use it to test your own app. We're
+
+50
+00:00:48,549 --> 00:00:48,559
+to use it to test your own app. We're
+ 
+
+51
+00:00:48,559 --> 00:00:50,310
+to use it to test your own app. We're
+going to be using it in Claude Code, but
+
+52
+00:00:50,310 --> 00:00:50,320
+going to be using it in Claude Code, but
+ 
+
+53
+00:00:50,320 --> 00:00:51,990
+going to be using it in Claude Code, but
+it works the same way in any other
+
+54
+00:00:51,990 --> 00:00:52,000
+it works the same way in any other
+ 
+
+55
+00:00:52,000 --> 00:00:53,750
+it works the same way in any other
+coding agent, so you can use it with
+
+56
+00:00:53,750 --> 00:00:53,760
+coding agent, so you can use it with
+ 
+
+57
+00:00:53,760 --> 00:00:55,910
+coding agent, so you can use it with
+whichever one you already have. So to
+
+58
+00:00:55,910 --> 00:00:55,920
+whichever one you already have. So to
+ 
+
+59
+00:00:55,920 --> 00:00:57,910
+whichever one you already have. So to
+see why computer use is broken, you
+
+60
+00:00:57,910 --> 00:00:57,920
+see why computer use is broken, you
+ 
+
+61
+00:00:57,920 --> 00:00:59,590
+see why computer use is broken, you
+first need to know how it works.
+
+62
+00:00:59,590 --> 00:00:59,600
+first need to know how it works.
+ 
+
+63
+00:00:59,600 --> 00:01:01,590
+first need to know how it works.
+Computer use basically lets an agent
+
+64
+00:01:01,590 --> 00:01:01,600
+Computer use basically lets an agent
+ 
+
+65
+00:01:01,600 --> 00:01:03,510
+Computer use basically lets an agent
+like Claude Code open the apps that
+
+66
+00:01:03,510 --> 00:01:03,520
+like Claude Code open the apps that
+ 
+
+67
+00:01:03,520 --> 00:01:05,270
+like Claude Code open the apps that
+you've installed on your system and use
+
+68
+00:01:05,270 --> 00:01:05,280
+you've installed on your system and use
+ 
+
+69
+00:01:05,280 --> 00:01:07,030
+you've installed on your system and use
+them the way you would. And most of the
+
+70
+00:01:07,030 --> 00:01:07,040
+them the way you would. And most of the
+ 
+
+71
+00:01:07,040 --> 00:01:08,710
+them the way you would. And most of the
+time the way it does that is by looking
+
+72
+00:01:08,710 --> 00:01:08,720
+time the way it does that is by looking
+ 
+
+73
+00:01:08,720 --> 00:01:10,710
+time the way it does that is by looking
+at screenshots. Whenever you give your
+
+74
+00:01:10,710 --> 00:01:10,720
+at screenshots. Whenever you give your
+ 
+
+75
+00:01:10,720 --> 00:01:13,030
+at screenshots. Whenever you give your
+agent a task that needs another app, it
+
+76
+00:01:13,030 --> 00:01:13,040
+agent a task that needs another app, it
+ 
+
+77
+00:01:13,040 --> 00:01:14,630
+agent a task that needs another app, it
+takes a screenshot of the app and
+
+78
+00:01:14,630 --> 00:01:14,640
+takes a screenshot of the app and
+ 
+
+79
+00:01:14,640 --> 00:01:16,310
+takes a screenshot of the app and
+figures out from that picture where to
+
+80
+00:01:16,310 --> 00:01:16,320
+figures out from that picture where to
+ 
+
+81
+00:01:16,320 --> 00:01:18,230
+figures out from that picture where to
+click. Then it clicks with your actual
+
+82
+00:01:18,230 --> 00:01:18,240
+click. Then it clicks with your actual
+ 
+
+83
+00:01:18,240 --> 00:01:20,230
+click. Then it clicks with your actual
+mouse and takes another screenshot just
+
+84
+00:01:20,230 --> 00:01:20,240
+mouse and takes another screenshot just
+ 
+
+85
+00:01:20,240 --> 00:01:22,070
+mouse and takes another screenshot just
+to see if the click worked. And it keeps
+
+86
+00:01:22,070 --> 00:01:22,080
+to see if the click worked. And it keeps
+ 
+
+87
+00:01:22,080 --> 00:01:23,910
+to see if the click worked. And it keeps
+doing that for every single step.
+
+88
+00:01:23,910 --> 00:01:23,920
+doing that for every single step.
+ 
+
+89
+00:01:23,920 --> 00:01:25,670
+doing that for every single step.
+Computer use is really helpful when
+
+90
+00:01:25,670 --> 00:01:25,680
+Computer use is really helpful when
+ 
+
+91
+00:01:25,680 --> 00:01:27,270
+Computer use is really helpful when
+you're testing your app because a lot of
+
+92
+00:01:27,270 --> 00:01:27,280
+you're testing your app because a lot of
+ 
+
+93
+00:01:27,280 --> 00:01:29,350
+you're testing your app because a lot of
+what your users do actually happens
+
+94
+00:01:29,350 --> 00:01:29,360
+what your users do actually happens
+ 
+
+95
+00:01:29,360 --> 00:01:31,510
+what your users do actually happens
+outside the browser. For example, when
+
+96
+00:01:31,510 --> 00:01:31,520
+outside the browser. For example, when
+ 
+
+97
+00:01:31,520 --> 00:01:33,429
+outside the browser. For example, when
+your user has to upload a file, the
+
+98
+00:01:33,429 --> 00:01:33,439
+your user has to upload a file, the
+ 
+
+99
+00:01:33,439 --> 00:01:35,429
+your user has to upload a file, the
+system opens its own window for them to
+
+100
+00:01:35,429 --> 00:01:35,439
+system opens its own window for them to
+ 
+
+101
+00:01:35,439 --> 00:01:37,510
+system opens its own window for them to
+pick it. The browser testing tools you'd
+
+102
+00:01:37,510 --> 00:01:37,520
+pick it. The browser testing tools you'd
+ 
+
+103
+00:01:37,520 --> 00:01:39,429
+pick it. The browser testing tools you'd
+normally use can't see that file window
+
+104
+00:01:39,429 --> 00:01:39,439
+normally use can't see that file window
+ 
+
+105
+00:01:39,439 --> 00:01:41,190
+normally use can't see that file window
+because they only work inside the web
+
+106
+00:01:41,190 --> 00:01:41,200
+because they only work inside the web
+ 
+
+107
+00:01:41,200 --> 00:01:43,190
+because they only work inside the web
+page. So, computer use is the only way
+
+108
+00:01:43,190 --> 00:01:43,200
+page. So, computer use is the only way
+ 
+
+109
+00:01:43,200 --> 00:01:45,190
+page. So, computer use is the only way
+your agent can check steps like those.
+
+110
+00:01:45,190 --> 00:01:45,200
+your agent can check steps like those.
+ 
+
+111
+00:01:45,200 --> 00:01:47,190
+your agent can check steps like those.
+But the way Claude Code does it has a
+
+112
+00:01:47,190 --> 00:01:47,200
+But the way Claude Code does it has a
+ 
+
+113
+00:01:47,200 --> 00:01:49,109
+But the way Claude Code does it has a
+problem. It's really slow because it has
+
+114
+00:01:49,109 --> 00:01:49,119
+problem. It's really slow because it has
+ 
+
+115
+00:01:49,119 --> 00:01:51,109
+problem. It's really slow because it has
+to take a screenshot before and after
+
+116
+00:01:51,109 --> 00:01:51,119
+to take a screenshot before and after
+ 
+
+117
+00:01:51,119 --> 00:01:53,350
+to take a screenshot before and after
+every click. Even Anthropic's own docs
+
+118
+00:01:53,350 --> 00:01:53,360
+every click. Even Anthropic's own docs
+ 
+
+119
+00:01:53,360 --> 00:01:55,350
+every click. Even Anthropic's own docs
+actually say that computer use is the
+
+120
+00:01:55,350 --> 00:01:55,360
+actually say that computer use is the
+ 
+
+121
+00:01:55,360 --> 00:01:57,270
+actually say that computer use is the
+slowest tool Claude has. And there's
+
+122
+00:01:57,270 --> 00:01:57,280
+slowest tool Claude has. And there's
+ 
+
+123
+00:01:57,280 --> 00:01:58,789
+slowest tool Claude has. And there's
+another problem that's even bigger,
+
+124
+00:01:58,789 --> 00:01:58,799
+another problem that's even bigger,
+ 
+
+125
+00:01:58,799 --> 00:02:00,950
+another problem that's even bigger,
+which is that it uses your own mouse to
+
+126
+00:02:00,950 --> 00:02:00,960
+which is that it uses your own mouse to
+ 
+
+127
+00:02:00,960 --> 00:02:02,950
+which is that it uses your own mouse to
+do its work. As soon as it starts, it
+
+128
+00:02:02,950 --> 00:02:02,960
+do its work. As soon as it starts, it
+ 
+
+129
+00:02:02,960 --> 00:02:05,030
+do its work. As soon as it starts, it
+takes over your mouse until the task is
+
+130
+00:02:05,030 --> 00:02:05,040
+takes over your mouse until the task is
+ 
+
+131
+00:02:05,040 --> 00:02:06,870
+takes over your mouse until the task is
+done. So, while Claude is testing your
+
+132
+00:02:06,870 --> 00:02:06,880
+done. So, while Claude is testing your
+ 
+
+133
+00:02:06,880 --> 00:02:08,710
+done. So, while Claude is testing your
+app, you can't use your system for
+
+134
+00:02:08,710 --> 00:02:08,720
+app, you can't use your system for
+ 
+
+135
+00:02:08,720 --> 00:02:10,070
+app, you can't use your system for
+anything else, and you're just waiting
+
+136
+00:02:10,070 --> 00:02:10,080
+anything else, and you're just waiting
+ 
+
+137
+00:02:10,080 --> 00:02:12,150
+anything else, and you're just waiting
+on Claude until it finishes. But before
+
+138
+00:02:12,150 --> 00:02:12,160
+on Claude until it finishes. But before
+ 
+
+139
+00:02:12,160 --> 00:02:14,070
+on Claude until it finishes. But before
+we see what solved it, it would be great
+
+140
+00:02:14,070 --> 00:02:14,080
+we see what solved it, it would be great
+ 
+
+141
+00:02:14,080 --> 00:02:16,070
+we see what solved it, it would be great
+if you subscribe to the channel and hit
+
+142
+00:02:16,070 --> 00:02:16,080
+if you subscribe to the channel and hit
+ 
+
+143
+00:02:16,080 --> 00:02:18,150
+if you subscribe to the channel and hit
+the hype button. This small gesture of
+
+144
+00:02:18,150 --> 00:02:18,160
+the hype button. This small gesture of
+ 
+
+145
+00:02:18,160 --> 00:02:20,790
+the hype button. This small gesture of
+support goes a long way for us. So to
+
+146
+00:02:20,790 --> 00:02:20,800
+support goes a long way for us. So to
+ 
+
+147
+00:02:20,800 --> 00:02:22,630
+support goes a long way for us. So to
+fix the problems with computer use,
+
+148
+00:02:22,630 --> 00:02:22,640
+fix the problems with computer use,
+ 
+
+149
+00:02:22,640 --> 00:02:24,630
+fix the problems with computer use,
+Verscell just released a tool called
+
+150
+00:02:24,630 --> 00:02:24,640
+Verscell just released a tool called
+ 
+
+151
+00:02:24,640 --> 00:02:26,869
+Verscell just released a tool called
+agent desktop. It works differently from
+
+152
+00:02:26,869 --> 00:02:26,879
+agent desktop. It works differently from
+ 
+
+153
+00:02:26,879 --> 00:02:29,110
+agent desktop. It works differently from
+the built-in computer use in two ways.
+
+154
+00:02:29,110 --> 00:02:29,120
+the built-in computer use in two ways.
+ 
+
+155
+00:02:29,120 --> 00:02:30,869
+the built-in computer use in two ways.
+It doesn't work from screenshots like
+
+156
+00:02:30,869 --> 00:02:30,879
+It doesn't work from screenshots like
+ 
+
+157
+00:02:30,879 --> 00:02:32,710
+It doesn't work from screenshots like
+most tools do, and it doesn't even need
+
+158
+00:02:32,710 --> 00:02:32,720
+most tools do, and it doesn't even need
+ 
+
+159
+00:02:32,720 --> 00:02:34,949
+most tools do, and it doesn't even need
+your mouse. So your agent can use your
+
+160
+00:02:34,949 --> 00:02:34,959
+your mouse. So your agent can use your
+ 
+
+161
+00:02:34,959 --> 00:02:36,630
+your mouse. So your agent can use your
+apps in the background while you keep
+
+162
+00:02:36,630 --> 00:02:36,640
+apps in the background while you keep
+ 
+
+163
+00:02:36,640 --> 00:02:38,470
+apps in the background while you keep
+working on the same system. And the good
+
+164
+00:02:38,470 --> 00:02:38,480
+working on the same system. And the good
+ 
+
+165
+00:02:38,480 --> 00:02:40,309
+working on the same system. And the good
+thing is that it gives computer use to
+
+166
+00:02:40,309 --> 00:02:40,319
+thing is that it gives computer use to
+ 
+
+167
+00:02:40,319 --> 00:02:42,070
+thing is that it gives computer use to
+agents that don't have it built in at
+
+168
+00:02:42,070 --> 00:02:42,080
+agents that don't have it built in at
+ 
+
+169
+00:02:42,080 --> 00:02:43,830
+agents that don't have it built in at
+all. This means it works with whatever
+
+170
+00:02:43,830 --> 00:02:43,840
+all. This means it works with whatever
+ 
+
+171
+00:02:43,840 --> 00:02:45,670
+all. This means it works with whatever
+agent you already use, even if that
+
+172
+00:02:45,670 --> 00:02:45,680
+agent you already use, even if that
+ 
+
+173
+00:02:45,680 --> 00:02:47,509
+agent you already use, even if that
+agent can't control your apps on its
+
+174
+00:02:47,509 --> 00:02:47,519
+agent can't control your apps on its
+ 
+
+175
+00:02:47,519 --> 00:02:49,430
+agent can't control your apps on its
+own. It also comes with a few features.
+
+176
+00:02:49,430 --> 00:02:49,440
+own. It also comes with a few features.
+ 
+
+177
+00:02:49,440 --> 00:02:51,509
+own. It also comes with a few features.
+the built-in computer use doesn't have.
+
+178
+00:02:51,509 --> 00:02:51,519
+the built-in computer use doesn't have.
+ 
+
+179
+00:02:51,519 --> 00:02:53,350
+the built-in computer use doesn't have.
+The first one is a sandbox, which is
+
+180
+00:02:53,350 --> 00:02:53,360
+The first one is a sandbox, which is
+ 
+
+181
+00:02:53,360 --> 00:02:55,030
+The first one is a sandbox, which is
+basically another computer running
+
+182
+00:02:55,030 --> 00:02:55,040
+basically another computer running
+ 
+
+183
+00:02:55,040 --> 00:02:57,030
+basically another computer running
+inside yours that's completely separate
+
+184
+00:02:57,030 --> 00:02:57,040
+inside yours that's completely separate
+ 
+
+185
+00:02:57,040 --> 00:02:58,790
+inside yours that's completely separate
+from whatever you're doing. Your agent
+
+186
+00:02:58,790 --> 00:02:58,800
+from whatever you're doing. Your agent
+ 
+
+187
+00:02:58,800 --> 00:03:00,949
+from whatever you're doing. Your agent
+can do its work inside that sandbox, so
+
+188
+00:03:00,949 --> 00:03:00,959
+can do its work inside that sandbox, so
+ 
+
+189
+00:03:00,959 --> 00:03:02,949
+can do its work inside that sandbox, so
+it can't change any of your real files.
+
+190
+00:03:02,949 --> 00:03:02,959
+it can't change any of your real files.
+ 
+
+191
+00:03:02,959 --> 00:03:04,790
+it can't change any of your real files.
+Right now, the sandbox only works on
+
+192
+00:03:04,790 --> 00:03:04,800
+Right now, the sandbox only works on
+ 
+
+193
+00:03:04,800 --> 00:03:07,270
+Right now, the sandbox only works on
+newer Macs. Agent desktop can also run
+
+194
+00:03:07,270 --> 00:03:07,280
+newer Macs. Agent desktop can also run
+ 
+
+195
+00:03:07,280 --> 00:03:09,350
+newer Macs. Agent desktop can also run
+more than one agent at the same time,
+
+196
+00:03:09,350 --> 00:03:09,360
+more than one agent at the same time,
+ 
+
+197
+00:03:09,360 --> 00:03:11,830
+more than one agent at the same time,
+and each agent can get its own cursor on
+
+198
+00:03:11,830 --> 00:03:11,840
+and each agent can get its own cursor on
+ 
+
+199
+00:03:11,840 --> 00:03:13,910
+and each agent can get its own cursor on
+the screen. That means two agents can
+
+200
+00:03:13,910 --> 00:03:13,920
+the screen. That means two agents can
+ 
+
+201
+00:03:13,920 --> 00:03:15,670
+the screen. That means two agents can
+work on two different apps at once,
+
+202
+00:03:15,670 --> 00:03:15,680
+work on two different apps at once,
+ 
+
+203
+00:03:15,680 --> 00:03:17,750
+work on two different apps at once,
+while the built-in computer use only
+
+204
+00:03:17,750 --> 00:03:17,760
+while the built-in computer use only
+ 
+
+205
+00:03:17,760 --> 00:03:19,990
+while the built-in computer use only
+lets one agent use your system at a
+
+206
+00:03:19,990 --> 00:03:20,000
+lets one agent use your system at a
+ 
+
+207
+00:03:20,000 --> 00:03:21,990
+lets one agent use your system at a
+time. You can watch each agent work by
+
+208
+00:03:21,990 --> 00:03:22,000
+time. You can watch each agent work by
+ 
+
+209
+00:03:22,000 --> 00:03:23,830
+time. You can watch each agent work by
+following its cursor because you can see
+
+210
+00:03:23,830 --> 00:03:23,840
+following its cursor because you can see
+ 
+
+211
+00:03:23,840 --> 00:03:25,509
+following its cursor because you can see
+exactly where it's clicking while your
+
+212
+00:03:25,509 --> 00:03:25,519
+exactly where it's clicking while your
+ 
+
+213
+00:03:25,519 --> 00:03:27,750
+exactly where it's clicking while your
+own mouse stays free. An agent desktop
+
+214
+00:03:27,750 --> 00:03:27,760
+own mouse stays free. An agent desktop
+ 
+
+215
+00:03:27,760 --> 00:03:29,750
+own mouse stays free. An agent desktop
+also has a safety check built in. Every
+
+216
+00:03:29,750 --> 00:03:29,760
+also has a safety check built in. Every
+ 
+
+217
+00:03:29,760 --> 00:03:31,270
+also has a safety check built in. Every
+click it makes comes back with a
+
+218
+00:03:31,270 --> 00:03:31,280
+click it makes comes back with a
+ 
+
+219
+00:03:31,280 --> 00:03:33,270
+click it makes comes back with a
+delivery status, which basically tells
+
+220
+00:03:33,270 --> 00:03:33,280
+delivery status, which basically tells
+ 
+
+221
+00:03:33,280 --> 00:03:35,110
+delivery status, which basically tells
+your agent whether the click actually
+
+222
+00:03:35,110 --> 00:03:35,120
+your agent whether the click actually
+ 
+
+223
+00:03:35,120 --> 00:03:37,270
+your agent whether the click actually
+reached the app. So, when a click fails,
+
+224
+00:03:37,270 --> 00:03:37,280
+reached the app. So, when a click fails,
+ 
+
+225
+00:03:37,280 --> 00:03:39,430
+reached the app. So, when a click fails,
+it only tries again if the status says
+
+226
+00:03:39,430 --> 00:03:39,440
+it only tries again if the status says
+ 
+
+227
+00:03:39,440 --> 00:03:41,350
+it only tries again if the status says
+the click never got there. If it's not
+
+228
+00:03:41,350 --> 00:03:41,360
+the click never got there. If it's not
+ 
+
+229
+00:03:41,360 --> 00:03:43,190
+the click never got there. If it's not
+sure, it checks the app first, so it
+
+230
+00:03:43,190 --> 00:03:43,200
+sure, it checks the app first, so it
+ 
+
+231
+00:03:43,200 --> 00:03:44,789
+sure, it checks the app first, so it
+can't end up pressing the same button
+
+232
+00:03:44,789 --> 00:03:44,799
+can't end up pressing the same button
+ 
+
+233
+00:03:44,799 --> 00:03:46,949
+can't end up pressing the same button
+twice. You can add it to your agent as a
+
+234
+00:03:46,949 --> 00:03:46,959
+twice. You can add it to your agent as a
+ 
+
+235
+00:03:46,959 --> 00:03:49,430
+twice. You can add it to your agent as a
+skill or as an MCP server. But since it
+
+236
+00:03:49,430 --> 00:03:49,440
+skill or as an MCP server. But since it
+ 
+
+237
+00:03:49,440 --> 00:03:51,190
+skill or as an MCP server. But since it
+doesn't work from screenshots, you might
+
+238
+00:03:51,190 --> 00:03:51,200
+doesn't work from screenshots, you might
+ 
+
+239
+00:03:51,200 --> 00:03:53,030
+doesn't work from screenshots, you might
+be wondering how it knows what's on your
+
+240
+00:03:53,030 --> 00:03:53,040
+be wondering how it knows what's on your
+ 
+
+241
+00:03:53,040 --> 00:03:54,949
+be wondering how it knows what's on your
+screen. The answer is that it doesn't
+
+242
+00:03:54,949 --> 00:03:54,959
+screen. The answer is that it doesn't
+ 
+
+243
+00:03:54,959 --> 00:03:57,030
+screen. The answer is that it doesn't
+need to look because most apps on your
+
+244
+00:03:57,030 --> 00:03:57,040
+need to look because most apps on your
+ 
+
+245
+00:03:57,040 --> 00:03:59,110
+need to look because most apps on your
+system already describe themselves. They
+
+246
+00:03:59,110 --> 00:03:59,120
+system already describe themselves. They
+ 
+
+247
+00:03:59,120 --> 00:04:01,030
+system already describe themselves. They
+keep a list of all their buttons, text
+
+248
+00:04:01,030 --> 00:04:01,040
+keep a list of all their buttons, text
+ 
+
+249
+00:04:01,040 --> 00:04:03,190
+keep a list of all their buttons, text
+boxes, and menus along with their names.
+
+250
+00:04:03,190 --> 00:04:03,200
+boxes, and menus along with their names.
+ 
+
+251
+00:04:03,200 --> 00:04:04,390
+boxes, and menus along with their names.
+And that list is called the
+
+252
+00:04:04,390 --> 00:04:04,400
+And that list is called the
+ 
+
+253
+00:04:04,400 --> 00:04:06,309
+And that list is called the
+accessibility tree. This list is
+
+254
+00:04:06,309 --> 00:04:06,319
+accessibility tree. This list is
+ 
+
+255
+00:04:06,319 --> 00:04:07,990
+accessibility tree. This list is
+actually there for screen readers, which
+
+256
+00:04:07,990 --> 00:04:08,000
+actually there for screen readers, which
+ 
+
+257
+00:04:08,000 --> 00:04:10,070
+actually there for screen readers, which
+are tools that read everything in an app
+
+258
+00:04:10,070 --> 00:04:10,080
+are tools that read everything in an app
+ 
+
+259
+00:04:10,080 --> 00:04:12,470
+are tools that read everything in an app
+out loud. Agent desktop reads that list
+
+260
+00:04:12,470 --> 00:04:12,480
+out loud. Agent desktop reads that list
+ 
+
+261
+00:04:12,480 --> 00:04:14,550
+out loud. Agent desktop reads that list
+and gives every button on it a short
+
+262
+00:04:14,550 --> 00:04:14,560
+and gives every button on it a short
+ 
+
+263
+00:04:14,560 --> 00:04:16,629
+and gives every button on it a short
+label that your agent can use to press
+
+264
+00:04:16,629 --> 00:04:16,639
+label that your agent can use to press
+ 
+
+265
+00:04:16,639 --> 00:04:18,390
+label that your agent can use to press
+it. So let's say your agent wants to
+
+266
+00:04:18,390 --> 00:04:18,400
+it. So let's say your agent wants to
+ 
+
+267
+00:04:18,400 --> 00:04:20,229
+it. So let's say your agent wants to
+send a message, it finds the button
+
+268
+00:04:20,229 --> 00:04:20,239
+send a message, it finds the button
+ 
+
+269
+00:04:20,239 --> 00:04:22,150
+send a message, it finds the button
+called send in the list and presses it
+
+270
+00:04:22,150 --> 00:04:22,160
+called send in the list and presses it
+ 
+
+271
+00:04:22,160 --> 00:04:24,150
+called send in the list and presses it
+using its label. And because agent
+
+272
+00:04:24,150 --> 00:04:24,160
+using its label. And because agent
+ 
+
+273
+00:04:24,160 --> 00:04:25,909
+using its label. And because agent
+desktop presses buttons through that
+
+274
+00:04:25,909 --> 00:04:25,919
+desktop presses buttons through that
+ 
+
+275
+00:04:25,919 --> 00:04:27,670
+desktop presses buttons through that
+list, it doesn't need your mouse to
+
+276
+00:04:27,670 --> 00:04:27,680
+list, it doesn't need your mouse to
+ 
+
+277
+00:04:27,680 --> 00:04:29,590
+list, it doesn't need your mouse to
+press them. The app doesn't even have to
+
+278
+00:04:29,590 --> 00:04:29,600
+press them. The app doesn't even have to
+ 
+
+279
+00:04:29,600 --> 00:04:31,430
+press them. The app doesn't even have to
+be in front of your other windows. So
+
+280
+00:04:31,430 --> 00:04:31,440
+be in front of your other windows. So
+ 
+
+281
+00:04:31,440 --> 00:04:33,590
+be in front of your other windows. So
+agent desktop can work in the background
+
+282
+00:04:33,590 --> 00:04:33,600
+agent desktop can work in the background
+ 
+
+283
+00:04:33,600 --> 00:04:35,510
+agent desktop can work in the background
+while you use the same system without
+
+284
+00:04:35,510 --> 00:04:35,520
+while you use the same system without
+ 
+
+285
+00:04:35,520 --> 00:04:37,590
+while you use the same system without
+any problem. And after every press,
+
+286
+00:04:37,590 --> 00:04:37,600
+any problem. And after every press,
+ 
+
+287
+00:04:37,600 --> 00:04:39,749
+any problem. And after every press,
+agent desktop reads the list again to
+
+288
+00:04:39,749 --> 00:04:39,759
+agent desktop reads the list again to
+ 
+
+289
+00:04:39,759 --> 00:04:41,510
+agent desktop reads the list again to
+check that the press worked. But reading
+
+290
+00:04:41,510 --> 00:04:41,520
+check that the press worked. But reading
+ 
+
+291
+00:04:41,520 --> 00:04:43,270
+check that the press worked. But reading
+the whole list again and again would be
+
+292
+00:04:43,270 --> 00:04:43,280
+the whole list again and again would be
+ 
+
+293
+00:04:43,280 --> 00:04:45,350
+the whole list again and again would be
+slow for an app with a lot on screen. So
+
+294
+00:04:45,350 --> 00:04:45,360
+slow for an app with a lot on screen. So
+ 
+
+295
+00:04:45,360 --> 00:04:47,749
+slow for an app with a lot on screen. So
+for a big app, Agent Desktop first reads
+
+296
+00:04:47,749 --> 00:04:47,759
+for a big app, Agent Desktop first reads
+ 
+
+297
+00:04:47,759 --> 00:04:49,990
+for a big app, Agent Desktop first reads
+a short outline and then opens only the
+
+298
+00:04:49,990 --> 00:04:50,000
+a short outline and then opens only the
+ 
+
+299
+00:04:50,000 --> 00:04:51,909
+a short outline and then opens only the
+part of the list it needs. All of this
+
+300
+00:04:51,909 --> 00:04:51,919
+part of the list it needs. All of this
+ 
+
+301
+00:04:51,919 --> 00:04:53,749
+part of the list it needs. All of this
+sounds like it should be faster than the
+
+302
+00:04:53,749 --> 00:04:53,759
+sounds like it should be faster than the
+ 
+
+303
+00:04:53,759 --> 00:04:55,909
+sounds like it should be faster than the
+built-in computer use, but Versel never
+
+304
+00:04:55,909 --> 00:04:55,919
+built-in computer use, but Versel never
+ 
+
+305
+00:04:55,919 --> 00:04:57,909
+built-in computer use, but Versel never
+actually says that anywhere. So we set
+
+306
+00:04:57,909 --> 00:04:57,919
+actually says that anywhere. So we set
+ 
+
+307
+00:04:57,919 --> 00:05:00,469
+actually says that anywhere. So we set
+it up and tested it ourselves. So to set
+
+308
+00:05:00,469 --> 00:05:00,479
+it up and tested it ourselves. So to set
+ 
+
+309
+00:05:00,479 --> 00:05:02,870
+it up and tested it ourselves. So to set
+it up, you first need to open its GitHub
+
+310
+00:05:02,870 --> 00:05:02,880
+it up, you first need to open its GitHub
+ 
+
+311
+00:05:02,880 --> 00:05:04,710
+it up, you first need to open its GitHub
+repo from the link in the description
+
+312
+00:05:04,710 --> 00:05:04,720
+repo from the link in the description
+ 
+
+313
+00:05:04,720 --> 00:05:06,790
+repo from the link in the description
+and copy the commands from the install
+
+314
+00:05:06,790 --> 00:05:06,800
+and copy the commands from the install
+ 
+
+315
+00:05:06,800 --> 00:05:08,469
+and copy the commands from the install
+section. Then you need to paste them
+
+316
+00:05:08,469 --> 00:05:08,479
+section. Then you need to paste them
+ 
+
+317
+00:05:08,479 --> 00:05:10,390
+section. Then you need to paste them
+into your terminal. The first command
+
+318
+00:05:10,390 --> 00:05:10,400
+into your terminal. The first command
+ 
+
+319
+00:05:10,400 --> 00:05:12,710
+into your terminal. The first command
+installs agent desktop on your system
+
+320
+00:05:12,710 --> 00:05:12,720
+installs agent desktop on your system
+ 
+
+321
+00:05:12,720 --> 00:05:14,390
+installs agent desktop on your system
+and the second one shows you which
+
+322
+00:05:14,390 --> 00:05:14,400
+and the second one shows you which
+ 
+
+323
+00:05:14,400 --> 00:05:16,230
+and the second one shows you which
+permissions it already has. The third
+
+324
+00:05:16,230 --> 00:05:16,240
+permissions it already has. The third
+ 
+
+325
+00:05:16,240 --> 00:05:18,230
+permissions it already has. The third
+one opens your system settings with a
+
+326
+00:05:18,230 --> 00:05:18,240
+one opens your system settings with a
+ 
+
+327
+00:05:18,240 --> 00:05:20,390
+one opens your system settings with a
+small guide on screen. That guide helps
+
+328
+00:05:20,390 --> 00:05:20,400
+small guide on screen. That guide helps
+ 
+
+329
+00:05:20,400 --> 00:05:22,390
+small guide on screen. That guide helps
+you turn on the accessibility permission
+
+330
+00:05:22,390 --> 00:05:22,400
+you turn on the accessibility permission
+ 
+
+331
+00:05:22,400 --> 00:05:24,629
+you turn on the accessibility permission
+which lets Agent Desktop click and type
+
+332
+00:05:24,629 --> 00:05:24,639
+which lets Agent Desktop click and type
+ 
+
+333
+00:05:24,639 --> 00:05:26,550
+which lets Agent Desktop click and type
+in your apps. The guide also helps you
+
+334
+00:05:26,550 --> 00:05:26,560
+in your apps. The guide also helps you
+ 
+
+335
+00:05:26,560 --> 00:05:28,550
+in your apps. The guide also helps you
+turn on screen recording, which Agent
+
+336
+00:05:28,550 --> 00:05:28,560
+turn on screen recording, which Agent
+ 
+
+337
+00:05:28,560 --> 00:05:30,710
+turn on screen recording, which Agent
+Desktop only needs for the few times it
+
+338
+00:05:30,710 --> 00:05:30,720
+Desktop only needs for the few times it
+ 
+
+339
+00:05:30,720 --> 00:05:32,870
+Desktop only needs for the few times it
+takes a screenshot. Agent Desktop can
+
+340
+00:05:32,870 --> 00:05:32,880
+takes a screenshot. Agent Desktop can
+ 
+
+341
+00:05:32,880 --> 00:05:34,870
+takes a screenshot. Agent Desktop can
+also ask for one more permission called
+
+342
+00:05:34,870 --> 00:05:34,880
+also ask for one more permission called
+ 
+
+343
+00:05:34,880 --> 00:05:36,790
+also ask for one more permission called
+automation, which lets it send commands
+
+344
+00:05:36,790 --> 00:05:36,800
+automation, which lets it send commands
+ 
+
+345
+00:05:36,800 --> 00:05:39,110
+automation, which lets it send commands
+to the systems own apps. That permission
+
+346
+00:05:39,110 --> 00:05:39,120
+to the systems own apps. That permission
+ 
+
+347
+00:05:39,120 --> 00:05:41,029
+to the systems own apps. That permission
+didn't turn on by itself, so we just
+
+348
+00:05:41,029 --> 00:05:41,039
+didn't turn on by itself, so we just
+ 
+
+349
+00:05:41,039 --> 00:05:43,110
+didn't turn on by itself, so we just
+asked Claude to set it up for us, and it
+
+350
+00:05:43,110 --> 00:05:43,120
+asked Claude to set it up for us, and it
+ 
+
+351
+00:05:43,120 --> 00:05:44,870
+asked Claude to set it up for us, and it
+did. Once the permissions are on,
+
+352
+00:05:44,870 --> 00:05:44,880
+did. Once the permissions are on,
+ 
+
+353
+00:05:44,880 --> 00:05:46,629
+did. Once the permissions are on,
+there's one more thing to install, which
+
+354
+00:05:46,629 --> 00:05:46,639
+there's one more thing to install, which
+ 
+
+355
+00:05:46,639 --> 00:05:48,469
+there's one more thing to install, which
+is the skill that comes with agent
+
+356
+00:05:48,469 --> 00:05:48,479
+is the skill that comes with agent
+ 
+
+357
+00:05:48,479 --> 00:05:50,469
+is the skill that comes with agent
+desktop and teaches your agent how to
+
+358
+00:05:50,469 --> 00:05:50,479
+desktop and teaches your agent how to
+ 
+
+359
+00:05:50,479 --> 00:05:52,310
+desktop and teaches your agent how to
+use it. To install it, you need to run
+
+360
+00:05:52,310 --> 00:05:52,320
+use it. To install it, you need to run
+ 
+
+361
+00:05:52,320 --> 00:05:54,310
+use it. To install it, you need to run
+the command from the repo and it asks
+
+362
+00:05:54,310 --> 00:05:54,320
+the command from the repo and it asks
+ 
+
+363
+00:05:54,320 --> 00:05:56,230
+the command from the repo and it asks
+which agents you want it for. You can
+
+364
+00:05:56,230 --> 00:05:56,240
+which agents you want it for. You can
+ 
+
+365
+00:05:56,240 --> 00:05:58,150
+which agents you want it for. You can
+pick as many agents as you want. Then
+
+366
+00:05:58,150 --> 00:05:58,160
+pick as many agents as you want. Then
+ 
+
+367
+00:05:58,160 --> 00:05:59,749
+pick as many agents as you want. Then
+you need to pick whether it works in
+
+368
+00:05:59,749 --> 00:05:59,759
+you need to pick whether it works in
+ 
+
+369
+00:05:59,759 --> 00:06:01,670
+you need to pick whether it works in
+just this project or everywhere on your
+
+370
+00:06:01,670 --> 00:06:01,680
+just this project or everywhere on your
+ 
+
+371
+00:06:01,680 --> 00:06:03,350
+just this project or everywhere on your
+system. After that, you need to go
+
+372
+00:06:03,350 --> 00:06:03,360
+system. After that, you need to go
+ 
+
+373
+00:06:03,360 --> 00:06:05,189
+system. After that, you need to go
+through the last few steps and then the
+
+374
+00:06:05,189 --> 00:06:05,199
+through the last few steps and then the
+ 
+
+375
+00:06:05,199 --> 00:06:07,350
+through the last few steps and then the
+skill gets installed. Inside the skills
+
+376
+00:06:07,350 --> 00:06:07,360
+skill gets installed. Inside the skills
+ 
+
+377
+00:06:07,360 --> 00:06:10,070
+skill gets installed. Inside the skills
+folder, there's a skill.md file that
+
+378
+00:06:10,070 --> 00:06:10,080
+folder, there's a skill.md file that
+ 
+
+379
+00:06:10,080 --> 00:06:12,309
+folder, there's a skill.md file that
+tells your agent how to use the tool and
+
+380
+00:06:12,309 --> 00:06:12,319
+tells your agent how to use the tool and
+ 
+
+381
+00:06:12,319 --> 00:06:14,070
+tells your agent how to use the tool and
+which commands to use for different
+
+382
+00:06:14,070 --> 00:06:14,080
+which commands to use for different
+ 
+
+383
+00:06:14,080 --> 00:06:16,230
+which commands to use for different
+kinds of tasks. Next to it are four
+
+384
+00:06:16,230 --> 00:06:16,240
+kinds of tasks. Next to it are four
+ 
+
+385
+00:06:16,240 --> 00:06:18,309
+kinds of tasks. Next to it are four
+reference files. Two of them cover how
+
+386
+00:06:18,309 --> 00:06:18,319
+reference files. Two of them cover how
+ 
+
+387
+00:06:18,319 --> 00:06:20,309
+reference files. Two of them cover how
+to read what's on the screen and how to
+
+388
+00:06:20,309 --> 00:06:20,319
+to read what's on the screen and how to
+ 
+
+389
+00:06:20,319 --> 00:06:22,150
+to read what's on the screen and how to
+act on it. The third covers system
+
+390
+00:06:22,150 --> 00:06:22,160
+act on it. The third covers system
+ 
+
+391
+00:06:22,160 --> 00:06:24,150
+act on it. The third covers system
+commands like opening apps and managing
+
+392
+00:06:24,150 --> 00:06:24,160
+commands like opening apps and managing
+ 
+
+393
+00:06:24,160 --> 00:06:25,830
+commands like opening apps and managing
+windows. And the fourth has a set of
+
+394
+00:06:25,830 --> 00:06:25,840
+windows. And the fourth has a set of
+ 
+
+395
+00:06:25,840 --> 00:06:27,830
+windows. And the fourth has a set of
+examples. So with this in place, you're
+
+396
+00:06:27,830 --> 00:06:27,840
+examples. So with this in place, you're
+ 
+
+397
+00:06:27,840 --> 00:06:29,670
+examples. So with this in place, you're
+ready to use the tool. But before we use
+
+398
+00:06:29,670 --> 00:06:29,680
+ready to use the tool. But before we use
+ 
+
+399
+00:06:29,680 --> 00:06:31,670
+ready to use the tool. But before we use
+it, let's have a word by our sponsor,
+
+400
+00:06:31,670 --> 00:06:31,680
+it, let's have a word by our sponsor,
+ 
+
+401
+00:06:31,680 --> 00:06:33,510
+it, let's have a word by our sponsor,
+Paradev. If you already build with
+
+402
+00:06:33,510 --> 00:06:33,520
+Paradev. If you already build with
+ 
+
+403
+00:06:33,520 --> 00:06:35,430
+Paradev. If you already build with
+coding agents, you know how much of the
+
+404
+00:06:35,430 --> 00:06:35,440
+coding agents, you know how much of the
+ 
+
+405
+00:06:35,440 --> 00:06:37,510
+coding agents, you know how much of the
+day is spent waiting. Claude Code works
+
+406
+00:06:37,510 --> 00:06:37,520
+day is spent waiting. Claude Code works
+ 
+
+407
+00:06:37,520 --> 00:06:39,510
+day is spent waiting. Claude Code works
+through one task at a time, so every
+
+408
+00:06:39,510 --> 00:06:39,520
+through one task at a time, so every
+ 
+
+409
+00:06:39,520 --> 00:06:41,749
+through one task at a time, so every
+other idea waits its turn or you end up
+
+410
+00:06:41,749 --> 00:06:41,759
+other idea waits its turn or you end up
+ 
+
+411
+00:06:41,759 --> 00:06:43,909
+other idea waits its turn or you end up
+juggling terminals and branches by hand.
+
+412
+00:06:43,909 --> 00:06:43,919
+juggling terminals and branches by hand.
+ 
+
+413
+00:06:43,919 --> 00:06:46,309
+juggling terminals and branches by hand.
+Paradev is a Mac and Linux app with a
+
+414
+00:06:46,309 --> 00:06:46,319
+Paradev is a Mac and Linux app with a
+ 
+
+415
+00:06:46,319 --> 00:06:48,309
+Paradev is a Mac and Linux app with a
+mobile companion that runs many coding
+
+416
+00:06:48,309 --> 00:06:48,319
+mobile companion that runs many coding
+ 
+
+417
+00:06:48,319 --> 00:06:49,909
+mobile companion that runs many coding
+agents in parallel, whether that's
+
+418
+00:06:49,909 --> 00:06:49,919
+agents in parallel, whether that's
+ 
+
+419
+00:06:49,919 --> 00:06:52,469
+agents in parallel, whether that's
+Claude Code, Codeex, Open Code, or any
+
+420
+00:06:52,469 --> 00:06:52,479
+Claude Code, Codeex, Open Code, or any
+ 
+
+421
+00:06:52,479 --> 00:06:54,710
+Claude Code, Codeex, Open Code, or any
+other AI subscription you already use.
+
+422
+00:06:54,710 --> 00:06:54,720
+other AI subscription you already use.
+ 
+
+423
+00:06:54,720 --> 00:06:56,950
+other AI subscription you already use.
+Each agent gets its own Git branch and
+
+424
+00:06:56,950 --> 00:06:56,960
+Each agent gets its own Git branch and
+ 
+
+425
+00:06:56,960 --> 00:06:59,270
+Each agent gets its own Git branch and
+work tree, so their files stay separate.
+
+426
+00:06:59,270 --> 00:06:59,280
+work tree, so their files stay separate.
+ 
+
+427
+00:06:59,280 --> 00:07:01,430
+work tree, so their files stay separate.
+Now, open a real project and hand out
+
+428
+00:07:01,430 --> 00:07:01,440
+Now, open a real project and hand out
+ 
+
+429
+00:07:01,440 --> 00:07:03,830
+Now, open a real project and hand out
+five tasks at once, like a bug fix, a
+
+430
+00:07:03,830 --> 00:07:03,840
+five tasks at once, like a bug fix, a
+ 
+
+431
+00:07:03,840 --> 00:07:05,990
+five tasks at once, like a bug fix, a
+new settings page, and a round of tests,
+
+432
+00:07:05,990 --> 00:07:06,000
+new settings page, and a round of tests,
+ 
+
+433
+00:07:06,000 --> 00:07:07,830
+new settings page, and a round of tests,
+and they all move together in one
+
+434
+00:07:07,830 --> 00:07:07,840
+and they all move together in one
+ 
+
+435
+00:07:07,840 --> 00:07:09,990
+and they all move together in one
+window. On paid plans, they can even
+
+436
+00:07:09,990 --> 00:07:10,000
+window. On paid plans, they can even
+ 
+
+437
+00:07:10,000 --> 00:07:11,749
+window. On paid plans, they can even
+keep running with your laptop closed.
+
+438
+00:07:11,749 --> 00:07:11,759
+keep running with your laptop closed.
+ 
+
+439
+00:07:11,759 --> 00:07:13,909
+keep running with your laptop closed.
+When one finishes, you review its diff
+
+440
+00:07:13,909 --> 00:07:13,919
+When one finishes, you review its diff
+ 
+
+441
+00:07:13,919 --> 00:07:15,909
+When one finishes, you review its diff
+and merge it right there. You bring your
+
+442
+00:07:15,909 --> 00:07:15,919
+and merge it right there. You bring your
+ 
+
+443
+00:07:15,919 --> 00:07:18,550
+and merge it right there. You bring your
+own agent subscription or API key, so
+
+444
+00:07:18,550 --> 00:07:18,560
+own agent subscription or API key, so
+ 
+
+445
+00:07:18,560 --> 00:07:20,710
+own agent subscription or API key, so
+Paradev never sits between you and your
+
+446
+00:07:20,710 --> 00:07:20,720
+Paradev never sits between you and your
+ 
+
+447
+00:07:20,720 --> 00:07:22,790
+Paradev never sits between you and your
+model. It's open- source with over
+
+448
+00:07:22,790 --> 00:07:22,800
+model. It's open- source with over
+ 
+
+449
+00:07:22,800 --> 00:07:25,350
+model. It's open- source with over
+15,000 stars on GitHub, and it's free to
+
+450
+00:07:25,350 --> 00:07:25,360
+15,000 stars on GitHub, and it's free to
+ 
+
+451
+00:07:25,360 --> 00:07:27,670
+15,000 stars on GitHub, and it's free to
+get started. Download Paradev with the
+
+452
+00:07:27,670 --> 00:07:27,680
+get started. Download Paradev with the
+ 
+
+453
+00:07:27,680 --> 00:07:29,670
+get started. Download Paradev with the
+link in the description. Once Agent
+
+454
+00:07:29,670 --> 00:07:29,680
+link in the description. Once Agent
+ 
+
+455
+00:07:29,680 --> 00:07:31,670
+link in the description. Once Agent
+Desktop is set up, you just need to open
+
+456
+00:07:31,670 --> 00:07:31,680
+Desktop is set up, you just need to open
+ 
+
+457
+00:07:31,680 --> 00:07:33,830
+Desktop is set up, you just need to open
+a new Claude Code session and give it a
+
+458
+00:07:33,830 --> 00:07:33,840
+a new Claude Code session and give it a
+ 
+
+459
+00:07:33,840 --> 00:07:36,070
+a new Claude Code session and give it a
+prompt. To test Agent Desktop, we built
+
+460
+00:07:36,070 --> 00:07:36,080
+prompt. To test Agent Desktop, we built
+ 
+
+461
+00:07:36,080 --> 00:07:37,909
+prompt. To test Agent Desktop, we built
+a study planner app with features like
+
+462
+00:07:37,909 --> 00:07:37,919
+a study planner app with features like
+ 
+
+463
+00:07:37,919 --> 00:07:39,990
+a study planner app with features like
+lecture recording, calendar sync, and a
+
+464
+00:07:39,990 --> 00:07:40,000
+lecture recording, calendar sync, and a
+ 
+
+465
+00:07:40,000 --> 00:07:41,830
+lecture recording, calendar sync, and a
+focus timer. A lot of what a student
+
+466
+00:07:41,830 --> 00:07:41,840
+focus timer. A lot of what a student
+ 
+
+467
+00:07:41,840 --> 00:07:43,589
+focus timer. A lot of what a student
+does in the app happens outside the
+
+468
+00:07:43,589 --> 00:07:43,599
+does in the app happens outside the
+ 
+
+469
+00:07:43,599 --> 00:07:45,909
+does in the app happens outside the
+browser. So, we told Claude to use Agent
+
+470
+00:07:45,909 --> 00:07:45,919
+browser. So, we told Claude to use Agent
+ 
+
+471
+00:07:45,919 --> 00:07:47,749
+browser. So, we told Claude to use Agent
+Desktop and go through the app like a
+
+472
+00:07:47,749 --> 00:07:47,759
+Desktop and go through the app like a
+ 
+
+473
+00:07:47,759 --> 00:07:49,589
+Desktop and go through the app like a
+brand new user would. And in the prompt,
+
+474
+00:07:49,589 --> 00:07:49,599
+brand new user would. And in the prompt,
+ 
+
+475
+00:07:49,599 --> 00:07:51,749
+brand new user would. And in the prompt,
+we listed every feature it should check.
+
+476
+00:07:51,749 --> 00:07:51,759
+we listed every feature it should check.
+ 
+
+477
+00:07:51,759 --> 00:07:53,749
+we listed every feature it should check.
+That included uploading a file from the
+
+478
+00:07:53,749 --> 00:07:53,759
+That included uploading a file from the
+ 
+
+479
+00:07:53,759 --> 00:07:55,670
+That included uploading a file from the
+documents folder, adding the schedule to
+
+480
+00:07:55,670 --> 00:07:55,680
+documents folder, adding the schedule to
+ 
+
+481
+00:07:55,680 --> 00:07:57,670
+documents folder, adding the schedule to
+the calendar, and recording a lecture.
+
+482
+00:07:57,670 --> 00:07:57,680
+the calendar, and recording a lecture.
+ 
+
+483
+00:07:57,680 --> 00:07:59,270
+the calendar, and recording a lecture.
+You also need to tell Claude in your
+
+484
+00:07:59,270 --> 00:07:59,280
+You also need to tell Claude in your
+ 
+
+485
+00:07:59,280 --> 00:08:01,350
+You also need to tell Claude in your
+prompt to turn on agent desktop's own
+
+486
+00:08:01,350 --> 00:08:01,360
+prompt to turn on agent desktop's own
+ 
+
+487
+00:08:01,360 --> 00:08:03,350
+prompt to turn on agent desktop's own
+cursor. This puts a second cursor on
+
+488
+00:08:03,350 --> 00:08:03,360
+cursor. This puts a second cursor on
+ 
+
+489
+00:08:03,360 --> 00:08:05,510
+cursor. This puts a second cursor on
+your screen that only the agent uses, so
+
+490
+00:08:05,510 --> 00:08:05,520
+your screen that only the agent uses, so
+ 
+
+491
+00:08:05,520 --> 00:08:07,270
+your screen that only the agent uses, so
+you can see exactly where it's clicking
+
+492
+00:08:07,270 --> 00:08:07,280
+you can see exactly where it's clicking
+ 
+
+493
+00:08:07,280 --> 00:08:09,430
+you can see exactly where it's clicking
+while your own cursor stays free. When
+
+494
+00:08:09,430 --> 00:08:09,440
+while your own cursor stays free. When
+ 
+
+495
+00:08:09,440 --> 00:08:11,510
+while your own cursor stays free. When
+we gave Claude that prompt, it loaded
+
+496
+00:08:11,510 --> 00:08:11,520
+we gave Claude that prompt, it loaded
+ 
+
+497
+00:08:11,520 --> 00:08:13,350
+we gave Claude that prompt, it loaded
+the skill first and then looked through
+
+498
+00:08:13,350 --> 00:08:13,360
+the skill first and then looked through
+ 
+
+499
+00:08:13,360 --> 00:08:14,950
+the skill first and then looked through
+the project. Then it turned on its
+
+500
+00:08:14,950 --> 00:08:14,960
+the project. Then it turned on its
+ 
+
+501
+00:08:14,960 --> 00:08:16,790
+the project. Then it turned on its
+cursor and opened a separate Chrome
+
+502
+00:08:16,790 --> 00:08:16,800
+cursor and opened a separate Chrome
+ 
+
+503
+00:08:16,800 --> 00:08:18,629
+cursor and opened a separate Chrome
+window, so our own browser wasn't
+
+504
+00:08:18,629 --> 00:08:18,639
+window, so our own browser wasn't
+ 
+
+505
+00:08:18,639 --> 00:08:20,309
+window, so our own browser wasn't
+touched. From there, it went through the
+
+506
+00:08:20,309 --> 00:08:20,319
+touched. From there, it went through the
+ 
+
+507
+00:08:20,319 --> 00:08:22,550
+touched. From there, it went through the
+features one by one. On the signup page,
+
+508
+00:08:22,550 --> 00:08:22,560
+features one by one. On the signup page,
+ 
+
+509
+00:08:22,560 --> 00:08:24,390
+features one by one. On the signup page,
+it first pressed create account with the
+
+510
+00:08:24,390 --> 00:08:24,400
+it first pressed create account with the
+ 
+
+511
+00:08:24,400 --> 00:08:26,230
+it first pressed create account with the
+form still empty just to see what the
+
+512
+00:08:26,230 --> 00:08:26,240
+form still empty just to see what the
+ 
+
+513
+00:08:26,240 --> 00:08:27,909
+form still empty just to see what the
+app would do. The app didn't let it
+
+514
+00:08:27,909 --> 00:08:27,919
+app would do. The app didn't let it
+ 
+
+515
+00:08:27,919 --> 00:08:29,830
+app would do. The app didn't let it
+through, which showed us the form stops
+
+516
+00:08:29,830 --> 00:08:29,840
+through, which showed us the form stops
+ 
+
+517
+00:08:29,840 --> 00:08:31,830
+through, which showed us the form stops
+empty signups. Then it filled the form
+
+518
+00:08:31,830 --> 00:08:31,840
+empty signups. Then it filled the form
+ 
+
+519
+00:08:31,840 --> 00:08:34,149
+empty signups. Then it filled the form
+in, signed up, and confirmed the email.
+
+520
+00:08:34,149 --> 00:08:34,159
+in, signed up, and confirmed the email.
+ 
+
+521
+00:08:34,159 --> 00:08:35,909
+in, signed up, and confirmed the email.
+After that, it went into the documents
+
+522
+00:08:35,909 --> 00:08:35,919
+After that, it went into the documents
+ 
+
+523
+00:08:35,919 --> 00:08:37,990
+After that, it went into the documents
+folder through the systems file window
+
+524
+00:08:37,990 --> 00:08:38,000
+folder through the systems file window
+ 
+
+525
+00:08:38,000 --> 00:08:40,310
+folder through the systems file window
+and uploaded our file. Next, it tested
+
+526
+00:08:40,310 --> 00:08:40,320
+and uploaded our file. Next, it tested
+ 
+
+527
+00:08:40,320 --> 00:08:42,070
+and uploaded our file. Next, it tested
+the lecture recording by blocking the
+
+528
+00:08:42,070 --> 00:08:42,080
+the lecture recording by blocking the
+ 
+
+529
+00:08:42,080 --> 00:08:43,829
+the lecture recording by blocking the
+mic first and then allowing it from
+
+530
+00:08:43,829 --> 00:08:43,839
+mic first and then allowing it from
+ 
+
+531
+00:08:43,839 --> 00:08:45,670
+mic first and then allowing it from
+Chrome's own settings for the site and
+
+532
+00:08:45,670 --> 00:08:45,680
+Chrome's own settings for the site and
+ 
+
+533
+00:08:45,680 --> 00:08:47,750
+Chrome's own settings for the site and
+the app started recording by itself. And
+
+534
+00:08:47,750 --> 00:08:47,760
+the app started recording by itself. And
+ 
+
+535
+00:08:47,760 --> 00:08:49,269
+the app started recording by itself. And
+Claude checked the rest really
+
+536
+00:08:49,269 --> 00:08:49,279
+Claude checked the rest really
+ 
+
+537
+00:08:49,279 --> 00:08:50,949
+Claude checked the rest really
+carefully. It switched the whole system
+
+538
+00:08:50,949 --> 00:08:50,959
+carefully. It switched the whole system
+ 
+
+539
+00:08:50,959 --> 00:08:52,870
+carefully. It switched the whole system
+to light mode and found that the app
+
+540
+00:08:52,870 --> 00:08:52,880
+to light mode and found that the app
+ 
+
+541
+00:08:52,880 --> 00:08:54,710
+to light mode and found that the app
+turned light within about 4 seconds
+
+542
+00:08:54,710 --> 00:08:54,720
+turned light within about 4 seconds
+ 
+
+543
+00:08:54,720 --> 00:08:56,470
+turned light within about 4 seconds
+without reloading, then switched the
+
+544
+00:08:56,470 --> 00:08:56,480
+without reloading, then switched the
+ 
+
+545
+00:08:56,480 --> 00:08:58,310
+without reloading, then switched the
+system back. It also found that turning
+
+546
+00:08:58,310 --> 00:08:58,320
+system back. It also found that turning
+ 
+
+547
+00:08:58,320 --> 00:09:00,630
+system back. It also found that turning
+on reminders took two clicks because the
+
+548
+00:09:00,630 --> 00:09:00,640
+on reminders took two clicks because the
+ 
+
+549
+00:09:00,640 --> 00:09:02,710
+on reminders took two clicks because the
+first click only asks for permission to
+
+550
+00:09:02,710 --> 00:09:02,720
+first click only asks for permission to
+ 
+
+551
+00:09:02,720 --> 00:09:04,630
+first click only asks for permission to
+send notifications and the second one
+
+552
+00:09:04,630 --> 00:09:04,640
+send notifications and the second one
+ 
+
+553
+00:09:04,640 --> 00:09:06,550
+send notifications and the second one
+actually turns them on. It even checked
+
+554
+00:09:06,550 --> 00:09:06,560
+actually turns them on. It even checked
+ 
+
+555
+00:09:06,560 --> 00:09:08,470
+actually turns them on. It even checked
+the app's own records for the calendar
+
+556
+00:09:08,470 --> 00:09:08,480
+the app's own records for the calendar
+ 
+
+557
+00:09:08,480 --> 00:09:10,389
+the app's own records for the calendar
+and found that the calendar app never
+
+558
+00:09:10,389 --> 00:09:10,399
+and found that the calendar app never
+ 
+
+559
+00:09:10,399 --> 00:09:12,310
+and found that the calendar app never
+asked our app for the schedule. At the
+
+560
+00:09:12,310 --> 00:09:12,320
+asked our app for the schedule. At the
+ 
+
+561
+00:09:12,320 --> 00:09:14,230
+asked our app for the schedule. At the
+end, it gave us a full report of
+
+562
+00:09:14,230 --> 00:09:14,240
+end, it gave us a full report of
+ 
+
+563
+00:09:14,240 --> 00:09:16,470
+end, it gave us a full report of
+everything it found. Three tests failed,
+
+564
+00:09:16,470 --> 00:09:16,480
+everything it found. Three tests failed,
+ 
+
+565
+00:09:16,480 --> 00:09:18,070
+everything it found. Three tests failed,
+which were the deadlines it pulled from
+
+566
+00:09:18,070 --> 00:09:18,080
+which were the deadlines it pulled from
+ 
+
+567
+00:09:18,080 --> 00:09:20,070
+which were the deadlines it pulled from
+the file, the calendar link, and turning
+
+568
+00:09:20,070 --> 00:09:20,080
+the file, the calendar link, and turning
+ 
+
+569
+00:09:20,080 --> 00:09:22,310
+the file, the calendar link, and turning
+the lecture into text. Two more tests
+
+570
+00:09:22,310 --> 00:09:22,320
+the lecture into text. Two more tests
+ 
+
+571
+00:09:22,320 --> 00:09:24,470
+the lecture into text. Two more tests
+only partly passed. The whole run took
+
+572
+00:09:24,470 --> 00:09:24,480
+only partly passed. The whole run took
+ 
+
+573
+00:09:24,480 --> 00:09:26,949
+only partly passed. The whole run took
+around 15 minutes and it used around 15
+
+574
+00:09:26,949 --> 00:09:26,959
+around 15 minutes and it used around 15
+ 
+
+575
+00:09:26,959 --> 00:09:29,670
+around 15 minutes and it used around 15
+million tokens. To see how Agent Desktop
+
+576
+00:09:29,670 --> 00:09:29,680
+million tokens. To see how Agent Desktop
+ 
+
+577
+00:09:29,680 --> 00:09:31,750
+million tokens. To see how Agent Desktop
+compares, we tested the same thing with
+
+578
+00:09:31,750 --> 00:09:31,760
+compares, we tested the same thing with
+ 
+
+579
+00:09:31,760 --> 00:09:33,910
+compares, we tested the same thing with
+Claude Code's built-in computer use.
+
+580
+00:09:33,910 --> 00:09:33,920
+Claude Code's built-in computer use.
+ 
+
+581
+00:09:33,920 --> 00:09:35,670
+Claude Code's built-in computer use.
+It's actually off by default. So, we
+
+582
+00:09:35,670 --> 00:09:35,680
+It's actually off by default. So, we
+ 
+
+583
+00:09:35,680 --> 00:09:37,670
+It's actually off by default. So, we
+just turned it on first with the MCP
+
+584
+00:09:37,670 --> 00:09:37,680
+just turned it on first with the MCP
+ 
+
+585
+00:09:37,680 --> 00:09:39,590
+just turned it on first with the MCP
+command. Then, we gave it the exact same
+
+586
+00:09:39,590 --> 00:09:39,600
+command. Then, we gave it the exact same
+ 
+
+587
+00:09:39,600 --> 00:09:41,750
+command. Then, we gave it the exact same
+prompt that we gave agent desktop. But
+
+588
+00:09:41,750 --> 00:09:41,760
+prompt that we gave agent desktop. But
+ 
+
+589
+00:09:41,760 --> 00:09:43,590
+prompt that we gave agent desktop. But
+there's a problem with Claude's computer
+
+590
+00:09:43,590 --> 00:09:43,600
+there's a problem with Claude's computer
+ 
+
+591
+00:09:43,600 --> 00:09:45,269
+there's a problem with Claude's computer
+use, which is that it can't click
+
+592
+00:09:45,269 --> 00:09:45,279
+use, which is that it can't click
+ 
+
+593
+00:09:45,279 --> 00:09:47,269
+use, which is that it can't click
+anything inside your browser. It can see
+
+594
+00:09:47,269 --> 00:09:47,279
+anything inside your browser. It can see
+ 
+
+595
+00:09:47,279 --> 00:09:49,269
+anything inside your browser. It can see
+the browser, but to click and type on a
+
+596
+00:09:49,269 --> 00:09:49,279
+the browser, but to click and type on a
+ 
+
+597
+00:09:49,279 --> 00:09:51,190
+the browser, but to click and type on a
+web page, it needs a separate browser
+
+598
+00:09:51,190 --> 00:09:51,200
+web page, it needs a separate browser
+ 
+
+599
+00:09:51,200 --> 00:09:53,350
+web page, it needs a separate browser
+tool. Our test needed both. So for the
+
+600
+00:09:53,350 --> 00:09:53,360
+tool. Our test needed both. So for the
+ 
+
+601
+00:09:53,360 --> 00:09:55,350
+tool. Our test needed both. So for the
+web page, we told Claude to control the
+
+602
+00:09:55,350 --> 00:09:55,360
+web page, we told Claude to control the
+ 
+
+603
+00:09:55,360 --> 00:09:57,829
+web page, we told Claude to control the
+browser using code. Computer use handled
+
+604
+00:09:57,829 --> 00:09:57,839
+browser using code. Computer use handled
+ 
+
+605
+00:09:57,839 --> 00:09:59,509
+browser using code. Computer use handled
+everything else. Then it gives you a
+
+606
+00:09:59,509 --> 00:09:59,519
+everything else. Then it gives you a
+ 
+
+607
+00:09:59,519 --> 00:10:01,430
+everything else. Then it gives you a
+list of the apps it needs for the task
+
+608
+00:10:01,430 --> 00:10:01,440
+list of the apps it needs for the task
+ 
+
+609
+00:10:01,440 --> 00:10:03,509
+list of the apps it needs for the task
+and you have to allow each one of them.
+
+610
+00:10:03,509 --> 00:10:03,519
+and you have to allow each one of them.
+ 
+
+611
+00:10:03,519 --> 00:10:05,190
+and you have to allow each one of them.
+You need to allow those apps even if
+
+612
+00:10:05,190 --> 00:10:05,200
+You need to allow those apps even if
+ 
+
+613
+00:10:05,200 --> 00:10:06,790
+You need to allow those apps even if
+you're on skip permissions mode.
+
+614
+00:10:06,790 --> 00:10:06,800
+you're on skip permissions mode.
+ 
+
+615
+00:10:06,800 --> 00:10:08,790
+you're on skip permissions mode.
+Computer use also asks for more
+
+616
+00:10:08,790 --> 00:10:08,800
+Computer use also asks for more
+ 
+
+617
+00:10:08,800 --> 00:10:10,710
+Computer use also asks for more
+permissions as it goes. So you need to
+
+618
+00:10:10,710 --> 00:10:10,720
+permissions as it goes. So you need to
+ 
+
+619
+00:10:10,720 --> 00:10:12,470
+permissions as it goes. So you need to
+keep allowing them or it keeps getting
+
+620
+00:10:12,470 --> 00:10:12,480
+keep allowing them or it keeps getting
+ 
+
+621
+00:10:12,480 --> 00:10:14,470
+keep allowing them or it keeps getting
+blocked. After that, Claude went through
+
+622
+00:10:14,470 --> 00:10:14,480
+blocked. After that, Claude went through
+ 
+
+623
+00:10:14,480 --> 00:10:16,230
+blocked. After that, Claude went through
+every feature and it found the same
+
+624
+00:10:16,230 --> 00:10:16,240
+every feature and it found the same
+ 
+
+625
+00:10:16,240 --> 00:10:18,069
+every feature and it found the same
+problems in our app. But it couldn't
+
+626
+00:10:18,069 --> 00:10:18,079
+problems in our app. But it couldn't
+ 
+
+627
+00:10:18,079 --> 00:10:20,150
+problems in our app. But it couldn't
+actually go through the system steps the
+
+628
+00:10:20,150 --> 00:10:20,160
+actually go through the system steps the
+ 
+
+629
+00:10:20,160 --> 00:10:22,069
+actually go through the system steps the
+way a real user would. When it tried to
+
+630
+00:10:22,069 --> 00:10:22,079
+way a real user would. When it tried to
+ 
+
+631
+00:10:22,079 --> 00:10:23,990
+way a real user would. When it tried to
+drag the file from Finder into the
+
+632
+00:10:23,990 --> 00:10:24,000
+drag the file from Finder into the
+ 
+
+633
+00:10:24,000 --> 00:10:25,910
+drag the file from Finder into the
+browser, the drag was blocked. So, it
+
+634
+00:10:25,910 --> 00:10:25,920
+browser, the drag was blocked. So, it
+ 
+
+635
+00:10:25,920 --> 00:10:27,910
+browser, the drag was blocked. So, it
+used code to attach it instead. It
+
+636
+00:10:27,910 --> 00:10:27,920
+used code to attach it instead. It
+ 
+
+637
+00:10:27,920 --> 00:10:29,670
+used code to attach it instead. It
+couldn't click Chrome's mic pop-up
+
+638
+00:10:29,670 --> 00:10:29,680
+couldn't click Chrome's mic pop-up
+ 
+
+639
+00:10:29,680 --> 00:10:31,590
+couldn't click Chrome's mic pop-up
+either. So, it just switched the mic to
+
+640
+00:10:31,590 --> 00:10:31,600
+either. So, it just switched the mic to
+ 
+
+641
+00:10:31,600 --> 00:10:33,590
+either. So, it just switched the mic to
+block and then allow in the background.
+
+642
+00:10:33,590 --> 00:10:33,600
+block and then allow in the background.
+ 
+
+643
+00:10:33,600 --> 00:10:35,430
+block and then allow in the background.
+And when the app's calendar button made
+
+644
+00:10:35,430 --> 00:10:35,440
+And when the app's calendar button made
+ 
+
+645
+00:10:35,440 --> 00:10:37,750
+And when the app's calendar button made
+Chrome ask to open the calendar app, it
+
+646
+00:10:37,750 --> 00:10:37,760
+Chrome ask to open the calendar app, it
+ 
+
+647
+00:10:37,760 --> 00:10:39,269
+Chrome ask to open the calendar app, it
+couldn't click that either. So, it
+
+648
+00:10:39,269 --> 00:10:39,279
+couldn't click that either. So, it
+ 
+
+649
+00:10:39,279 --> 00:10:41,430
+couldn't click that either. So, it
+opened the calendar app itself and added
+
+650
+00:10:41,430 --> 00:10:41,440
+opened the calendar app itself and added
+ 
+
+651
+00:10:41,440 --> 00:10:43,190
+opened the calendar app itself and added
+the calendar a different way. The whole
+
+652
+00:10:43,190 --> 00:10:43,200
+the calendar a different way. The whole
+ 
+
+653
+00:10:43,200 --> 00:10:45,430
+the calendar a different way. The whole
+run took more than 15 minutes, but it
+
+654
+00:10:45,430 --> 00:10:45,440
+run took more than 15 minutes, but it
+ 
+
+655
+00:10:45,440 --> 00:10:47,110
+run took more than 15 minutes, but it
+only finished that fast because it
+
+656
+00:10:47,110 --> 00:10:47,120
+only finished that fast because it
+ 
+
+657
+00:10:47,120 --> 00:10:49,269
+only finished that fast because it
+controlled the browser using code. Code
+
+658
+00:10:49,269 --> 00:10:49,279
+controlled the browser using code. Code
+ 
+
+659
+00:10:49,279 --> 00:10:51,430
+controlled the browser using code. Code
+runs way faster than Claude's own
+
+660
+00:10:51,430 --> 00:10:51,440
+runs way faster than Claude's own
+ 
+
+661
+00:10:51,440 --> 00:10:53,110
+runs way faster than Claude's own
+browser tool, which has to go through
+
+662
+00:10:53,110 --> 00:10:53,120
+browser tool, which has to go through
+ 
+
+663
+00:10:53,120 --> 00:10:55,269
+browser tool, which has to go through
+each page one click at a time. So, if
+
+664
+00:10:55,269 --> 00:10:55,279
+each page one click at a time. So, if
+ 
+
+665
+00:10:55,279 --> 00:10:57,350
+each page one click at a time. So, if
+Claude had used that tool instead, the
+
+666
+00:10:57,350 --> 00:10:57,360
+Claude had used that tool instead, the
+ 
+
+667
+00:10:57,360 --> 00:10:59,509
+Claude had used that tool instead, the
+same test would have taken even longer.
+
+668
+00:10:59,509 --> 00:10:59,519
+same test would have taken even longer.
+ 
+
+669
+00:10:59,519 --> 00:11:01,430
+same test would have taken even longer.
+And this run used around 18 million
+
+670
+00:11:01,430 --> 00:11:01,440
+And this run used around 18 million
+ 
+
+671
+00:11:01,440 --> 00:11:03,750
+And this run used around 18 million
+tokens. So, if we put the two side by
+
+672
+00:11:03,750 --> 00:11:03,760
+tokens. So, if we put the two side by
+ 
+
+673
+00:11:03,760 --> 00:11:06,310
+tokens. So, if we put the two side by
+side, both runs took around 15 minutes.
+
+674
+00:11:06,310 --> 00:11:06,320
+side, both runs took around 15 minutes.
+ 
+
+675
+00:11:06,320 --> 00:11:08,230
+side, both runs took around 15 minutes.
+But Claude's built-in computer use
+
+676
+00:11:08,230 --> 00:11:08,240
+But Claude's built-in computer use
+ 
+
+677
+00:11:08,240 --> 00:11:10,230
+But Claude's built-in computer use
+skipped the steps a real user would go
+
+678
+00:11:10,230 --> 00:11:10,240
+skipped the steps a real user would go
+ 
+
+679
+00:11:10,240 --> 00:11:11,990
+skipped the steps a real user would go
+through because it used code for the
+
+680
+00:11:11,990 --> 00:11:12,000
+through because it used code for the
+ 
+
+681
+00:11:12,000 --> 00:11:14,069
+through because it used code for the
+browser. Agent Desktop went through all
+
+682
+00:11:14,069 --> 00:11:14,079
+browser. Agent Desktop went through all
+ 
+
+683
+00:11:14,079 --> 00:11:16,069
+browser. Agent Desktop went through all
+of those steps and it only needed our
+
+684
+00:11:16,069 --> 00:11:16,079
+of those steps and it only needed our
+ 
+
+685
+00:11:16,079 --> 00:11:17,990
+of those steps and it only needed our
+actual mouse for the file window. But
+
+686
+00:11:17,990 --> 00:11:18,000
+actual mouse for the file window. But
+ 
+
+687
+00:11:18,000 --> 00:11:19,750
+actual mouse for the file window. But
+when it comes to tokens, there's a clear
+
+688
+00:11:19,750 --> 00:11:19,760
+when it comes to tokens, there's a clear
+ 
+
+689
+00:11:19,760 --> 00:11:21,670
+when it comes to tokens, there's a clear
+difference between the two runs. Agent
+
+690
+00:11:21,670 --> 00:11:21,680
+difference between the two runs. Agent
+ 
+
+691
+00:11:21,680 --> 00:11:23,990
+difference between the two runs. Agent
+Desktop used around 15 million against
+
+692
+00:11:23,990 --> 00:11:24,000
+Desktop used around 15 million against
+ 
+
+693
+00:11:24,000 --> 00:11:26,710
+Desktop used around 15 million against
+Claude's 18 million, which is about 18%
+
+694
+00:11:26,710 --> 00:11:26,720
+Claude's 18 million, which is about 18%
+ 
+
+695
+00:11:26,720 --> 00:11:28,949
+Claude's 18 million, which is about 18%
+fewer for the same test. But since it
+
+696
+00:11:28,949 --> 00:11:28,959
+fewer for the same test. But since it
+ 
+
+697
+00:11:28,959 --> 00:11:31,190
+fewer for the same test. But since it
+reads each app's list of buttons instead
+
+698
+00:11:31,190 --> 00:11:31,200
+reads each app's list of buttons instead
+ 
+
+699
+00:11:31,200 --> 00:11:32,790
+reads each app's list of buttons instead
+of looking at the screen, there's a
+
+700
+00:11:32,790 --> 00:11:32,800
+of looking at the screen, there's a
+ 
+
+701
+00:11:32,800 --> 00:11:34,630
+of looking at the screen, there's a
+downside, which is that it can't see
+
+702
+00:11:34,630 --> 00:11:34,640
+downside, which is that it can't see
+ 
+
+703
+00:11:34,640 --> 00:11:36,630
+downside, which is that it can't see
+what your app looks like. For example,
+
+704
+00:11:36,630 --> 00:11:36,640
+what your app looks like. For example,
+ 
+
+705
+00:11:36,640 --> 00:11:38,790
+what your app looks like. For example,
+if a pop-up covers a button, the list
+
+706
+00:11:38,790 --> 00:11:38,800
+if a pop-up covers a button, the list
+ 
+
+707
+00:11:38,800 --> 00:11:40,710
+if a pop-up covers a button, the list
+still says the button is there. So,
+
+708
+00:11:40,710 --> 00:11:40,720
+still says the button is there. So,
+ 
+
+709
+00:11:40,720 --> 00:11:43,030
+still says the button is there. So,
+Agent Desktop says it's fine even though
+
+710
+00:11:43,030 --> 00:11:43,040
+Agent Desktop says it's fine even though
+ 
+
+711
+00:11:43,040 --> 00:11:44,710
+Agent Desktop says it's fine even though
+nobody could click it. That's why you
+
+712
+00:11:44,710 --> 00:11:44,720
+nobody could click it. That's why you
+ 
+
+713
+00:11:44,720 --> 00:11:46,870
+nobody could click it. That's why you
+still want the built-in computer use for
+
+714
+00:11:46,870 --> 00:11:46,880
+still want the built-in computer use for
+ 
+
+715
+00:11:46,880 --> 00:11:48,630
+still want the built-in computer use for
+anything about how your app looks
+
+716
+00:11:48,630 --> 00:11:48,640
+anything about how your app looks
+ 
+
+717
+00:11:48,640 --> 00:11:50,230
+anything about how your app looks
+because that one looks at the screen.
+
+718
+00:11:50,230 --> 00:11:50,240
+because that one looks at the screen.
+ 
+
+719
+00:11:50,240 --> 00:11:52,310
+because that one looks at the screen.
+You also need the built-in computer use
+
+720
+00:11:52,310 --> 00:11:52,320
+You also need the built-in computer use
+ 
+
+721
+00:11:52,320 --> 00:11:53,910
+You also need the built-in computer use
+for apps that barely describe
+
+722
+00:11:53,910 --> 00:11:53,920
+for apps that barely describe
+ 
+
+723
+00:11:53,920 --> 00:11:56,150
+for apps that barely describe
+themselves. Some apps like games and a
+
+724
+00:11:56,150 --> 00:11:56,160
+themselves. Some apps like games and a
+ 
+
+725
+00:11:56,160 --> 00:11:58,310
+themselves. Some apps like games and a
+few design tools only list a handful of
+
+726
+00:11:58,310 --> 00:11:58,320
+few design tools only list a handful of
+ 
+
+727
+00:11:58,320 --> 00:12:00,470
+few design tools only list a handful of
+buttons or none at all. In those apps,
+
+728
+00:12:00,470 --> 00:12:00,480
+buttons or none at all. In those apps,
+ 
+
+729
+00:12:00,480 --> 00:12:02,630
+buttons or none at all. In those apps,
+Agent Desktop has to go back to using
+
+730
+00:12:02,630 --> 00:12:02,640
+Agent Desktop has to go back to using
+ 
+
+731
+00:12:02,640 --> 00:12:04,389
+Agent Desktop has to go back to using
+screenshots as well. So, there's really
+
+732
+00:12:04,389 --> 00:12:04,399
+screenshots as well. So, there's really
+ 
+
+733
+00:12:04,399 --> 00:12:06,629
+screenshots as well. So, there's really
+no benefit to using it over the built-in
+
+734
+00:12:06,629 --> 00:12:06,639
+no benefit to using it over the built-in
+ 
+
+735
+00:12:06,639 --> 00:12:08,790
+no benefit to using it over the built-in
+computer use. There are also a few moves
+
+736
+00:12:08,790 --> 00:12:08,800
+computer use. There are also a few moves
+ 
+
+737
+00:12:08,800 --> 00:12:10,710
+computer use. There are also a few moves
+Agent Desktop can't do without your
+
+738
+00:12:10,710 --> 00:12:10,720
+Agent Desktop can't do without your
+ 
+
+739
+00:12:10,720 --> 00:12:12,629
+Agent Desktop can't do without your
+actual mouse, like double clicking and
+
+740
+00:12:12,629 --> 00:12:12,639
+actual mouse, like double clicking and
+ 
+
+741
+00:12:12,639 --> 00:12:14,310
+actual mouse, like double clicking and
+dragging. It won't do those moves
+
+742
+00:12:14,310 --> 00:12:14,320
+dragging. It won't do those moves
+ 
+
+743
+00:12:14,320 --> 00:12:16,389
+dragging. It won't do those moves
+without asking first. So, for that one
+
+744
+00:12:16,389 --> 00:12:16,399
+without asking first. So, for that one
+ 
+
+745
+00:12:16,399 --> 00:12:18,150
+without asking first. So, for that one
+step, you can either let it use your
+
+746
+00:12:18,150 --> 00:12:18,160
+step, you can either let it use your
+ 
+
+747
+00:12:18,160 --> 00:12:20,230
+step, you can either let it use your
+actual mouse or just do it yourself. And
+
+748
+00:12:20,230 --> 00:12:20,240
+actual mouse or just do it yourself. And
+ 
+
+749
+00:12:20,240 --> 00:12:22,310
+actual mouse or just do it yourself. And
+it also gets a lot slower on very long
+
+750
+00:12:22,310 --> 00:12:22,320
+it also gets a lot slower on very long
+ 
+
+751
+00:12:22,320 --> 00:12:24,310
+it also gets a lot slower on very long
+lists, like an inbox with hundreds of
+
+752
+00:12:24,310 --> 00:12:24,320
+lists, like an inbox with hundreds of
+ 
+
+753
+00:12:24,320 --> 00:12:26,069
+lists, like an inbox with hundreds of
+emails. That's why it's better to run
+
+754
+00:12:26,069 --> 00:12:26,079
+emails. That's why it's better to run
+ 
+
+755
+00:12:26,079 --> 00:12:28,310
+emails. That's why it's better to run
+your tests on a small test account. Now,
+
+756
+00:12:28,310 --> 00:12:28,320
+your tests on a small test account. Now,
+ 
+
+757
+00:12:28,320 --> 00:12:29,990
+your tests on a small test account. Now,
+all the skills and workflows that you
+
+758
+00:12:29,990 --> 00:12:30,000
+all the skills and workflows that you
+ 
+
+759
+00:12:30,000 --> 00:12:32,150
+all the skills and workflows that you
+see in our videos are all available in
+
+760
+00:12:32,150 --> 00:12:32,160
+see in our videos are all available in
+ 
+
+761
+00:12:32,160 --> 00:12:34,470
+see in our videos are all available in
+AIABS Pro, which is our community. So,
+
+762
+00:12:34,470 --> 00:12:34,480
+AIABS Pro, which is our community. So,
+ 
+
+763
+00:12:34,480 --> 00:12:36,629
+AIABS Pro, which is our community. So,
+if you found value in what we do and
+
+764
+00:12:36,629 --> 00:12:36,639
+if you found value in what we do and
+ 
+
+765
+00:12:36,639 --> 00:12:38,310
+if you found value in what we do and
+want to support the channel, this is the
+
+766
+00:12:38,310 --> 00:12:38,320
+want to support the channel, this is the
+ 
+
+767
+00:12:38,320 --> 00:12:39,910
+want to support the channel, this is the
+best way to do it. The links in the
+
+768
+00:12:39,910 --> 00:12:39,920
+best way to do it. The links in the
+ 
+
+769
+00:12:39,920 --> 00:12:41,509
+best way to do it. The links in the
+description. That brings us to the end
+
+770
+00:12:41,509 --> 00:12:41,519
+description. That brings us to the end
+ 
+
+771
+00:12:41,519 --> 00:12:43,269
+description. That brings us to the end
+of this video. If you'd like to support
+
+772
+00:12:43,269 --> 00:12:43,279
+of this video. If you'd like to support
+ 
+
+773
+00:12:43,279 --> 00:12:45,110
+of this video. If you'd like to support
+the channel and help us keep making
+
+774
+00:12:45,110 --> 00:12:45,120
+the channel and help us keep making
+ 
+
+775
+00:12:45,120 --> 00:12:47,190
+the channel and help us keep making
+videos like this, you can do so by using
+
+776
+00:12:47,190 --> 00:12:47,200
+videos like this, you can do so by using
+ 
+
+777
+00:12:47,200 --> 00:12:49,030
+videos like this, you can do so by using
+the super thanks button below. As
+
+778
+00:12:49,030 --> 00:12:49,040
+the super thanks button below. As
+ 
+
+779
+00:12:49,040 --> 00:12:50,790
+the super thanks button below. As
+always, thank you for watching and I'll
+
+780
+00:12:50,790 --> 00:12:50,800
+always, thank you for watching and I'll
+ 
+
+781
+00:12:50,800 --> 00:12:54,160
+always, thank you for watching and I'll
+see you in the next one.
+
