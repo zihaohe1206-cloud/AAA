@@ -1,0 +1,240 @@
+[
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-26T09:06:10Z",
+    "Title": "Show HN: Turbo-Desktop-MCP – Windows UIA deltas for desktop agents",
+    "Url": "https://news.ycombinator.com/item?id=50653216",
+    "Project": "https://github.com/Tthanh2k6/turbo-desktop"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-26T08:19:53Z",
+    "Title": "Show HN: WebLidar, every website you run, graded",
+    "Url": "https://news.ycombinator.com/item?id=50652895",
+    "Project": "https://weblidar.com"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-26T08:16:29Z",
+    "Title": "Show HN: Production eBPF and XDP Tracing Toolkit for Linux Kernel Performance",
+    "Url": "https://news.ycombinator.com/item?id=50652876",
+    "Project": "https://github.com/grfdsasdvef/awesome-ebpf-linux-tracing"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-26T07:51:07Z",
+    "Title": "Show HN: Hozo compiles React Native to native UI and semantic HTML",
+    "Url": "https://news.ycombinator.com/item?id=50652661",
+    "Project": "https://github.com/iray-tno/hozo"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-26T07:41:56Z",
+    "Title": "Show HN: willFlock : find a time for a group across time zones, no sign-up",
+    "Url": "https://news.ycombinator.com/item?id=50652592",
+    "Project": "https://willflock.com/"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-26T06:01:04Z",
+    "Title": "Show HN: Seahelm – Native Mac app for running Claude Code agents in parallel",
+    "Url": "https://news.ycombinator.com/item?id=50651990",
+    "Project": "https://github.com/BetaYao/seahelm"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-26T04:45:29Z",
+    "Title": "Show HN: Hush, the fastest computer use for AI agents",
+    "Url": "https://news.ycombinator.com/item?id=50651523",
+    "Project": "https://github.com/OgnjenAdzic28/hush"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-26T04:37:30Z",
+    "Title": "Show HN: Talira – Search engine for software, built for AI agents",
+    "Url": "https://news.ycombinator.com/item?id=50651470",
+    "Project": "https://talira.ai/"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-26T02:25:09Z",
+    "Title": "Show HN: StackMaestro – Local management of agent-generated stacks",
+    "Url": "https://news.ycombinator.com/item?id=50650650",
+    "Project": "https://github.com/marklyons/stackmaestro"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-25T19:47:37Z",
+    "Title": "Show HN: HeyCube – The personalized feed for your always-on AI agents",
+    "Url": "https://news.ycombinator.com/item?id=50646533",
+    "Project": "https://inxpanse.com/heycube"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-25T19:42:36Z",
+    "Title": "Show HN: Rust agent with an Inkling 2 Mini inference engine for Apple Silicon",
+    "Url": "https://news.ycombinator.com/item?id=50646482",
+    "Project": "https://github.com/onatm/rustling"
+  },
+  {
+    "Source": "Show HN",
+    "TimeUtc": "2026-11-25T19:01:49Z",
+    "Title": "Show HN: Jotly – Offline-first docs, issues, boards and calendar with MCP",
+    "Url": "https://news.ycombinator.com/item?id=50646001",
+    "Project": "https://usejotly.com"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-26T00:00:00Z",
+    "Title": "VibeVideoAgent: Closing the Perceptual Loop for Code-Driven Video Generation",
+    "Url": "https://huggingface.co/papers/2611.34237",
+    "Project": "https://github.com/Kling-Keye/VibeVideoAgent"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-26T00:00:00Z",
+    "Title": "Mixture-of-Loops Transformer",
+    "Url": "https://huggingface.co/papers/2611.34923",
+    "Project": "https://github.com/hustvl/MoLT"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-26T00:00:00Z",
+    "Title": "Sage-Med: Scaling Medical Multimodal Intelligence",
+    "Url": "https://huggingface.co/papers/2611.34575",
+    "Project": "https://github.com/Sage-Med/Sage-Med-Preview"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-26T00:00:00Z",
+    "Title": "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents",
+    "Url": "https://huggingface.co/papers/2611.33144",
+    "Project": null
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-26T00:00:00Z",
+    "Title": "Improving and Expanding Video Editing Capabilities Without Videos",
+    "Url": "https://huggingface.co/papers/2611.34941",
+    "Project": "https://github.com/HorizonWind2004/i2v-transfer"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-26T00:00:00Z",
+    "Title": "Playfulness as Feedback for Agentic Game Development",
+    "Url": "https://huggingface.co/papers/2611.33457",
+    "Project": "https://github.com/showlab/Play2Evolve"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-26T00:00:00Z",
+    "Title": "Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
+    "Url": "https://huggingface.co/papers/2611.34907",
+    "Project": "https://github.com/NVlabs/LongLive"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-26T00:00:00Z",
+    "Title": "EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts",
+    "Url": "https://huggingface.co/papers/2611.34466",
+    "Project": "https://github.com/YurunChen/EgoUseBench"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-26T00:00:00Z",
+    "Title": "ROAM-Bench: Evaluating Embodied Active Spatial Intelligence through Evidence Verification",
+    "Url": "https://huggingface.co/papers/2611.33143",
+    "Project": "https://github.com/rxjfighting/ROAM-Bench"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-26T00:00:00Z",
+    "Title": "SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation",
+    "Url": "https://huggingface.co/papers/2611.33915",
+    "Project": "https://github.com/ZeyangGuan/SEEK-Agentic-Robot-Manipulation"
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-26T00:00:00Z",
+    "Title": "Loupe: Reinforcing Knowledge-Intensive Video Generation Agents",
+    "Url": "https://huggingface.co/papers/2611.31895",
+    "Project": null
+  },
+  {
+    "Source": "HF Daily Papers",
+    "TimeUtc": "2026-11-26T00:00:00Z",
+    "Title": "Letting Models Manage Their Own Context: Where We Stand",
+    "Url": "https://huggingface.co/papers/2611.34147",
+    "Project": "https://github.com/nvidia-nemo/labs-OO-Agents"
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-26T09:24:24Z",
+    "Title": "用 deepseek harness 打造了一款订阅扣费哨兵小程序，离开 claude code，我依然可以创造一流的产品",
+    "Url": "https://www.v2ex.com/t/1260074",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-26T09:11:21Z",
+    "Title": "给 Clipnest 补了个合并粘贴",
+    "Url": "https://www.v2ex.com/t/1260068",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-26T08:57:18Z",
+    "Title": "[开源] 拿了 GOAI 30w 奖金 + DeepSeek 官方推荐插件：我把 Zotero/Obsidian/Overleaf 整合成一个本地工作台，让 Agent 接管从读论文到写论文的全流程",
+    "Url": "https://www.v2ex.com/t/1260064",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-26T08:44:06Z",
+    "Title": "买花的学问",
+    "Url": "https://www.v2ex.com/t/1260057",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-26T08:39:53Z",
+    "Title": "给搭手写了个邮件插件：多邮箱 + AI 批注 + 刘海岛通知",
+    "Url": "https://www.v2ex.com/t/1260055",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-26T08:32:43Z",
+    "Title": "真的不喜欢丑丑头像吗？ 那就全部变成丑丑 🎭",
+    "Url": "https://www.v2ex.com/t/1260052",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-26T08:26:49Z",
+    "Title": "[开源] 受够了后台挂着吃内存的 Android Studio，用 Swift 写了个菜单栏「开发工具箱」",
+    "Url": "https://www.v2ex.com/t/1260051",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-26T08:14:14Z",
+    "Title": "推特热榜和德州，摸鱼新姿势，让 Agent 和你一起打牌。",
+    "Url": "https://www.v2ex.com/t/1260044",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-26T08:14:00Z",
+    "Title": "自己写了个跨端思维导图「蒲公英脑图」：免注册无水印、直接导 Xmind、能切 PPT 演说、能拍板书转公式",
+    "Url": "https://www.v2ex.com/t/1260043",
+    "Project": null
+  },
+  {
+    "Source": "V2EX",
+    "TimeUtc": "2026-11-26T07:50:11Z",
+    "Title": "用 Rust (egui + probe-rs) 写了个跨平台嵌入式开发工作台 RavomIO，想替代掉笨重的 PlatformIO",
+    "Url": "https://www.v2ex.com/t/1260038",
+    "Project": null
+  }
+]
