@@ -1,0 +1,247 @@
+[
+  {
+    "id": "V01",
+    "score": 2,
+    "reason": "从 Slack 问答制作人工校对的答案键，再用只读验证器打分、让教练另存候选改动。"
+  },
+  {
+    "id": "V02",
+    "score": 2,
+    "reason": "用 Qt 技能和单条提示在 Canvas2D 上生成示波器，演示如何将技能用于 Qt 开发。"
+  },
+  {
+    "id": "V03",
+    "score": 1,
+    "reason": "讲解用 npm 安装 Codex CLI，以及 /init、/diff 和 /review 等基础命令。"
+  },
+  {
+    "id": "V04",
+    "score": 2,
+    "reason": "对两份 Bend 2 游戏提出同一改动，对照形式化证明如何约束房间嵌套规则。"
+  },
+  {
+    "id": "V05",
+    "score": 1,
+    "reason": "以退款代理说明分层评估和交接检查，并建议在 CI 中检测测试数及覆盖率变化。"
+  },
+  {
+    "id": "V06",
+    "score": 2,
+    "reason": "展示启用 Fable Advisor 的设置思路，并报告四天内约 460 次调用的个人使用数据。"
+  },
+  {
+    "id": "V07",
+    "score": 2,
+    "reason": "以维护工作流展示把 Markdown 编译为 GitHub Actions，并说明固定提示和遥测的用法。"
+  },
+  {
+    "id": "V08",
+    "score": 1,
+    "reason": "用旧提案和会议笔记说明如何制作 Claude 技能，主要复述通用技能设计经验。"
+  },
+  {
+    "id": "V09",
+    "score": 1,
+    "reason": "介绍给 TheBrain 中每个应用单独生成密钥，再把连接设置放进项目的 .mcp.json。"
+  },
+  {
+    "id": "V10",
+    "score": 1,
+    "reason": "对照一次性提示与使用文件、测试和权限的代理式编码，主体是概念介绍。"
+  },
+  {
+    "id": "V11",
+    "score": 1,
+    "reason": "访谈描述从少量技能文件和 Ralph 循环开始搭建软件工厂，缺少可直接复做的脚本细节。"
+  },
+  {
+    "id": "V12",
+    "score": 2,
+    "reason": "将剪辑参考整理成规则，用口述标记传递指令，并先生成和审看 60 秒样片。"
+  },
+  {
+    "id": "V13",
+    "score": 1,
+    "reason": "列出 Workspace MCP 服务启用、OAuth 代理标记和 GWS CLI 登录，主要是接入概览。"
+  },
+  {
+    "id": "V14",
+    "score": 1,
+    "reason": "讲解 Codex 的权限预设、AGENTS.md 加载顺序和会话恢复等日常操作。"
+  },
+  {
+    "id": "V15",
+    "score": 1,
+    "reason": "演示从另一台电脑经 Grok Bot 调起 Claude Code，字幕中的接线细节有限。"
+  },
+  {
+    "id": "V16",
+    "score": 0,
+    "reason": "白板内容集中在 openai agents validate 和 deploy 等部署命令，缺少可核对的 Codex 编码演示。"
+  },
+  {
+    "id": "V17",
+    "score": 1,
+    "reason": "以自行车维修查询演示 Laravel MCP、Inspector、Sanctum 和 Pest，主要是入门教程。"
+  },
+  {
+    "id": "V18",
+    "score": 1,
+    "reason": "并排演示两个 CLI 的文件引用、切换模型和双 Esc 回退，覆盖常用操作。"
+  },
+  {
+    "id": "V19",
+    "score": 2,
+    "reason": "现场新建 Claude Desktop 项目，对照本地会话和云项目，并试用两处的功能差异。"
+  },
+  {
+    "id": "V20",
+    "score": 1,
+    "reason": "转述审计提示词、自动权限模式及另派 reviewer 等建议，缺少自己的流程对照。"
+  },
+  {
+    "id": "V21",
+    "score": 1,
+    "reason": "用房产视频工具说明先完成基本输出，再加旁白和字幕，主要是拆小任务的经验。"
+  },
+  {
+    "id": "V22",
+    "score": 1,
+    "reason": "建议用测试和 LLM 评审分别衡量正确性与仓库规范，字幕缺少可直接复跑的配置。"
+  },
+  {
+    "id": "V23",
+    "score": 2,
+    "reason": "实测 Power BI MCP 经 npx 启动超时后改用全局安装，再用五份 CSV 建表、关系和 DAX 度量。"
+  },
+  {
+    "id": "V24",
+    "score": 2,
+    "reason": "展示给 Unity 资源附带控制器与相机技能文件、导入后在设置中定位技能，再用资源制作小游戏。"
+  },
+  {
+    "id": "V25",
+    "score": 1,
+    "reason": "用 Windows 单页项目演示安装、登录、权限、项目规则和差异审查，属于入门教程。"
+  },
+  {
+    "id": "V26",
+    "score": 2,
+    "reason": "在四台 128 GB 电脑上用同一模型文件和 13.3 万 token 输入，分别比较提示处理和生成速度。"
+  },
+  {
+    "id": "V27",
+    "score": 1,
+    "reason": "以文件系统 MCP 演示列目录、概括与重命名文件，属于常见的连接教程。"
+  },
+  {
+    "id": "V28",
+    "score": 1,
+    "reason": "用同一个税额函数任务检查根目录和子目录的 AGENTS.md 规则，主体是 Codex CLI 入门。"
+  },
+  {
+    "id": "V29",
+    "score": 1,
+    "reason": "建议缩短规则文件、明确通过条件和把成熟做法写成技能，缺少实测对照。"
+  },
+  {
+    "id": "V30",
+    "score": 1,
+    "reason": "用 uv、FastMCP 和 Inspector 搭起查询汽车库存的 MCP 服务，是具体的基础教程。"
+  },
+  {
+    "id": "V31",
+    "score": 1,
+    "reason": "演示在 Claude Code 桌面端规划和生成下载目录整理脚本，主要覆盖入门操作。"
+  },
+  {
+    "id": "V32",
+    "score": 2,
+    "reason": "对照有无 Mobbin MCP 的财务仪表盘效果，并展示让 Claude 检索界面参考后再迭代。"
+  },
+  {
+    "id": "V33",
+    "score": 0,
+    "reason": "字幕文件为空，没有可用于评估的工具、方法或演示。"
+  },
+  {
+    "id": "V34",
+    "score": 1,
+    "reason": "介绍 Isaac ROS 平台和代理相关工作，现有字幕主要解释机器人节点和平台。"
+  },
+  {
+    "id": "V35",
+    "score": 2,
+    "reason": "讲解 Hermes 部署选项，并实测 CLI 通过终端工具查询和返回磁盘用量。"
+  },
+  {
+    "id": "V36",
+    "score": 2,
+    "reason": "将轮播图任务保存成 Markdown 技能，再配置云环境每天九点读取 Google Sheet 并运行。"
+  },
+  {
+    "id": "V37",
+    "score": 1,
+    "reason": "以客服应用讲解 MCP 的工具、资源和提示词，主要覆盖原理和常规实现。"
+  },
+  {
+    "id": "V38",
+    "score": 2,
+    "reason": "演示多项目代理在界面退出后继续运行，并指出用本地配置文件定制布局的方法。"
+  },
+  {
+    "id": "V39",
+    "score": 2,
+    "reason": "给出 Inkling 2 Mini 的本地运行条件，并展示与 Qwen 的基准和实际生成任务。"
+  },
+  {
+    "id": "V40",
+    "score": 2,
+    "reason": "用同一个提示在各自原生运行环境里比较 Gemini 4 Neon 与其他模型的产出、耗时和价格。"
+  },
+  {
+    "id": "V41",
+    "score": 2,
+    "reason": "在四种推理档测试 GLM 5.4，并给出五项任务、25 个自动检查和 180 秒请求超时的配置。"
+  },
+  {
+    "id": "V42",
+    "score": 2,
+    "reason": "固定模型、推理档和提示对照 Code Mode 开关，报告工具开销下降及耗时有快有慢。"
+  },
+  {
+    "id": "V43",
+    "score": 1,
+    "reason": "以工单分流演示先补齐验收条件再实现并检查差异和测试，属于常规开发方法。"
+  },
+  {
+    "id": "V44",
+    "score": 1,
+    "reason": "梳理三款编码代理的套餐和公开基准，缺少作者同任务实测。"
+  },
+  {
+    "id": "V45",
+    "score": 2,
+    "reason": "用相同项目类型比较 Gemini 4 Carbon 和 Neon X 的时间、得分及价格，并报告编排模式的实测差异。"
+  },
+  {
+    "id": "V46",
+    "score": 1,
+    "reason": "按工具按需加载、配置和管理界面梳理五种 MCP 网关，缺少同负载实测。"
+  },
+  {
+    "id": "V47",
+    "score": 2,
+    "reason": "展示自建 Laravel MCP 工具的结构、Claude Code 的实际调用及用 Ctrl+O 查看返回数据。"
+  },
+  {
+    "id": "V48",
+    "score": 0,
+    "reason": "讨论代理式编码可能导致编程技能退化，缺少可复做的方法演示。"
+  },
+  {
+    "id": "V49",
+    "score": 2,
+    "reason": "逐步展示 Workspace MCP 服务启用、OAuth 代理设置和 Claude 连接，再演示 Gmail、Drive 与日历调用。"
+  }
+]

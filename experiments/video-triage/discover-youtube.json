@@ -1,0 +1,352 @@
+{
+  "source": "YouTube",
+  "since": "2026-11-20T23:05:58.0000000+00:00",
+  "until": "2026-11-26T23:05:58.5597285+00:00",
+  "fetchedUtc": "2026-11-26T23:07:56.5845419+00:00",
+  "interest": [],
+  "leads": [
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-26T23:00:27Z",
+      "Title": "Codex 101: OpenAI Codex for Beginners (Windows Setup Guide) (Dangerous Media)",
+      "Url": "https://www.youtube.com/watch?v=EkaK-sdBrk4",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-26T20:24:20Z",
+      "Title": "Hook your LLM to the real world: building an MCP server from scratch - Fr��d��ric Harper (Nerdearla)",
+      "Url": "https://www.youtube.com/watch?v=d9-H4oO-xFU",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-26T16:31:17Z",
+      "Title": "Claude Chat and Claude Code are becoming one app (ICOR with Tom | AI Productivity)",
+      "Url": "https://www.youtube.com/watch?v=0g7_e0-jCLU",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-26T13:23:23Z",
+      "Title": "Best MCP Server Gateway - Docker vs ContextForge vs agentgateway vs MCPHub vs MetaMCP (ToThePoint Guide)",
+      "Url": "https://www.youtube.com/watch?v=YOHLO31fRec",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-26T10:17:04Z",
+      "Title": "OpenAI Codex CLI Tutorial: Permissions, AGENTS.md and Daily Commands (The AI Toolbox)",
+      "Url": "https://www.youtube.com/watch?v=tAocGS6UXX0",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-26T08:27:17Z",
+      "Title": "Agentic Development Best Practices with Qt Skills and MCP Tools (Qt Group)",
+      "Url": "https://www.youtube.com/watch?v=WMIc8yPHCzQ",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-26T08:26:42Z",
+      "Title": "AI Agent Skills for NVIDIA Isaac ROS 5.1 | Robotics Office Hours (NVIDIA Omniverse)",
+      "Url": "https://www.youtube.com/watch?v=hDAZ7JtOpo8",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-26T01:46:33Z",
+      "Title": "OpenAI Codex Day by Day | Day 3 �� Revise the Requirement Before Codex Writes the Code (Rick Hightower)",
+      "Url": "https://www.youtube.com/watch?v=LWuqfaDUnxA",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-25T23:37:52Z",
+      "Title": "You SHOULD Copy My Agentic Dev Setup (CoderOne)",
+      "Url": "https://www.youtube.com/watch?v=wJcYhpX_fEQ",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-25T22:48:40Z",
+      "Title": "Claude Video Editing is So Good... It Feels Illegal (Jack Roberts)",
+      "Url": "https://www.youtube.com/watch?v=tYBXBUG0g0g",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-25T19:00:04Z",
+      "Title": "He Built An AI Software Factory From Scratch, Here's What He Learned (Modern Software Engineering)",
+      "Url": "https://www.youtube.com/watch?v=V4i2FQRTZJU",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-25T18:30:03Z",
+      "Title": "Google Workspace MCP Servers Are Now Generally Available (Outright Systems)",
+      "Url": "https://www.youtube.com/watch?v=EBFfUEGZC30",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-25T15:00:04Z",
+      "Title": "Claude Code vs Codex vs Google Antigravity (2026): Plans, Benchmarks and Real Cost Compared (TechBrothersIT)",
+      "Url": "https://www.youtube.com/watch?v=JCRKQA73hck",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-25T14:23:53Z",
+      "Title": "Claude Code in Pro Design Mode (No More AI Slop) (Kyle Skelly)",
+      "Url": "https://www.youtube.com/watch?v=zqgI7yftH_E",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-25T14:19:59Z",
+      "Title": "I Tested Gemini 4 Carbon on Coding (and Gemini 4 Series Re-Cap) (AI Coding Daily)",
+      "Url": "https://www.youtube.com/watch?v=WMotXP14uHs",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-24T23:20:35Z",
+      "Title": "Anthropic Just Revealed the NEW Rules of Claude Code (Master it in 11mins) (Jay E | RoboNuggets)",
+      "Url": "https://www.youtube.com/watch?v=nT_oMAIZ3P4",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-24T18:13:07Z",
+      "Title": "128GB AI Desktops�� HUGE Price difference (ACTUALLY Tested) (Alex Ziskind)",
+      "Url": "https://www.youtube.com/watch?v=dkITChVXii0",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-24T18:04:28Z",
+      "Title": "Connect AI Agents to Google Workspace: Official MCP Servers & CLI (Google Workspace Developers)",
+      "Url": "https://www.youtube.com/watch?v=DO77XGujw_A",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-24T16:00:28Z",
+      "Title": "Claude Code vs Codex CLI: 5 Moves Side by Side (ShortcutFoo)",
+      "Url": "https://www.youtube.com/watch?v=GRksMA_xPlM",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-24T15:00:38Z",
+      "Title": "Hermes: The AI Agent That Learns Your Workflow (Christian Lempa)",
+      "Url": "https://www.youtube.com/watch?v=ICLA157JrpM",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-24T13:55:24Z",
+      "Title": "Build Your First AI Agent with Claude Code(No Coding) (Ishan Sharma)",
+      "Url": "https://www.youtube.com/watch?v=B8pK94kYCTg",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-24T13:48:56Z",
+      "Title": "Claude Code Just Silently Released a Cheaper Mode (Nate Herk | AI Automation)",
+      "Url": "https://www.youtube.com/watch?v=80fV5H-Wc_4",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-24T12:00:30Z",
+      "Title": "agentic coding is a trap (Lars Faye)",
+      "Url": "https://www.youtube.com/watch?v=R5IQ2Y_u_Q4",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-24T12:00:26Z",
+      "Title": "Power BI MCP Server with Claude: Build a Full Semantic Model (NextGen BI Guru)",
+      "Url": "https://www.youtube.com/watch?v=LwA8w_O6e0E",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-24T08:52:02Z",
+      "Title": "I Built Another New MCP Server with Laravel (Laravel Daily)",
+      "Url": "https://www.youtube.com/watch?v=BrbSt579BP4",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-24T08:36:44Z",
+      "Title": "Laravel MCP Full Course: Build an MCP Server So AI (Claude, Cursor, ChatGPT) Can Use Your App (code with SJM)",
+      "Url": "https://www.youtube.com/watch?v=e1eWhZNBYZs",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-23T23:02:47Z",
+      "Title": "Anthropic's Engineers Stopped Building AI Agents (Here's What They Build Instead) (Jay E | RoboNuggets)",
+      "Url": "https://www.youtube.com/watch?v=IMSYKloMFrE",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-23T18:05:26Z",
+      "Title": "Evaluating AI Coding Agents: What Benchmarks Don't Tell You (Momento)",
+      "Url": "https://www.youtube.com/watch?v=H04pBZ7fS98",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-23T17:57:35Z",
+      "Title": "How I Use Grok Bot With Claude Code and Codex CLI (John Aspinall)",
+      "Url": "https://www.youtube.com/watch?v=4cSQD_9yIlU",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-23T17:04:05Z",
+      "Title": "How Google engineers build AI agents in production (complete roadmap) (Google Cloud Tech)",
+      "Url": "https://www.youtube.com/watch?v=BKVDdL1InsA",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-23T16:00:02Z",
+      "Title": "Why AI Skills are a GAME CHANGER for your Assets! (Code Monkey)",
+      "Url": "https://www.youtube.com/watch?v=uxMTXmWcF48",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-23T15:04:45Z",
+      "Title": "FULL Claude Code Course for Beginners in 2026! (Become a PRO!) (AI Master)",
+      "Url": "https://www.youtube.com/watch?v=FaF__CALVzE",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-23T15:00:35Z",
+      "Title": "The factory mindset: Agentic workflows in production (GitHub)",
+      "Url": "https://www.youtube.com/watch?v=TYhsC-S-Fx0",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-23T14:54:50Z",
+      "Title": "Connect AI apps with the MCP server | TheBrain Tutorial (TheBrain)",
+      "Url": "https://www.youtube.com/watch?v=Az10Mvr4imQ",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-23T12:00:09Z",
+      "Title": "Vibe Coding vs. Agentic Coding: Which Should You Use? (IBM Technology)",
+      "Url": "https://www.youtube.com/watch?v=h4tHDFCPmQE",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-23T04:59:19Z",
+      "Title": "GLM-5.4 is The Best Open Coding Model Yet! (My Early Access Review) (AICodeKing)",
+      "Url": "https://www.youtube.com/watch?v=AnTx-vALNH4",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-22T21:15:24Z",
+      "Title": "MCP Servers: Full Tutorial for Beginners (Cloud Explainers)",
+      "Url": "https://www.youtube.com/watch?v=GLjcyl-hN6Q",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-22T18:35:17Z",
+      "Title": "Give Me 10 Minutes and I'll Make Claude Code 100x Smarter (Eric Tech)",
+      "Url": "https://www.youtube.com/watch?v=Jz4QT0vH-MU",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-22T17:00:39Z",
+      "Title": "Proofs Are the Biggest Upgrade to Claude Code Yet (The Hype Kevin)",
+      "Url": "https://www.youtube.com/watch?v=bQCBfcZZj0Y",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-22T17:00:08Z",
+      "Title": "I Spent 1,000+ Hours in Claude Code. Here's What I Learned (Duncan Rogoff | Learn Claude Code)",
+      "Url": "https://www.youtube.com/watch?v=sLcjXUZYEXc",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-22T12:40:02Z",
+      "Title": "How to Connect ChatGPT to FL Studio (Codex CLI Setup) (VibeMind)",
+      "Url": "https://www.youtube.com/watch?v=lqOkpved9Cw",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-22T05:00:39Z",
+      "Title": "Inkling 2 Mini Is INSANE! NEW 26B Local AI Model BEATS Qwen 3.8 27B! (Fully Tested) (WorldofAI)",
+      "Url": "https://www.youtube.com/watch?v=cUuVObUqbn0",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-22T00:50:09Z",
+      "Title": "Anthropic Just Dropped 7 MASSIVE Claude Features (Master them in 15 mins) (Jay E | RoboNuggets)",
+      "Url": "https://www.youtube.com/watch?v=OMfU5iq8Eik",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-21T22:45:00Z",
+      "Title": "Codex CLI for Beginners: The Complete Guide (From Zero, 2026) (little five flower starfish)",
+      "Url": "https://www.youtube.com/watch?v=s5w6InK9Zoc",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-21T22:02:31Z",
+      "Title": "Codex CLI Tutorial: Install, First Task & Commands, on one whiteboard (AI Agents Drawn)",
+      "Url": "https://www.youtube.com/watch?v=RBNHsjnS-7I",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-21T21:15:32Z",
+      "Title": "MCP Servers Explained: Make Your AI Actually DO Things (WebTechXp)",
+      "Url": "https://www.youtube.com/watch?v=NzWbCJRdpLs",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-21T14:45:00Z",
+      "Title": "How To Build Self-Improving AI Agents with Claude (Stanford's Method) (Austin Marchese)",
+      "Url": "https://www.youtube.com/watch?v=UUg5oij7ptw",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-21T11:52:00Z",
+      "Title": "OpenAI Codex: Agentic Coding in Practice: the first 5 chapters, free, on the whiteboard (OpusMagus Academy)",
+      "Url": "https://www.youtube.com/watch?v=qDzECdap8KU",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-21T02:51:14Z",
+      "Title": "Gemini 4 Neon Is Disgustingly Good (And CHEAP) (Chase AI)",
+      "Url": "https://www.youtube.com/watch?v=ycF6TVRgawE",
+      "Project": null
+    }
+  ]
+}

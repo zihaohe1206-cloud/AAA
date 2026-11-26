@@ -1,0 +1,247 @@
+[
+  {
+    "id": "V01",
+    "title": "How To Build Self-Improving AI Agents with Claude (Stanford's Method) (Austin Marchese)",
+    "minutes": 16.7
+  },
+  {
+    "id": "V02",
+    "title": "Agentic Development Best Practices with Qt Skills and MCP Tools (Qt Group)",
+    "minutes": 41.6
+  },
+  {
+    "id": "V03",
+    "title": "Codex CLI Tutorial: Install, First Task & Commands, on one whiteboard (AI Agents Drawn)",
+    "minutes": 3.1
+  },
+  {
+    "id": "V04",
+    "title": "Proofs Are the Biggest Upgrade to Claude Code Yet (The Hype Kevin)",
+    "minutes": 11.8
+  },
+  {
+    "id": "V05",
+    "title": "How Google engineers build AI agents in production (complete roadmap) (Google Cloud Tech)",
+    "minutes": 27.5
+  },
+  {
+    "id": "V06",
+    "title": "Anthropic Just Dropped 7 MASSIVE Claude Features (Master them in 15 mins) (Jay E | RoboNuggets)",
+    "minutes": 15.4
+  },
+  {
+    "id": "V07",
+    "title": "The factory mindset: Agentic workflows in production (GitHub)",
+    "minutes": 32.2
+  },
+  {
+    "id": "V08",
+    "title": "Anthropic's Engineers Stopped Building AI Agents (Here's What They Build Instead) (Jay E | RoboNuggets)",
+    "minutes": 16.6
+  },
+  {
+    "id": "V09",
+    "title": "Connect AI apps with the MCP server | TheBrain Tutorial (TheBrain)",
+    "minutes": 2.2
+  },
+  {
+    "id": "V10",
+    "title": "Vibe Coding vs. Agentic Coding: Which Should You Use? (IBM Technology)",
+    "minutes": 8.6
+  },
+  {
+    "id": "V11",
+    "title": "He Built An AI Software Factory From Scratch, Here's What He Learned (Modern Software Engineering)",
+    "minutes": 14.0
+  },
+  {
+    "id": "V12",
+    "title": "Claude Video Editing is So Good... It Feels Illegal (Jack Roberts)",
+    "minutes": 12.8
+  },
+  {
+    "id": "V13",
+    "title": "Connect AI Agents to Google Workspace: Official MCP Servers & CLI (Google Workspace Developers)",
+    "minutes": 4.5
+  },
+  {
+    "id": "V14",
+    "title": "OpenAI Codex CLI Tutorial: Permissions, AGENTS.md and Daily Commands (The AI Toolbox)",
+    "minutes": 9.4
+  },
+  {
+    "id": "V15",
+    "title": "How I Use Grok Bot With Claude Code and Codex CLI (John Aspinall)",
+    "minutes": 10.8
+  },
+  {
+    "id": "V16",
+    "title": "OpenAI Codex: Agentic Coding in Practice: the first 5 chapters, free, on the whiteboard (OpusMagus Academy)",
+    "minutes": 23.7
+  },
+  {
+    "id": "V17",
+    "title": "Laravel MCP Full Course: Build an MCP Server So AI (Claude, Cursor, ChatGPT) Can Use Your App (code with SJM)",
+    "minutes": 105.2
+  },
+  {
+    "id": "V18",
+    "title": "Claude Code vs Codex CLI: 5 Moves Side by Side (ShortcutFoo)",
+    "minutes": 4.8
+  },
+  {
+    "id": "V19",
+    "title": "Claude Chat and Claude Code are becoming one app (ICOR with Tom | AI Productivity)",
+    "minutes": 6.4
+  },
+  {
+    "id": "V20",
+    "title": "Anthropic Just Revealed the NEW Rules of Claude Code (Master it in 11mins) (Jay E | RoboNuggets)",
+    "minutes": 11.8
+  },
+  {
+    "id": "V21",
+    "title": "I Spent 1,000+ Hours in Claude Code. Here's What I Learned (Duncan Rogoff | Learn Claude Code)",
+    "minutes": 9.6
+  },
+  {
+    "id": "V22",
+    "title": "Evaluating AI Coding Agents: What Benchmarks Don't Tell You (Momento)",
+    "minutes": 63.1
+  },
+  {
+    "id": "V23",
+    "title": "Power BI MCP Server with Claude: Build a Full Semantic Model (NextGen BI Guru)",
+    "minutes": 17.4
+  },
+  {
+    "id": "V24",
+    "title": "Why AI Skills are a GAME CHANGER for your Assets! (Code Monkey)",
+    "minutes": 10.2
+  },
+  {
+    "id": "V25",
+    "title": "Codex 101: OpenAI Codex for Beginners (Windows Setup Guide) (Dangerous Media)",
+    "minutes": 16.9
+  },
+  {
+    "id": "V26",
+    "title": "128GB AI Desktops�� HUGE Price difference (ACTUALLY Tested) (Alex Ziskind)",
+    "minutes": 24.9
+  },
+  {
+    "id": "V27",
+    "title": "MCP Servers Explained: Make Your AI Actually DO Things (WebTechXp)",
+    "minutes": 17.4
+  },
+  {
+    "id": "V28",
+    "title": "Codex CLI for Beginners: The Complete Guide (From Zero, 2026) (little five flower starfish)",
+    "minutes": 43.1
+  },
+  {
+    "id": "V29",
+    "title": "Give Me 10 Minutes and I'll Make Claude Code 100x Smarter (Eric Tech)",
+    "minutes": 10.0
+  },
+  {
+    "id": "V30",
+    "title": "MCP Servers: Full Tutorial for Beginners (Cloud Explainers)",
+    "minutes": 22.4
+  },
+  {
+    "id": "V31",
+    "title": "FULL Claude Code Course for Beginners in 2026! (Become a PRO!) (AI Master)",
+    "minutes": 81.8
+  },
+  {
+    "id": "V32",
+    "title": "Claude Code in Pro Design Mode (No More AI Slop) (Kyle Skelly)",
+    "minutes": 7.3
+  },
+  {
+    "id": "V33",
+    "title": "How to Connect ChatGPT to FL Studio (Codex CLI Setup) (VibeMind)",
+    "minutes": 5.1
+  },
+  {
+    "id": "V34",
+    "title": "AI Agent Skills for NVIDIA Isaac ROS 5.1 | Robotics Office Hours (NVIDIA Omniverse)",
+    "minutes": 71.7
+  },
+  {
+    "id": "V35",
+    "title": "Hermes: The AI Agent That Learns Your Workflow (Christian Lempa)",
+    "minutes": 26.0
+  },
+  {
+    "id": "V36",
+    "title": "Build Your First AI Agent with Claude Code(No Coding) (Ishan Sharma)",
+    "minutes": 17.7
+  },
+  {
+    "id": "V37",
+    "title": "Hook your LLM to the real world: building an MCP server from scratch - Fr��d��ric Harper (Nerdearla)",
+    "minutes": 35.1
+  },
+  {
+    "id": "V38",
+    "title": "You SHOULD Copy My Agentic Dev Setup (CoderOne)",
+    "minutes": 22.2
+  },
+  {
+    "id": "V39",
+    "title": "Inkling 2 Mini Is INSANE! NEW 26B Local AI Model BEATS Qwen 3.8 27B! (Fully Tested) (WorldofAI)",
+    "minutes": 21.2
+  },
+  {
+    "id": "V40",
+    "title": "Gemini 4 Neon Is Disgustingly Good (And CHEAP) (Chase AI)",
+    "minutes": 18.3
+  },
+  {
+    "id": "V41",
+    "title": "GLM-5.4 is The Best Open Coding Model Yet! (My Early Access Review) (AICodeKing)",
+    "minutes": 12.4
+  },
+  {
+    "id": "V42",
+    "title": "Claude Code Just Silently Released a Cheaper Mode (Nate Herk | AI Automation)",
+    "minutes": 7.1
+  },
+  {
+    "id": "V43",
+    "title": "OpenAI Codex Day by Day | Day 3 �� Revise the Requirement Before Codex Writes the Code (Rick Hightower)",
+    "minutes": 3.5
+  },
+  {
+    "id": "V44",
+    "title": "Claude Code vs Codex vs Google Antigravity (2026): Plans, Benchmarks and Real Cost Compared (TechBrothersIT)",
+    "minutes": 9.0
+  },
+  {
+    "id": "V45",
+    "title": "I Tested Gemini 4 Carbon on Coding (and Gemini 4 Series Re-Cap) (AI Coding Daily)",
+    "minutes": 11.7
+  },
+  {
+    "id": "V46",
+    "title": "Best MCP Server Gateway - Docker vs ContextForge vs agentgateway vs MCPHub vs MetaMCP (ToThePoint Guide)",
+    "minutes": 3.8
+  },
+  {
+    "id": "V47",
+    "title": "I Built Another New MCP Server with Laravel (Laravel Daily)",
+    "minutes": 10.8
+  },
+  {
+    "id": "V48",
+    "title": "agentic coding is a trap (Lars Faye)",
+    "minutes": 31.3
+  },
+  {
+    "id": "V49",
+    "title": "Google Workspace MCP Servers Are Now Generally Available (Outright Systems)",
+    "minutes": 9.5
+  }
+]
