@@ -1,0 +1,7 @@
+Hey everyone, welcome back. Today I want to show you a workflow I've been using to keep notes from my screen recordings.
+The tool is called clipnote. You install it with npm, run clipnote init, and then point it at a recording.
+It pulls the audio out with ffmpeg and runs whisper.cpp locally, so nothing leaves your machine.
+On my M2 laptop a fifteen minute standup takes about forty seconds to ingest.
+Then you can search across all your recordings, like "rate limit", and it jumps to the exact segment.
+The downside is it only supports mp4 for now, and the search is keyword based, not semantic.
+That's it for today. Link to the repo is in the description.
