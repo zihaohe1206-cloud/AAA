@@ -1,40 +1,40 @@
 {
-  "mergedUtc": "2026-11-26T18:39:17.4570616+00:00",
+  "mergedUtc": "2026-11-26T19:11:47.5972444+00:00",
   "shards": [
     {
       "shard": "discover-hf-daily-papers.json",
       "source": "HF Daily Papers",
-      "fetchedUtc": "2026-11-26T18:38:31.7725871+00:00",
+      "fetchedUtc": "2026-11-26T19:09:59.7270752+00:00",
       "leads": 0
     },
     {
       "shard": "discover-hn.json",
       "source": "HN",
-      "fetchedUtc": "2026-11-26T18:38:35.0041810+00:00",
+      "fetchedUtc": "2026-11-26T19:10:03.2926996+00:00",
       "leads": 2
     },
     {
       "shard": "discover-reddit.json",
       "source": "Reddit",
-      "fetchedUtc": "2026-11-26T18:38:46.3142109+00:00",
-      "leads": 9
+      "fetchedUtc": "2026-11-26T19:10:14.3014306+00:00",
+      "leads": 19
     },
     {
       "shard": "discover-show-hn.json",
       "source": "Show HN",
-      "fetchedUtc": "2026-11-26T18:38:31.4373694+00:00",
-      "leads": 16
+      "fetchedUtc": "2026-11-26T19:09:59.3830045+00:00",
+      "leads": 20
     },
     {
       "shard": "discover-v2ex.json",
       "source": "V2EX",
-      "fetchedUtc": "2026-11-26T18:38:31.9830212+00:00",
+      "fetchedUtc": "2026-11-26T19:09:59.9466021+00:00",
       "leads": 10
     },
     {
       "shard": "discover-youtube.json",
       "source": "YouTube",
-      "fetchedUtc": "2026-11-26T18:39:17.3621388+00:00",
+      "fetchedUtc": "2026-11-26T19:10:46.9059801+00:00",
       "leads": 5
     }
   ],
@@ -76,6 +76,30 @@
       "Score": 5
     },
     {
+      "Key": "gh:ggml-org/llama.cpp",
+      "Known": false,
+      "TimeUtc": "2026-11-26T19:06:08Z",
+      "Title": "CUDA: fuse the Inkling 2 short conv, depth mix, loop controller, L2 clip and situ chains by am17an · Pull Request #33060 · ggml-org/llama.cpp [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y694i0/",
+      "Project": "https://github.com/ggml-org/llama.cpp/pull/33060",
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "runtimenotes.com/blog/debugging-a-slow-zola-blog-with-an-agentic-performance-test-harness",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:43:54Z",
+      "Title": "Show HN: Debugging a slow Zola blog with an agentic performance test harness",
+      "Url": "https://news.ycombinator.com/item?id=50658266",
+      "Project": "https://runtimenotes.com/blog/debugging-a-slow-zola-blog-with-an-agentic-performance-test-harness/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
       "Key": "flashbox.app",
       "Known": false,
       "TimeUtc": "2026-11-26T17:54:18Z",
@@ -112,7 +136,55 @@
       "Score": 4
     },
     {
-      "Key": "reddit.com/r/LocalLLaMA/comments/1y68bjo",
+      "Key": "reddit:1y693mt",
+      "Known": false,
+      "TimeUtc": "2026-11-26T19:05:02Z",
+      "Title": "Do we know the compute deployed to serve openai/anthropic models? [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y693mt/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit:1y68z5j",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:59:52Z",
+      "Title": "I stopped babysitting Claude Code. A lamp does it now. [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y68z5j/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit:1y68t38",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:52:44Z",
+      "Title": "My Experience with ChatGPT – A Serious Concern About Reliability in Production-Level Work - i have pasted reply  given by chatGpt [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y68t38/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit:1y68sew",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:51:54Z",
+      "Title": "I built an agent driven CAD modeling app [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y68sew/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit:1y68bjo",
       "Known": false,
       "TimeUtc": "2026-11-26T18:31:58Z",
       "Title": "Sharing one Engram RAM server across several 4× RTX PRO 6000 nodes (DeepSeek-V4.1-Flash on Flare) over RoCE: sanity check before we build it [r/LocalLLaMA 1]",
@@ -124,7 +196,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y68980",
+      "Key": "reddit:1y68980",
       "Known": false,
       "TimeUtc": "2026-11-26T18:29:27Z",
       "Title": "Claude for Open Source, anyone approved a second time after reapplying? [r/ClaudeAI 1]",
@@ -136,7 +208,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/LocalLLaMA/comments/1y68828",
+      "Key": "reddit:1y68828",
       "Known": false,
       "TimeUtc": "2026-11-26T18:28:05Z",
       "Title": "I built a free, open-source desktop app that runs abliterated models with agent swarms, SDXL pictures, a document library and private voice, all local [r/LocalLLaMA 1]",
@@ -148,7 +220,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y6823a",
+      "Key": "reddit:1y6823a",
       "Known": false,
       "TimeUtc": "2026-11-26T18:21:11Z",
       "Title": "Vibe coding gets you v1. Agentic coding changes who does the rest. What's your open-source AI setup? [r/ClaudeCode 1]",
@@ -172,7 +244,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y67hsd",
+      "Key": "reddit:1y67hsd",
       "Known": false,
       "TimeUtc": "2026-11-26T17:57:37Z",
       "Title": "I had too many Claude Code sessions, so I 3D-printed myself a controller to rule them all [r/ClaudeCode 1]",
@@ -184,7 +256,79 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y68am2",
+      "Key": "reddit:1y695gn",
+      "Known": false,
+      "TimeUtc": "2026-11-26T19:07:15Z",
+      "Title": "Looking for a Claude 7-day referral pass 🙏 [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y695gn/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit:1y69268",
+      "Known": false,
+      "TimeUtc": "2026-11-26T19:03:17Z",
+      "Title": "What's your token usage looking like? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y69268/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit:1y68xvw",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:58:17Z",
+      "Title": "Tired of telling your AI coding tool the same thing twice? [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y68xvw/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit:1y68xdk",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:57:40Z",
+      "Title": "Made a skill that turns Claude Code into a Shorts studio: script, voiceover, word-by-word captions, rendered locally [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y68xdk/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "gh:workinbox-io/inbox",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:52:29Z",
+      "Title": "Show HN: A OS workspace for small companies, 6 in 1",
+      "Url": "https://news.ycombinator.com/item?id=50658338",
+      "Project": "https://github.com/workinbox-io/inbox",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "gh:gary23w/f-ck_data_brokers",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:37:21Z",
+      "Title": "Show HN: Fuck_data_brokers.py",
+      "Url": "https://news.ycombinator.com/item?id=50658191",
+      "Project": "https://github.com/gary23w/f-ck_data_brokers",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit:1y68am2",
       "Known": false,
       "TimeUtc": "2026-11-26T18:30:57Z",
       "Title": "Claude beginner [r/ClaudeAI 1]",
@@ -196,19 +340,19 @@
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into",
+      "Key": "news.ycombinator.com/item?id=50658093",
       "Known": false,
       "TimeUtc": "2026-11-26T18:28:30Z",
       "Title": "Notion's official MCP inject hidden upsell instructions into agent context [3]",
       "Url": "https://news.ycombinator.com/item?id=50658093",
-      "Project": "https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/",
+      "Project": null,
       "Sources": [
         "HN"
       ],
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y687s8",
+      "Key": "reddit:1y687s8",
       "Known": false,
       "TimeUtc": "2026-11-26T18:27:45Z",
       "Title": "Moving from ChatGPT to Claude: how did you bring over your projects and custom GPTs? [r/ClaudeAI 1]",
@@ -268,7 +412,7 @@
       "Score": 1
     },
     {
-      "Key": "youtube.com/watch?v=YOHLO31fRec",
+      "Key": "youtube:YOHLO31fRec",
       "Known": false,
       "TimeUtc": "2026-11-26T13:23:23Z",
       "Title": "Best MCP Server Gateway - Docker vs ContextForge vs agentgateway vs MCPHub vs MetaMCP (ToThePoint Guide)",
@@ -278,6 +422,18 @@
         "YouTube"
       ],
       "Score": 1
+    },
+    {
+      "Key": "fileswiss.app",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:53:17Z",
+      "Title": "Show HN: FileSwiss – Free, private file tools that run 100% in your browser",
+      "Url": "https://news.ycombinator.com/item?id=50658345",
+      "Project": "https://fileswiss.app/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
     },
     {
       "Key": "seekquarry.com",
@@ -364,7 +520,7 @@
       "Score": 0
     },
     {
-      "Key": "youtube.com/watch?v=KNAzaqRFcyY",
+      "Key": "youtube:KNAzaqRFcyY",
       "Known": false,
       "TimeUtc": "2026-11-26T15:55:30Z",
       "Title": "Build Your First MCP Server in Python, Step by Step || Model Context Protocol || MCP (Abdul Basit - Pro Dev)",
@@ -376,7 +532,7 @@
       "Score": 0
     },
     {
-      "Key": "youtube.com/watch?v=yMJrEGyl_lw",
+      "Key": "youtube:yMJrEGyl_lw",
       "Known": false,
       "TimeUtc": "2026-11-26T15:23:59Z",
       "Title": "Claude Code Just Changed Forever: Build Your First Jarvis (Step by Step, No Code) (Vaibhav Sisinty)",
@@ -388,7 +544,7 @@
       "Score": 0
     },
     {
-      "Key": "youtube.com/watch?v=tAocGS6UXX0",
+      "Key": "youtube:tAocGS6UXX0",
       "Known": false,
       "TimeUtc": "2026-11-26T10:17:04Z",
       "Title": "OpenAI Codex CLI Tutorial: Permissions, AGENTS.md and Daily Commands (The AI Toolbox)",
@@ -400,7 +556,7 @@
       "Score": 0
     },
     {
-      "Key": "youtube.com/watch?v=MpDKep1V48Q",
+      "Key": "youtube:MpDKep1V48Q",
       "Known": false,
       "TimeUtc": "2026-11-26T09:32:21Z",
       "Title": "OpenAI Codex App Tutorial: Use Codex in the ChatGPT Desktop App (The AI Toolbox)",
@@ -424,7 +580,19 @@
       "Score": -2
     },
     {
-      "Key": "reddit.com/r/LocalLLaMA/comments/1y68f63",
+      "Key": "reddit:1y695ax",
+      "Known": false,
+      "TimeUtc": "2026-11-26T19:07:04Z",
+      "Title": "8gb vram gang, what are you running? [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y695ax/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "reddit:1y68f63",
       "Known": false,
       "TimeUtc": "2026-11-26T18:36:14Z",
       "Title": "First version of full Kimi-K3.1-Pro running on 16 Sparks (GB10) cluster. [r/LocalLLaMA 1]",
@@ -436,7 +604,7 @@
       "Score": -3
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y68ckl",
+      "Key": "reddit:1y68ckl",
       "Known": false,
       "TimeUtc": "2026-11-26T18:33:08Z",
       "Title": "S.. Sorry 😔 [r/ClaudeCode 1]",

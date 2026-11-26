@@ -1,8 +1,8 @@
 {
   "source": "Reddit",
   "since": "2026-11-26T17:44:15.0000000+00:00",
-  "until": "2026-11-26T18:37:06.6778396+00:00",
-  "fetchedUtc": "2026-11-26T18:38:46.3142109+00:00",
+  "until": "2026-11-26T19:09:58.8259998+00:00",
+  "fetchedUtc": "2026-11-26T19:10:14.3014306+00:00",
   "interest": [
     "agent",
     "skill",
@@ -13,6 +13,76 @@
     "claude"
   ],
   "leads": [
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T19:07:15Z",
+      "Title": "Looking for a Claude 7-day referral pass 🙏 [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y695gn/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T19:07:04Z",
+      "Title": "8gb vram gang, what are you running? [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y695ax/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T19:06:08Z",
+      "Title": "CUDA: fuse the Inkling 2 short conv, depth mix, loop controller, L2 clip and situ chains by am17an · Pull Request #33060 · ggml-org/llama.cpp [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y694i0/",
+      "Project": "https://github.com/ggml-org/llama.cpp/pull/33060"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T19:05:02Z",
+      "Title": "Do we know the compute deployed to serve openai/anthropic models? [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y693mt/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T19:03:17Z",
+      "Title": "What's your token usage looking like? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y69268/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T18:59:52Z",
+      "Title": "I stopped babysitting Claude Code. A lamp does it now. [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y68z5j/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T18:58:17Z",
+      "Title": "Tired of telling your AI coding tool the same thing twice? [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y68xvw/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T18:57:40Z",
+      "Title": "Made a skill that turns Claude Code into a Shorts studio: script, voiceover, word-by-word captions, rendered locally [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y68xdk/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T18:52:44Z",
+      "Title": "My Experience with ChatGPT – A Serious Concern About Reliability in Production-Level Work - i have pasted reply  given by chatGpt [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y68t38/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T18:51:54Z",
+      "Title": "I built an agent driven CAD modeling app [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y68sew/",
+      "Project": null
+    },
     {
       "Source": "Reddit",
       "TimeUtc": "2026-11-26T18:36:14Z",

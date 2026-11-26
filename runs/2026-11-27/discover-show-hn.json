@@ -1,8 +1,8 @@
 {
   "source": "Show HN",
   "since": "2026-11-26T09:31:35.0000000+00:00",
-  "until": "2026-11-26T18:37:06.0000000+00:00",
-  "fetchedUtc": "2026-11-26T18:38:31.4373694+00:00",
+  "until": "2026-11-26T19:09:58.8259998+00:00",
+  "fetchedUtc": "2026-11-26T19:09:59.3830045+00:00",
   "interest": [
     "agent",
     "skill",
@@ -13,6 +13,34 @@
     "claude"
   ],
   "leads": [
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T18:53:17Z",
+      "Title": "Show HN: FileSwiss – Free, private file tools that run 100% in your browser",
+      "Url": "https://news.ycombinator.com/item?id=50658345",
+      "Project": "https://fileswiss.app/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T18:52:29Z",
+      "Title": "Show HN: A OS workspace for small companies, 6 in 1",
+      "Url": "https://news.ycombinator.com/item?id=50658338",
+      "Project": "https://github.com/workinbox-io/inbox"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T18:43:54Z",
+      "Title": "Show HN: Debugging a slow Zola blog with an agentic performance test harness",
+      "Url": "https://news.ycombinator.com/item?id=50658266",
+      "Project": "https://runtimenotes.com/blog/debugging-a-slow-zola-blog-with-an-agentic-performance-test-harness/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T18:37:21Z",
+      "Title": "Show HN: Fuck_data_brokers.py",
+      "Url": "https://news.ycombinator.com/item?id=50658191",
+      "Project": "https://github.com/gary23w/f-ck_data_brokers"
+    },
     {
       "Source": "Show HN",
       "TimeUtc": "2026-11-26T18:23:17Z",
