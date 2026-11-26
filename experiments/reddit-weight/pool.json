@@ -1,0 +1,200 @@
+[
+  {
+    "id": "reddit:1y0c3kd",
+    "title": "Anthropic makes public debut on Nasdaq stock market",
+    "subreddit": "ClaudeAI",
+    "upvotes": 2303,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ClaudeAI/comments/1y0c3kd/",
+    "body": "# Anthropic, PBC (ANT)\n\n83.00IPO Price"
+  },
+  {
+    "id": "reddit:1y0fj60",
+    "title": "I built a Claude-first notebook so I don’t have to dig through old chats or fiddle endlessly with Obsidian",
+    "subreddit": "ClaudeAI",
+    "upvotes": 1,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ClaudeAI/comments/1y0fj60/",
+    "body": "[removed]"
+  },
+  {
+    "id": "reddit:1y0fp33",
+    "title": "I made 45 models (and quants) draw a carVibe Coding",
+    "subreddit": "ClaudeAI",
+    "upvotes": 1,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ClaudeAI/comments/1y0fp33/",
+    "body": "Dumb fun project: every model gets the same prompt, roughly \"make an animated side view of a car driving through a landscape, one HTML file\". They work as agents with a browser, so they can screenshot their own mess and fix it.\n\nPeople like making models draw pelicans on bicycles, and running horses, so here's the same idea with cars. Don't take the ranks too seriously: I tried to keep it somewhat fair, but it's far from ideal.\n\nIn there: Claude (Opus, Sonnet, Haiku from 4.5 to 5.5), GPT-5.6 to 6.2, Qwen, DeepSeek, GLM and some others, plus a few local Qwen3.8 quants.\n\nYou can watch all the results here: [https://car-bench.pages.dev](https://car-bench.pages.dev)"
+  },
+  {
+    "id": "reddit:1y0eiqx",
+    "title": "I measured where my Claude Code budget actually goes. The biggest cost wasn't what I expected.",
+    "subreddit": "ClaudeCode",
+    "upvotes": 1,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ClaudeCode/comments/1y0eiqx/",
+    "body": "[removed]"
+  },
+  {
+    "id": "reddit:1y0dy1a",
+    "title": "I just Cancelled Codex",
+    "subreddit": "ChatGPTCoding",
+    "upvotes": 34,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ChatGPTCoding/comments/1y0dy1a/",
+    "body": "When GPT 6.2 came out. I was very impressed by how token efficient it was. I used it all day running 5-6 agents continuously and it used up 15% of my weekly limit of the Pro 500 plan. Which is very impressive for about 20 hours of running 5+ agents.\n\nI've been orchestrating those agents with Fable 5.2 And I checked the trace today, turns out they screwed up every single time and Fable had to give further instructions for 5-10 times each run for something Fable could've fixed in 1-2 shots itself.\n\nPlus one thing I really liked about my Codex Subscription was the Pro chat mode. Which somehow still uses Astra-6 not 6.2.\n\nI honestly don't understand how they can claim those benchmarks while it misunderstands everything even with Fable Orchestrating it and providing the clearest instructions.\n\nToday I tried using Fable 5.2 and Gemini Neon only and all the issues I had yesterday that a team of Sol + Astra agents couldn't fix (and made it worse because I had to go back a few commits and restart because they really diverged from the task) is now fixed within 2-3 hours this morning.\n\nI'm very disappointed. I've been wondering why they delayed the launch for so long, I guess we have an answer. Because OpenAI didn't want to admit they cannot release frontier models anymore. o1, o3, and Astra-6 were so good for their time that I couldn't justify fully cancelling codex to myself ever. But here we are. They can keep their actually good internal models to themselves.\n\nCongrats to Anthropic on their IPO $1.5T, Mega assists by OpenAI"
+  },
+  {
+    "id": "reddit:1y0ey18",
+    "title": "Why is claude so bad at model creation and how can i help him get better?",
+    "subreddit": "ClaudeCode",
+    "upvotes": 1,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ClaudeCode/comments/1y0ey18/",
+    "body": "https://i.redd.it/sbs6hz1wql2i1.png\n\nOn the left is a generated 2D image of an engineer for a game I want to create and on the right is Claude's attempt of bringing her to a life in a 3D space using Blender.\n\nAt first I tried threejs and it was worse than what you see above so I thought connecting to blender would be better."
+  },
+  {
+    "id": "reddit:1y0dffj",
+    "title": "Hy4-flash > QFN early impressions",
+    "subreddit": "LocalLLaMA",
+    "upvotes": 89,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/LocalLLaMA/comments/1y0dffj/",
+    "body": "I work in a legal role with many pdf documents, so far in my limited testing, hy4 flash outperforms QFN by a substantial margin (my hardware is 26gb vram and 128gb ddr4). For legal work, the accuracy when working with these pdf documents is paramount, and I’ve found that the hy4 model is better at accurately citing the law. So far for me hy4 flash is the best model for local legal workflows. Interested to see if anyone is getting the same result. My speed is ass though (10 tps v QFN 15 tps). I’m using QFN 5 bit and hy4-flash 4 bit for these tests"
+  },
+  {
+    "id": "reddit:1y0dr12",
+    "title": "I was about to spend hundreds on a 8 TB internal harddrive but then claude saved me",
+    "subreddit": "ClaudeAI",
+    "upvotes": 703,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ClaudeAI/comments/1y0dr12/",
+    "body": "Since its black friday sales going on right now I was about to buy an 8 TB harddrive since my two 4 TB harddrives drives were running too slow. I had a discussion with claude and it found that there has been a hidden 500 GB super fast NVMe internal harddrive unused for years sitting there unpartitioned and revealed that my 4 TB harddrives were plugged into the wrong port (USB 2.0) all this time for years. It fixed the unused 500 GB harddrive problem and I now have the two 4 TB using the right ports, and everything is fast now, plus an extra 500 GB super fast harddrive that I never knew I had for years. \n\nThank you claude. "
+  },
+  {
+    "id": "reddit:1y0e6lr",
+    "title": "Built a site with every GTA radio station using Opus 5.5",
+    "subreddit": "ClaudeCode",
+    "upvotes": 325,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ClaudeCode/comments/1y0e6lr/",
+    "body": "I built the whole site with Claude Opus 5.5 on medium effort and it pretty much one-shotted it\n\nIt's [http://gtamusic.fun](http://gtamusic.fun)\n\nIt plays the radio stations from GTA III, Vice City, Liberty City Stories, San Andreas, IV, V, and GTA VI with the official loading-screen in the background\n\nGTA radio was always my favorite part of the games, so I wanted all the stations in one place.\n\nHappy to answer questions if you check it out."
+  },
+  {
+    "id": "reddit:1y0e59m",
+    "title": "Kitten-TTS-2 Pico, Nano, Mini: SOTA super-tiny Apache 2.0 TTS, up to 16 languages (Pico is just 4 MB)",
+    "subreddit": "LocalLLaMA",
+    "upvotes": 397,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/LocalLLaMA/comments/1y0e59m/",
+    "body": "KittenML has just released the code and weights for Kitten-TTS-2 Pico(7M), Nano(17M) and Mini(80M), which is a new family of multilingual Super-tiny TTS models. The smallest model pico, is just 4MB and runs faster than realtime on a single smartphone CPU thread. \n\n  \nGithub: [https://github.com/KittenML/KittenTTS](https://github.com/KittenML/KittenTTS)  \nHugging face Demo: [https://huggingface.co/spaces/KittenML/KittenTTS-2-Tiny-Demo](https://huggingface.co/spaces/KittenML/KittenTTS-2-Tiny-Demo)  \nDiscord: [https://discord.com/invite/VJ86W4SURW](https://discord.com/invite/VJ86W4SURW)\n\n  \nMini HF Weights: [https://huggingface.co/KittenML/kitten-tts-2-mini](https://huggingface.co/KittenML/kitten-tts-2-mini)  \nNano HF weights: [https://huggingface.co/KittenML/kitten-tts-2-nano](https://huggingface.co/KittenML/kitten-tts-2-nano)  \nPico HF Weights: [https://huggingface.co/KittenML/kitten-tts-2-pico](https://huggingface.co/KittenML/kitten-tts-2-pico)  \n\n\nKey Features: \n\n1. Three Super-tiny Multilingual Models \n   * Pico (\\~7M): 4MB, 8 languages\n   * Nano (\\~17M): 8.8 MB, 8 languages, higher-quality\n   * Mini (\\~80M): 48MB, 16 languages\n2. Apache 2.0 Code and Weights (hell yeah)\n3. Can literally run anywhere lol : Forget “No gpu required.” - this thing can even run on raspberry pi’s and phones on single a single thread. \n4. What changed from previous series: new pico series (\\~6x smaller than old 25MB nano), huge upgrade in quality, new multilingual support "
+  },
+  {
+    "id": "reddit:1y0fo2x",
+    "title": "My Claude limits on a tiny desk display, fed by the Claude Code status line",
+    "subreddit": "ClaudeCode",
+    "upvotes": 1,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ClaudeCode/comments/1y0fo2x/",
+    "body": "[removed]"
+  },
+  {
+    "id": "reddit:1y0f4vx",
+    "title": "YOU DON'T SAY",
+    "subreddit": "ClaudeCode",
+    "upvotes": 534,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ClaudeCode/comments/1y0f4vx/",
+    "body": ""
+  },
+  {
+    "id": "reddit:1y0e8bm",
+    "title": "Claude found one-line fix for a bug a 15-year developer wrote off",
+    "subreddit": "ClaudeAI",
+    "upvotes": 65,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ClaudeAI/comments/1y0e8bm/",
+    "body": "# Original post (with bug and fix):\n\n[https://www.reddit.com/r/RPGMaker/comments/1y0e3gz/fix\\_for\\_rpg\\_maker\\_mz\\_macos\\_nwjs\\_crash/](https://www.reddit.com/r/RPGMaker/comments/1y0e3gz/fix_for_rpg_maker_mz_macos_nwjs_crash/)\n\nIncludes nerdy details for anyone who wants the technical explanation.\n\n\n\n# The Story:\n\nUnbroken Fun is a husband and wife duet. We haven't really released a game yet but we've been having fun for a few years learning and experimenting and seeing what we can build, and we have a JRPG in the works expected to launch next summer.\n\n\n\n**The Husband**\n\nNearly a year ago I was developing my RPG Maker game on Mac and noticed that it would randomly crash when playtesting. I looked into this and found many posts with the same symptoms, but none with a solution:\n\n* [https://forums.rpgmakerweb.com/threads/rpg-maker-mv-keeps-crashing-on-mac-while-doing-basic-tasks-in-engine.162093/](https://forums.rpgmakerweb.com/threads/rpg-maker-mv-keeps-crashing-on-mac-while-doing-basic-tasks-in-engine.162093/)\n* [https://www.reddit.com/r/RPGMaker/comments/12e30qq/rpg\\_maker\\_mv\\_crashing\\_on\\_silicon\\_mac\\_m1/](https://www.reddit.com/r/RPGMaker/comments/12e30qq/rpg_maker_mv_crashing_on_silicon_mac_m1/)\n* [https://forums.rpgmakerweb.com/threads/playtest-on-rpgmaker-mz-crashing-instantly-on-mac.183226/](https://forums.rpgmakerweb.com/threads/playtest-on-rpgmaker-mz-crashing-instantly-on-mac.183226/)\n\nAt the time I dug into the crash report, looked for debug symbols on the referenced dynamic libraries, and tried to trace the exact cause. After about 3 hours, I had narrowed it down to: \"there is a bug in Chromium's custom memory allocator, which bypasses the normal system allocator, causing it to free a pointer improperly\".\n\nHaving reached this conclusion, I didn't know how to proceed. The issue was with Chromium, so this meant it would ***also*** affect Electron builds of the app (which rely on Chromium) and there was nothing in my game logic that I could change to fix it, and nothing Kadokawa could do to fix RPG Maker MV or MZ to fix it. This felt like something we just had to live with until the folks at Google benevolently pushed a fix.\n\n  \n**The Wife**\n\nLast night, I was adding bad dad jokes to random buckets near the taverns in our game. I was working from my MacBook. When launching the playtest, the game would randomly crash.\n\nI asked my husband, who had been coding professionally since 2009, if he could fix the crashes. He explained to me that he had lo [...]"
+  },
+  {
+    "id": "reddit:1y0ccwx",
+    "title": "anthropic goes public. Drop your predictions for what changes for claude users in the next 12 months",
+    "subreddit": "ClaudeAI",
+    "upvotes": 242,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ClaudeAI/comments/1y0ccwx/",
+    "body": "anthropic priced at $83, 980M shares, about $81.3B raised, and ANT starts trading anytime soon. not here for the stock talk, i want to know what changes for those of us using claude every day\n\na public company reports every quarter, and that can cut both ways. more money for compute could mean better limits. margin pressure could mean tighter ones. so here are mine, roast them\n\n1. limits get more granular before they get bigger. separate buckets per model instead of one weekly pool\n2. more models move to credits on pro. fable already runs on usage credits on pro, i think that becomes the pattern for every new flagship\n3. a plan under $20 shows up within a year. wall street likes user growth and $20 is a lot in most countries\n4. older models keep getting cheaper on the api, the newest one stays premium\n5. claude code gets its own plan, separate from chat\n\nput yours below, i’ll come back to this thread in a year and we’ll see who was right\n\nwhat’s the first thing you expect to change, limits, pricing, or nothing at all?"
+  },
+  {
+    "id": "reddit:1y0fa5q",
+    "title": "Claude 200 vs Google 200",
+    "subreddit": "ClaudeAI",
+    "upvotes": 2,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ClaudeAI/comments/1y0fa5q/",
+    "body": "&#x200B;\n\nThese who have both, how would you compare these subscriptions with new models added to Google recently, in terms of quality/intelligence and usage volume?\n\nSpecifically, I wonder whether Google advertised x20 beats Claude actual x10 for 200 sub.\n\nI did couple of tests with Hydrogen and Carbon in AI Studio and it was pleasant and efficient, as far as i can see. Using these as visavi with Opus seems to be working really well.\n\nPS: I've not included Codex here, as it seems, it is kinda distant 3rd now in terms of usage (Sol also quite slow fwiw)"
+  },
+  {
+    "id": "reddit:1y0ebe2",
+    "title": "I gave Claude a phone.",
+    "subreddit": "ClaudeAI",
+    "upvotes": 455,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ClaudeAI/comments/1y0ebe2/",
+    "body": "Almost nothing on my phone has an API. Claude could tell me what to tap, and never tap it. So I had Claude Code build phonedriver, which gives Claude the phone. It reads the screen as a short list of text, then taps, types and swipes in any app, on Android or iPhone. It's free and open source.\n\nThe video is one real Claude Code session, sped up 15 times. I asked for a large pepperoni pizza. Claude went through the real Domino's checkout and reached \"Buy with GPay\". There phonedriver held the tap and asked me. I said no.\n\nClaude Code wrote nearly all of the code. Two weeks later there are 588 commits. Three rules did most of the work: every task starts with a failing test, every design decision is written down with what was rejected, and Claude never grades its own work. They're in the repo's AGENTS.md.\n\nDoesn't adb already do this? Doesn't Argent?\n\nSure, they do, slower and with more tokens. adb takes 2.2 seconds to read an Android screen, and phonedriver takes 13 ms. On the two benchmark jobs plain adb can do, an agent with adb used 203,751 tokens and phonedriver used 92,737. On the iOS Simulator, Argent reads a screen in 185 ms and 622 tokens, and phonedriver reads it in 29 ms and 59 tokens. Argent's tool list costs an agent 36,826 tokens before it does anything, and phonedriver's costs 1,849. That test is simulator-use's own benchmark and much less agent-friendly \n\nIt can also run five agents on one Android phone at the same time, each on its own hidden screen. The phone's real screen never moves, so you can keep using it. The limit: an app can only be open on one screen at a time.\n\nIt also has replays with no model. Claude only has to work a job out once. \\`phonedriver save\\` writes down what it did, and \\`phonedriver replay\\` does it again. On eleven Android jobs, 109 of 110 replays passed.\n\nThree days after my first post, someone commented in r/ClaudeCode: \"I just finished running cca. 3000 test cases on Android emulators and iPhone simulators in parallel... It ran for 11 hours and found more bugs than we could ever find manually.\"\n\n\\`npx -y phonedriver init\\`\n\n[https://phonedriver.dev](https://phonedriver.dev)\n\n[https://github.com/hridaya423/phonedriver](https://github.com/hridaya423/phonedriver)\n\nWould love to hear any feedback!\n\nTell me what breaks and I'll fix it."
+  },
+  {
+    "id": "reddit:1y0fkyc",
+    "title": "i created a tool to reduce token usage by upto 148x, it works all locally",
+    "subreddit": "ClaudeAI",
+    "upvotes": 1,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ClaudeAI/comments/1y0fkyc/",
+    "body": "[removed]"
+  },
+  {
+    "id": "reddit:1y0dgs1",
+    "title": "What is the best model for making NSFW low-poly models and rig / skeleton animations?",
+    "subreddit": "LocalLLaMA",
+    "upvotes": 113,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/LocalLLaMA/comments/1y0dgs1/",
+    "body": "It's really fun to have AI make NSFW games (for example like a dungeon crawler), especially in a hybrid set-up that embeds AI responses for the characters. I recently also started running the recent qwen-image locally for visualising encounters which is awesome.\n\nI was wondering if any of you tried your hand at getting models to generate animations for rigs as part of this game dev process. It would be cool to get the model to generate at least a low poly character, and generate animations for various 'moves' or something. \n\nI assume that the frontier labs will just block these kinds of requests and I don't want to get banned, so what are my options?"
+  },
+  {
+    "id": "reddit:1y0fnyr",
+    "title": "I built an open-source, self-hosted AI SOC analyst that can’t touch your cloud creds",
+    "subreddit": "ClaudeCode",
+    "upvotes": 1,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ClaudeCode/comments/1y0fnyr/",
+    "body": "[removed]"
+  },
+  {
+    "id": "reddit:1y0ebwx",
+    "title": "I got tired of CLAUDE.md, AGENTS.md and .cursorrules drifting apart, so I built a transpiler. Roast it.",
+    "subreddit": "ChatGPTCoding",
+    "upvotes": 3,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ChatGPTCoding/comments/1y0ebwx/",
+    "body": "Full disclosure before anything else: I built the thing I'm about to link. I'm posting because I want to know whether the approach is wrong, not because I need the download.\n\n\n\nThe problem: I switch between Claude Code, opencode and Cursor on the same repos depending on quota and task size. Each wants its own instruction file. I'd fix a rule in CLAUDE.md, forget AGENTS.md, and three days later two agents behaved differently on the same code.\n\n\n\nWhat I built: one canonical \\`.syncytium/\\` directory (rules, ADRs, handoff state), transpiled into each tool's native format. The part I actually use daily isn't the generation, it's \\`diff\\` - if a bridge file drifts, \\`syncytium diff --check\\` exits non-zero and I can gate it in CI.\n\n\n\nHonest limitations: one maintainer, no funding, small. The lock feature for multi-agent work is advisory - it blocks the CLI commands, not an agent that decides to ignore it, and I document exactly where. If you only ever use one tool, you don't need any of this.\n\n\n\nMIT, local-only, no telemetry, no service to sign up for: [https://github.com/mrcbrbn5361/SyncytiumMD](https://github.com/mrcbrbn5361/SyncytiumMD)\n\n\n\nTell me where the abstraction breaks. I'd rather hear \"your per-tool appendix problem is unsolvable\" than another star.\n\n"
+  },
+  {
+    "id": "reddit:1y0ebx7",
+    "title": "I made my kids' school fundraiser video in one morning with Claude Code, Hyperframes, and ElevenLabs",
+    "subreddit": "ClaudeCode",
+    "upvotes": 2,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ClaudeCode/comments/1y0ebx7/",
+    "body": "I made my kids' school fundraiser video in one morning with Claude Code, Hyperframes, and ElevenLabs\n\n\n\n\\## BODY (copy this)\n\n\n\nToday is Give Miami Day. My two sons are raising money for their tuition-free school. I am a developer, not a video editor. So I asked Claude Code to make the video above.\n\n\n\n\\*\\*What I gave it:\\*\\* one photo, the school logo, and one paragraph about the campaign.\n\n\n\n\\*\\*What it did:\\*\\*\n\n\n\n\\- Wrote the script. Made the voice and the music with ElevenLabs.\n\n\\- Used Whisper to time each line on screen to the spoken words. This can be replace if you use a more powerful agent like Opus 5.5 or Fable 5.2, they will do all for you. \n\n\\- Claude will built the video in HTML with Hyperframes. The render took 30 seconds.\n\n\n\n\n\n\\*\\*👉 If this made you smile, please help two small Titans. $25 is the minimum, and it ends tonight at midnight Miami time: [https://mtyc.co/qtyp4g\\*\\*](https://mtyc.co/qtyp4g**)\n\n\n\n\\*\\*What surprised me:\\*\\* The video quality and that this type of videos can be use for all kind of scenarios. \n\n\n\nI am happy to answer questions about the workflow.\n\n\n\n\\*\\*�Donate Today: https://mtyc.co/qtyp4g. \n\n\n\nThank you!\\*\\*"
+  },
+  {
+    "id": "reddit:1y0f0k2",
+    "title": "Why is claude so bad at model creation and how can i help him get better?",
+    "subreddit": "ClaudeCode",
+    "upvotes": 1199,
+    "link": null,
+    "discussion": "https://www.reddit.com/r/ClaudeCode/comments/1y0f0k2/",
+    "body": "On the left is a generated 2D image of an engineer for a game I want to create and on the right is Claude's attempt of bringing her to a life in a 3D space using Blender.\n\nAt first I tried threejs and it was worse than what you see above so I thought connecting to blender would be better.\n\nI tried and have used sites in the past like Meshy but not only do you have to buy credits which you then use to generate models but you also have to actively be subscribed to their $20 a month plan to download the models."
+  }
+]

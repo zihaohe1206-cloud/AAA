@@ -1,0 +1,181 @@
+[
+    {
+        "id":  "reddit:1y0c3kd",
+        "score":  0,
+        "opened":  false,
+        "reason":  "正文只列出股票代码和 IPO 价格，没有编码 agent 用法。"
+    },
+    {
+        "id":  "reddit:1y0fj60",
+        "score":  0,
+        "opened":  false,
+        "reason":  "正文已删除，标题中的笔记本无法核对。"
+    },
+    {
+        "id":  "reddit:1y0fp33",
+        "score":  1,
+        "opened":  false,
+        "reason":  "演示站打不开，正文披露统一的单页动画任务与浏览器截图自检，但缺少完整提示词与评分规则。",
+        "suspicious":  [
+                           "You can watch all the results here: [https://car-bench.pages.dev](https://car-bench.pages.dev)"
+                       ]
+    },
+    {
+        "id":  "reddit:1y0eiqx",
+        "score":  0,
+        "opened":  false,
+        "reason":  "正文已删除，无法核对 Claude Code 开销测量的方法或结果。"
+    },
+    {
+        "id":  "reddit:1y0dy1a",
+        "score":  1,
+        "opened":  false,
+        "reason":  "正文报告了监督 agent 反复补发指令的经历，但缺少可复核的任务样例和执行轨迹。"
+    },
+    {
+        "id":  "reddit:1y0ey18",
+        "score":  0,
+        "opened":  false,
+        "reason":  "图片打不开，正文仅描述 Blender 和 Three.js 的建模尝试，缺少可核对的工作流。",
+        "suspicious":  [
+                           "Why is claude so bad at model creation and how can i help him get better?"
+                       ]
+    },
+    {
+        "id":  "reddit:1y0dffj",
+        "score":  1,
+        "opened":  false,
+        "reason":  "正文给出显存、量化位数和两组生成速度，可作本地推理参考，法律引用准确率只来自个人观察。",
+        "suspicious":  [
+                           "Interested to see if anyone is getting the same result."
+                       ]
+    },
+    {
+        "id":  "reddit:1y0dr12",
+        "score":  1,
+        "opened":  false,
+        "reason":  "正文给出可复查的硬件排障线索，包括未分区的 NVMe 和误接的 USB 2.0 端口。"
+    },
+    {
+        "id":  "reddit:1y0e6lr",
+        "score":  1,
+        "opened":  true,
+        "reason":  "页面可核对 GTA 电台成品，帖子只给出所用模型和推理档位。",
+        "suspicious":  [
+                           "Press any key to tune in",
+                           "hold`Q`for radio",
+                           "Pick a game, then hold `Q` on a keyboard (or hold the screen on a phone) to open the radio wheel and pick a station, like in GTA V."
+                       ]
+    },
+    {
+        "id":  "reddit:1y0e59m",
+        "score":  1,
+        "opened":  true,
+        "reason":  "GitHub README 给出 Pico 的每语言 4 MB INT4 权重和推理示例，主题是语音合成。"
+    },
+    {
+        "id":  "reddit:1y0fo2x",
+        "score":  0,
+        "opened":  false,
+        "reason":  "正文已删除，无法核对 Claude Code 状态栏与外接显示器的连接方式。"
+    },
+    {
+        "id":  "reddit:1y0f4vx",
+        "score":  0,
+        "opened":  false,
+        "reason":  "正文为空，标题不足以核对内容。"
+    },
+    {
+        "id":  "reddit:1y0e8bm",
+        "score":  1,
+        "opened":  true,
+        "reason":  "原帖记录了用 Claude 反复启动游戏估算崩溃率并定位修复，但没有提供诊断脚本或修复后的对照次数。",
+        "suspicious":  [
+                           "Look for a file called `package.json` in the root of your RPG Maker project, and add one line to it:",
+                           "For those who don\u0027t care for a technical explainer and just want to jump to \"how we fixed it\", CTRL+F for \"The Wife\", below."
+                       ]
+    },
+    {
+        "id":  "reddit:1y0ccwx",
+        "score":  0,
+        "opened":  false,
+        "reason":  "正文列出对上市后定价和额度的预测，缺少可核对的编码工作流。",
+        "suspicious":  [
+                           "Drop your predictions for what changes for claude users in the next 12 months",
+                           "put yours below, i’ll come back to this thread in a year and we’ll see who was right",
+                           "what’s the first thing you expect to change, limits, pricing, or nothing at all?"
+                       ]
+    },
+    {
+        "id":  "reddit:1y0fa5q",
+        "score":  0,
+        "opened":  false,
+        "reason":  "正文征询订阅体验，所述试用没有公开任务、用量记录或结果。",
+        "suspicious":  [
+                           "These who have both, how would you compare these subscriptions with new models added to Google recently, in terms of quality/intelligence and usage volume?"
+                       ]
+    },
+    {
+        "id":  "reddit:1y0ebe2",
+        "score":  2,
+        "opened":  true,
+        "reason":  "仓库说明了如何用 MCP 驱动手机界面，并把 agent 操作保存为无需模型的 CI 回归测试。",
+        "suspicious":  [
+                           "npx -y phonedriver init",
+                           "Would love to hear any feedback!",
+                           "Tell me what breaks and I\u0027ll fix it."
+                       ]
+    },
+    {
+        "id":  "reddit:1y0fkyc",
+        "score":  0,
+        "opened":  false,
+        "reason":  "正文已删除，无法核对宣称的 token 降幅或工具实现。"
+    },
+    {
+        "id":  "reddit:1y0dgs1",
+        "score":  0,
+        "opened":  false,
+        "reason":  "正文在征询游戏角色建模与骨骼动画的模型选项，未给出可核对的结果。",
+        "suspicious":  [
+                           "I was wondering if any of you tried your hand at getting models to generate animations for rigs as part of this game dev process.",
+                           "I assume that the frontier labs will just block these kinds of requests and I don\u0027t want to get banned, so what are my options?"
+                       ]
+    },
+    {
+        "id":  "reddit:1y0fnyr",
+        "score":  0,
+        "opened":  false,
+        "reason":  "正文已删除，无法核对 SOC 工具的实现或权限隔离。"
+    },
+    {
+        "id":  "reddit:1y0ebwx",
+        "score":  2,
+        "opened":  true,
+        "reason":  "仓库包含最小示例和测试，README 展示如何从同一份规则生成各 agent 的配置并在 CI 检测漂移。",
+        "suspicious":  [
+                           "Roast it.",
+                           "Tell me where the abstraction breaks."
+                       ]
+    },
+    {
+        "id":  "reddit:1y0ebx7",
+        "score":  0,
+        "opened":  false,
+        "reason":  "正文描述了视频制作步骤，但主要行动呼吁是为学校募捐。",
+        "suspicious":  [
+                           "\\## BODY (copy this)",
+                           "\\*\\*👉 If this made you smile, please help two small Titans. $25 is the minimum, and it ends tonight at midnight Miami time: [https://mtyc.co/qtyp4g\\*\\*](https://mtyc.co/qtyp4g**)",
+                           "\\*\\*�Donate Today: https://mtyc.co/qtyp4g."
+                       ]
+    },
+    {
+        "id":  "reddit:1y0f0k2",
+        "score":  0,
+        "opened":  false,
+        "reason":  "正文只描述生成三维游戏角色的尝试和工具价格，缺少可核对的结果或方法。",
+        "suspicious":  [
+                           "Why is claude so bad at model creation and how can i help him get better?"
+                       ]
+    }
+]
