@@ -1,0 +1,302 @@
+[
+  {
+    "id": "ethanflow.com/writing/what-broke-ai-agent-team",
+    "score": 0,
+    "opened": false,
+    "reason": "原文无法访问，标题提到运行 27 天的 agent 团队，但无法核对故障细节或改进步骤。"
+  },
+  {
+    "id": "screenclipai.com",
+    "score": 0,
+    "opened": false,
+    "reason": "产品页和 HN 帖均无法访问，无法核对从截图触发编码 agent 提交 PR 的实现。"
+  },
+  {
+    "id": "dimmerswitch.app",
+    "score": 0,
+    "opened": false,
+    "reason": "标题描述的是修改窗口外观的应用，与 AI 编码 agent 无关。"
+  },
+  {
+    "id": "techstackups.com/articles/google-workspace-ai-agents-mcp",
+    "score": 0,
+    "opened": false,
+    "reason": "原文无法访问，无法从该文核对 Gmail MCP 操作范围或可用的编码工作流。"
+  },
+  {
+    "id": "gh:toddynho/chartkit",
+    "score": 2,
+    "opened": true,
+    "reason": "README 给出编码 agent 可生成的图表 JSON 样例，以及本地校验、修复和渲染的可运行接口。"
+  },
+  {
+    "id": "reddit.com/r/ClaudeAI/comments/1y0ff0q",
+    "score": 0,
+    "opened": false,
+    "reason": "Reddit 原帖无法访问，标题只涉及购股与保留 Opus 4.6 的愿望。"
+  },
+  {
+    "id": "zwitch.net",
+    "score": 0,
+    "opened": false,
+    "reason": "官网和 HN 帖均无法访问，标题描述的是 macOS 窗口切换器。"
+  },
+  {
+    "id": "gh:model-delivery/registry",
+    "score": 1,
+    "opened": true,
+    "reason": "README 给出用标准 Hugging Face 客户端验证离线模型镜像的步骤，属于模型分发基础设施。"
+  },
+  {
+    "id": "protocolis.co/paper",
+    "score": 0,
+    "opened": false,
+    "reason": "论文页无法访问，无法核对标题所称的验证操作或复做材料。"
+  },
+  {
+    "id": "workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+    "score": 0,
+    "opened": false,
+    "reason": "官方发布页跳转至访问拦截页，无法核实标题所述的 Workspace MCP 接入要求。"
+  },
+  {
+    "id": "linkedin.com/pulse/remarks-nasdaq-daniela-amodei-sewac",
+    "score": 0,
+    "opened": false,
+    "reason": "LinkedIn 原文和 Reddit 讨论均无法访问，标题描述的是 IPO 致辞。"
+  },
+  {
+    "id": "spectrum.ieee.org/epic-games-unreal-engine-ai",
+    "score": 1,
+    "opened": true,
+    "reason": "IEEE Spectrum 报道了 KinForge 团队用 agent 转换 Unreal 实现的实例，复做所需的项目与步骤交代有限。"
+  },
+  {
+    "id": "marcvscouto.itch.io/agi-robots-awake",
+    "score": 0,
+    "opened": true,
+    "reason": "itch.io 页面主要介绍射击游戏的玩法、武器与操作键，未提供编码 agent 实践。"
+  },
+  {
+    "id": "gh:doors-dev/neui",
+    "score": 1,
+    "opened": true,
+    "reason": "README 展示如何给 Go 应用嵌入能调用应用功能的 agent，主要产出是面向终端用户的应用框架。"
+  },
+  {
+    "id": "gh:pierridotite/mobile-agent-testers",
+    "score": 2,
+    "opened": true,
+    "reason": "仓库提供并行移动端 agent 测试模板和示例，可以把探索路径固化为可回放测试。"
+  },
+  {
+    "id": "reddit.com/r/ClaudeAI/comments/1y0fkyc",
+    "score": 0,
+    "opened": false,
+    "reason": "Reddit 原帖无法访问，标题的最高 148 倍 token 降幅缺少可核对的工具和样例。"
+  },
+  {
+    "id": "gh:edan-ais/agentkey",
+    "score": 2,
+    "opened": true,
+    "reason": "README 提供本地保险库和受支持的 Playwright MCP 配置，可复做人工批准的编码 agent 登录流程。"
+  },
+  {
+    "id": "gh:tope-olajide/clockwork",
+    "score": 1,
+    "opened": true,
+    "reason": "README 展示了游戏编辑器内置 AI 和 Kane 基于逐帧断言的测试流程，适用范围主要是该 2D 游戏环境。"
+  },
+  {
+    "id": "gh:cloveric/tarobird",
+    "score": 2,
+    "opened": true,
+    "reason": "README 提供自托管快速入门和连接方式，可以用一个界面接入并恢复 Codex 和 Claude Code 的 CLI 会话。"
+  },
+  {
+    "id": "reddit.com/r/ClaudeAI/comments/1y0fk4w",
+    "score": 0,
+    "opened": false,
+    "reason": "Reddit 原帖无法访问，标题只报告模型选择问题，无法核对条件或解决办法。"
+  },
+  {
+    "id": "gh:adityadebnath009/project-m",
+    "score": 2,
+    "opened": true,
+    "reason": "仓库公开了本地 SQLite MCP 服务及会话采集架构，可复做 Claude、Antigravity 和 Codex 的项目交接。"
+  },
+  {
+    "id": "gh:rxliuli/sim-drop",
+    "score": 0,
+    "opened": true,
+    "reason": "README 说明如何用 Finder 向 iOS 模拟器导入文件，属于普通开发工具。"
+  },
+  {
+    "id": "myscreenbreak.com",
+    "score": 0,
+    "opened": true,
+    "reason": "页面介绍把网页转成可打印内容的浏览器扩展，与 AI 编码 agent 无关。"
+  },
+  {
+    "id": "aide.app/blog/self-improving-ai-agents",
+    "score": 0,
+    "opened": true,
+    "reason": "Aide 产品博客介绍利用客服对话改进其商业客服 agent，并引导申请试用。"
+  },
+  {
+    "id": "claude.com/resources/articles/zero-trust-for-ai-agents",
+    "score": 1,
+    "opened": true,
+    "reason": "Anthropic 页面列出 agent 工具访问、身份权限和持久上下文的零信任原则，公开页面主要是白皮书纲要。"
+  },
+  {
+    "id": "concepts.laxmena.com/concepts/claude-md-census",
+    "score": 0,
+    "opened": false,
+    "reason": "主站和 HN 帖均无法访问，无法核对约四万仓库的取样和指令文件比较方法。"
+  },
+  {
+    "id": "gh:pandadad0214/panda-federation-tools",
+    "score": 1,
+    "opened": true,
+    "reason": "README 提供 Claude 和 Cursor 的 MCP 配置，工具主要面向公共数据查询且运行依赖按结果计费的 Apify 账号。"
+  },
+  {
+    "id": "reddit.com/r/ClaudeAI/comments/1y0fj60",
+    "score": 0,
+    "opened": false,
+    "reason": "Reddit 原帖无法访问，标题只描述用于查找聊天历史的笔记应用。"
+  },
+  {
+    "id": "gh:dimoncelli/wiretuple",
+    "score": 1,
+    "opened": true,
+    "reason": "仓库提供 Go 代理及结构化输出改写示例，但已列端点的覆盖有限，缺少对常用编码 CLI 的适配验证。"
+  },
+  {
+    "id": "reddit.com/r/ClaudeAI/comments/1y0ffzz",
+    "score": 0,
+    "opened": false,
+    "reason": "Reddit 原帖无法访问，标题只说 Opus 5.5 几天内做出了某个成品。"
+  },
+  {
+    "id": "gh:ishqdehlvi/wavelink",
+    "score": 1,
+    "opened": true,
+    "reason": "README 给出自托管和 Claude Code 的 MCP 配置，实际工具围绕 WhatsApp 消息和聊天管理。"
+  },
+  {
+    "id": "gh:orcaryn/apargon",
+    "score": 2,
+    "opened": true,
+    "reason": "README 链接跨平台安装包和 papp 技能文件，可用 Claude Code 或 Codex 生成可安装的桌面应用。"
+  },
+  {
+    "id": "reddit.com/r/ClaudeCode/comments/1y0fnyr",
+    "score": 0,
+    "opened": false,
+    "reason": "Reddit 原帖无法访问，无法核对 SOC agent 的实现或凭据隔离主张。"
+  },
+  {
+    "id": "kudelskisecurity.com/research/sandboxing-coding-agents",
+    "score": 2,
+    "opened": true,
+    "reason": "研究文章围绕四种编码 agent 沙箱比较隔离设计与配置，提供可用于复做防护评估的具体环境。"
+  },
+  {
+    "id": "gh:manamaliahmad/redcat",
+    "score": 1,
+    "opened": true,
+    "reason": "README 描述了能生成网站和软件的本地优先桌面 agent，但使用自带 API 密钥且也面向多类通用任务。"
+  },
+  {
+    "id": "gh:srpadmanabhuni/agentest",
+    "score": 2,
+    "opened": true,
+    "reason": "仓库提供安装与离线演示，可用确定性断言检测 OpenTelemetry agent 轨迹中缺乏证据的成功声明。"
+  },
+  {
+    "id": "superlogical.com/updates/public-testing-beginning",
+    "score": 1,
+    "opened": false,
+    "reason": "公测原页未能打开，报道可交叉确认 Rex 的终端复用与编码 agent 集成，但公测条件未从原文核实。"
+  },
+  {
+    "id": "gh:graphvein/graphvein",
+    "score": 2,
+    "opened": true,
+    "reason": "仓库含代码和测试数据，并提供供编码 agent 查询跨仓库路由、处理器和数据库关系的 MCP 接口。"
+  },
+  {
+    "id": "robertpeake.com/archives/104254-ai-came-for-the-coders-understanding-why-tells-us-whos-next.html",
+    "score": 1,
+    "opened": true,
+    "reason": "作者用工种的自动化差异来解释编程为何先受影响，文章属于一般性观点。"
+  },
+  {
+    "id": "reddit.com/r/ClaudeCode/comments/1y0fo2x",
+    "score": 0,
+    "opened": true,
+    "reason": "Reddit 页面显示帖子待审核，只看得到通过 Claude Code 状态行驱动桌面小屏的标题。"
+  },
+  {
+    "id": "jurajb.dev/coding-agents-mostly-waiting",
+    "score": 1,
+    "opened": false,
+    "reason": "原文未能打开，索引摘要可辨认其量化观察为 agent 一夜约有 74% 的时间在等待，具体计时方法未核实。"
+  },
+  {
+    "id": "gh:breaktroughf1/lockward",
+    "score": 2,
+    "opened": true,
+    "reason": "README 给出生成锁文件和在本地或 CI 检查技能、MCP、钩子与规则变更的流程。"
+  },
+  {
+    "id": "gh:harsh-1877/dev-mem",
+    "score": 2,
+    "opened": true,
+    "reason": "README 给出项目级钩子安装步骤和依赖，可为编码 agent 复做本地持久项目记忆。"
+  },
+  {
+    "id": "gh:dayfile/dayfile",
+    "score": 2,
+    "opened": true,
+    "reason": "README 提供可安装的 SQLite 追加日志、CLI 和 MCP 扩展，可让脚本写入事件并由编码 agent 读取。"
+  },
+  {
+    "id": "gh:icons8/hub",
+    "score": 2,
+    "opened": true,
+    "reason": "仓库给出跨平台快速入门和实现，可复做 Claude Code 或 Codex 会话的集中管理。"
+  },
+  {
+    "id": "gh:aiusageball/ai-usage-ball",
+    "score": 1,
+    "opened": true,
+    "reason": "README 公开本地构建步骤和额度读取实现，主要用途是 macOS 上的额度显示。"
+  },
+  {
+    "id": "reddit.com/r/ClaudeAI/comments/1y0fp33",
+    "score": 0,
+    "opened": false,
+    "reason": "Reddit 原帖无法访问，标题提到让 45 个模型和量化版本画车，无法核对样例和评估方法。"
+  },
+  {
+    "id": "gh:vmikhailov/cypher-mcp",
+    "score": 2,
+    "opened": true,
+    "reason": "仓库公开 CLI 和 MCP 服务代码，可复做基于 SQLite 的本地 Cypher 图查询。"
+  },
+  {
+    "id": "ricapar.net/ClawDOS",
+    "score": 2,
+    "opened": true,
+    "reason": "作者页面链接源码并展示 DOS 环境下编写、编译和运行程序的完整 agent 流程，复做需要相应 DOS 环境。"
+  },
+  {
+    "id": "gh:wakeshift/server",
+    "score": 2,
+    "opened": true,
+    "reason": "README 给出本地 Docker 演示和客户端连接方法，可复做通过 MCP 事件唤醒 Claude Code 或 Codex 会话。"
+  }
+]

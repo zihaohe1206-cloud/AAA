@@ -1,0 +1,276 @@
+[
+  {
+    "id": "ethanflow.com/writing/what-broke-ai-agent-team",
+    "title": "What broke in 27 days of running a team of AI agents on real work",
+    "url": "https://ethanflow.com/writing/what-broke-ai-agent-team"
+  },
+  {
+    "id": "screenclipai.com",
+    "title": "Show HN: ScreenClip – screenshot a bug, your coding agent opens the PR",
+    "url": "https://screenclipai.com/",
+    "discussion": "https://news.ycombinator.com/item?id=50563180"
+  },
+  {
+    "id": "dimmerswitch.app",
+    "title": "Show HN: I made an app that changes how any window looks",
+    "url": "https://dimmerswitch.app"
+  },
+  {
+    "id": "techstackups.com/articles/google-workspace-ai-agents-mcp",
+    "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+    "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp"
+  },
+  {
+    "id": "gh:toddynho/chartkit",
+    "title": "Show HN: ChartKit – a chart library where the agent writes JSON, not code",
+    "url": "https://github.com/toddynho/chartkit",
+    "discussion": "https://news.ycombinator.com/item?id=50560641"
+  },
+  {
+    "id": "reddit.com/r/ClaudeAI/comments/1y0ff0q",
+    "title": "Just bought ANT stock. Y'all BETTER never deprecate Opus 4.6 :)",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1y0ff0q/",
+    "discussion": "https://www.reddit.com/r/ClaudeAI/comments/1y0ff0q/"
+  },
+  {
+    "id": "zwitch.net",
+    "title": "Show HN: Zwitch alternative App Switcher for macOS (Free)",
+    "url": "https://zwitch.net/",
+    "discussion": "https://news.ycombinator.com/item?id=50563203"
+  },
+  {
+    "id": "gh:model-delivery/registry",
+    "title": "Show HN: A self-hosted OSS registry for Hugging Face models and datasets",
+    "url": "https://github.com/model-delivery/registry",
+    "discussion": "https://news.ycombinator.com/item?id=50562138"
+  },
+  {
+    "id": "protocolis.co/paper",
+    "title": "Compiling web applications into verified operations for AI agents",
+    "url": "https://protocolis.co/paper"
+  },
+  {
+    "id": "workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+    "title": "Google mandates MCP for AI agents accessing Workspace and restricts direct API",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
+  },
+  {
+    "id": "linkedin.com/pulse/remarks-nasdaq-daniela-amodei-sewac",
+    "title": "Anthropic president shares remarks at Nasdaq following historic IPO",
+    "url": "https://www.linkedin.com/pulse/remarks-nasdaq-daniela-amodei-sewac/?utm_source=share&utm_campaign=reddit&utm_content=article&utm_term=ClaudeAI",
+    "discussion": "https://www.reddit.com/r/ClaudeAI/comments/1y0fbhm/"
+  },
+  {
+    "id": "spectrum.ieee.org/epic-games-unreal-engine-ai",
+    "title": "Epic Games Turns to AI Coding for the Unreal Engine",
+    "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai"
+  },
+  {
+    "id": "marcvscouto.itch.io/agi-robots-awake",
+    "title": "Show HN: AGI – Robots Awake, my first (vibecoded) indie shooter",
+    "url": "https://marcvscouto.itch.io/agi-robots-awake"
+  },
+  {
+    "id": "gh:doors-dev/neui",
+    "title": "Show HN: Neui – Go web apps with a built-in AI agent",
+    "url": "https://github.com/doors-dev/neui"
+  },
+  {
+    "id": "gh:pierridotite/mobile-agent-testers",
+    "title": "Show HN: AI agents explore your mobile app, then their paths replay as tests",
+    "url": "https://github.com/pierridotite/mobile-agent-testers"
+  },
+  {
+    "id": "reddit.com/r/ClaudeAI/comments/1y0fkyc",
+    "title": "i created a tool to reduce token usage by upto 148x, it works all locally",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fkyc/",
+    "discussion": "https://www.reddit.com/r/ClaudeAI/comments/1y0fkyc/"
+  },
+  {
+    "id": "gh:edan-ais/agentkey",
+    "title": "Show HN: AgentKey, open source, agents log in without seeing passwords",
+    "url": "https://github.com/edan-ais/agentkey"
+  },
+  {
+    "id": "gh:tope-olajide/clockwork",
+    "title": "Show HN: Clockwork – 2D game engine with an AI agent verified by Kane CLI",
+    "url": "https://github.com/tope-olajide/clockwork"
+  },
+  {
+    "id": "gh:cloveric/tarobird",
+    "title": "Show HN: TaroBird – An Open-Source IM for Codex, Claude Code and Other CLIs",
+    "url": "https://github.com/cloveric/tarobird",
+    "discussion": "https://news.ycombinator.com/item?id=50546393"
+  },
+  {
+    "id": "reddit.com/r/ClaudeAI/comments/1y0fk4w",
+    "title": "Unable to select Fable 5.2, Opus 5.5 or Sonnet 5.5",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fk4w/",
+    "discussion": "https://www.reddit.com/r/ClaudeAI/comments/1y0fk4w/"
+  },
+  {
+    "id": "gh:adityadebnath009/project-m",
+    "title": "Show HN: Project-M – Stop re-explaining project context between AI coding tools",
+    "url": "https://github.com/adityadebnath009/Project-M",
+    "discussion": "https://news.ycombinator.com/item?id=50562304"
+  },
+  {
+    "id": "gh:rxliuli/sim-drop",
+    "title": "Show HN: SimDrop – Running iOS simulators in the macOS Finder sidebar",
+    "url": "https://github.com/rxliuli/sim-drop"
+  },
+  {
+    "id": "myscreenbreak.com",
+    "title": "Show HN: I posted a read-later-to-paper app here in 2020. Here's what happened",
+    "url": "https://www.myscreenbreak.com/"
+  },
+  {
+    "id": "aide.app/blog/self-improving-ai-agents",
+    "title": "We built self-improving AI agents for customer service",
+    "url": "https://aide.app/blog/self-improving-ai-agents"
+  },
+  {
+    "id": "claude.com/resources/articles/zero-trust-for-ai-agents",
+    "title": "Zero Trust for AI Agents",
+    "url": "https://claude.com/resources/articles/zero-trust-for-ai-agents"
+  },
+  {
+    "id": "concepts.laxmena.com/concepts/claude-md-census",
+    "title": "Show HN: Tool to compare your Claude.md and Agents.md against 40k public repos",
+    "url": "https://concepts.laxmena.com/concepts/claude-md-census/",
+    "discussion": "https://news.ycombinator.com/item?id=50562401"
+  },
+  {
+    "id": "gh:pandadad0214/panda-federation-tools",
+    "title": "Show HN: Open-source MCP server for pay-per-result research/public-data tools",
+    "url": "https://github.com/pandadad0214/panda-federation-tools",
+    "discussion": "https://news.ycombinator.com/item?id=50555500"
+  },
+  {
+    "id": "reddit.com/r/ClaudeAI/comments/1y0fj60",
+    "title": "I built a Claude-first notebook so I don’t have to dig through old chats or fiddle endlessly with Obsidian",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fj60/",
+    "discussion": "https://www.reddit.com/r/ClaudeAI/comments/1y0fj60/"
+  },
+  {
+    "id": "gh:dimoncelli/wiretuple",
+    "title": "Show HN: Wiretuple – Cut LLM structured-output tokens with positional tuples",
+    "url": "https://github.com/Dimoncelli/wiretuple",
+    "discussion": "https://news.ycombinator.com/item?id=50560635"
+  },
+  {
+    "id": "reddit.com/r/ClaudeAI/comments/1y0ffzz",
+    "title": "Claude Opus 5.5 made this in just few days...",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1y0ffzz/",
+    "discussion": "https://www.reddit.com/r/ClaudeAI/comments/1y0ffzz/"
+  },
+  {
+    "id": "gh:ishqdehlvi/wavelink",
+    "title": "Show HN: Open-source WhatsApp MCP plugin",
+    "url": "https://github.com/ishqDehlvi/wavelink"
+  },
+  {
+    "id": "gh:orcaryn/apargon",
+    "title": "Show HN: Apargon – Open-Source Claude \"Install as App\" for Any AI",
+    "url": "https://github.com/Orcaryn/Apargon"
+  },
+  {
+    "id": "reddit.com/r/ClaudeCode/comments/1y0fnyr",
+    "title": "I built an open-source, self-hosted AI SOC analyst that can’t touch your cloud creds",
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y0fnyr/",
+    "discussion": "https://www.reddit.com/r/ClaudeCode/comments/1y0fnyr/"
+  },
+  {
+    "id": "kudelskisecurity.com/research/sandboxing-coding-agents",
+    "title": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
+    "url": "https://kudelskisecurity.com/research/sandboxing-coding-agents"
+  },
+  {
+    "id": "gh:manamaliahmad/redcat",
+    "title": "Show HN: RedCat an open-source AI agent for your desktop",
+    "url": "https://github.com/manamaliahmad/redcat",
+    "discussion": "https://news.ycombinator.com/item?id=50548013"
+  },
+  {
+    "id": "gh:srpadmanabhuni/agentest",
+    "title": "Show HN: Agentest – offline tests for AI agents from OpenTelemetry traces",
+    "url": "https://github.com/srpadmanabhuni/agentest",
+    "discussion": "https://news.ycombinator.com/item?id=50560493"
+  },
+  {
+    "id": "superlogical.com/updates/public-testing-beginning",
+    "title": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+    "url": "https://superlogical.com/updates/public-testing-beginning"
+  },
+  {
+    "id": "gh:graphvein/graphvein",
+    "title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+    "url": "https://github.com/graphvein/graphvein/"
+  },
+  {
+    "id": "robertpeake.com/archives/104254-ai-came-for-the-coders-understanding-why-tells-us-whos-next.html",
+    "title": "AI came for the coders. Understanding why tells us who's next",
+    "url": "https://www.robertpeake.com/archives/104254-ai-came-for-the-coders-understanding-why-tells-us-whos-next.html",
+    "discussion": "https://news.ycombinator.com/item?id=50563328"
+  },
+  {
+    "id": "reddit.com/r/ClaudeCode/comments/1y0fo2x",
+    "title": "My Claude limits on a tiny desk display, fed by the Claude Code status line",
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y0fo2x/",
+    "discussion": "https://www.reddit.com/r/ClaudeCode/comments/1y0fo2x/"
+  },
+  {
+    "id": "jurajb.dev/coding-agents-mostly-waiting",
+    "title": "My AI coding agents spend most of their time waiting",
+    "url": "https://jurajb.dev/coding-agents-mostly-waiting"
+  },
+  {
+    "id": "gh:breaktroughf1/lockward",
+    "title": "Show HN: Lockward – a lockfile for skills and MCP servers your AI agent loads",
+    "url": "https://github.com/Breaktroughf1/lockward"
+  },
+  {
+    "id": "gh:harsh-1877/dev-mem",
+    "title": "Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents",
+    "url": "https://github.com/HarsH-1877/Dev-Mem"
+  },
+  {
+    "id": "gh:dayfile/dayfile",
+    "title": "Show HN: Dayfile.app – Append-only log for your scripts and agents",
+    "url": "https://github.com/dayfile/dayfile",
+    "discussion": "https://news.ycombinator.com/item?id=50561824"
+  },
+  {
+    "id": "gh:icons8/hub",
+    "title": "Show HN: Hub, an open-source coordinator for Claude Code and Codex sessions",
+    "url": "https://github.com/icons8/hub"
+  },
+  {
+    "id": "gh:aiusageball/ai-usage-ball",
+    "title": "Show HN: AI Usage Ball – Claude, Codex, Antigravity Quota Left as Mac Orbs",
+    "url": "https://github.com/aiusageball/ai-usage-ball",
+    "discussion": "https://news.ycombinator.com/item?id=50561944"
+  },
+  {
+    "id": "reddit.com/r/ClaudeAI/comments/1y0fp33",
+    "title": "I made 45 models (and quants) draw a carVibe Coding",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fp33/",
+    "discussion": "https://www.reddit.com/r/ClaudeAI/comments/1y0fp33/"
+  },
+  {
+    "id": "gh:vmikhailov/cypher-mcp",
+    "title": "Show HN: Local Graph for Your Agents",
+    "url": "https://github.com/vmikhailov/cypher-mcp",
+    "discussion": "https://news.ycombinator.com/item?id=50562818"
+  },
+  {
+    "id": "ricapar.net/ClawDOS",
+    "title": "ClawDOS – An AI coding agent for DOS",
+    "url": "http://ricapar.net/ClawDOS"
+  },
+  {
+    "id": "gh:wakeshift/server",
+    "title": "Show HN: Wakeshift – Open-Source MCP Events for Claude Code, Codex and More [4]",
+    "url": "https://github.com/wakeshift/server"
+  }
+]
