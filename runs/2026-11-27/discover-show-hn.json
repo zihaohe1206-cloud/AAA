@@ -1,8 +1,8 @@
 {
   "source": "Show HN",
   "since": "2026-11-26T09:31:35.0000000+00:00",
-  "until": "2026-11-26T17:44:15.0000000+00:00",
-  "fetchedUtc": "2026-11-26T17:45:23.5571660+00:00",
+  "until": "2026-11-26T18:37:06.0000000+00:00",
+  "fetchedUtc": "2026-11-26T18:38:31.4373694+00:00",
   "interest": [
     "agent",
     "skill",
@@ -13,6 +13,48 @@
     "claude"
   ],
   "leads": [
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T18:23:17Z",
+      "Title": "Show HN: Yioop 10 – a PHP search engine that runs groups, wikis, Git and mail",
+      "Url": "https://news.ycombinator.com/item?id=50658039",
+      "Project": "https://www.seekquarry.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T18:20:41Z",
+      "Title": "Show HN: Grind, my OpenDocument native office suite built in Rust",
+      "Url": "https://news.ycombinator.com/item?id=50658013",
+      "Project": "https://github.com/fwilhe2/grind"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T18:17:22Z",
+      "Title": "Show HN: NeXDM – A 5 MB Rust download manager with SSD RAM buffering",
+      "Url": "https://news.ycombinator.com/item?id=50657982",
+      "Project": "https://nexdm.in/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T18:13:51Z",
+      "Title": "Show HN: Sandpile Lab, Drop sand and watch it spill onto its neighbors",
+      "Url": "https://news.ycombinator.com/item?id=50657946",
+      "Project": "https://hrih.si/projects/sandpile-lab/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T17:54:18Z",
+      "Title": "Show HN: An Agent Sandbox where you pay per command, not CPU second",
+      "Url": "https://news.ycombinator.com/item?id=50657713",
+      "Project": "https://flashbox.app/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T17:50:55Z",
+      "Title": "Show HN: Walk out onto a dock in CSS 3D, no runtime JavaScript (scroll to walk)",
+      "Url": "https://news.ycombinator.com/item?id=50657669",
+      "Project": "https://k-adam.github.io/CSS3D-Renderer/demos/still-water/index.html"
+    },
     {
       "Source": "Show HN",
       "TimeUtc": "2026-11-26T17:26:45Z",

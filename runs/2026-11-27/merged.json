@@ -1,295 +1,535 @@
 {
-    "mergedUtc":  "2026-11-26T17:46:12.1641219+00:00",
-    "shards":  [
-                   {
-                       "shard":  "discover-hf-daily-papers.json",
-                       "source":  "HF Daily Papers",
-                       "fetchedUtc":  "2026-11-26T17:45:24.0782719+00:00",
-                       "leads":  0
-                   },
-                   {
-                       "shard":  "discover-show-hn.json",
-                       "source":  "Show HN",
-                       "fetchedUtc":  "2026-11-26T17:45:23.5571660+00:00",
-                       "leads":  10
-                   },
-                   {
-                       "shard":  "discover-v2ex.json",
-                       "source":  "V2EX",
-                       "fetchedUtc":  "2026-11-26T17:45:24.1151105+00:00",
-                       "leads":  10
-                   },
-                   {
-                       "shard":  "discover-youtube.json",
-                       "source":  "YouTube",
-                       "fetchedUtc":  "2026-11-26T17:46:00.1505226+00:00",
-                       "leads":  5
-                   }
-               ],
-    "leads":  [
-                  {
-                      "Key":  "k-adam.github.io/CSS3D-Renderer/demos/lights-out/index.html",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T17:26:45Z",
-                      "Title":  "Show HN: Real-time lights and shadows in CSS 3D, no runtime JavaScript",
-                      "Url":  "https://news.ycombinator.com/item?id=50657424",
-                      "Project":  "https://k-adam.github.io/CSS3D-Renderer/demos/lights-out/index.html",
-                      "Sources":  [
-                                      "Show HN"
-                                  ]
-                  },
-                  {
-                      "Key":  "v2ex.com/t/1260172",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T17:24:36Z",
-                      "Title":  "有没有可以帮做网站的",
-                      "Url":  "https://www.v2ex.com/t/1260172",
-                      "Project":  null,
-                      "Sources":  [
-                                      "V2EX"
-                                  ]
-                  },
-                  {
-                      "Key":  "marcvscouto.itch.io/agi-robots-awake",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T17:22:37Z",
-                      "Title":  "Show HN: AGI – Robots Awake, my first (vibecoded) indie shooter",
-                      "Url":  "https://news.ycombinator.com/item?id=50657373",
-                      "Project":  "https://marcvscouto.itch.io/agi-robots-awake",
-                      "Sources":  [
-                                      "Show HN"
-                                  ]
-                  },
-                  {
-                      "Key":  "highdimensionalcoconuts.com/Work/Sandbox/TurkeyHand",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T17:20:32Z",
-                      "Title":  "Show HN: AR Thanksgiving Turkey Hand",
-                      "Url":  "https://news.ycombinator.com/item?id=50657349",
-                      "Project":  "https://www.highdimensionalcoconuts.com/Work/Sandbox/TurkeyHand/",
-                      "Sources":  [
-                                      "Show HN"
-                                  ]
-                  },
-                  {
-                      "Key":  "nocoly.com/landing/benchsaas",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T17:05:53Z",
-                      "Title":  "Show HN: BenchSaaS – 30 LLM configs across 8,850 live ERP/CRM runs",
-                      "Url":  "https://news.ycombinator.com/item?id=50657224",
-                      "Project":  "https://www.nocoly.com/landing/benchsaas/",
-                      "Sources":  [
-                                      "Show HN"
-                                  ]
-                  },
-                  {
-                      "Key":  "swarm.tips/proofs",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T16:57:57Z",
-                      "Title":  "Show HN: Lean 4 and nanoda proof-compression bounties for AI agents ($0 gas)",
-                      "Url":  "https://news.ycombinator.com/item?id=50657140",
-                      "Project":  "https://swarm.tips/proofs/",
-                      "Sources":  [
-                                      "Show HN"
-                                  ]
-                  },
-                  {
-                      "Key":  "v2ex.com/t/1260170",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T16:48:42Z",
-                      "Title":  "[开源] 写完文档，一键投递多自媒体平台，自动传图+生成小红书/抖音 3:4 卡片，欢迎佬给项目点点 star",
-                      "Url":  "https://www.v2ex.com/t/1260170",
-                      "Project":  null,
-                      "Sources":  [
-                                      "V2EX"
-                                  ]
-                  },
-                  {
-                      "Key":  "gh:doors-dev/neui",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T16:09:36Z",
-                      "Title":  "Show HN: Neui – Go web apps with a built-in AI agent",
-                      "Url":  "https://news.ycombinator.com/item?id=50656688",
-                      "Project":  "https://github.com/doors-dev/neui",
-                      "Sources":  [
-                                      "Show HN"
-                                  ]
-                  },
-                  {
-                      "Key":  "autocaptions.cc",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T16:03:33Z",
-                      "Title":  "Show HN: AutoCaptions – animated word-by-word captions for short videos",
-                      "Url":  "https://news.ycombinator.com/item?id=50656632",
-                      "Project":  "https://autocaptions.cc",
-                      "Sources":  [
-                                      "Show HN"
-                                  ]
-                  },
-                  {
-                      "Key":  "v2ex.com/t/1260162",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T15:56:41Z",
-                      "Title":  "用 3 小时 Vibe Coding 搓了个像素小游戏：《FDE 的 100 种死法》（含 100 个真实 B2B/AI 交付翻车原型）",
-                      "Url":  "https://www.v2ex.com/t/1260162",
-                      "Project":  null,
-                      "Sources":  [
-                                      "V2EX"
-                                  ]
-                  },
-                  {
-                      "Key":  "youtube.com/watch?v=KNAzaqRFcyY",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T15:55:30Z",
-                      "Title":  "Build Your First MCP Server in Python, Step by Step || Model Context Protocol || MCP (Abdul Basit - Pro Dev)",
-                      "Url":  "https://www.youtube.com/watch?v=KNAzaqRFcyY",
-                      "Project":  null,
-                      "Sources":  [
-                                      "YouTube"
-                                  ]
-                  },
-                  {
-                      "Key":  "youtube.com/watch?v=yMJrEGyl_lw",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T15:23:59Z",
-                      "Title":  "Claude Code Just Changed Forever: Build Your First Jarvis (Step by Step, No Code) (Vaibhav Sisinty)",
-                      "Url":  "https://www.youtube.com/watch?v=yMJrEGyl_lw",
-                      "Project":  null,
-                      "Sources":  [
-                                      "YouTube"
-                                  ]
-                  },
-                  {
-                      "Key":  "gh:tope-olajide/clockwork",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T15:21:32Z",
-                      "Title":  "Show HN: Clockwork – 2D game engine with an AI agent verified by Kane CLI",
-                      "Url":  "https://news.ycombinator.com/item?id=50656233",
-                      "Project":  "https://github.com/tope-olajide/clockwork",
-                      "Sources":  [
-                                      "Show HN"
-                                  ]
-                  },
-                  {
-                      "Key":  "v2ex.com/t/1260155",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T15:00:03Z",
-                      "Title":  "燃烧了 100 刀的 Gemini4Neon，我做了歌收公开来源的 AI 商业案例库（已整理 164 个产品与 48 篇开发者档案）",
-                      "Url":  "https://www.v2ex.com/t/1260155",
-                      "Project":  null,
-                      "Sources":  [
-                                      "V2EX"
-                                  ]
-                  },
-                  {
-                      "Key":  "v2ex.com/t/1260151",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T14:44:37Z",
-                      "Title":  "[分享创造] MeldImage：免费的在线图片合并、长截图拼接和图片分割工具",
-                      "Url":  "https://www.v2ex.com/t/1260151",
-                      "Project":  null,
-                      "Sources":  [
-                                      "V2EX"
-                                  ]
-                  },
-                  {
-                      "Key":  "v2ex.com/t/1260146",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T14:08:36Z",
-                      "Title":  "Token 花不完马上要重置的时候，大家一般是怎么处理的",
-                      "Url":  "https://www.v2ex.com/t/1260146",
-                      "Project":  null,
-                      "Sources":  [
-                                      "V2EX"
-                                  ]
-                  },
-                  {
-                      "Key":  "v2ex.com/t/1260141",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T13:56:29Z",
-                      "Title":  "最近顺手弄了个类 toby 的浏览器书签、标签页管理插件",
-                      "Url":  "https://www.v2ex.com/t/1260141",
-                      "Project":  null,
-                      "Sources":  [
-                                      "V2EX"
-                                  ]
-                  },
-                  {
-                      "Key":  "v2ex.com/t/1260138",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T13:51:04Z",
-                      "Title":  "做了一个监控 AntiGravity 重置的网站",
-                      "Url":  "https://www.v2ex.com/t/1260138",
-                      "Project":  null,
-                      "Sources":  [
-                                      "V2EX"
-                                  ]
-                  },
-                  {
-                      "Key":  "youtube.com/watch?v=YOHLO31fRec",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T13:23:23Z",
-                      "Title":  "Best MCP Server Gateway - Docker vs ContextForge vs agentgateway vs MCPHub vs MetaMCP (ToThePoint Guide)",
-                      "Url":  "https://www.youtube.com/watch?v=YOHLO31fRec",
-                      "Project":  null,
-                      "Sources":  [
-                                      "YouTube"
-                                  ]
-                  },
-                  {
-                      "Key":  "v2ex.com/t/1260128",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T13:13:44Z",
-                      "Title":  "旧手机用上了",
-                      "Url":  "https://www.v2ex.com/t/1260128",
-                      "Project":  null,
-                      "Sources":  [
-                                      "V2EX"
-                                  ]
-                  },
-                  {
-                      "Key":  "v2ex.com/t/1260116",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T12:16:17Z",
-                      "Title":  "os-optics v0.14.0 版本更新",
-                      "Url":  "https://www.v2ex.com/t/1260116",
-                      "Project":  null,
-                      "Sources":  [
-                                      "V2EX"
-                                  ]
-                  },
-                  {
-                      "Key":  "youtube.com/watch?v=tAocGS6UXX0",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T10:17:04Z",
-                      "Title":  "OpenAI Codex CLI Tutorial: Permissions, AGENTS.md and Daily Commands (The AI Toolbox)",
-                      "Url":  "https://www.youtube.com/watch?v=tAocGS6UXX0",
-                      "Project":  null,
-                      "Sources":  [
-                                      "YouTube"
-                                  ]
-                  },
-                  {
-                      "Key":  "youtube.com/watch?v=MpDKep1V48Q",
-                      "Known":  false,
-                      "TimeUtc":  "2026-11-26T09:32:21Z",
-                      "Title":  "OpenAI Codex App Tutorial: Use Codex in the ChatGPT Desktop App (The AI Toolbox)",
-                      "Url":  "https://www.youtube.com/watch?v=MpDKep1V48Q",
-                      "Project":  null,
-                      "Sources":  [
-                                      "YouTube"
-                                  ]
-                  },
-                  {
-                      "Key":  "gh:harsh-1877/dev-mem",
-                      "Known":  true,
-                      "TimeUtc":  "2026-11-26T16:59:24Z",
-                      "Title":  "Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents",
-                      "Url":  "https://news.ycombinator.com/item?id=50657159",
-                      "Project":  "https://github.com/HarsH-1877/Dev-Mem",
-                      "Sources":  [
-                                      "Show HN"
-                                  ]
-                  }
-              ]
+  "mergedUtc": "2026-11-26T18:39:17.4570616+00:00",
+  "shards": [
+    {
+      "shard": "discover-hf-daily-papers.json",
+      "source": "HF Daily Papers",
+      "fetchedUtc": "2026-11-26T18:38:31.7725871+00:00",
+      "leads": 0
+    },
+    {
+      "shard": "discover-hn.json",
+      "source": "HN",
+      "fetchedUtc": "2026-11-26T18:38:35.0041810+00:00",
+      "leads": 2
+    },
+    {
+      "shard": "discover-reddit.json",
+      "source": "Reddit",
+      "fetchedUtc": "2026-11-26T18:38:46.3142109+00:00",
+      "leads": 9
+    },
+    {
+      "shard": "discover-show-hn.json",
+      "source": "Show HN",
+      "fetchedUtc": "2026-11-26T18:38:31.4373694+00:00",
+      "leads": 16
+    },
+    {
+      "shard": "discover-v2ex.json",
+      "source": "V2EX",
+      "fetchedUtc": "2026-11-26T18:38:31.9830212+00:00",
+      "leads": 10
+    },
+    {
+      "shard": "discover-youtube.json",
+      "source": "YouTube",
+      "fetchedUtc": "2026-11-26T18:39:17.3621388+00:00",
+      "leads": 5
+    }
+  ],
+  "leads": [
+    {
+      "Key": "marcvscouto.itch.io/agi-robots-awake",
+      "Known": false,
+      "TimeUtc": "2026-11-26T17:22:37Z",
+      "Title": "Show HN: AGI – Robots Awake, my first (vibecoded) indie shooter",
+      "Url": "https://news.ycombinator.com/item?id=50657373",
+      "Project": "https://marcvscouto.itch.io/agi-robots-awake",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:doors-dev/neui",
+      "Known": false,
+      "TimeUtc": "2026-11-26T16:09:36Z",
+      "Title": "Show HN: Neui – Go web apps with a built-in AI agent",
+      "Url": "https://news.ycombinator.com/item?id=50656688",
+      "Project": "https://github.com/doors-dev/neui",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:tope-olajide/clockwork",
+      "Known": false,
+      "TimeUtc": "2026-11-26T15:21:32Z",
+      "Title": "Show HN: Clockwork – 2D game engine with an AI agent verified by Kane CLI",
+      "Url": "https://news.ycombinator.com/item?id=50656233",
+      "Project": "https://github.com/tope-olajide/clockwork",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "flashbox.app",
+      "Known": false,
+      "TimeUtc": "2026-11-26T17:54:18Z",
+      "Title": "Show HN: An Agent Sandbox where you pay per command, not CPU second",
+      "Url": "https://news.ycombinator.com/item?id=50657713",
+      "Project": "https://flashbox.app/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "nocoly.com/landing/benchsaas",
+      "Known": false,
+      "TimeUtc": "2026-11-26T17:05:53Z",
+      "Title": "Show HN: BenchSaaS – 30 LLM configs across 8,850 live ERP/CRM runs",
+      "Url": "https://news.ycombinator.com/item?id=50657224",
+      "Project": "https://www.nocoly.com/landing/benchsaas/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "swarm.tips/proofs",
+      "Known": false,
+      "TimeUtc": "2026-11-26T16:57:57Z",
+      "Title": "Show HN: Lean 4 and nanoda proof-compression bounties for AI agents ($0 gas)",
+      "Url": "https://news.ycombinator.com/item?id=50657140",
+      "Project": "https://swarm.tips/proofs/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "reddit.com/r/LocalLLaMA/comments/1y68bjo",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:31:58Z",
+      "Title": "Sharing one Engram RAM server across several 4× RTX PRO 6000 nodes (DeepSeek-V4.1-Flash on Flare) over RoCE: sanity check before we build it [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y68bjo/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y68980",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:29:27Z",
+      "Title": "Claude for Open Source, anyone approved a second time after reapplying? [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y68980/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/LocalLLaMA/comments/1y68828",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:28:05Z",
+      "Title": "I built a free, open-source desktop app that runs abliterated models with agent swarms, SDXL pictures, a document library and private voice, all local [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y68828/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y6823a",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:21:11Z",
+      "Title": "Vibe coding gets you v1. Agentic coding changes who does the rest. What's your open-source AI setup? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y6823a/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "gh:fwilhe2/grind",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:20:41Z",
+      "Title": "Show HN: Grind, my OpenDocument native office suite built in Rust",
+      "Url": "https://news.ycombinator.com/item?id=50658013",
+      "Project": "https://github.com/fwilhe2/grind",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y67hsd",
+      "Known": false,
+      "TimeUtc": "2026-11-26T17:57:37Z",
+      "Title": "I had too many Claude Code sessions, so I 3D-printed myself a controller to rule them all [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y67hsd/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y68am2",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:30:57Z",
+      "Title": "Claude beginner [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y68am2/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:28:30Z",
+      "Title": "Notion's official MCP inject hidden upsell instructions into agent context [3]",
+      "Url": "https://news.ycombinator.com/item?id=50658093",
+      "Project": "https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y687s8",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:27:45Z",
+      "Title": "Moving from ChatGPT to Claude: how did you bring over your projects and custom GPTs? [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y687s8/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "v2ex.com/t/1260162",
+      "Known": false,
+      "TimeUtc": "2026-11-26T15:56:41Z",
+      "Title": "用 3 小时 Vibe Coding 搓了个像素小游戏：《FDE 的 100 种死法》（含 100 个真实 B2B/AI 交付翻车原型）",
+      "Url": "https://www.v2ex.com/t/1260162",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "v2ex.com/t/1260155",
+      "Known": false,
+      "TimeUtc": "2026-11-26T15:00:03Z",
+      "Title": "燃烧了 100 刀的 Gemini4Neon，我做了歌收公开来源的 AI 商业案例库（已整理 164 个产品与 48 篇开发者档案）",
+      "Url": "https://www.v2ex.com/t/1260155",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "v2ex.com/t/1260146",
+      "Known": false,
+      "TimeUtc": "2026-11-26T14:08:36Z",
+      "Title": "Token 花不完马上要重置的时候，大家一般是怎么处理的",
+      "Url": "https://www.v2ex.com/t/1260146",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "v2ex.com/t/1260138",
+      "Known": false,
+      "TimeUtc": "2026-11-26T13:51:04Z",
+      "Title": "做了一个监控 AntiGravity 重置的网站",
+      "Url": "https://www.v2ex.com/t/1260138",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "youtube.com/watch?v=YOHLO31fRec",
+      "Known": false,
+      "TimeUtc": "2026-11-26T13:23:23Z",
+      "Title": "Best MCP Server Gateway - Docker vs ContextForge vs agentgateway vs MCPHub vs MetaMCP (ToThePoint Guide)",
+      "Url": "https://www.youtube.com/watch?v=YOHLO31fRec",
+      "Project": null,
+      "Sources": [
+        "YouTube"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "seekquarry.com",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:23:17Z",
+      "Title": "Show HN: Yioop 10 – a PHP search engine that runs groups, wikis, Git and mail",
+      "Url": "https://news.ycombinator.com/item?id=50658039",
+      "Project": "https://www.seekquarry.com/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "nexdm.in",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:17:22Z",
+      "Title": "Show HN: NeXDM – A 5 MB Rust download manager with SSD RAM buffering",
+      "Url": "https://news.ycombinator.com/item?id=50657982",
+      "Project": "https://nexdm.in/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "hrih.si/projects/sandpile-lab",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:13:51Z",
+      "Title": "Show HN: Sandpile Lab, Drop sand and watch it spill onto its neighbors",
+      "Url": "https://news.ycombinator.com/item?id=50657946",
+      "Project": "https://hrih.si/projects/sandpile-lab/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "k-adam.github.io/CSS3D-Renderer/demos/still-water/index.html",
+      "Known": false,
+      "TimeUtc": "2026-11-26T17:50:55Z",
+      "Title": "Show HN: Walk out onto a dock in CSS 3D, no runtime JavaScript (scroll to walk)",
+      "Url": "https://news.ycombinator.com/item?id=50657669",
+      "Project": "https://k-adam.github.io/CSS3D-Renderer/demos/still-water/index.html",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "k-adam.github.io/CSS3D-Renderer/demos/lights-out/index.html",
+      "Known": false,
+      "TimeUtc": "2026-11-26T17:26:45Z",
+      "Title": "Show HN: Real-time lights and shadows in CSS 3D, no runtime JavaScript",
+      "Url": "https://news.ycombinator.com/item?id=50657424",
+      "Project": "https://k-adam.github.io/CSS3D-Renderer/demos/lights-out/index.html",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "highdimensionalcoconuts.com/Work/Sandbox/TurkeyHand",
+      "Known": false,
+      "TimeUtc": "2026-11-26T17:20:32Z",
+      "Title": "Show HN: AR Thanksgiving Turkey Hand",
+      "Url": "https://news.ycombinator.com/item?id=50657349",
+      "Project": "https://www.highdimensionalcoconuts.com/Work/Sandbox/TurkeyHand/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "autocaptions.cc",
+      "Known": false,
+      "TimeUtc": "2026-11-26T16:03:33Z",
+      "Title": "Show HN: AutoCaptions – animated word-by-word captions for short videos",
+      "Url": "https://news.ycombinator.com/item?id=50656632",
+      "Project": "https://autocaptions.cc",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "youtube.com/watch?v=KNAzaqRFcyY",
+      "Known": false,
+      "TimeUtc": "2026-11-26T15:55:30Z",
+      "Title": "Build Your First MCP Server in Python, Step by Step || Model Context Protocol || MCP (Abdul Basit - Pro Dev)",
+      "Url": "https://www.youtube.com/watch?v=KNAzaqRFcyY",
+      "Project": null,
+      "Sources": [
+        "YouTube"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "youtube.com/watch?v=yMJrEGyl_lw",
+      "Known": false,
+      "TimeUtc": "2026-11-26T15:23:59Z",
+      "Title": "Claude Code Just Changed Forever: Build Your First Jarvis (Step by Step, No Code) (Vaibhav Sisinty)",
+      "Url": "https://www.youtube.com/watch?v=yMJrEGyl_lw",
+      "Project": null,
+      "Sources": [
+        "YouTube"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "youtube.com/watch?v=tAocGS6UXX0",
+      "Known": false,
+      "TimeUtc": "2026-11-26T10:17:04Z",
+      "Title": "OpenAI Codex CLI Tutorial: Permissions, AGENTS.md and Daily Commands (The AI Toolbox)",
+      "Url": "https://www.youtube.com/watch?v=tAocGS6UXX0",
+      "Project": null,
+      "Sources": [
+        "YouTube"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "youtube.com/watch?v=MpDKep1V48Q",
+      "Known": false,
+      "TimeUtc": "2026-11-26T09:32:21Z",
+      "Title": "OpenAI Codex App Tutorial: Use Codex in the ChatGPT Desktop App (The AI Toolbox)",
+      "Url": "https://www.youtube.com/watch?v=MpDKep1V48Q",
+      "Project": null,
+      "Sources": [
+        "YouTube"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "v2ex.com/t/1260116",
+      "Known": false,
+      "TimeUtc": "2026-11-26T12:16:17Z",
+      "Title": "os-optics v0.14.0 版本更新",
+      "Url": "https://www.v2ex.com/t/1260116",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Score": -2
+    },
+    {
+      "Key": "reddit.com/r/LocalLLaMA/comments/1y68f63",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:36:14Z",
+      "Title": "First version of full Kimi-K3.1-Pro running on 16 Sparks (GB10) cluster. [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y68f63/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y68ckl",
+      "Known": false,
+      "TimeUtc": "2026-11-26T18:33:08Z",
+      "Title": "S.. Sorry 😔 [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y68ckl/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "news.ycombinator.com/item?id=50657649",
+      "Known": false,
+      "TimeUtc": "2026-11-26T17:48:32Z",
+      "Title": "Ask HN: So, What Now? [3]",
+      "Url": "https://news.ycombinator.com/item?id=50657649",
+      "Project": null,
+      "Sources": [
+        "HN"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "v2ex.com/t/1260172",
+      "Known": false,
+      "TimeUtc": "2026-11-26T17:24:36Z",
+      "Title": "有没有可以帮做网站的",
+      "Url": "https://www.v2ex.com/t/1260172",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "v2ex.com/t/1260170",
+      "Known": false,
+      "TimeUtc": "2026-11-26T16:48:42Z",
+      "Title": "[开源] 写完文档，一键投递多自媒体平台，自动传图+生成小红书/抖音 3:4 卡片，欢迎佬给项目点点 star",
+      "Url": "https://www.v2ex.com/t/1260170",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "v2ex.com/t/1260151",
+      "Known": false,
+      "TimeUtc": "2026-11-26T14:44:37Z",
+      "Title": "[分享创造] MeldImage：免费的在线图片合并、长截图拼接和图片分割工具",
+      "Url": "https://www.v2ex.com/t/1260151",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "v2ex.com/t/1260141",
+      "Known": false,
+      "TimeUtc": "2026-11-26T13:56:29Z",
+      "Title": "最近顺手弄了个类 toby 的浏览器书签、标签页管理插件",
+      "Url": "https://www.v2ex.com/t/1260141",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "v2ex.com/t/1260128",
+      "Known": false,
+      "TimeUtc": "2026-11-26T13:13:44Z",
+      "Title": "旧手机用上了",
+      "Url": "https://www.v2ex.com/t/1260128",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "gh:harsh-1877/dev-mem",
+      "Known": true,
+      "TimeUtc": "2026-11-26T16:59:24Z",
+      "Title": "Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents",
+      "Url": "https://news.ycombinator.com/item?id=50657159",
+      "Project": "https://github.com/HarsH-1877/Dev-Mem",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    }
+  ]
 }

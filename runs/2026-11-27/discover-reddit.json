@@ -1,0 +1,80 @@
+{
+  "source": "Reddit",
+  "since": "2026-11-26T17:44:15.0000000+00:00",
+  "until": "2026-11-26T18:37:06.6778396+00:00",
+  "fetchedUtc": "2026-11-26T18:38:46.3142109+00:00",
+  "interest": [
+    "agent",
+    "skill",
+    "video",
+    "search",
+    "mcp",
+    "codex",
+    "claude"
+  ],
+  "leads": [
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T18:36:14Z",
+      "Title": "First version of full Kimi-K3.1-Pro running on 16 Sparks (GB10) cluster. [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y68f63/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T18:33:08Z",
+      "Title": "S.. Sorry 😔 [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y68ckl/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T18:31:58Z",
+      "Title": "Sharing one Engram RAM server across several 4× RTX PRO 6000 nodes (DeepSeek-V4.1-Flash on Flare) over RoCE: sanity check before we build it [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y68bjo/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T18:30:57Z",
+      "Title": "Claude beginner [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y68am2/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T18:29:27Z",
+      "Title": "Claude for Open Source, anyone approved a second time after reapplying? [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y68980/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T18:28:05Z",
+      "Title": "I built a free, open-source desktop app that runs abliterated models with agent swarms, SDXL pictures, a document library and private voice, all local [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y68828/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T18:27:45Z",
+      "Title": "Moving from ChatGPT to Claude: how did you bring over your projects and custom GPTs? [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y687s8/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T18:21:11Z",
+      "Title": "Vibe coding gets you v1. Agentic coding changes who does the rest. What's your open-source AI setup? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y6823a/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T17:57:37Z",
+      "Title": "I had too many Claude Code sessions, so I 3D-printed myself a controller to rule them all [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y67hsd/",
+      "Project": null
+    }
+  ]
+}

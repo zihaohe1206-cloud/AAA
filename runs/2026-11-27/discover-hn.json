@@ -1,0 +1,31 @@
+{
+  "source": "HN",
+  "since": "2026-11-26T17:44:15.0000000+00:00",
+  "until": "2026-11-26T18:37:06.6778396+00:00",
+  "fetchedUtc": "2026-11-26T18:38:35.0041810+00:00",
+  "interest": [
+    "agent",
+    "skill",
+    "video",
+    "search",
+    "mcp",
+    "codex",
+    "claude"
+  ],
+  "leads": [
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-26T18:28:30Z",
+      "Title": "Notion's official MCP inject hidden upsell instructions into agent context [3]",
+      "Url": "https://news.ycombinator.com/item?id=50658093",
+      "Project": "https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-26T17:48:32Z",
+      "Title": "Ask HN: So, What Now? [3]",
+      "Url": "https://news.ycombinator.com/item?id=50657649",
+      "Project": null
+    }
+  ]
+}
