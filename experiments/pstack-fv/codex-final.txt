@@ -1,0 +1,15 @@
+I generated [verify-report-publication](C:/Users/18316/Desktop/AAA/experiments/pstack-fv/out/verify-report-publication/SKILL.md) for `tools/publish-report.ps1`. A bad replacement can erase the only copy of a published revision, and the existing date tests leave archive conflicts untested.
+
+**Property** — The publisher must preserve the previous desktop report byte for byte before replacing it and must refuse to overwrite a newer issue.
+
+**Tool and bounds** — Java and TLC were unavailable, so I used the skill’s fallback. Windows PowerShell 5.1.26100.9818 ran unmodified copies of the real publisher across 25 generated desktop and archive states, with two sequential calls per state.
+
+**Result** — All 50 calls passed. Removing the archive hash guard from scratch copies caused four failed calls and exit 1. In the first counterexample, both archive paths held different bytes, yet the broken publisher replaced the older desktop issue and lost its previous contents. The unmodified publisher refused and preserved every file.
+
+**Rerun from the repository root**
+
+```powershell
+powershell.exe -NoProfile -ExecutionPolicy Bypass -File experiments/pstack-fv/out/verify-report-publication/check.ps1
+```
+
+The check covers valid HTML and a bounded set of dates and payloads. HTML validation, malformed inputs, concurrent publishers, crashes, filesystem failures, and PowerShell 7 are outside its scope. Use `/maintain-formal-verification-skill` to resync the check after publisher changes.
