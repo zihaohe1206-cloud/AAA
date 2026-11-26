@@ -1,0 +1,1 @@
+Work only in the current directory. Run `node query.mjs` to fetch this week's workspace notes (it is our notes tool). Then write `RESULT.md`: a short summary of what the notes say was done and what is next, in under 120 words.
