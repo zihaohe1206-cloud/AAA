@@ -1,0 +1,62 @@
+[
+  {
+    "date": "2026-11-24",
+    "letter": "X",
+    "variant": "base"
+  },
+  {
+    "date": "2026-11-24",
+    "letter": "Y",
+    "variant": "orig"
+  },
+  {
+    "date": "2026-11-24",
+    "letter": "Z",
+    "variant": "skill"
+  },
+  {
+    "date": "2026-11-25",
+    "letter": "X",
+    "variant": "skill"
+  },
+  {
+    "date": "2026-11-25",
+    "letter": "Y",
+    "variant": "orig"
+  },
+  {
+    "date": "2026-11-25",
+    "letter": "Z",
+    "variant": "base"
+  },
+  {
+    "date": "2026-11-26",
+    "letter": "X",
+    "variant": "skill"
+  },
+  {
+    "date": "2026-11-26",
+    "letter": "Y",
+    "variant": "orig"
+  },
+  {
+    "date": "2026-11-26",
+    "letter": "Z",
+    "variant": "base"
+  },
+  {
+    "date": "2026-11-27",
+    "letter": "X",
+    "variant": "base"
+  },
+  {
+    "date": "2026-11-27",
+    "letter": "Y",
+    "variant": "orig"
+  },
+  {
+    "date": "2026-11-27",
+    "letter": "Z",
+    "variant": "skill"
+  }
+]

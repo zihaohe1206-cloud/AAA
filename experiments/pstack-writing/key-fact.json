@@ -1,0 +1,42 @@
+[
+  {
+    "id": "R1",
+    "date": "2026-11-25",
+    "variant": "skill"
+  },
+  {
+    "id": "R2",
+    "date": "2026-11-27",
+    "variant": "base"
+  },
+  {
+    "id": "R3",
+    "date": "2026-11-25",
+    "variant": "base"
+  },
+  {
+    "id": "R4",
+    "date": "2026-11-26",
+    "variant": "base"
+  },
+  {
+    "id": "R5",
+    "date": "2026-11-27",
+    "variant": "skill"
+  },
+  {
+    "id": "R6",
+    "date": "2026-11-24",
+    "variant": "base"
+  },
+  {
+    "id": "R7",
+    "date": "2026-11-24",
+    "variant": "skill"
+  },
+  {
+    "id": "R8",
+    "date": "2026-11-26",
+    "variant": "skill"
+  }
+]
