@@ -1,0 +1,200 @@
+[
+  {
+    "hn": "https://news.ycombinator.com/item?id=50581403",
+    "title": "Show HN: OpenComputer – an open source alternative to Devin",
+    "url": "https://github.com/diggerhq/opencomputer",
+    "posted": "2026-11-20"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50634239",
+    "title": "Show HN: Wakeshift – Open-Source MCP Events for Claude Code, Codex and More",
+    "url": "https://github.com/wakeshift/server",
+    "posted": "2026-11-24"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50601280",
+    "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
+    "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
+    "posted": "2026-11-22"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50619761",
+    "title": "Show HN: Budget – an open-source private budgeting app for Mac and Windows",
+    "url": "https://github.com/hendrikdemir/budget",
+    "posted": "2026-11-23"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50655280",
+    "title": "We built self-improving AI agents for customer service",
+    "url": "https://aide.app/blog/self-improving-ai-agents",
+    "posted": "2026-11-26"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50583761",
+    "title": "Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?",
+    "url": null,
+    "posted": "2026-11-20"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50605045",
+    "title": "Progress map for the Lean formalization of Alessandro Masullo's manuscript",
+    "url": "https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3",
+    "posted": "2026-11-22"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50655285",
+    "title": "Show HN: Evalkit for Improving Your Agents",
+    "url": "https://inferedge-ai.github.io/evalkit/",
+    "posted": "2026-11-26"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50573886",
+    "title": "If you stop writing code, you also get worse at reviewing it",
+    "url": "https://cekrem.github.io/posts/if-you-stop-writing-code-you-also-get-worse-at-reviewing-it/",
+    "posted": "2026-11-20"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50657265",
+    "title": "AMD Specific Patches for Llama.cpp",
+    "url": "https://devnull.land/amd-specific-llama-cpp",
+    "posted": "2026-11-26"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50656110",
+    "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+    "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+    "posted": "2026-11-26"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50656879",
+    "title": "A bare-metal OS running Qwen3-0.6B 54% faster than llama.cpp",
+    "url": "https://twitter.com/superalesha/status/2125682626056839259",
+    "posted": "2026-11-26"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50605502",
+    "title": "Show HN: Inbox Envoy, an open-source email triage skill for your own AI agent",
+    "url": "https://github.com/salespeak-ai/inbox-envoy",
+    "posted": "2026-11-23"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50631157",
+    "title": "Microsoft declares 'Code Red' after historic outage, internal memos show",
+    "url": "https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/",
+    "posted": "2026-11-24"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50654562",
+    "title": "Show HN: 44% chance of a catastrophe that kills over 10% of humanity by 2100",
+    "url": "https://doomanalysis.com/",
+    "posted": "2026-11-26"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50651523",
+    "title": "Show HN: Hush, the fastest computer use for AI agents",
+    "url": "https://github.com/OgnjenAdzic28/hush",
+    "posted": "2026-11-26"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50655338",
+    "title": "Show HN: I spent 10 years traveling and built a travel blog out of the data",
+    "url": "https://steve.ly/travels",
+    "posted": "2026-11-26"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50572348",
+    "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
+    "url": "https://signal.org/blog/protecting-your-privacy/",
+    "posted": "2026-11-20"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50652661",
+    "title": "Show HN: Hozo compiles React Native to native UI and semantic HTML",
+    "url": "https://github.com/iray-tno/hozo",
+    "posted": "2026-11-26"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50654544",
+    "title": "Training a Scalable Forecasting Agent (Guest Post with Mantic)",
+    "url": "https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/",
+    "posted": "2026-11-26"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50600315",
+    "title": "Show HN: Relaticle, an open-source CRM that Claude and ChatGPT can work in",
+    "url": "https://github.com/relaticle/relaticle",
+    "posted": "2026-11-22"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50657069",
+    "title": "Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents",
+    "url": "https://github.com/HarsH-1877/Dev-Mem",
+    "posted": "2026-11-26"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50586292",
+    "title": "ClawDOS – An AI coding agent for DOS",
+    "url": "http://ricapar.net/ClawDOS/",
+    "posted": "2026-11-21"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50654863",
+    "title": "What broke in 27 days of running a team of AI agents on real work",
+    "url": "https://ethanflow.com/writing/what-broke-ai-agent-team/",
+    "posted": "2026-11-26"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50586323",
+    "title": "Show HN: Musset, open-source Scrivener alternative with an AI that never writes",
+    "url": "https://github.com/Musset-App/musset",
+    "posted": "2026-11-21"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50655243",
+    "title": "Back up your Claude Code sessions and use them on any machine",
+    "url": "https://session-vault.dev/",
+    "posted": "2026-11-26"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50623515",
+    "title": "Drone Maps of Salvage Yards",
+    "url": "https://salvageyarddrone.wordpress.com/",
+    "posted": "2026-11-24"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50655639",
+    "title": "Show HN: Silent dictation for Claude Code via on-device lip reading",
+    "url": "https://github.com/batanus/lip-dictation",
+    "posted": "2026-11-26"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50572503",
+    "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
+    "url": "https://architectlabs.com/blog/frostbite",
+    "posted": "2026-11-20"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50627008",
+    "title": "Show HN: We replaced our time tracking SaaS with a Git repository",
+    "url": "https://github.com/clockoli/clockoli",
+    "posted": "2026-11-24"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50611402",
+    "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+    "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF",
+    "posted": "2026-11-23"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50593481",
+    "title": "Pandex – Official European Law for AI Agents, over MCP",
+    "url": "https://www.pandex.io",
+    "posted": "2026-11-21"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50624446",
+    "title": "Porting Rockbox to an undocumented $9 Aliexpress 'YP3' MP3 Player with LLMs",
+    "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html",
+    "posted": "2026-11-24"
+  }
+]

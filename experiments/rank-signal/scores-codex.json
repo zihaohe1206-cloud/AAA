@@ -1,0 +1,167 @@
+[
+  {
+    "hn": "https://news.ycombinator.com/item?id=50581403",
+    "score": 2,
+    "reason": "作者在 HN 介绍了可自托管的云端编码 agent，公开仓库提供源码和部署文档，支持在持久虚拟机中运行 Claude Code 或 Codex。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50634239",
+    "score": 2,
+    "reason": "公开仓库提供 MCP 事件服务器、Docker Compose 和本地 webhook 示例，可复做唤醒 Claude Code 或经连接器唤醒 Codex。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50601280",
+    "score": 1,
+    "reason": "原排行榜无法直接打开，作者的 HN 帖与公开仓库可核对代码高尔夫基准及解法，但极限缩短代码的成绩对日常编码 agent 选型只有间接参考价值。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50619761",
+    "score": 0,
+    "reason": "公开仓库提供的是本地个人记账应用，与编码 agent 的工具或方法无关。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50655280",
+    "score": 0,
+    "reason": "这是 Aide 客服产品的功能发布，公开材料描述了自动改进流程，复做该系统所需的实现和评测材料未公开。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50583761",
+    "score": 0,
+    "reason": "HN 原帖是软件工程师失业后的求职讨论，没有发布编码 agent 工具或可复做的方法。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50605045",
+    "score": 0,
+    "reason": "Claude 工件与 HN 页均未能打开，标题仅表明它是 Lean 形式化进度图，无法核对可复做的编码 agent 方法。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50655285",
+    "score": 2,
+    "reason": "项目站和 HN 页未能打开，但作者的公开仓库提供可自托管的评测系统，可将 agent 运行中的失败转成回归用例。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50573886",
+    "score": 0,
+    "reason": "原文是关于少写代码会削弱审查能力的观点文章，未提供新的可复做工具或评测方法。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50657265",
+    "score": 0,
+    "reason": "原文和 HN 页均未能打开，无法从标题核实 AMD 补丁、适用版本或复做条件。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50656110",
+    "score": 2,
+    "reason": "Anthropic 公布了 Claude Code 对 MCP Skills、Tasks 和 Elicitation 的新支持，并提供开放协议和开发文档，复做时须使用具备相应功能的套餐。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50656879",
+    "score": 1,
+    "reason": "X 原帖未能直接打开，作者公开的 llm.asm 仓库可核对裸机推理源码，但针对单个小模型的吞吐对编码 agent 只有间接参考。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50605502",
+    "score": 2,
+    "reason": "公开仓库提供适用于现有 agent 的邮件分拣技能、版本化安装包和模拟邮件演示，真实邮箱操作依赖宿主已有权限。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50631157",
+    "score": 0,
+    "reason": "路透原文未能打开，HN 标题和讨论表明这是微软服务故障新闻，与新编码 agent 方法无关。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50654562",
+    "score": 0,
+    "reason": "原站和 HN 页均未能打开，标题指向灾难概率估算，与编码 agent 的工具或方法无关。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50651523",
+    "score": 2,
+    "reason": "Hush 的公开仓库提供桌面自动化工具及 CLI、MCP 和技能入口，可在文档支持的平台上让 Claude Code 或 Codex 操作应用。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50655338",
+    "score": 0,
+    "reason": "原页展示作者的旅行记录和地图，与编码 agent 的工具或方法无关。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50572348",
+    "score": 0,
+    "reason": "Signal 原文关注移动系统上的聊天隐私及防止 agent 捕获内容，未提供面向编码 agent 的新工具或工作流。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50652661",
+    "score": 0,
+    "reason": "Hozo 有源码和可试的编译器，但原作的用途是把 React Native 编译为原生界面或语义化 HTML，未展示专门的 agent 工作流。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50654544",
+    "score": 1,
+    "reason": "原文公开了预测 agent 的奖励设计和训练思路，但训练依赖团队自建的时点数据库，且对编码 agent 仅有间接参考。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50600315",
+    "score": 1,
+    "reason": "Relaticle 的开源 CRM 提供自托管和 Claude Code MCP 接入，但该接口已有较早文档，本帖未能核实新增的实质性 agent 能力。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50657069",
+    "score": 2,
+    "reason": "公开仓库提供本地 SQLite 记忆图谱、Claude Code 和 Codex 的 hooks 及本地模型配置，可复做项目决策的提取和召回。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50586292",
+    "score": 2,
+    "reason": "作者公开了 DOS 编码 agent 的源码、构建脚本和模拟器测试，可在兼容环境中连接模型 API 复做编辑、编译和运行流程。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50654863",
+    "score": 0,
+    "reason": "原文和 HN 页均未能打开，标题虽指向实际 agent 协作经验，但无法核实具体方法或复做材料。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50586323",
+    "score": 1,
+    "reason": "Musset 有开源代码并调用 Claude Code 或 Codex 提供批注，但工作流主要服务于小说写作。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50655243",
+    "score": 0,
+    "reason": "原站和 HN 页均未能打开，标题虽直接关联 Claude Code 会话迁移，但无法核实实现、安装条件或归档格式。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50623515",
+    "score": 0,
+    "reason": "原站发布的是汽车拆解场的无人机地图，与编码 agent 的工具或方法无关。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50655639",
+    "score": 2,
+    "reason": "公开仓库提供 Claude Code 唇读输入插件、本地模型流程和安装步骤，可用带摄像头的 Apple Silicon Mac 复做。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50572503",
+    "score": 1,
+    "reason": "作者公开了 AI 协同设计、实现和验证 CPU 的案例及评测描述，但未提供足以复做完整流程的 agent 工件和工具链。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50627008",
+    "score": 1,
+    "reason": "开源工时工具把数据存进 Git，作者说明 agent 可分析这些记录，但其核心功能是团队工时管理。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50611402",
+    "score": 2,
+    "reason": "作者发布了低比特 GGUF 权重和对应的 llama.cpp 分支，并给出 Claude Code 上的编码评测配置，可按公开工件复做本地推理。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50593481",
+    "score": 1,
+    "reason": "作者提供可直接试用的 MCP 接口和文档，但它主要服务于欧洲法规检索，与编码 agent 的通用工作流关联较弱。"
+  },
+  {
+    "hn": "https://news.ycombinator.com/item?id=50624446",
+    "score": 2,
+    "reason": "经索引打开的 11 月 14 日原文链接到公开移植工具包，并记录了从首次 Claude 移植中提炼技能、再用于另一台播放器的过程。"
+  }
+]

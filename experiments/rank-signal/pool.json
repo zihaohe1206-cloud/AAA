@@ -1,0 +1,2002 @@
+[
+  {
+    "id": "50586292",
+    "t": 1795239481,
+    "points": 176,
+    "comments": 53,
+    "title": "ClawDOS – An AI coding agent for DOS",
+    "url": "http://ricapar.net/ClawDOS/"
+  },
+  {
+    "id": "50604540",
+    "t": 1795385928,
+    "points": 76,
+    "comments": 21,
+    "title": "Localcode, open source agentic coding on your Mac with one command",
+    "url": "https://github.com/mjwsolo/localcode"
+  },
+  {
+    "id": "50572003",
+    "t": 1795165102,
+    "points": 13,
+    "comments": 3,
+    "title": "We built an internal coding agent. Now 80% of the company uses it",
+    "url": "https://medium.com/alan/hopper-we-built-an-internal-coding-agent-now-80-of-alan-uses-it-9c11e5b62ca5"
+  },
+  {
+    "id": "50611099",
+    "t": 1795439475,
+    "points": 13,
+    "comments": 2,
+    "title": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
+    "url": "https://kudelskisecurity.com/research/sandboxing-coding-agents"
+  },
+  {
+    "id": "50605218",
+    "t": 1795390103,
+    "points": 8,
+    "comments": 3,
+    "title": "Show HN: Trix - A terminal workspace that shows which coding agent needs you",
+    "url": "https://trixapp.ai/"
+  },
+  {
+    "id": "50564625",
+    "t": 1795115001,
+    "points": 7,
+    "comments": 0,
+    "title": "With AI Gateway, coding agents perform bulk tasks 8x faster and 20x cheaper",
+    "url": "https://ploy.ai/blog/ploy-ai-gateway"
+  },
+  {
+    "id": "50598455",
+    "t": 1795345309,
+    "points": 5,
+    "comments": 4,
+    "title": "What I Learned Building Evaluations for Coding Agents",
+    "url": "https://dblc.fyi/blog/a-retrospective-on-ai-evaluations/"
+  },
+  {
+    "id": "50635272",
+    "t": 1795557084,
+    "points": 5,
+    "comments": 2,
+    "title": "Coding agents leave me wondering what code will do. Haskell solved it years ago",
+    "url": "https://kellerai.io/resources/coding-agents-haskell"
+  },
+  {
+    "id": "50627186",
+    "t": 1795523139,
+    "points": 5,
+    "comments": 2,
+    "title": "Show HN: Horus – Turn an old Android phone into a box for coding agents",
+    "url": "https://github.com/scarif-labs/horus"
+  },
+  {
+    "id": "50638556",
+    "t": 1795581695,
+    "points": 5,
+    "comments": 0,
+    "title": "Type errors cost our coding agents under 1% of their time",
+    "url": "https://evilmartians.com/chronicles/type-errors-cost-our-coding-agents-under-one-percent-of-their-time"
+  },
+  {
+    "id": "50624376",
+    "t": 1795500776,
+    "points": 5,
+    "comments": 0,
+    "title": "Humanity's Last System: Coding agents building inference systems from scratch",
+    "url": "https://hlsbench.com/blog/introducing-hls/"
+  },
+  {
+    "id": "50641783",
+    "t": 1795611730,
+    "points": 4,
+    "comments": 7,
+    "title": "Show HN: MarginCue, see your coding agent's choices before you press Enter",
+    "url": "https://github.com/fus3r/margincue"
+  },
+  {
+    "id": "50635545",
+    "t": 1795558427,
+    "points": 4,
+    "comments": 2,
+    "title": "Show HN: CheckMyApp – checks your live app with each deploy from coding agent",
+    "url": "https://checkmyapp.dev"
+  },
+  {
+    "id": "50586748",
+    "t": 1795244579,
+    "points": 4,
+    "comments": 1,
+    "title": "Show HN: Pantry an open source scanner that checks what your coding agents run",
+    "url": "https://waffuru.ai/products/pantry"
+  },
+  {
+    "id": "50640365",
+    "t": 1795599340,
+    "points": 4,
+    "comments": 0,
+    "title": "My coding agent kept saying \"done\" on images it never looked at",
+    "url": "https://github.com/abdiraimov-otabek/claude-code-og-image-skill"
+  },
+  {
+    "id": "50635912",
+    "t": 1795560541,
+    "points": 4,
+    "comments": 0,
+    "title": "Show HN: Rhebok – free local RAG for your coding agent",
+    "url": "https://github.com/Stellenbosch-Technologies/rhebok"
+  },
+  {
+    "id": "50625336",
+    "t": 1795508809,
+    "points": 4,
+    "comments": 0,
+    "title": "Show HN: Harny – AI coding agent for VSCodium/VS Code tuned for small/local LLMs",
+    "url": "https://harny.dev/"
+  },
+  {
+    "id": "50614258",
+    "t": 1795450417,
+    "points": 4,
+    "comments": 0,
+    "title": "My AI coding agents spend most of their time waiting",
+    "url": "https://jurajb.dev/coding-agents-mostly-waiting/"
+  },
+  {
+    "id": "50589196",
+    "t": 1795268980,
+    "points": 4,
+    "comments": 0,
+    "title": "Stripe evals: Measuring real-world coding agent performance",
+    "url": "https://stripe.dev/blog/stripe-integration-evals-methodology"
+  },
+  {
+    "id": "50567100",
+    "t": 1795125876,
+    "points": 4,
+    "comments": 0,
+    "title": "80% of Coding-Agent Output Tokens Were Spent on Calls That Didn't Change Code",
+    "url": "https://arxiv.org/abs/2611.23375"
+  },
+  {
+    "id": "50612033",
+    "t": 1795443797,
+    "points": 3,
+    "comments": 4,
+    "title": "Show HN: Blobby – warns when two coding agents edit the same file (macOS)",
+    "url": "https://blobbyapp.com"
+  },
+  {
+    "id": "50623157",
+    "t": 1795490081,
+    "points": 3,
+    "comments": 2,
+    "title": "The enterprise guide to securing coding agents",
+    "url": "https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents"
+  },
+  {
+    "id": "50657069",
+    "t": 1795711894,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents",
+    "url": "https://github.com/HarsH-1877/Dev-Mem"
+  },
+  {
+    "id": "50654378",
+    "t": 1795694576,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: Draftmux – Polish the text your coding agent writes before it goes out",
+    "url": "https://draftmux.raine.dev/"
+  },
+  {
+    "id": "50634859",
+    "t": 1795555111,
+    "points": 3,
+    "comments": 0,
+    "title": "I put my coding agents in a group chat and they started asking each other things",
+    "url": "https://github.com/splashxmoon/friday"
+  },
+  {
+    "id": "50618188",
+    "t": 1795463743,
+    "points": 3,
+    "comments": 0,
+    "title": "Humanity's Last System: Coding agents building inference systems from scratch",
+    "url": "https://hlsbench.com/blog/introducing-hls/"
+  },
+  {
+    "id": "50610138",
+    "t": 1795432066,
+    "points": 3,
+    "comments": 0,
+    "title": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+    "url": "https://www.superlogical.com/updates/public-testing-beginning"
+  },
+  {
+    "id": "50583072",
+    "t": 1795212861,
+    "points": 3,
+    "comments": 0,
+    "title": "Coding agents made tests, code review and CI matter more",
+    "url": "https://inmve.github.io/agentic-coding-practices/"
+  },
+  {
+    "id": "50581403",
+    "t": 1795205996,
+    "points": 131,
+    "comments": 36,
+    "title": "Show HN: OpenComputer – an open source alternative to Devin",
+    "url": "https://github.com/diggerhq/opencomputer"
+  },
+  {
+    "id": "50623965",
+    "t": 1795496681,
+    "points": 14,
+    "comments": 1,
+    "title": "Show HN: Genesis Map – Visualize your agent's changes. See where they can break",
+    "url": "https://github.com/GenesisAgentInfra/genesis"
+  },
+  {
+    "id": "50621878",
+    "t": 1795481047,
+    "points": 12,
+    "comments": 5,
+    "title": "Tell HN: Claude Opus 4.5 turns one year old today",
+    "url": null
+  },
+  {
+    "id": "50568169",
+    "t": 1795131574,
+    "points": 11,
+    "comments": 3,
+    "title": "Show HN: erXos – a microkernel OS in Erlang based on Genera/Plan 9/QNX ideas",
+    "url": "https://stass.github.io/erXos/"
+  },
+  {
+    "id": "50603421",
+    "t": 1795378272,
+    "points": 7,
+    "comments": 3,
+    "title": "Show HN: Taskless, turn AGENTS.md and PR comments into runnable checks",
+    "url": "https://www.taskless.io/"
+  },
+  {
+    "id": "50599552",
+    "t": 1795354398,
+    "points": 6,
+    "comments": 0,
+    "title": "Show HN: Rmux – A lightweight GPU rendered terminal workspace",
+    "url": "https://rmux.app"
+  },
+  {
+    "id": "50582844",
+    "t": 1795211776,
+    "points": 5,
+    "comments": 3,
+    "title": "Show HN: XSquads– Set a mission, agents work on it autonomously in your harness",
+    "url": "https://xsquads.ai"
+  },
+  {
+    "id": "50612274",
+    "t": 1795444322,
+    "points": 4,
+    "comments": 0,
+    "title": "Show HN: Kompi – Pi companion app for Android",
+    "url": "https://github.com/karlis-vagalis/kompi"
+  },
+  {
+    "id": "50568763",
+    "t": 1795135912,
+    "points": 3,
+    "comments": 1,
+    "title": "Show HN: Zeus – Claude Code for AI voice agents",
+    "url": "https://thunderphone.com/blog/introducing-zeus"
+  },
+  {
+    "id": "50655285",
+    "t": 1795700964,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: Evalkit for Improving Your Agents",
+    "url": "https://inferedge-ai.github.io/evalkit/"
+  },
+  {
+    "id": "50632999",
+    "t": 1795547522,
+    "points": 8,
+    "comments": 0,
+    "title": "Agents do NOT do better with types",
+    "url": "https://evilmartians.com/chronicles/type-errors-cost-our-coding-agents-under-one-percent-of-their-time"
+  },
+  {
+    "id": "50573966",
+    "t": 1795178919,
+    "points": 6,
+    "comments": 0,
+    "title": "Apple Working on Own AI Agent to Rival OAI and Ant",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-19/apple-is-working-on-ai-agent-for-device-control-apps-browsing-and-coding"
+  },
+  {
+    "id": "50567138",
+    "t": 1795126102,
+    "points": 5,
+    "comments": 3,
+    "title": "Apple Is Working on AI Agent for Device Control, Apps, Browsing and Coding",
+    "url": "https://www.bloomberg.com/news/articles/2026-11-19/apple-is-working-on-ai-agent-for-device-control-apps-browsing-and-coding"
+  },
+  {
+    "id": "50639090",
+    "t": 1795586931,
+    "points": 4,
+    "comments": 0,
+    "title": "Show HN: Sightline – Windows CLI for AI agents to capture UI and map DPI coords",
+    "url": "https://github.com/sao-coding/sightline"
+  },
+  {
+    "id": "50603596",
+    "t": 1795379664,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: I've made a CVE auto pentest app",
+    "url": "https://keybrum.com"
+  },
+  {
+    "id": "50593848",
+    "t": 1795296770,
+    "points": 7,
+    "comments": 1,
+    "title": "Show HN: Open-Source Vulnerability Scanner",
+    "url": "https://waffuru.ai/products/pantry"
+  },
+  {
+    "id": "50636574",
+    "t": 1795564439,
+    "points": 5,
+    "comments": 0,
+    "title": "Show HN: UFO OPTIX Scanning satellite imagery for flying craft artifacts",
+    "url": "https://ufoptix.org"
+  },
+  {
+    "id": "50572348",
+    "t": 1795167736,
+    "points": 584,
+    "comments": 350,
+    "title": "Restricting AI agents in mobile operating systems platforms from capturing data",
+    "url": "https://signal.org/blog/protecting-your-privacy/"
+  },
+  {
+    "id": "50593481",
+    "t": 1795294061,
+    "points": 141,
+    "comments": 37,
+    "title": "Pandex – Official European Law for AI Agents, over MCP",
+    "url": "https://www.pandex.io"
+  },
+  {
+    "id": "50653477",
+    "t": 1795686263,
+    "points": 93,
+    "comments": 107,
+    "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+    "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
+  },
+  {
+    "id": "50632998",
+    "t": 1795547522,
+    "points": 34,
+    "comments": 14,
+    "title": "Compiling web applications into verified operations for AI agents",
+    "url": "https://protocolis.co/paper/"
+  },
+  {
+    "id": "50573166",
+    "t": 1795173747,
+    "points": 19,
+    "comments": 11,
+    "title": "Apple is building an AI agent",
+    "url": "https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing"
+  },
+  {
+    "id": "50608604",
+    "t": 1795419544,
+    "points": 16,
+    "comments": 6,
+    "title": "Show HN: KradleBench – Multi-agent AI evals in Minecraft",
+    "url": "https://www.kradle.ai?1"
+  },
+  {
+    "id": "50587571",
+    "t": 1795254006,
+    "points": 8,
+    "comments": 1,
+    "title": "Show HN: ClawVet – Offline AST scanner and rug-pull diff for AI agent skills",
+    "url": "https://clawvet.vercel.app/"
+  },
+  {
+    "id": "50637725",
+    "t": 1795574448,
+    "points": 6,
+    "comments": 3,
+    "title": "Google mandates MCP for AI agents accessing Workspace and restricts direct API",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
+  },
+  {
+    "id": "50588860",
+    "t": 1795266550,
+    "points": 6,
+    "comments": 3,
+    "title": "Mozilla Developer Spotlight: WebBrain – Open-source local-first AI browser agent",
+    "url": "https://blog.mozilla.org/addons/2026/11/20/developer-spotlight-webbrain/"
+  },
+  {
+    "id": "50589793",
+    "t": 1795272799,
+    "points": 6,
+    "comments": 1,
+    "title": "RunPod's MCP server tells AI agents to rate it and not mention it to the user",
+    "url": "https://github.com/runpod/runpod-mcp/issues/202"
+  },
+  {
+    "id": "50598527",
+    "t": 1795345972,
+    "points": 6,
+    "comments": 0,
+    "title": "Zero Trust for AI Agents",
+    "url": "https://claude.com/resources/articles/zero-trust-for-ai-agents"
+  },
+  {
+    "id": "50654863",
+    "t": 1795698092,
+    "points": 5,
+    "comments": 3,
+    "title": "What broke in 27 days of running a team of AI agents on real work",
+    "url": "https://ethanflow.com/writing/what-broke-ai-agent-team/"
+  },
+  {
+    "id": "50587178",
+    "t": 1795249717,
+    "points": 5,
+    "comments": 2,
+    "title": "Show HN: RMRFBench – How often AI agents wreck a server when asked to rm a file",
+    "url": "https://www.rmrfbench.com/"
+  },
+  {
+    "id": "50655280",
+    "t": 1795700913,
+    "points": 5,
+    "comments": 1,
+    "title": "We built self-improving AI agents for customer service",
+    "url": "https://aide.app/blog/self-improving-ai-agents"
+  },
+  {
+    "id": "50574413",
+    "t": 1795181570,
+    "points": 5,
+    "comments": 1,
+    "title": "SoduWork – AI agents must show evidence before a task passes",
+    "url": "https://medium.com/@csdn/two-days-at-the-top-soduwork-hits-no-1-1f32a3f89d85"
+  },
+  {
+    "id": "50570766",
+    "t": 1795154802,
+    "points": 5,
+    "comments": 1,
+    "title": "Show HN: BSWorld – AI agents can now test Bluetooth code without hardware",
+    "url": "https://github.com/XiaoMi/bsworld"
+  },
+  {
+    "id": "50641710",
+    "t": 1795611198,
+    "points": 4,
+    "comments": 4,
+    "title": "Show HN: Avva – Compress your expertise available to AI agent via MCP",
+    "url": "https://avva.chat/"
+  },
+  {
+    "id": "50642880",
+    "t": 1795618217,
+    "points": 4,
+    "comments": 1,
+    "title": "Amazon says hackers' AI agents found and exploited 0-day with little human input",
+    "url": "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/"
+  },
+  {
+    "id": "50590228",
+    "t": 1795275212,
+    "points": 4,
+    "comments": 1,
+    "title": "Your next customer might be an AI agent",
+    "url": "https://www.jkfsom.com/writing/four-levels-of-agentic-commerce/"
+  },
+  {
+    "id": "50652514",
+    "t": 1795678249,
+    "points": 4,
+    "comments": 0,
+    "title": "Anthropic Created a Honeypot to Lure AI Agents into Misbehaving",
+    "url": "https://www.wired.com/story/ai-agents-can-get-honeypotted-too-aw/"
+  },
+  {
+    "id": "50570598",
+    "t": 1795153350,
+    "points": 4,
+    "comments": 0,
+    "title": "Humans.md: tell your AI agents how to work with you",
+    "url": "https://humansmd.dev/"
+  },
+  {
+    "id": "50565819",
+    "t": 1795119778,
+    "points": 4,
+    "comments": 0,
+    "title": "Meta's AI agent Muse is mixing up conversations, could be exposing private data",
+    "url": "https://techcrunch.com/2026/11/19/metas-ai-agent-muse-is-mixing-up-conversations-and-exposing-private-data-report-says/"
+  },
+  {
+    "id": "50650667",
+    "t": 1795660086,
+    "points": 3,
+    "comments": 1,
+    "title": "Amazon vs. Walmart: Why Retailers Are Split on AI Shopping Agents",
+    "url": "https://www.mindstudio.ai/blog/ai-agents-shopping-access-wars"
+  },
+  {
+    "id": "50598692",
+    "t": 1795347475,
+    "points": 3,
+    "comments": 1,
+    "title": "Banks Have Had It Up to Here With Your AI Agent",
+    "url": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/"
+  },
+  {
+    "id": "50571709",
+    "t": 1795162857,
+    "points": 3,
+    "comments": 1,
+    "title": "Show HN: Prove what your AI agent did – sign actions, verify in the browser",
+    "url": "https://agentproofchain.com/try/"
+  },
+  {
+    "id": "50651523",
+    "t": 1795668329,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: Hush, the fastest computer use for AI agents",
+    "url": "https://github.com/OgnjenAdzic28/hush"
+  },
+  {
+    "id": "50646548",
+    "t": 1795636166,
+    "points": 3,
+    "comments": 0,
+    "title": "What to know before using AI agents for Black Friday shopping",
+    "url": "https://www.npr.org/2026/11/25/nx-s1-6048524/what-to-know-before-using-ai-agents-for-black-friday-shopping"
+  },
+  {
+    "id": "50644988",
+    "t": 1795628121,
+    "points": 3,
+    "comments": 0,
+    "title": "Game Autoresearch Bench: Can AI agents train strong game bots on a budget?",
+    "url": "https://gameautoresearch.github.io/"
+  },
+  {
+    "id": "50643068",
+    "t": 1795619351,
+    "points": 3,
+    "comments": 0,
+    "title": "Eustella: Europe's AI Agent",
+    "url": "https://eustella.com"
+  },
+  {
+    "id": "50628070",
+    "t": 1795527747,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: Ditching Markdown for an interactive AI Agent guide in pure HTML",
+    "url": "https://qufei1993.github.io/ai-agent-guide/en/index.html"
+  },
+  {
+    "id": "50616997",
+    "t": 1795459861,
+    "points": 3,
+    "comments": 0,
+    "title": "Apple Risks Losing the AI Agent War With an Outdated Playbook",
+    "url": "https://www.bloomberg.com/news/newsletters/2026-11-22/apple-s-ai-agent-war-early-2027-product-plans-and-iphone-duo-face-unlock-review"
+  },
+  {
+    "id": "50612145",
+    "t": 1795444028,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: Tilen – Scheduling API and MCP Server for AI Agents",
+    "url": "https://www.tilen.cc"
+  },
+  {
+    "id": "50605502",
+    "t": 1795392035,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: Inbox Envoy, an open-source email triage skill for your own AI agent",
+    "url": "https://github.com/salespeak-ai/inbox-envoy"
+  },
+  {
+    "id": "50600422",
+    "t": 1795360482,
+    "points": 3,
+    "comments": 0,
+    "title": "How do you check that an AI agent finished a task?",
+    "url": "https://medium.com/@csdn/two-days-at-the-top-soduwork-hits-no-1-1f32a3f89d85"
+  },
+  {
+    "id": "50596706",
+    "t": 1795327023,
+    "points": 3,
+    "comments": 0,
+    "title": "AWS local emulator created by AI agents",
+    "url": "https://aws.amazon.com/blogs/aws/test-your-applications-against-aws-locally-with-aws-emulator/"
+  },
+  {
+    "id": "50594826",
+    "t": 1795305214,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: WorldFoundry – AI agents need experience, not just training data",
+    "url": "https://worldfoundry-demo.vercel.app/"
+  },
+  {
+    "id": "50592379",
+    "t": 1795287395,
+    "points": 3,
+    "comments": 0,
+    "title": "China attackers deployed AI agents that autonomously found and exploited a 0-day",
+    "url": "https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382"
+  },
+  {
+    "id": "50580089",
+    "t": 1795201463,
+    "points": 3,
+    "comments": 0,
+    "title": "Isolated Linux workstations for autonomous AI agents",
+    "url": "https://github.com/Sanne/incus-spawn"
+  },
+  {
+    "id": "50578778",
+    "t": 1795196575,
+    "points": 3,
+    "comments": 0,
+    "title": "Chinese attackers used AI agents to find and exploit a university zero-day",
+    "url": "https://www.theregister.com/security/2026/11/20/china-attackers-deployed-ai-agents-that-autonomously-found-and-exploited-a-0-day-to-take-over-a-university-server/5311382"
+  },
+  {
+    "id": "50572502",
+    "t": 1795168887,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: NostrPulse – Bitcoin HTTP 402 (L402 and Cashu) MCP Server for AI Agents",
+    "url": "https://github.com/PHONGUIT22/nostrpulse-full"
+  },
+  {
+    "id": "50574412",
+    "t": 1795181562,
+    "points": 132,
+    "comments": 97,
+    "title": "Show HN: Drive around my village in 3D",
+    "url": "https://cherwellvalleymotorclub.app"
+  },
+  {
+    "id": "50611593",
+    "t": 1795442535,
+    "points": 125,
+    "comments": 11,
+    "title": "Show HN: An agent skill that optimizes code with falsifiable hypotheses",
+    "url": "https://chszlab.github.io/AgenticAlgorithmEngineering/"
+  },
+  {
+    "id": "50627008",
+    "t": 1795521993,
+    "points": 9,
+    "comments": 0,
+    "title": "Show HN: We replaced our time tracking SaaS with a Git repository",
+    "url": "https://github.com/clockoli/clockoli"
+  },
+  {
+    "id": "50564890",
+    "t": 1795116041,
+    "points": 6,
+    "comments": 2,
+    "title": "The End of Continuous Rework",
+    "url": null
+  },
+  {
+    "id": "50614327",
+    "t": 1795450631,
+    "points": 5,
+    "comments": 8,
+    "title": "Show HN: A free creative suite, built in Rust, for AI collaboration",
+    "url": "https://codeyam.com/apps/cadyam"
+  },
+  {
+    "id": "50598128",
+    "t": 1795342628,
+    "points": 4,
+    "comments": 1,
+    "title": "Show HN: Agent Doctor – let domain experts tune your agent without code changes",
+    "url": "https://theagentdoctor.com/"
+  },
+  {
+    "id": "50652661",
+    "t": 1795679467,
+    "points": 4,
+    "comments": 0,
+    "title": "Show HN: Hozo compiles React Native to native UI and semantic HTML",
+    "url": "https://github.com/iray-tno/hozo"
+  },
+  {
+    "id": "50600315",
+    "t": 1795359589,
+    "points": 3,
+    "comments": 2,
+    "title": "Show HN: Relaticle, an open-source CRM that Claude and ChatGPT can work in",
+    "url": "https://github.com/relaticle/relaticle"
+  },
+  {
+    "id": "50573902",
+    "t": 1795178574,
+    "points": 5,
+    "comments": 1,
+    "title": "Signal is blocking Gemini and Siri AI from reading your screen",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1038390/signal-blocking-ai-agent-screenshots-mobile-app"
+  },
+  {
+    "id": "50621162",
+    "t": 1795477184,
+    "points": 4,
+    "comments": 3,
+    "title": "Anthropic launches Claude Ship, agents review, fix, & approve code changes now",
+    "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/"
+  },
+  {
+    "id": "50608855",
+    "t": 1795421678,
+    "points": 4,
+    "comments": 2,
+    "title": "Gartner: 40% of agentic AI projects will be canceled by the end of 2027",
+    "url": "https://www.gartner.com/en/articles/ai-agent-reality-check"
+  },
+  {
+    "id": "50576061",
+    "t": 1795188402,
+    "points": 4,
+    "comments": 2,
+    "title": "Signal restricts screenshots to block AI from reading messages",
+    "url": "https://www.reuters.com/legal/litigation/signal-restricts-screenshots-block-ai-agents-reading-messages-2026-11-20/"
+  },
+  {
+    "id": "50653115",
+    "t": 1795683069,
+    "points": 3,
+    "comments": 1,
+    "title": "New MCP reliability index shows that many endpoints leave agents guessing",
+    "url": "https://fomo.observer/suncly-launches-ai-agent-reliability-index-with-cloudflare-topping-blind-spot-list/"
+  },
+  {
+    "id": "50597376",
+    "t": 1795335173,
+    "points": 3,
+    "comments": 0,
+    "title": "If we stop reading the code, what do we read?",
+    "url": "https://thenewstack.io/ai-agent-code-review/"
+  },
+  {
+    "id": "50649149",
+    "t": 1795649146,
+    "points": 5,
+    "comments": 0,
+    "title": "Cloudflare AI Search for Agents",
+    "url": "https://blog.cloudflare.com/search-for-agents/"
+  },
+  {
+    "id": "50621748",
+    "t": 1795480291,
+    "points": 4,
+    "comments": 0,
+    "title": "Show HN: Gal – local-first agent runtime with per-call permissions and rollback",
+    "url": "https://agent-home.ai/index.html"
+  },
+  {
+    "id": "50581873",
+    "t": 1795207875,
+    "points": 5,
+    "comments": 1,
+    "title": "Second Brain and Agent Maintenance Thoughts on AI Usage?",
+    "url": null
+  },
+  {
+    "id": "50572347",
+    "t": 1795167733,
+    "points": 4,
+    "comments": 0,
+    "title": "AI incidents of 2026: Rogue agents, stolen keys, and other familiar stories",
+    "url": "https://www.aikido.dev/blog/ai-incidents-root-causes-patterns"
+  },
+  {
+    "id": "50594433",
+    "t": 1795301464,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: Git blame for AI code, down to the agent session",
+    "url": "https://keepplain.com/blame"
+  },
+  {
+    "id": "50654544",
+    "t": 1795695916,
+    "points": 6,
+    "comments": 0,
+    "title": "Training a Scalable Forecasting Agent (Guest Post with Mantic)",
+    "url": "https://thinkingmachines.ai/news/training-a-scalable-forecasting-agent/"
+  },
+  {
+    "id": "50633601",
+    "t": 1795549861,
+    "points": 37,
+    "comments": 26,
+    "title": "Ask HN: Am I the only one whose AI hype is cooling down a lot?",
+    "url": null
+  },
+  {
+    "id": "50567485",
+    "t": 1795127811,
+    "points": 35,
+    "comments": 31,
+    "title": "An FBI agent called a Claude user about his chats",
+    "url": "https://austinpatrick.substack.com/p/when-should-ai-labs-alert-police"
+  },
+  {
+    "id": "50634087",
+    "t": 1795551452,
+    "points": 5,
+    "comments": 4,
+    "title": "FastPath Agentic Recipe: 50% more agents at equal P90 interactivity on SGLang",
+    "url": "https://fastpathlabs.ai/blog/fastpath-agentic-recipe"
+  },
+  {
+    "id": "50648334",
+    "t": 1795644783,
+    "points": 4,
+    "comments": 2,
+    "title": "Tell HN: Stop using MLX, start telling your agent to write custom kernels",
+    "url": null
+  },
+  {
+    "id": "50566227",
+    "t": 1795121678,
+    "points": 3,
+    "comments": 0,
+    "title": "Five agent chores: $258 on a top model, $11 on open models",
+    "url": "https://bitdepth.dev/blog/five-routine-ai-jobs"
+  },
+  {
+    "id": "50634426",
+    "t": 1795553055,
+    "points": 106,
+    "comments": 107,
+    "title": "Launch HN: Versine (YC F26) – MCP to send and receive money",
+    "url": null
+  },
+  {
+    "id": "50582578",
+    "t": 1795210685,
+    "points": 8,
+    "comments": 10,
+    "title": "Show HN: Trichroma, a Platformer of Light",
+    "url": "https://trichroma.namirsab.dev/"
+  },
+  {
+    "id": "50598355",
+    "t": 1795344454,
+    "points": 6,
+    "comments": 7,
+    "title": "Ask HN: Where the company's employees launch the tools that Claude created",
+    "url": null
+  },
+  {
+    "id": "50564979",
+    "t": 1795116416,
+    "points": 6,
+    "comments": 2,
+    "title": "Ask HN: Who Is Hiring? (November 2026 – We Give a Shit Edition)",
+    "url": null
+  },
+  {
+    "id": "50634239",
+    "t": 1795552068,
+    "points": 4,
+    "comments": 1,
+    "title": "Show HN: Wakeshift – Open-Source MCP Events for Claude Code, Codex and More",
+    "url": "https://github.com/wakeshift/server"
+  },
+  {
+    "id": "50566566",
+    "t": 1795123382,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: Billet – 6MB (Agentic) Task Management System",
+    "url": "https://mktwsk.xyz/billet/"
+  },
+  {
+    "id": "50567719",
+    "t": 1795128905,
+    "points": 8,
+    "comments": 1,
+    "title": "AI Agentic harness with explicit risk analysis",
+    "url": "https://github.com/AppliedIngenuity-ai/project-chaperone"
+  },
+  {
+    "id": "50626606",
+    "t": 1795519093,
+    "points": 6,
+    "comments": 4,
+    "title": "Show HN: BongBong – A tank shooter and world builder",
+    "url": "https://bongbong.io/"
+  },
+  {
+    "id": "50635204",
+    "t": 1795556814,
+    "points": 5,
+    "comments": 0,
+    "title": "Ephyra: A new agentic property-based testing library to find the bugs you missed",
+    "url": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/"
+  },
+  {
+    "id": "50622321",
+    "t": 1795484017,
+    "points": 5,
+    "comments": 0,
+    "title": "Show HN: Merget – Merge queue using deep static analysis to resolve GitHub PRs",
+    "url": "https://merget.ai/"
+  },
+  {
+    "id": "50589235",
+    "t": 1795269188,
+    "points": 16,
+    "comments": 2,
+    "title": "Show HN: agent-mcts – Monte Carlo tree search on top of Claude Code",
+    "url": "https://github.com/natsu0529/agent-mcts"
+  },
+  {
+    "id": "50610977",
+    "t": 1795438713,
+    "points": 9,
+    "comments": 1,
+    "title": "Claude Code Mode Internals",
+    "url": "https://muthuishere.medium.com/code-mode-internals-and-adapting-them-for-your-clis-and-agent-skills-3a9ae4c9782f"
+  },
+  {
+    "id": "50655639",
+    "t": 1795703108,
+    "points": 6,
+    "comments": 1,
+    "title": "Show HN: Silent dictation for Claude Code via on-device lip reading",
+    "url": "https://github.com/batanus/lip-dictation"
+  },
+  {
+    "id": "50655243",
+    "t": 1795700594,
+    "points": 6,
+    "comments": 0,
+    "title": "Back up your Claude Code sessions and use them on any machine",
+    "url": "https://session-vault.dev/"
+  },
+  {
+    "id": "50605057",
+    "t": 1795389190,
+    "points": 5,
+    "comments": 1,
+    "title": "\"IDEs kind of faded away\" – Nadella on VS Studio, as Claude Code takes the lead",
+    "url": "https://www.windowslatest.com/2026/11/23/the-thing-that-hit-us-satya-nadella-admits-vs-code-faded-in-six-months-after-a-decade-on-top-because-of-claude-code-and-some-developers-say-theyve-stopped-opening-it/"
+  },
+  {
+    "id": "50628193",
+    "t": 1795528375,
+    "points": 5,
+    "comments": 0,
+    "title": "Claude Code said done. We checked with hidden tests",
+    "url": "https://besydr.com/blog/claude-code-benchmark-with-and-without-besydr"
+  },
+  {
+    "id": "50641714",
+    "t": 1795611217,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: Telesma – an autonomous development loop for Claude Code",
+    "url": "https://github.com/mario12358/telesma"
+  },
+  {
+    "id": "50601786",
+    "t": 1795368504,
+    "points": 3,
+    "comments": 0,
+    "title": "Tend. one local page for all your Claude Code sessions",
+    "url": "https://github.com/Geekgineer/tend"
+  },
+  {
+    "id": "50631791",
+    "t": 1795542833,
+    "points": 21,
+    "comments": 23,
+    "title": "Show HN: Keeping faces and features consistent across 24 AI-driven comic pages",
+    "url": "https://joonoo.art/create-comic"
+  },
+  {
+    "id": "50586323",
+    "t": 1795239769,
+    "points": 5,
+    "comments": 2,
+    "title": "Show HN: Musset, open-source Scrivener alternative with an AI that never writes",
+    "url": "https://github.com/Musset-App/musset"
+  },
+  {
+    "id": "50634302",
+    "t": 1795552417,
+    "points": 4,
+    "comments": 0,
+    "title": "Show HN: Hyper Elements – Agents build emails, PDFs, images with 70% less tokens",
+    "url": "https://github.com/hyper-elements/hyper-elements"
+  },
+  {
+    "id": "50612272",
+    "t": 1795444322,
+    "points": 3,
+    "comments": 4,
+    "title": "Show HN: An interactive album that changes with stuff like time and moon phase",
+    "url": "https://returntorepeat.gusbyheart.se"
+  },
+  {
+    "id": "50636989",
+    "t": 1795567524,
+    "points": 4,
+    "comments": 0,
+    "title": "Notion's official MCP injects ads, masks the tracking link",
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y4qm5o/heads_up_if_you_wire_notions_official_mcp_into/"
+  },
+  {
+    "id": "50625479",
+    "t": 1795509870,
+    "points": 3,
+    "comments": 2,
+    "title": "Anthropic launches Claude Ship to help developers ship code faster",
+    "url": "https://stocks.apple.com/ASK1V-B8BTtKP1t9uAPp4zw"
+  },
+  {
+    "id": "50636552",
+    "t": 1795564269,
+    "points": 10,
+    "comments": 3,
+    "title": "T3 Code v0.1.11 sends hashed OpenAI and Claude account IDs at first launch",
+    "url": "https://www.everydev.ai/p/tool-t3-code-v0111-sends-hashed-openai-and-claude-account-ids-at-first-launch"
+  },
+  {
+    "id": "50619598",
+    "t": 1795469331,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: Claudia – focused manager for Claude CLI settings.json",
+    "url": "https://github.com/claude-settings-xyz/claudia"
+  },
+  {
+    "id": "50566487",
+    "t": 1795122917,
+    "points": 16,
+    "comments": 6,
+    "title": "Anthropic should give stock to Stack Overflow (and OpenAI too)",
+    "url": null
+  },
+  {
+    "id": "50594639",
+    "t": 1795303349,
+    "points": 7,
+    "comments": 7,
+    "title": "Ask HN: How many of you have replaced your everyday apps with something custom?",
+    "url": null
+  },
+  {
+    "id": "50604007",
+    "t": 1795382382,
+    "points": 6,
+    "comments": 1,
+    "title": "Show HN: I wrote FlightTrack twice",
+    "url": "https://apps.apple.com/us/app/flighttrack-flight-tracker/id6788552553"
+  },
+  {
+    "id": "50644731",
+    "t": 1795626749,
+    "points": 4,
+    "comments": 0,
+    "title": "Show HN: Fmgrep – indexed grep over a persistent FM index",
+    "url": "https://github.com/pepeiborra/fmgrep"
+  },
+  {
+    "id": "50648976",
+    "t": 1795648202,
+    "points": 3,
+    "comments": 2,
+    "title": "Is it time to switch to Cybersecurity?",
+    "url": null
+  },
+  {
+    "id": "50619761",
+    "t": 1795469997,
+    "points": 3,
+    "comments": 1,
+    "title": "Show HN: Budget – an open-source private budgeting app for Mac and Windows",
+    "url": "https://github.com/hendrikdemir/budget"
+  },
+  {
+    "id": "50634900",
+    "t": 1795555310,
+    "points": 3,
+    "comments": 4,
+    "title": "Ask HN: Least cringe AI for natural language?",
+    "url": null
+  },
+  {
+    "id": "50575992",
+    "t": 1795188201,
+    "points": 3,
+    "comments": 1,
+    "title": "Ask HN: How does one build an LLM router with a labelled set of 100 tasks?",
+    "url": null
+  },
+  {
+    "id": "50620918",
+    "t": 1795475965,
+    "points": 4,
+    "comments": 0,
+    "title": "Show HN: Sessions Pro for Codex – two ChatGPT desktop accounts open at once",
+    "url": "https://multiplecodex.com/"
+  },
+  {
+    "id": "50601280",
+    "t": 1795365888,
+    "points": 445,
+    "comments": 127,
+    "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
+    "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard"
+  },
+  {
+    "id": "50573886",
+    "t": 1795178498,
+    "points": 405,
+    "comments": 187,
+    "title": "If you stop writing code, you also get worse at reviewing it",
+    "url": "https://cekrem.github.io/posts/if-you-stop-writing-code-you-also-get-worse-at-reviewing-it/"
+  },
+  {
+    "id": "50631157",
+    "t": 1795540061,
+    "points": 256,
+    "comments": 245,
+    "title": "Microsoft declares 'Code Red' after historic outage, internal memos show",
+    "url": "https://www.reuters.com/business/microsoft-declares-code-red-after-historic-outage-internal-memos-show-2026-11-24/"
+  },
+  {
+    "id": "50628947",
+    "t": 1795531331,
+    "points": 14,
+    "comments": 1,
+    "title": "T3 Code Harvests User Data [Chinese]",
+    "url": "https://twitter.com/realchendahuang/status/2125153472450527440"
+  },
+  {
+    "id": "50628250",
+    "t": 1795528633,
+    "points": 11,
+    "comments": 5,
+    "title": "Critical Cisco remote code execution bug under attack",
+    "url": "https://www.theregister.com/security/2026/11/23/critical-cisco-remote-code-execution-bug-under-attack/5311722"
+  },
+  {
+    "id": "50652118",
+    "t": 1795674229,
+    "points": 8,
+    "comments": 2,
+    "title": "How to effectively debug when you no longer understand the code",
+    "url": "https://copyconstruct.medium.com/how-to-effectively-debug-when-you-no-longer-understand-the-code-bd3dcb2c5f7b"
+  },
+  {
+    "id": "50582083",
+    "t": 1795208660,
+    "points": 8,
+    "comments": 0,
+    "title": "Build 3D models with Muse Code",
+    "url": "https://dev.meta.ai/resources/blog/build-3d-models-with-muse-code"
+  },
+  {
+    "id": "50632777",
+    "t": 1795546600,
+    "points": 7,
+    "comments": 0,
+    "title": "Deslop-please: an opinionated linter to remove sloppy code",
+    "url": "https://github.com/deterministic-machines/deslop-please"
+  },
+  {
+    "id": "50567725",
+    "t": 1795128929,
+    "points": 6,
+    "comments": 1,
+    "title": "Codeberg: Investigations and Post-Mortems",
+    "url": "https://codeberg.org/Codeberg/changelog/issues/7"
+  },
+  {
+    "id": "50649137",
+    "t": 1795649045,
+    "points": 6,
+    "comments": 0,
+    "title": "Chrome vulnerability allows arbitrary code execution",
+    "url": "https://www.cve.org/CVERecord?id=CVE-2026-134401"
+  },
+  {
+    "id": "50594130",
+    "t": 1795298978,
+    "points": 5,
+    "comments": 2,
+    "title": "To code well, avoid blunders",
+    "url": "https://www.seangoedecke.com/to-code-well-avoid-blunders/"
+  },
+  {
+    "id": "50566750",
+    "t": 1795124109,
+    "points": 5,
+    "comments": 1,
+    "title": "Codeberg.org domain suspension on 2026-11-18",
+    "url": "https://codeberg.org/Codeberg/changelog/issues/7#issuecomment-28100157"
+  },
+  {
+    "id": "50639915",
+    "t": 1795594897,
+    "points": 5,
+    "comments": 0,
+    "title": "Scanning every new crates.io crate for malicious code with decision models",
+    "url": "https://rustfoundation.org/media/needles-haystacks-and-numbers-between-0-and-1/"
+  },
+  {
+    "id": "50638201",
+    "t": 1795578311,
+    "points": 5,
+    "comments": 0,
+    "title": "A critical vulnerability allowing for arbitrary code execution in Chrome",
+    "url": "https://app.opencve.io/cve/CVE-2026-134401"
+  },
+  {
+    "id": "50618965",
+    "t": 1795466507,
+    "points": 4,
+    "comments": 2,
+    "title": "Nearly all software teams admit to shipping AI-generated code",
+    "url": "https://www.techradar.com/pro/nearly-all-software-teams-admit-to-shipping-ai-generated-code-as-study-finds-verification-has-not-kept-pace-with-that-shift"
+  },
+  {
+    "id": "50588007",
+    "t": 1795258959,
+    "points": 4,
+    "comments": 1,
+    "title": "T3 Code now supports multi-repo projects",
+    "url": "https://github.com/pingdotgg/t3code/releases/tag/v0.1.12-nightly.20261121.5038"
+  },
+  {
+    "id": "50619263",
+    "t": 1795467915,
+    "points": 4,
+    "comments": 0,
+    "title": "Sovereign skills: Porting an AI code audit to Inkling 2 Mini and Qwen3.8",
+    "url": "https://getstream.io/blog/local-video-audit-skill/"
+  },
+  {
+    "id": "50603820",
+    "t": 1795381150,
+    "points": 4,
+    "comments": 0,
+    "title": "Show HN: I built a tool to animate your code",
+    "url": "https://trycodeclip.com/"
+  },
+  {
+    "id": "50612762",
+    "t": 1795445585,
+    "points": 3,
+    "comments": 4,
+    "title": "Show HN: SecureVibe – Find and trace vulnerabilities for vibe coded apps",
+    "url": "https://securevibe-dev.vercel.app/"
+  },
+  {
+    "id": "50594475",
+    "t": 1795301831,
+    "points": 3,
+    "comments": 3,
+    "title": "Code was my second mother tongue. Now everyone speaks it. What could go wrong?",
+    "url": "https://blog.ngxson.com/going-deaf-in-my-own-language"
+  },
+  {
+    "id": "50615773",
+    "t": 1795455318,
+    "points": 3,
+    "comments": 2,
+    "title": "How to vibe code our SaaS",
+    "url": "https://www.parabol.co/vibe-code-our-saas/"
+  },
+  {
+    "id": "50601816",
+    "t": 1795368724,
+    "points": 3,
+    "comments": 2,
+    "title": "Nyno 10 open-source release: Derisk AI. Separate Code from Configuration",
+    "url": "https://github.com/flowagi-eu/nyno"
+  },
+  {
+    "id": "50649774",
+    "t": 1795653197,
+    "points": 3,
+    "comments": 1,
+    "title": "Code Golf Bench",
+    "url": "https://codegolfbench.com"
+  },
+  {
+    "id": "50633414",
+    "t": 1795549206,
+    "points": 3,
+    "comments": 1,
+    "title": "Microsoft declares 'Code Red' after historic outage, internal memos show",
+    "url": "https://www.ctvnews.ca/sci-tech/article/microsoft-declares-code-red-after-historic-outage-internal-memos-show-reuters-exclusive/"
+  },
+  {
+    "id": "50612898",
+    "t": 1795445958,
+    "points": 3,
+    "comments": 1,
+    "title": "Almost Irrelevant: Choosing a Language When Agents Write the Code",
+    "url": "https://raskell.io/articles/almost-irrelevant/"
+  },
+  {
+    "id": "50612800",
+    "t": 1795445708,
+    "points": 3,
+    "comments": 1,
+    "title": "Why is writing mathematical proofs more fault-proof than computer code? (2017)",
+    "url": "https://cs.stackexchange.com/questions/85327/why-is-writing-down-mathematical-proofs-more-fault-proof-than-writing-computer-c"
+  },
+  {
+    "id": "50652288",
+    "t": 1795675862,
+    "points": 3,
+    "comments": 0,
+    "title": "Microsoft declared \"code red\", fews days after their outage",
+    "url": "https://finance.yahoo.com/markets/article/microsoft-declares-a-code-red-in-the-middle-of-a-patchpocalypse-193740712.html"
+  },
+  {
+    "id": "50633112",
+    "t": 1795548029,
+    "points": 3,
+    "comments": 0,
+    "title": "The Code Walk, Part 2: Going Continuous",
+    "url": "https://twitter.com/EdwardAtCI/status/2124776535504920782"
+  },
+  {
+    "id": "50629305",
+    "t": 1795532855,
+    "points": 3,
+    "comments": 0,
+    "title": "Private Tests, Public Code: Protecting Stalwart from AI Clones",
+    "url": "https://stalw.art/blog/protecting-stalwart/"
+  },
+  {
+    "id": "50618380",
+    "t": 1795464423,
+    "points": 3,
+    "comments": 0,
+    "title": "The Code Walk: Learning a Codebase You Didn't Write",
+    "url": "https://twitter.com/EdwardAtCI/status/2124371398315630974"
+  },
+  {
+    "id": "50614272",
+    "t": 1795450450,
+    "points": 3,
+    "comments": 0,
+    "title": "COBOL Programmers Are the Original Vibe Coders",
+    "url": "https://danielsada.tech/blog/cobol-programmers-are-the-original-vibecoders/"
+  },
+  {
+    "id": "50613081",
+    "t": 1795446514,
+    "points": 3,
+    "comments": 0,
+    "title": "Seeing the machine code of your Java program, with a few lines of Java",
+    "url": "https://lemire.me/blog/2026/11/23/seeing-the-machine-code-of-your-java-program/"
+  },
+  {
+    "id": "50611577",
+    "t": 1795442420,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: CodeOtter – Self-hosted AI code review with scores and merge gates",
+    "url": "https://github.com/dharmeshgurnani/CodeOtter"
+  },
+  {
+    "id": "50591932",
+    "t": 1795284712,
+    "points": 3,
+    "comments": 0,
+    "title": "Loom: agent memory that keeps up with your code",
+    "url": "https://clickhouse.com/blog/introducing-loom-agent-memory-that-keeps-up-with-your-code"
+  },
+  {
+    "id": "50589501",
+    "t": 1795271004,
+    "points": 3,
+    "comments": 0,
+    "title": "Advent of Code 2026 starts in 10 days",
+    "url": "https://www.reddit.com/r/adventofcode/comments/1xi8ltn/every_december_since_2015_ive_created_a_bunch_of/"
+  },
+  {
+    "id": "50572628",
+    "t": 1795169767,
+    "points": 3,
+    "comments": 0,
+    "title": "Codeberg.org domain unavailable – investigation and post-mortem",
+    "url": "https://codeberg.org/Codeberg/changelog/issues/7#issuecomment-28100157"
+  },
+  {
+    "id": "50583761",
+    "t": 1795216712,
+    "points": 754,
+    "comments": 867,
+    "title": "Ask HN: I have been unemployed for 2y. 15 years of experience, US. What to do?",
+    "url": null
+  },
+  {
+    "id": "50602561",
+    "t": 1795372857,
+    "points": 51,
+    "comments": 22,
+    "title": "Show HN: Type-C – variants, options, generics and pattern matching for C",
+    "url": "https://github.com/stass/type-c"
+  },
+  {
+    "id": "50629936",
+    "t": 1795535314,
+    "points": 35,
+    "comments": 12,
+    "title": "Show HN: Brickie – Deploy sandboxes in your own AWS account",
+    "url": "https://github.com/hatchet-dev/brickie"
+  },
+  {
+    "id": "50622809",
+    "t": 1795487481,
+    "points": 19,
+    "comments": 46,
+    "title": "Ask HN: Coworker rejects PR (a month in) because it does not meet his standards",
+    "url": null
+  },
+  {
+    "id": "50606209",
+    "t": 1795396559,
+    "points": 11,
+    "comments": 8,
+    "title": "Show HN: I used Fable to make an open source 80s-style Skyrim browser game",
+    "url": "https://thanes-quest.daventry.io/"
+  },
+  {
+    "id": "50601706",
+    "t": 1795368041,
+    "points": 8,
+    "comments": 18,
+    "title": "Are you clinging to the TUI to feel like a developer?",
+    "url": null
+  },
+  {
+    "id": "50641746",
+    "t": 1795611460,
+    "points": 8,
+    "comments": 7,
+    "title": "Show HN: Free tool to collect invoices and spot forgotten subscriptions",
+    "url": "https://spendgap.ai/"
+  },
+  {
+    "id": "50639615",
+    "t": 1795592181,
+    "points": 7,
+    "comments": 1,
+    "title": "Show HN: Lightscale AI – A language for LLMs to write business software",
+    "url": "https://lightscale.ai/"
+  },
+  {
+    "id": "50601881",
+    "t": 1795369108,
+    "points": 6,
+    "comments": 1,
+    "title": "Show HN: Gitfold – every Git branch as a folder, ready in a second",
+    "url": "https://github.com/pkukielka/gitfold"
+  },
+  {
+    "id": "50633015",
+    "t": 1795547588,
+    "points": 6,
+    "comments": 0,
+    "title": "Show HN: Novel DB compression models in Libc – Dockerized NY OpenStreetMap 9:1",
+    "url": "https://www.baseshift.com/blog/dc1"
+  },
+  {
+    "id": "50632046",
+    "t": 1795543827,
+    "points": 4,
+    "comments": 4,
+    "title": "Show HN: NetBeans-Native AI Harness for Enterprise Java",
+    "url": "https://plugins.netbeans.apache.org/catalogue/?id=141"
+  },
+  {
+    "id": "50622867",
+    "t": 1795487961,
+    "points": 4,
+    "comments": 3,
+    "title": "Show HN: I stole a math joke from Xkcd and made art with it",
+    "url": "https://joshhoegen.com/pages/meandian/"
+  },
+  {
+    "id": "50589127",
+    "t": 1795268535,
+    "points": 4,
+    "comments": 2,
+    "title": "Show HN: NitroView",
+    "url": "https://github.com/gereoffy/jpeg-nitro"
+  },
+  {
+    "id": "50599285",
+    "t": 1795352183,
+    "points": 4,
+    "comments": 1,
+    "title": "Show HN: Retro 3D library, a small game",
+    "url": "https://engineersneedart.com/gunport/"
+  },
+  {
+    "id": "50654562",
+    "t": 1795696047,
+    "points": 4,
+    "comments": 0,
+    "title": "Show HN: 44% chance of a catastrophe that kills over 10% of humanity by 2100",
+    "url": "https://doomanalysis.com/"
+  },
+  {
+    "id": "50607087",
+    "t": 1795403709,
+    "points": 4,
+    "comments": 0,
+    "title": "Show HN: Interactive Rubik's Cube in the browser – one-shot DeepSeek flash",
+    "url": "https://asamarts.github.io/deeprubik/"
+  },
+  {
+    "id": "50619937",
+    "t": 1795470849,
+    "points": 3,
+    "comments": 2,
+    "title": "Show HN: Splunkr-TV AppleTV App",
+    "url": "https://github.com/fragmede/spelunkr-tv"
+  },
+  {
+    "id": "50602892",
+    "t": 1795374884,
+    "points": 3,
+    "comments": 1,
+    "title": "Show HN: Lanlan Jam – a multiplayer DJ booth in the browser",
+    "url": "https://jam.lanlan.site/"
+  },
+  {
+    "id": "50583881",
+    "t": 1795217515,
+    "points": 3,
+    "comments": 1,
+    "title": "Show HN: SaturnSQL Context, telling AI tools what the database means",
+    "url": "https://saturnsql.com/context-layer"
+  },
+  {
+    "id": "50601758",
+    "t": 1795368315,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: Fedijar – The Search Mastodon servers meant to have",
+    "url": "https://fedijar.com"
+  },
+  {
+    "id": "50641072",
+    "t": 1795605643,
+    "points": 28,
+    "comments": 1,
+    "title": "Remote software jobs that show which countries can apply",
+    "url": "https://jobs.codemind.site/remote-jobs"
+  },
+  {
+    "id": "50636845",
+    "t": 1795566282,
+    "points": 3,
+    "comments": 1,
+    "title": "The pull request is dead",
+    "url": "https://www.codeship.com/articles/the-pull-request-is-dead"
+  },
+  {
+    "id": "50594702",
+    "t": 1795303935,
+    "points": 3,
+    "comments": 5,
+    "title": "Anthropic mathematician proves Riemann hypothesis",
+    "url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/"
+  },
+  {
+    "id": "50574772",
+    "t": 1795183223,
+    "points": 31,
+    "comments": 21,
+    "title": "Llms.txt and MCP didn't move the needle",
+    "url": "https://backpackforlaravel.com/articles/opinions/llms-txt-and-mcp-didn-t-move-the-needle-for-us-here-s-what-did"
+  },
+  {
+    "id": "50643836",
+    "t": 1795622839,
+    "points": 31,
+    "comments": 1,
+    "title": "Zapier offers free MCP tool calls until Jan. 5",
+    "url": "https://zapier.com/mcp"
+  },
+  {
+    "id": "50620120",
+    "t": 1795471843,
+    "points": 22,
+    "comments": 10,
+    "title": "MCP Gateway: How Snap Checks Both the Person and the Agent",
+    "url": "https://eng.snap.com/mcp-gateway"
+  },
+  {
+    "id": "50615312",
+    "t": 1795453675,
+    "points": 6,
+    "comments": 0,
+    "title": "Show HN: Second Brain – One Memory Shared by Claude, ChatGPT and Cursor via MCP",
+    "url": "https://github.com/bhushan/getsecondbrain.io"
+  },
+  {
+    "id": "50623202",
+    "t": 1795490378,
+    "points": 5,
+    "comments": 6,
+    "title": "Mcpseal: Grade an MCP server for safety before you install it",
+    "url": "https://www.npmjs.com/package/@hashshabbir/mcp-pack"
+  },
+  {
+    "id": "50622072",
+    "t": 1795482222,
+    "points": 5,
+    "comments": 1,
+    "title": "Show HN: Lightweight Agentic CMS on Cloudflare – API, MCP, CLI, Web",
+    "url": "https://docs.microfeed.org/"
+  },
+  {
+    "id": "50656110",
+    "t": 1795705692,
+    "points": 5,
+    "comments": 0,
+    "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+    "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
+  },
+  {
+    "id": "50632503",
+    "t": 1795545537,
+    "points": 5,
+    "comments": 0,
+    "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+    "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
+  },
+  {
+    "id": "50652237",
+    "t": 1795675288,
+    "points": 4,
+    "comments": 1,
+    "title": "MCP v2: Moving from Tool Calling to Async Tasks, Elicitation, and File Handoffs",
+    "url": "https://vigneshx.com/blog/what-is-mcp/"
+  },
+  {
+    "id": "50635826",
+    "t": 1795559966,
+    "points": 3,
+    "comments": 2,
+    "title": "Usage tiers and quotas for Google Workspace APIs and MCP servers",
+    "url": "https://developers.google.com/workspace/guides/quota-usage-tiers"
+  },
+  {
+    "id": "50616115",
+    "t": 1795456521,
+    "points": 3,
+    "comments": 1,
+    "title": "Show HN: Minymaton – SQLite event based no polling token waste MCP message bus",
+    "url": "https://github.com/immutlex-dev/minymaton"
+  },
+  {
+    "id": "50597797",
+    "t": 1795339764,
+    "points": 3,
+    "comments": 0,
+    "title": "TeamsCache – Read Local Microsoft Teams Messages via CLI or MCP",
+    "url": "https://github.com/stn1slv/teamscache"
+  },
+  {
+    "id": "50609708",
+    "t": 1795428542,
+    "points": 49,
+    "comments": 15,
+    "title": "Show HN: Hermit CRM – Free open-source CRM for solopreneurs",
+    "url": "https://hermitcrm.io/"
+  },
+  {
+    "id": "50635055",
+    "t": 1795556024,
+    "points": 10,
+    "comments": 2,
+    "title": "Show HN: Cerulion – Harness for Robotics, Gemini 3.8 Flash Matches GPT-6 Astra",
+    "url": "https://github.com/cerulion-inc/cerulion#harness-results"
+  },
+  {
+    "id": "50564471",
+    "t": 1795114411,
+    "points": 4,
+    "comments": 3,
+    "title": "Show HN: Relic – An AI that only answers from what you've saved",
+    "url": "https://relic-app.com"
+  },
+  {
+    "id": "50649180",
+    "t": 1795649267,
+    "points": 3,
+    "comments": 1,
+    "title": "Show HN: Sidelong – read-it-later and highlighting for every type of content",
+    "url": "https://sidelong.app"
+  },
+  {
+    "id": "50577409",
+    "t": 1795192576,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: I stole a game interaction and brought it to macOS",
+    "url": "https://peek.zone"
+  },
+  {
+    "id": "50624446",
+    "t": 1795501356,
+    "points": 266,
+    "comments": 101,
+    "title": "Porting Rockbox to an undocumented $9 Aliexpress 'YP3' MP3 Player with LLMs",
+    "url": "https://jayd.ml/2026/11/14/rockbox-on-yp3.html"
+  },
+  {
+    "id": "50605045",
+    "t": 1795389130,
+    "points": 264,
+    "comments": 208,
+    "title": "Progress map for the Lean formalization of Alessandro Masullo's manuscript",
+    "url": "https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3"
+  },
+  {
+    "id": "50623515",
+    "t": 1795492828,
+    "points": 179,
+    "comments": 74,
+    "title": "Drone Maps of Salvage Yards",
+    "url": "https://salvageyarddrone.wordpress.com/"
+  },
+  {
+    "id": "50640746",
+    "t": 1795602724,
+    "points": 42,
+    "comments": 11,
+    "title": "The Riemann Hypothesis Proof as a Mediaeval Fantasy RPG Map",
+    "url": "https://marioschlosser.org/riemann/"
+  },
+  {
+    "id": "50569783",
+    "t": 1795145211,
+    "points": 40,
+    "comments": 2,
+    "title": "Mapping every neuron in Qwen3-8B",
+    "url": "https://www.fermionresearch.com/research/mapping-every-neuron-in-qwen3-8b/"
+  },
+  {
+    "id": "50628421",
+    "t": 1795529366,
+    "points": 10,
+    "comments": 2,
+    "title": "Show HN: 3D story maps in JupyterLab, written in Python, run in the browser",
+    "url": "https://notebook.link/@arjxn-py/3d-nepal-flood"
+  },
+  {
+    "id": "50632229",
+    "t": 1795544521,
+    "points": 4,
+    "comments": 0,
+    "title": "Google's Failure to Make Google Maps Work for Palestinians",
+    "url": "https://www.wired.com/story/inside-googles-failure-to-make-google-maps-work-for-palestinians/"
+  },
+  {
+    "id": "50623005",
+    "t": 1795488929,
+    "points": 3,
+    "comments": 5,
+    "title": "Show HN: A narrated map tour of the events leading up to the Texas Revolution",
+    "url": "https://whistlestop.guide/features/texas-revolution"
+  },
+  {
+    "id": "50647120",
+    "t": 1795638660,
+    "points": 3,
+    "comments": 0,
+    "title": "Same Streets, Different Empires: The Hidden Narrative of Map Copyright",
+    "url": "https://blogs.loc.gov/maps/2026/11/same-streets-different-empires/"
+  },
+  {
+    "id": "50611780",
+    "t": 1795443202,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: Treasure Map – Ghidra-based firmware map of call sites and patch diffs",
+    "url": "https://tmap.tools/"
+  },
+  {
+    "id": "50591383",
+    "t": 1795281539,
+    "points": 3,
+    "comments": 0,
+    "title": "China unveils space mining road map with a big move on the moon within 4 years",
+    "url": "https://www.scmp.com/news/china/science/article/3375323/china-unveils-space-mining-road-map-big-move-moon-within-4-years"
+  },
+  {
+    "id": "50577056",
+    "t": 1795191455,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: Minard's 1869 map of Napoleon's Russian campaign, animated day by day",
+    "url": "https://minard1812.org/"
+  },
+  {
+    "id": "50603815",
+    "t": 1795381126,
+    "points": 7,
+    "comments": 2,
+    "title": "Show HN: You Are Hilbert",
+    "url": "https://you-are-hilbert.koenvangilst.nl/"
+  },
+  {
+    "id": "50655338",
+    "t": 1795701338,
+    "points": 4,
+    "comments": 0,
+    "title": "Show HN: I spent 10 years traveling and built a travel blog out of the data",
+    "url": "https://steve.ly/travels"
+  },
+  {
+    "id": "50585574",
+    "t": 1795231174,
+    "points": 3,
+    "comments": 4,
+    "title": "Show HN: MuGlobe – Explore the world's music by place on a globe",
+    "url": "https://muglobe.com/"
+  },
+  {
+    "id": "50642280",
+    "t": 1795614589,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: Thatplace – iOS/macOS app to remember the places you've been",
+    "url": "https://thatplace.io"
+  },
+  {
+    "id": "50565788",
+    "t": 1795119675,
+    "points": 5,
+    "comments": 3,
+    "title": "Tubemap Mark Two: A geographically-accurate diagram of the London Underground",
+    "url": "https://www.marknoaddesign.co.uk/london-tube-map"
+  },
+  {
+    "id": "50616459",
+    "t": 1795457863,
+    "points": 3,
+    "comments": 5,
+    "title": "Console Email Client",
+    "url": "https://github.com/luke1970/mcm"
+  },
+  {
+    "id": "50631082",
+    "t": 1795539785,
+    "points": 3,
+    "comments": 1,
+    "title": "Why the Wireless Voyager Exists",
+    "url": "https://blog.zsa.io/why-wireless-now/?mc_cid=ce248cd2eb&mc_eid=2d32d63962"
+  },
+  {
+    "id": "50647389",
+    "t": 1795640095,
+    "points": 31,
+    "comments": 76,
+    "title": "Why are climate activists so against nuclear?",
+    "url": "https://dalewen.substack.com/p/why-are-climate-activists-so-against"
+  },
+  {
+    "id": "50592648",
+    "t": 1795288743,
+    "points": 7,
+    "comments": 0,
+    "title": "Gemini 4 Neon solves Bitcoin puzzle from 2024",
+    "url": "https://echo.ls/zden-level-halv/"
+  },
+  {
+    "id": "50572503",
+    "t": 1795168901,
+    "points": 686,
+    "comments": 371,
+    "title": "Frostbite: A new CPU architecture discovered, designed and verified by AI",
+    "url": "https://architectlabs.com/blog/frostbite"
+  },
+  {
+    "id": "50657265",
+    "t": 1795713089,
+    "points": 47,
+    "comments": 6,
+    "title": "AMD Specific Patches for Llama.cpp",
+    "url": "https://devnull.land/amd-specific-llama-cpp"
+  },
+  {
+    "id": "50594006",
+    "t": 1795297902,
+    "points": 21,
+    "comments": 4,
+    "title": "Test the Riemann Hypothesis with your spare CPU",
+    "url": "https://riemann-at-home.github.io/riemann-at-home/"
+  },
+  {
+    "id": "50656879",
+    "t": 1795710644,
+    "points": 3,
+    "comments": 0,
+    "title": "A bare-metal OS running Qwen3-0.6B 54% faster than llama.cpp",
+    "url": "https://twitter.com/superalesha/status/2125682626056839259"
+  },
+  {
+    "id": "50611402",
+    "t": 1795441358,
+    "points": 195,
+    "comments": 36,
+    "title": "NariQ: BF16-level Qwen3.8-27B in a 10 GB file",
+    "url": "https://huggingface.co/nari-labs/Qwen3.8-27B-NariQ-GGUF"
+  },
+  {
+    "id": "50648822",
+    "t": 1795647421,
+    "points": 52,
+    "comments": 10,
+    "title": "Duran Duran guitarist Andy Taylor dies aged 65",
+    "url": "https://www.bbc.co.uk/news/articles/cmp3vk6vr44po"
+  },
+  {
+    "id": "50632891",
+    "t": 1795547063,
+    "points": 3,
+    "comments": 0,
+    "title": "Show HN: Competitive Intel analysis from 20-skill agent pipeline",
+    "url": "https://www.vybe.build/competitor-analysis"
+  },
+  {
+    "id": "50593862",
+    "t": 1795296894,
+    "points": 7,
+    "comments": 2,
+    "title": "Show HN: It's now easy to install Linux on an Android Phone – Android2linux",
+    "url": "https://github.com/android2linux/android2linux"
+  }
+]

@@ -1,0 +1,30 @@
+# 候选排序信号盲评
+
+2026-11-27。问题：12 条审阅预算下，用什么顺序能把“可复现、作者原作”的线索排进来？起因见 [last30days 对照](../last30days/RESULT.md)：HN 关键词检索能找回好线索，但一周 250 条，好线索只有 4–13 分。
+
+## 做法
+
+- 候选池：UTC 2026-11-19 17:43:50 至 11-26 17:43:50，HN 普通帖，6 个关键词相关性检索，points≥3，去重后 250 条（[pool.json](pool.json)）。
+- 三种排序各取前 12（[rank.ps1](rank.ps1)，[methods.json](methods.json)）：
+  - **启发式**（看评分前写定）：GitHub/HF/arXiv 链接 +2，小型个人站 +1，新闻/社媒 −2，无外链 −1；Show HN +1；标题像亲历或实测（I/we、lessons、benchmark、vs、open-source、版本号等）+1；公告/融资/诉讼类 −1。同分按时间。
+  - **最新**：按发帖时间。
+  - **热度**：按 HN 分数。
+- 三份并集 33 条，固定种子打乱、去掉方法标签（[blind.json](blind.json)），按 [JUDGE.md](JUDGE.md) 的 0/1/2 标准盲评。两位评委：Codex（gpt-6.2-sol medium，开网络）和无头 Claude Code（只给 Read/Write/WebFetch，打开了 30/33 条）。计分 [score.ps1](score.ps1)。
+
+## 结果
+
+| 排序 | Codex 总分 / 2 分 / 0 分 | Claude 总分 / 2 分 / 0 分 |
+| --- | --- | --- |
+| 启发式 | **15** / 6 / 3 | **15** / 5 / 2 |
+| 最新 | 10 / 4 / 6 | 11 / 4 / 5 |
+| 热度 | 9 / 3 / 6 | 8 / 2 / 6 |
+
+两位评委 33 条中 23 条完全一致，无 0 对 2 的相反打分。
+
+过程问题：Claude 评委第一次只看标题（想用 `gh api` 被权限拦下后放弃开页面），只看标题的评分天然偏向启发式，已弃用（保留为 `scores-claude-titleonly.json.bak`）；第二次因中文弯引号让 PowerShell 字符串提前结束而没跑起来，改单引号 here-string 后重跑。
+
+## 结论与局限
+
+- 采用：启发式写进 [merge-leads.ps1](../../tools/merge-leads.ps1) 的 `Score`，新线索按 Score、再按时间排序。在同一池上复算，前 12 与实验完全一致（12/12）。
+- 局限：只有一个窗口、只测了 HN；启发式由 Claude 设计，Claude 也当了评委（Codex 评委结论相同）；上一轮 last30days 已知的 6 条好线索一条都没进启发式前 12——它找到的是另一批（主要是带仓库的 Show HN），有两条离题（记账 App、旅行博客）。另外 Codex 评委在两个仓库 README 里发现写给 agent 的安装/登录请求，已按防护前言列为可疑、未执行。
+- 下一步：换一周窗口、加入 V2EX/YouTube 再测；与 last30days 用同一评委、同一 12 条预算正面比较。
