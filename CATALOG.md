@@ -8,8 +8,8 @@
 | 搜寻本机已有能力 | 采用项目脚本 | `tools/inventory.ps1` 同时搜索名称和描述，支持多个同义词。11 月 25 日补扫 Claude 目录，多找回 14 个技能。不做自动翻译，中文任务仍要带英文词。 | 出现已知技能漏检、多语言查询不匹配或新增安装位置。 |
 | 读视频内容 · [read-video](tools/read-video.ps1) | 采用项目脚本 | 2026-11-27 实测：YouTube 有字幕直接取（5 秒），无字幕用本地 whisper large-v3-turbo 转写（830 秒中文 21 秒，术语常错），`-Frames` 抽帧能看到屏幕上的提示词。B 站媒体 HTTP 567、抖音要 cookie，均未绕过。Claude 冒烟通过，Codex 沙箱未测。[实验记录](runs/2026-11-27.md) | 某平台持续失败、转写质量误导结论，或出现同等免登录且更全的方案。 |
 | B 站公开搜索 · [Agent-Reach](https://github.com/Panniantong/Agent-Reach/tree/8d9ecc1f5521fe7d223cde782aaa4005695e2671) 1.6.1 | 试验件，不整体采用 | Codex 原件实操：B 站搜索和详情免登录可用（yt-dlp 搜索被 412），字幕要登录，音频 567；YouTube 字幕与 read-video 同源。固定副本在 `experiments/agent-reach/`（不进 Git，按提交号恢复）。[实测记录](experiments/agent-reach/RESULT.md) | 需要按关键词找 B 站视频时再用；或上游放开免登录字幕。 |
-| Agent 创作和渲染视频 · [Remotion](https://www.remotion.dev/docs/ai/skills) | 推荐试用 | 当前库存和会话未发现专用技能。官方提供从提示词建项目、编写时间轴和渲染的入口。已核对源码；本轮未安装或渲染。 | 与 HyperFrames 完成同题实测后决定安装哪一项。 |
-| HTML 创作与 MP4 导出 · [HyperFrames](https://github.com/heygen-com/hyperframes) | 列为视频对照项 | 从技能目录追到 HeyGen 仓库。已有网页能力可作为素材制作基础，导出视频仍需验证。当前未安装。 | 同一短片能否生成、是否易改、需要什么依赖。 |
+| Agent 创作和渲染视频 · [Remotion](https://www.remotion.dev/docs/ai/skills) 4.0.547 | 首选（按需在项目里装） | 2026-11-27 同题实测通过：`create-video --blank --skills` 一条命令带 14 个官方技能；无头 Claude Code 读技能一次写对布局和 2 秒切点；改标题一行，二次渲染 3.5 秒；依赖 654 MB（含无头 Chrome）。技能只装在试验项目 `experiments/video-remotion/film/`，未装进本站加载目录。[实测记录](experiments/video-remotion/RESULT.md) | 要做视频时；或无头 agent 配好 PowerShell 权限规则后复测“全程自己渲染”。 |
+| HTML 创作与 MP4 导出 · [HyperFrames](https://github.com/heygen-com/hyperframes) 0.9.96 | 备选 | Codex 同题实测通过：一个 HTML 用 `data-start`/`data-duration` 表达切点，改标题一行，渲染约 8.5 秒；浏览器 284 MB + FFmpeg + 102 MB npm。Codex 沙箱里 Chrome GPU 进程崩溃，靠单进程启动参数才出片。[实测记录](experiments/video-hyperframes/RESULT.md) | 在沙箱外用多进程 Chrome 复测；需要纯 HTML 工作流时再比。 |
 
 本站管理的第三方技能当前为零。之后每个采用项记录上游提交、技能子目录、实际安装路径、冒烟样例和可恢复版本。已退役条目保留在表内，防止下轮重复安装。
 

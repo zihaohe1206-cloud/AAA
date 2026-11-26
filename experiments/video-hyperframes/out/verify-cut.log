@@ -1,0 +1,8 @@
+﻿ffmpeg -v error -i out/observation-v1.mp4 -vf select=eq(n\,59)+eq(n\,60),crop=2:2:16:16,format=rgb24 -fps_mode passthrough -f rawvideo pipe:1
+frame 59 (1.966667 s) #0D2346
+frame 60 (2.000000 s) #D9A52C
+exit=0
+ffmpeg -v error -i out/observation-v2.mp4 -vf select=eq(n\,59)+eq(n\,60),crop=2:2:16:16,format=rgb24 -fps_mode passthrough -f rawvideo pipe:1
+frame 59 (1.966667 s) #0D2346
+frame 60 (2.000000 s) #D9A52C
+exit=0

@@ -8,6 +8,7 @@
 | yt-dlp | 2026.11.23，用户范围，`%LOCALAPPDATA%\Microsoft\WinGet\Packages\yt-dlp.yt-dlp_*`，2026-11-27 | `tools/read-video.ps1` 取视频信息、字幕、音频 | `winget install --id yt-dlp.yt-dlp -e --source winget --scope user` | `yt-dlp --version` | `winget uninstall --id yt-dlp.yt-dlp -e` |
 | FFmpeg | 9.1 full（Gyan），用户范围，同上目录，2026-11-27 | 音频转 16 kHz、抽帧 | `winget install --id Gyan.FFmpeg -e --source winget --scope user` | `ffmpeg -version` | `winget uninstall --id Gyan.FFmpeg -e` |
 | uv | 0.13.10，用户范围，同上目录，2026-11-27 | 还原 `tools/video` 的 Python 3.12 环境 | `winget install --id astral-sh.uv -e --source winget --scope user` | `uv --version` | `winget uninstall --id astral-sh.uv -e` |
+| Node.js | v26.13.1 LTS（npm 11.20.0），经 fnm 1.39.0 装在 `%APPDATA%\fnm\node-versions`，用户 PATH 加了 `%APPDATA%\fnm\aliases\default`，2026-11-27 | Remotion、HyperFrames 等 npm 工具 | `winget install --id Schniz.fnm -e --source winget`；`fnm install --lts`；把上述 default 目录加入用户 PATH。`OpenJS.NodeJS.LTS` 只有机器范围安装包，winget 报“找不到适用的安装程序” | `node --version` | 从用户 PATH 删该目录；`fnm uninstall 26.13.1`；`winget uninstall --id Schniz.fnm -e` |
 | 转写环境 | `tools/video/pyproject.toml` + `uv.lock`：faster-whisper 1.2.1、av<16、CUDA 12.9 cublas/cudnn wheel；模型缓存 `tools/video/.hf`（large-v3-turbo 约 1.6 GB） | 无字幕视频的本地语音转文字 | `cd tools/video; uv sync`（read-video 首次转写时自动执行） | `./tools/read-video.ps1 -Url <链接> -ForceTranscribe` | 删 `tools/video/.venv`、`tools/video/.hf` |
 
 2026-11-27：winget 装完后当前进程的 PATH 不会刷新，新开进程即可。Codex workspace-write 沙箱执行 WinGet 包目录里的 yt-dlp、uv 报 `Access is denied`，Codex 侧未测。

@@ -4,6 +4,16 @@
   <meta charset="utf-8">
   <title>每日技术观察</title>
   <style>
+    @font-face {
+      font-family: "Observation CJK";
+      src: local("Microsoft YaHei"), local("Noto Sans CJK SC");
+      font-weight: 400;
+    }
+    @font-face {
+      font-family: "Observation CJK";
+      src: local("Microsoft YaHei Bold"), local("Noto Sans CJK SC Bold");
+      font-weight: 700;
+    }
     html, body { margin: 0; }
     #main {
       position: relative;
@@ -14,7 +24,7 @@
       overflow: hidden;
       background: #10254a;
       color: #fff;
-      font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+      font-family: "Observation CJK", sans-serif;
     }
     #gold {
       position: absolute;
@@ -43,7 +53,7 @@
   </style>
 </head>
 <body>
-  <main id="main" data-composition-id="main" data-start="0"
+  <main id="main" data-composition-id="main" data-start="0" data-no-timeline
         data-width="1280" data-height="720" data-duration="5" data-fps="30">
     <div id="gold" class="clip" data-start="2" data-duration="3" data-track-index="0"></div>
     <h1 id="title" class="clip" data-start="0" data-duration="5" data-track-index="1">每日技术观察</h1>
