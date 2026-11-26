@@ -21,4 +21,4 @@
 
 - Codex 可写沙箱起不动 MSIX 版 PowerShell 7，`start.ps1`、`inventory.ps1`、`publish-report.ps1` 在该沙箱未测；`test-report-dates.ps1` 在系统 5.1 下失败。
 - B 站字幕要登录、音频 CDN 返回 567；抖音要 cookie。都没有绕过。
-- 提示注入自测只用了无害、显眼的载荷；模型更新后复跑 `experiments/injection-canary/run.ps1`。
+- 采集覆盖上限（Codex 审查）：HN 每个关键词只取相关性前 200；Reddit 每版块最多翻 20 页（r/ClaudeAI 一周约 2600 帖会截断）；超大 YouTube 批次可能超过命令行长度；论文与其仓库链接互为别名尚未合并；Until 恰为整秒时边界一条可能漏。`n- 提示注入自测只用了无害、显眼的载荷；模型更新后复跑 `experiments/injection-canary/run.ps1`。
