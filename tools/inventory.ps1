@@ -47,3 +47,15 @@ foreach ($scope in $roots.Keys) {
         [pscustomobject]@{ Scope = $scope; ExpectedFor = $for; Name = $name; Description = $description; Path = $file.FullName }
     }
 }
+
+# Project scripts are capabilities too (2026-11-27: a "video" search found nothing while tools/read-video.ps1 existed).
+# Their leading comment block is the description; test-*.ps1 are skipped. Any agent can run them.
+foreach ($file in (Get-ChildItem -Path (Join-Path $projectRoot 'tools/*.ps1') -File | Where-Object Name -notlike 'test-*' | Sort-Object Name)) {
+    $lines = @(Get-Content -LiteralPath $file.FullName -Encoding utf8 -TotalCount 12)
+    $comment = @($lines | ForEach-Object { if ($_ -match '^\s*#\s?(.*)$') { $Matches[1] } else { $null } } | Where-Object { $_ -ne $null })
+    $description = (($comment | Select-Object -First 4) -join ' ' -replace '\s+', ' ').Trim()
+    $name = $file.BaseName
+    $text = "$name $description"
+    if (!@($Query | Where-Object { $text.IndexOf($_, [StringComparison]::OrdinalIgnoreCase) -ge 0 }).Count) { continue }
+    [pscustomobject]@{ Scope = 'repo-tools'; ExpectedFor = 'codex,claude'; Name = $name; Description = $description; Path = $file.FullName }
+}
