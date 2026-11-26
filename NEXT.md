@@ -6,7 +6,6 @@
 
 - **Codex 沙箱跑不了 WinGet 装的 yt-dlp/uv/FFmpeg。** 根因：解压移入的 exe 没继承 `CodexSandboxUsers` 的 RX。一行修法见[依赖登记](DEPENDENCIES.md)，属改文件权限。同意后执行，再让 Codex 冒烟 `read-video.ps1`。
 - **Lockward（技能与 MCP 锁文件）。** 下载运行其 v0.2.3 发布包被权限分类器拒绝（项目 4 天、1 星）；同窗盲评两位评委都给 2 分。同意后：校验 checksums，在试验目录对 `experiments/video-remotion/film/.claude/skills` 做 lock→改一行→verify。
-- **判断类任务的 Codex 推理档位。** Codex 86% 时间在模型；同一 23 条盲评 low 比 medium 快 3.6 倍、一致度相当（[记录](experiments/agent-time/RESULT.md)）。medium 是用户 11 月 25 日定的。
 - **自由实验的权限规则文件。** [提案](experiments/permissions/PROPOSAL.md)；Claude 不能自改权限设置。
 - **下载即运行第三方代码由谁做。** 11 月 27 日 Claude 主会话两次因「运行刚下载的第三方程序/脚本」被自动模式分类器拒绝（Lockward 发布包、普查页面的 widget.js），而 Codex 在自己的沙箱里实操 Agent-Reach、HyperFrames、last30days 都顺利。把被拒的同一动作转给 Codex 等于绕过拦截，所以没做。可选：用户在权限规则里明确允许某类试跑，或规定这类原件实操默认派给 Codex 沙箱。
 ## 队列
