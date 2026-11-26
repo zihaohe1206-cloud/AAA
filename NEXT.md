@@ -11,13 +11,24 @@
 - 推理档按任务选，见 METHOD。
 - 第三方代码分来历处理，见 METHOD。按此规则 Lockward 来历不明，不实跑，只读源码；有需要时请用户自己运行。
 - 权限提案只能由用户自己应用。
+
+## 下期日报要带上的内容
+
+- **更正**：11 月 27 日日报写“项目继续使用已约定的默认档位”。当天用户改为推理档按任务选，判断类任务用 low，见 METHOD。
+- **可写的新证据**，按值得改变做法的程度排序：
+  - pstack 形式化验证技能原件实操后，采用了它生成的日报发布检查，三种独立破坏都抓到（[记录](experiments/pstack-fv/RESULT.md)）；
+  - 盲评标准先写死相关性，两位评委意见相反从 4 条降到 0（[记录](experiments/video-triage/RESULT.md)）；
+  - agent 改写会悄悄改语气和加推论，发布前应逐句对照原文（[记录](experiments/pstack-writing/RESULT.md)）。
+- 发布前按 METHOD 做原文对照。改了 `tools/publish-report.ps1` 就先跑 `verify-report-publication` 技能。
+
 ## 队列
 
 1. **每日先看新方向。** `./tools/discover.ps1 -Since <上面的截止> -Interest … -HNStories -Reddit -YouTube -OutDir runs/<日>`，再 `./tools/merge-leads.ps1 -Dir runs/<日>`，直接读 `merged.json` 前 12 条（账本未见过的在前，组内按 Score、时间；不要自己按 Score 重排）。用 `read-video.ps1` 读视频；派活提示词带防护前言（METHOD）。
 2. **排序复测。** 两个窗口都已盲评：11-19 至 11-26 胜 last30days（18 对 10），11-12 至 11-19 Score 排序 17/16 对按时间 2/4（[记录](experiments/rank-signal/RESULT.md)）。Reddit 加权已测，结论是不加（[记录](experiments/reddit-weight/RESULT.md)）：两种 Reddit 前 12 在严标准下只得 3–8 分，混合来源 Score 前 12 得 13–17 分。严标准复评 50 条后结论不变，两位评委意见相反 0 条。剩：换更多窗口复测。主题项中文误杀已查：今天 V2EX 漏了 token 额度、AntiGravity 两条，已补词并改用字母边界（"AI编程"这类紧贴汉字的写法原先匹配不到），两次盲评的前 12 不变。
-3. **同类标记、日报从 merged.json 取候选、回滚演练。** 分片与合并已完成并有断源重跑测试；AGENTS 每日第 3 步已改为从 merged.json 前 12 取材；剩同类关系标记（与采用决定分开记）、联网搜索 4 题预筛和回滚演练。现有 09:00 Codex 调度在验收前保持不动。
-4. **交接测验定期复跑。** 11 月 27 日两次各用 8 道新题测无历史会话，第二次专测当天新增的规则，Codex、Claude 两次都是 16/16（[记录](experiments/handoff-quiz/RESULT.md)）。大改文档后复跑，题目换成当期新增的规则。11 月 25 日的旧（`c1322bc`）新 METHOD 对照仍只在 Codex 做过。
-5. **复查本地检索。** 11 月 27 日已让 `inventory.ps1` 同时检索项目脚本（`repo-tools`）。中文单独查询仍会漏英文描述的能力；若要解决，试给描述加中文关键词或查询时自动带英文同义词，用旧新对照验证。
+3. **pstack 其余技能。** 11 月 27 日实测了两类：形式化验证技能采用，写作技能不采用。`cursor/plugins` 的 pstack 里还有 `create-verification-skill`、`maintain-formal-verification-skill`、`statechart`、`tdd`、`blast-radius` 等，按“这个任务需要什么输入、要产出什么”挑与本项目相关的，交 Codex 沙箱照原件实跑。
+4. **同类标记、日报从 merged.json 取候选、回滚演练。** 分片与合并已完成并有断源重跑测试；AGENTS 每日第 3 步已改为从 merged.json 前 12 取材；剩同类关系标记（与采用决定分开记）、联网搜索 4 题预筛和回滚演练。现有 09:00 Codex 调度在验收前保持不动。
+5. **交接测验定期复跑。** 11 月 27 日两次各用 8 道新题测无历史会话，第二次专测当天新增的规则，Codex、Claude 两次都是 16/16（[记录](experiments/handoff-quiz/RESULT.md)）。大改文档后复跑，题目换成当期新增的规则。11 月 25 日的旧（`c1322bc`）新 METHOD 对照仍只在 Codex 做过。
+6. **复查本地检索。** 11 月 27 日已让 `inventory.ps1` 同时检索项目脚本（`repo-tools`）。中文单独查询仍会漏英文描述的能力；若要解决，试给描述加中文关键词或查询时自动带英文同义词，用旧新对照验证。
 
 ## 已知缺口
 
