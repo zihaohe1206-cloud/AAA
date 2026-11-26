@@ -28,6 +28,10 @@
 
 抽帧图：[v1-1.9s](film/out/v1-1.9s.png)、[v1-2.1s](film/out/v1-2.1s.png)、[v1-3.0s](film/out/v1-3.0s.png)、[v2-3.0s](film/out/v2-3.0s.png)。
 
+## 复测：无头 agent 全程自己渲染
+
+规则改成 `PowerShell(npx remotion:*)`、`PowerShell(ffprobe:*)`、`PowerShell(ffmpeg:*)`（同时保留 Bash 版），让它把字幕改成“第三版：agent 自己渲染”并自己渲染、验收。32.6 秒、10 轮、0.288 美元：改 `src/Composition.tsx:58` 一行，渲染 `out/v3.mp4`（77,927 字节），ffprobe 5.000000 秒，看了 3.0 秒帧确认中文正常。两次给命令外面套计时（`$sw=…; npx …`、`Measure-Command { npx … }`）被拒，因为不以 `npx remotion` 开头；所以没有精确渲染耗时。结论：Windows 上给无头 Claude Code 授权要写 `PowerShell(...)` 规则，命令前缀必须原样匹配。[v3 抽帧](film/out/v3-3.0s.png)
+
 ## 判断
 
 作为 agent 视频工具好用：脚手架一条命令带技能，agent 一次写对布局和时序，改字只动一行，二次渲染 3.5 秒。代价是 654 MB 依赖和无头 Chrome。字幕在 2 秒处出现时位置正确（agent 自己担心的布局跳动没有发生）。

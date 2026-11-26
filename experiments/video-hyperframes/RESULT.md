@@ -72,6 +72,16 @@ ffmpeg -hide_banner -v error -xerror -y -ss 1.9 -i out/observation-v1.mp4 -map 0
 - 原始 CLI 命令到截图阶段后连续两个 30 秒心跳仍是 `framesCompleted=0`，随后中止。独立启动 Chrome Headless Shell 的 stderr 复现 `GPU process exited unexpectedly: exit_code=-1073741515` 和 `GPU process isn't usable. Goodbye.`，只加 `--disable-gpu` 仍有子进程崩溃。测试发现同一浏览器在单进程下能正常输出 DOM。最终用实验目录的 [`chrome-local.mjs`](chrome-local.mjs) 在启动时给 Puppeteer 加 `--disable-gpu`、`--in-process-gpu`、`--single-process` 并走 CDP 管道。发布包和上游源码未改动。这个启动方式把浏览器作业集中到单一进程，只用于本实验可信的本地 HTML。能正常启动多进程 Chrome 的环境可省略 `--import ./chrome-local.mjs`，本实验未在此类环境测试。[首次未完成渲染日志](out/render-v1-initial.log)
 - 首轮出片时 lint 有两项错误和一项警告，涉及空时间线未明确声明，以及字体家族缺少 `@font-face`。两版同时补上 `data-no-timeline` 和本地字体声明后，用 `--strict` 重渲并重新验收。最终 0 错误，保留一项 `font_face_local_only` 警告。把项目移到缺少上述字体的机器时，需重新核对字形。
 
+## Claude 补测：沙箱外（2026-11-27）
+
+在 Claude 的普通 PowerShell 里沿用 `environment.ps1`，改用公共 FFmpeg 9.1 full，不加 `--import ./chrome-local.mjs`，不加 `--workers 1 --no-browser-gpu`：
+
+```powershell
+node ./node_modules/hyperframes/bin/hyperframes.mjs render composition --output out/outside-sandbox.mp4 --format mp4 --fps 30 --strict
+```
+
+退出 0，CLI 报 `rendered in 5.9s`、`hardware gpu`，墙钟 7.68 秒；ffprobe：h264、1280×720、5.000000 秒。说明 GPU 进程崩溃只出现在 Codex 沙箱，正常环境不需要单进程变通。
+
 ## 作为 agent 视频工具的判断
 
 适合在渲染环境已验证的机器上做字幕、标题卡和简单分镜。这个样例用一个 HTML 就能表达布局和精确切点，第二版真正影响画面的改动只有一行，CLI 输出的阶段进度也能指出挂在何处。首次上手的主要成本是浏览器和 FFmpeg 的准备，以及这台 Windows 沙箱内耗时的 Chrome 启动排查。就本次证据，适合先在目标机器做一次短片冒烟，再让 agent 批量改文案和渲染。复杂动画、外部素材、并行 worker 和其他机器的可移植性尚未实测。

@@ -55,7 +55,7 @@ export const DailyObservation: React.FC = () => {
             textAlign: "center",
           }}
         >
-          今天试了两个视频工具
+          第三版：agent 自己渲染
         </Interactive.P>
       </AbsoluteFill>
     </>
