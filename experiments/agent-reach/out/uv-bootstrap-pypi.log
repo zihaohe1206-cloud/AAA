@@ -1,0 +1,34 @@
+﻿HTTP/1.1 200 OK from pypi.org elapsed=1.204s
+
+
+filename : uv-0.13.10-py3-none-win_amd64.whl
+url      : https://files.pythonhosted.org/packages/cf/e4/d0704c116ada58e8450890e2defaaf2f07e8d264cf94669210e0823fbcb2/u
+           v-0.13.10-py3-none-win_amd64.whl
+sha256   : d87b9cf8165f2b3cc596e856b5bf794da9cfad6d1b110ca9d87eed42a15b3684
+
+
+
+HTTP/1.1 200 OK from files.pythonhosted.org elapsed=1.286s
+Get-FileHash : 无法将“Get-FileHash”项识别为 cmdlet、函数、脚本文件或可运行程序的名称。请检查名称的拼写，如果包括路径，请确保路径正确，然后再试一次。
+所在位置 行:9 字符: 10
++     if ((Get-FileHash bin/uv-wheel.zip).Hash -ne $wheel.digests.sha25 ...
++          ~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Get-FileHash:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+找不到“ExtractToDirectory”的重载，参数计数为:“3”。
+所在位置 C:\program files\windowsapps\microsoft.powershell_7.7.0.0_x64__8wekyb3d8bbwe\Modules\Microsoft.PowerShell.Archive\
+Microsoft.PowerShell.Archive.psm1:1162 字符: 13
++             [System.IO.Compression.ZipFileExtensions]::ExtractToDirec ...
++             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodException
+    + FullyQualifiedErrorId : MethodCountCouldNotFindBest
+ 
+管道元素中的“&”后面的表达式生成无效的对象。该表达式必须生成命令名称、脚本块或 CommandInfo 对象。
+所在位置 行:14 字符: 7
++     & $uv --version
++       ~~~
+    + CategoryInfo          : InvalidOperation: (:) []，RuntimeException
+    + FullyQualifiedErrorId : BadExpression
+ 
+exit= elapsed=3.3072136s

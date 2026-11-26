@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach\\.venv\\Scripts\\agent-reach.exe",
+    "youtube",
+    "subtitle",
+    "https://www.youtube.com/watch?v=EwKCAgt4aKI",
+    "--lang",
+    "en,en-orig",
+    "--timeout",
+    "28"
+  ],
+  "cwd": "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach",
+  "elapsed_s": 9.219,
+  "exit": 0,
+  "ok": true,
+  "error": null,
+  "stdout": "youtube-EwKCAgt4aKI.subtitle.json",
+  "stderr": "youtube-EwKCAgt4aKI.subtitle.stderr.log"
+}

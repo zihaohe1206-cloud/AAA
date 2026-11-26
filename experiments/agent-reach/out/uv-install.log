@@ -1,0 +1,73 @@
+﻿.\bin\uv.exe : Resolved 47 packages in 5.08s
+所在位置 行:7 字符: 1
++ .\bin\uv.exe --no-config --color never pip install --python .venv/Scr ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Resolved 47 packages in 5.08s:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+   Building qrcode-terminal==0.8
+   Building agent-reach @ file:///C:/Users/18316/Desktop/AAA/experiments/agent-reach/src
+Downloading lxml (3.8MiB)
+Downloading pillow (6.9MiB)
+Downloading pygments (1.2MiB)
+Downloading pywin32 (6.6MiB)
+Downloading pycryptodomex (1.7MiB)
+Downloading yt-dlp (3.0MiB)
+ Downloaded pygments
+ Downloaded pycryptodomex
+ Downloaded yt-dlp
+ Downloaded lxml
+      Built qrcode-terminal==0.8
+ Downloaded pillow
+ Downloaded pywin32
+      Built agent-reach @ file:///C:/Users/18316/Desktop/AAA/experiments/agent-reach/src
+Prepared 47 packages in 2.35s
+Installed 47 packages in 527ms
+ + agent-reach==1.6.1 (from file:///C:/Users/18316/Desktop/AAA/experiments/agent-reach/src)
+ + aiohappyeyeballs==2.7.1
+ + aiohttp==3.14.5
+ + aiosignal==1.4.0
+ + apscheduler==3.11.3
+ + attrs==26.1.0
+ + beautifulsoup4==4.15.0
+ + bilibili-api-python==17.4.2
+ + bilibili-cli==0.6.2
+ + brotli==1.2.1
+ + browser-cookie3==0.20.1
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + colorama==0.4.6
+ + frozenlist==1.8.0
+ + idna==3.20
+ + loguru==0.7.3
+ + lxml==6.1.3
+ + lz4==4.4.5
+ + markdown-it-py==4.3.0
+ + mdurl==0.1.2
+ + multidict==7.2.1
+ + mutagen==1.48.1
+ + pillow==13.0.0
+ + propcache==0.5.4
+ + pycryptodomex==3.24.2
+ + pygments==2.21.0
+ + pyjwt==2.15.1
+ + pywin32==312
+ + pyyaml==6.0.3
+ + qrcode==8.2
+ + qrcode-terminal==0.8
+ + requests==2.32.5
+ + rich==15.0.0
+ + shadowcopy==0.0.4
+ + soupsieve==4.1.3
+ + typing-extensions==4.16.0
+ + tzdata==2026.6
+ + tzlocal==5.4.5
+ + urllib3==2.8.0
+ + websockets==17.4
+ + win32-setctime==1.2.1
+ + wmi==1.5.1
+ + yarl==1.25.1
+ + yt-dlp==2026.8.19
+ + yt-dlp-ejs==0.8.0
+exit=0 elapsed=8.8568015s

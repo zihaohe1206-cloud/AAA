@@ -1,0 +1,13 @@
+{
+  "argv": [
+    "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach\\.venv\\Scripts\\agent-reach.exe",
+    "channels"
+  ],
+  "cwd": "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach",
+  "elapsed_s": 1.484,
+  "exit": 0,
+  "ok": true,
+  "error": null,
+  "stdout": "channels.json",
+  "stderr": "channels.stderr.log"
+}

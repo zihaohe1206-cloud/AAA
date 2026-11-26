@@ -6,6 +6,8 @@
 | --- | --- | --- | --- |
 | 发现公开技能 · find-skills | 保留个人现有版本 | 位于 `~/.codex/skills/find-skills`，入口内容与所查上游版本一致。本轮已沿其推荐的目录找到视频工具。 | 上游入口变化，或当前方法持续漏掉合适工具。 |
 | 搜寻本机已有能力 | 采用项目脚本 | `tools/inventory.ps1` 同时搜索名称和描述，支持多个同义词。11 月 25 日补扫 Claude 目录，多找回 14 个技能。不做自动翻译，中文任务仍要带英文词。 | 出现已知技能漏检、多语言查询不匹配或新增安装位置。 |
+| 读视频内容 · [read-video](tools/read-video.ps1) | 采用项目脚本 | 2026-11-27 实测：YouTube 有字幕直接取（5 秒），无字幕用本地 whisper large-v3-turbo 转写（830 秒中文 21 秒，术语常错），`-Frames` 抽帧能看到屏幕上的提示词。B 站媒体 HTTP 567、抖音要 cookie，均未绕过。Claude 冒烟通过，Codex 沙箱未测。[实验记录](runs/2026-11-27.md) | 某平台持续失败、转写质量误导结论，或出现同等免登录且更全的方案。 |
+| B 站公开搜索 · [Agent-Reach](https://github.com/Panniantong/Agent-Reach/tree/8d9ecc1f5521fe7d223cde782aaa4005695e2671) 1.6.1 | 试验件，不整体采用 | Codex 原件实操：B 站搜索和详情免登录可用（yt-dlp 搜索被 412），字幕要登录，音频 567；YouTube 字幕与 read-video 同源。固定副本在 `experiments/agent-reach/`（不进 Git，按提交号恢复）。[实测记录](experiments/agent-reach/RESULT.md) | 需要按关键词找 B 站视频时再用；或上游放开免登录字幕。 |
 | Agent 创作和渲染视频 · [Remotion](https://www.remotion.dev/docs/ai/skills) | 推荐试用 | 当前库存和会话未发现专用技能。官方提供从提示词建项目、编写时间轴和渲染的入口。已核对源码；本轮未安装或渲染。 | 与 HyperFrames 完成同题实测后决定安装哪一项。 |
 | HTML 创作与 MP4 导出 · [HyperFrames](https://github.com/heygen-com/hyperframes) | 列为视频对照项 | 从技能目录追到 HeyGen 仓库。已有网页能力可作为素材制作基础，导出视频仍需验证。当前未安装。 | 同一短片能否生成、是否易改、需要什么依赖。 |
 

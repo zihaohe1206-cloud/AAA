@@ -1,0 +1,43 @@
+{
+  "ok": true,
+  "schema_version": "1",
+  "data": {
+    "video": {
+      "id": "BV1h3W76wEem",
+      "bvid": "BV1h3W76wEem",
+      "aid": 117580048108571,
+      "title": "Claude(Code)桌面APP，保姆级全攻略，一期视频精通，顶级Agent软件长什么样？",
+      "description": "最近Claude桌面端（Claude Desktop） 有了一大波功能更新。随着一步步的迭代，它已经把 Claude Code 的编程、Claude Design 的设计，以及 Claude Cowork 的办公等核心能力，全部收入了同一个桌面客户端，特别是Claude Code已经从原本黑乎乎的命令行工具，进化成了桌面客户端的完全体形态。再搭配上超强的Opus5.5 模型，已经能称得上是地表顶级的Agent工具。",
+      "duration_seconds": 2834,
+      "duration": "47:14",
+      "url": "https://www.bilibili.com/video/BV1h3W76wEem",
+      "owner": {
+        "id": "316183842",
+        "name": "技术爬爬虾"
+      },
+      "stats": {
+        "view": 462052,
+        "danmaku": 179,
+        "like": 14354,
+        "coin": 6423,
+        "favorite": 13835,
+        "share": 5611
+      }
+    },
+    "subtitle": {
+      "available": false,
+      "format": "plain",
+      "text": "",
+      "items": []
+    },
+    "ai_summary": "",
+    "comments": [],
+    "related": [],
+    "warnings": [
+      {
+        "code": "subtitle_unavailable",
+        "message": "获取字幕失败"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "argv": [
+    "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach\\.venv\\Scripts\\python.exe",
+    "-c",
+    "\nimport asyncio\nimport json\nimport sys\n\nfrom bili_cli.client import search_video\n\ndef audit(event, args):\n    if event == 'socket.getaddrinfo':\n        print(f'DNS: {args[0]}', file=sys.stderr)\n\nsys.addaudithook(audit)\nitems = asyncio.run(search_video(sys.argv[1]))\nkeys = ('type', 'id', 'aid', 'bvid', 'title', 'author', 'play', 'duration', 'arcurl', 'url')\nprint(json.dumps([{k: item[k] for k in keys if k in item} for item in items[:5]], ensure_ascii=False))\n",
+    "Claude Code 技能"
+  ],
+  "cwd": "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach",
+  "elapsed_s": 2.609,
+  "exit": 0,
+  "ok": null,
+  "error": null,
+  "stdout": "bilibili-search-native-fields.json",
+  "stderr": "bilibili-search-native-fields.stderr.log"
+}

@@ -1,0 +1,17 @@
+[project]
+name = "aaa-video"
+version = "0.1.0"
+description = "Local speech-to-text for tools/read-video.ps1"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "faster-whisper==1.2.1",
+    # faster-whisper 1.2.1 passes metadata_errors= to av.open, removed in PyAV 16+
+    "av>=15,<16",
+    # versions verified on Windows 2026-11-27 (RTX 5080 Laptop); newer cublas has no win wheel
+    "nvidia-cublas-cu12==12.9.2.10",
+    "nvidia-cudnn-cu12==9.28.1.4",
+]
+
+[tool.uv]
+package = false
+required-environments = ["sys_platform == 'win32' and platform_machine == 'AMD64'"]

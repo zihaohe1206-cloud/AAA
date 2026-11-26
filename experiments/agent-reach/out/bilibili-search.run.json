@@ -1,0 +1,19 @@
+{
+  "argv": [
+    "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach\\.venv\\Scripts\\agent-reach.exe",
+    "bilibili",
+    "search",
+    "Claude Code 技能",
+    "--limit",
+    "5",
+    "--timeout",
+    "28"
+  ],
+  "cwd": "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach",
+  "elapsed_s": 10.453,
+  "exit": 0,
+  "ok": true,
+  "error": null,
+  "stdout": "bilibili-search.json",
+  "stderr": "bilibili-search.stderr.log"
+}

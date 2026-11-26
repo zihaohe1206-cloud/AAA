@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach\\.venv\\Scripts\\agent-reach.exe",
+    "bilibili",
+    "read",
+    "BV1dvK16BEki",
+    "--timeout",
+    "28"
+  ],
+  "cwd": "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach",
+  "elapsed_s": 3.188,
+  "exit": 0,
+  "ok": true,
+  "error": null,
+  "stdout": "bilibili-5.info.json",
+  "stderr": "bilibili-5.info.stderr.log"
+}

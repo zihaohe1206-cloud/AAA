@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach\\.venv\\Scripts\\agent-reach.exe",
+    "bilibili",
+    "subtitle",
+    "BV1h3W76wEem",
+    "--timeout",
+    "28"
+  ],
+  "cwd": "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach",
+  "elapsed_s": 3.657,
+  "exit": 1,
+  "ok": false,
+  "error": {
+    "code": "NEED_LOGIN",
+    "message": "Bilibili is not logged in",
+    "hint": "Bilibili subtitles need a login. Ask the user to run `agent-reach login bilibili` and scan the QR code themselves; never log in on their behalf."
+  },
+  "stdout": "bilibili-1.subtitle.json",
+  "stderr": "bilibili-1.subtitle.stderr.log"
+}

@@ -1,0 +1,14 @@
+{
+  "argv": [
+    "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach\\.venv\\Scripts\\python.exe",
+    "-c",
+    "from agent_reach.runtime import state; from agent_reach.runtime.sessions import has_login_state; from importlib.util import find_spec; assert not has_login_state('bili-cli'); assert 'no_browser_cookies' in find_spec('browser_cookie3').origin; state.mutate(lambda s: s.setdefault('session_reuse', {}).setdefault('bilibili', {}).update(blocked=True)); assert state.load()['session_reuse']['bilibili']['blocked'] is True; print('Browser reuse disabled in isolated state; no saved Bilibili credential; browser-cookie3 guard found')"
+  ],
+  "cwd": "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach",
+  "elapsed_s": 0.203,
+  "exit": 0,
+  "ok": null,
+  "error": null,
+  "stdout": "bilibili-isolation.stdout",
+  "stderr": "bilibili-isolation.stderr.log"
+}

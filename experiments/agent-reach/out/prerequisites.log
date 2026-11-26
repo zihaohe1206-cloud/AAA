@@ -1,0 +1,55 @@
+﻿Get-Command : 无法将“ffmpeg”项识别为 cmdlet、函数、脚本文件或可运行程序的名称。请检查名称的拼写，如果包括路径，请确保路径正确，然后再试一次。
+所在位置 行:5 字符: 3
++   Get-Command uv,yt-dlp,ffmpeg,python,py,curl.exe -ErrorAction Contin ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (ffmpeg:String) [Get-Command], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException,Microsoft.PowerShell.Commands.GetCommandCommand
+ 
+Get-Command : 无法将“py”项识别为 cmdlet、函数、脚本文件或可运行程序的名称。请检查名称的拼写，如果包括路径，请确保路径正确，然后再试一次。
+所在位置 行:5 字符: 3
++   Get-Command uv,yt-dlp,ffmpeg,python,py,curl.exe -ErrorAction Contin ...
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (py:String) [Get-Command], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException,Microsoft.PowerShell.Commands.GetCommandCommand
+ 
+
+
+Name   : uv.exe
+Source : C:\Users\18316\AppData\Local\Microsoft\WinGet\Packages\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe\uv.e
+         xe
+
+Name   : yt-dlp.exe
+Source : C:\Users\18316\AppData\Local\Microsoft\WinGet\Packages\yt-dlp.yt-dlp_Microsoft.Winget.Source_8wekyb3d8bbwe\yt-
+         dlp.exe
+
+Name   : python.exe
+Source : C:\Users\18316\AppData\Local\Microsoft\WindowsApps\python.exe
+
+Name   : curl.exe
+Source : C:\WINDOWS\system32\curl.exe
+
+
+
+程序“uv.exe”无法运行: Access is denied所在位置 行:6 字符: 3
++   uv --version
++   ~~~~~~~~~~~~。
+所在位置 行:6 字符: 3
++   uv --version
++   ~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (:) [], ApplicationFailedException
+    + FullyQualifiedErrorId : NativeCommandFailed
+ 
+程序“yt-dlp.exe”无法运行: Access is denied所在位置 行:7 字符: 3
++   yt-dlp --ignore-config --version
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~。
+所在位置 行:7 字符: 3
++   yt-dlp --ignore-config --version
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (:) [], ApplicationFailedException
+    + FullyQualifiedErrorId : NativeCommandFailed
+ 
+C:/Program Files/Git/ucrt64/libexec/git-core
+C:\Users\18316\AppData\Local\Microsoft\WinGet\Packages\astral-sh.uv_Microsoft.Winget.Source_8wekyb3d8bbwe
+C:\Users\18316\AppData\Local\Microsoft\WinGet\Packages\Gyan.FFmpeg_Microsoft.Winget.Source_8wekyb3d8bbwe
+C:\Users\18316\AppData\Local\Microsoft\WinGet\Packages\yt-dlp.yt-dlp_Microsoft.Winget.Source_8wekyb3d8bbwe
+elapsed=0.2465809s

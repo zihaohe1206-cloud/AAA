@@ -1,0 +1,12 @@
+﻿.\bin\uv.exe : Downloading cpython-3.12.16-windows-x86_64-none (download) (21.4MiB)
+所在位置 行:9 字符: 1
++ .\bin\uv.exe --no-config --color never venv --python 3.12 --managed-p ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Downloading cpy...load) (21.4MiB):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+ Downloaded cpython-3.12.16-windows-x86_64-none (download)
+Using CPython 3.12.16
+Creating virtual environment at: .venv
+Activate with: .venv\Scripts\activate
+exit=0 elapsed=4.1963054s

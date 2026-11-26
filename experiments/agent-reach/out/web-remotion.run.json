@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach\\.venv\\Scripts\\agent-reach.exe",
+    "web",
+    "read",
+    "https://www.remotion.dev/docs/ai/coding-agents",
+    "--timeout",
+    "28"
+  ],
+  "cwd": "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach",
+  "elapsed_s": 3.812,
+  "exit": 0,
+  "ok": true,
+  "error": null,
+  "stdout": "web-remotion.json",
+  "stderr": "web-remotion.stderr.log"
+}

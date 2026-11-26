@@ -1,0 +1,17 @@
+{
+  "argv": [
+    "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach\\.venv\\Scripts\\agent-reach.exe",
+    "youtube",
+    "read",
+    "https://www.youtube.com/watch?v=EwKCAgt4aKI",
+    "--timeout",
+    "28"
+  ],
+  "cwd": "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach",
+  "elapsed_s": 8.734,
+  "exit": 0,
+  "ok": true,
+  "error": null,
+  "stdout": "youtube-EwKCAgt4aKI.info.json",
+  "stderr": "youtube-EwKCAgt4aKI.info.stderr.log"
+}

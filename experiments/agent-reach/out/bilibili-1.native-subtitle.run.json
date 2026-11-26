@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach\\.venv\\Scripts\\bili.exe",
+    "video",
+    "BV1h3W76wEem",
+    "--subtitle",
+    "--json"
+  ],
+  "cwd": "C:\\Users\\18316\\Desktop\\AAA\\experiments\\agent-reach",
+  "elapsed_s": 2.968,
+  "exit": 0,
+  "ok": true,
+  "error": null,
+  "stdout": "bilibili-1.native-subtitle.json",
+  "stderr": "bilibili-1.native-subtitle.stderr.log"
+}

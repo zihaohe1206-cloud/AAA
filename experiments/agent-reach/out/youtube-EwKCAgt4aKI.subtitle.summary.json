@@ -1,0 +1,27 @@
+{
+  "lang": "en",
+  "lines": 281,
+  "characters": 10720,
+  "first_20_lines": [
+    "Remotion just dropped an agent skill",
+    "that lets Claude code generate fully",
+    "animated MP4 videos from just a text",
+    "prompt. If you haven't come across",
+    "Remotion before, it's a framework for",
+    "creating videos programmatically using",
+    "React. Instead of dragging clips around",
+    "in a timeline, you write code and that",
+    "code renders into a real video file. The",
+    "trade-off has always been that you",
+    "needed to understand React and",
+    "Remotion's animation model to use it",
+    "effectively. This new agent skill",
+    "changes that you can now describe the",
+    "animation you want in Claude code.",
+    "Claude generates a proper Remotion",
+    "project using best practices and you get",
+    "an animated video out the other end. In",
+    "this video, I'll show you a real",
+    "example, then walk through the exact"
+  ]
+}

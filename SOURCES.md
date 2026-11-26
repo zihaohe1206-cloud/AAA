@@ -11,8 +11,8 @@
 | [X 的 HN 投稿入口](https://news.ycombinator.com/from?site=x.com) | 其他开发者最近分享了哪些 X 作者或帖子？ | 先看提交链接，再对具体 status 用官方 oEmbed 核对署名和原帖日期。个人主页和转述按线索记录。这个入口受 HN 读者偏好影响，搭配作者官网。 |
 | [Hugging Face Daily Papers](https://huggingface.co/papers) | 哪些新方法公开了任务、数据或实现？ | 11 月 24 日找到 AutoPILOT，记录在本轮笔记。 |
 | [Show HN](https://news.ycombinator.com/show)、[V2EX 分享发现](https://www.v2ex.com/go/share) | 开发者最近做出了什么，复现时遇到什么？ | 已打开的中英文社区入口。下轮用作者原帖、演示或仓库验证。 |
-| [arXiv 提交日检索](https://arxiv.org/search/)、[YouTube 频道订阅](https://www.youtube.com/)、[X 限定域名的网页搜索](https://x.com/) | 有没有新实验、作者在演示什么、谁在转述什么？ | 11 月 25 日新开。arXiv 接口 `export.arxiv.org/api/query` 按提交日排序，一次查到多篇同题论文。X 用搜索限定域名找帖，再用 oEmbed 核对，追到过期指令论文。YouTube 只读到标题和简介，没有字幕。 |
-| [Lobsters](https://lobste.rs/t/ai)、[dev.to](https://dev.to/t/ai)、[GitHub 搜索](https://github.com/search)、[HF 模型榜](https://huggingface.co/models?pipeline_tag=text-to-video&sort=trending)、[Simon Willison](https://simonwillison.net/) | 有没有社区实验、新仓库、可本地跑的模型？ | 11 月 25 日接口均可读，各只看一轮。Bilibili 触发风控，Reddit、Bluesky、linux.do 未读到，见账本。 |
+| [arXiv 提交日检索](https://arxiv.org/search/)、[YouTube 频道订阅](https://www.youtube.com/)、[X 限定域名的网页搜索](https://x.com/) | 有没有新实验、作者在演示什么、谁在转述什么？ | 11 月 25 日新开。arXiv 接口 `export.arxiv.org/api/query` 按提交日排序，一次查到多篇同题论文。X 用搜索限定域名找帖，再用 oEmbed 核对，追到过期指令论文。YouTube 只读到标题和简介，没有字幕；11 月 27 日起用 [read-video](tools/read-video.ps1) 取字幕或本地转写，`yt-dlp "ytsearch5:词"` 可免登录搜视频。 |
+| [Lobsters](https://lobste.rs/t/ai)、[dev.to](https://dev.to/t/ai)、[GitHub 搜索](https://github.com/search)、[HF 模型榜](https://huggingface.co/models?pipeline_tag=text-to-video&sort=trending)、[Simon Willison](https://simonwillison.net/) | 有没有社区实验、新仓库、可本地跑的模型？ | 11 月 25 日接口均可读，各只看一轮。Bilibili 触发风控，Reddit、Bluesky、linux.do 未读到，见账本。11 月 27 日：B 站热门接口 `api.bilibili.com/x/web-interface/popular` 可读，Agent-Reach 的 bili-cli 能免登录搜索；字幕要登录，音频 CDN 返回 567。 |
 | [follow-builders](https://github.com/zarazhangrui/follow-builders) 的 `feed-x.json`、`feed-podcasts.json` | 名单内作者在 X 或播客里原话说了什么？ | 11 月 26 日实测免登录可读，历史版本经 Git 提交取。盲评不如关键词搜索，只手动查，不进默认采样。名单和抓取由作者控制。 |
 
 新增来源时写明从哪里读到、它回答了什么问题、最近一次有用线索。持续重复转载或失效的入口可以被替换。

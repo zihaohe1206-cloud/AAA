@@ -1,0 +1,8 @@
+﻿Invoke-WebRequest : 基础连接已经关闭: 接收时发生错误。
+所在位置 行:3 字符: 7
++ try { Invoke-WebRequest -UseBasicParsing -TimeoutSec 35 -Uri 'https:/ ...
++       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (System.Net.HttpWebRequest:HttpWebRequest) [Invoke-WebRequest]，WebExce 
+   ption
+    + FullyQualifiedErrorId : WebCmdletWebResponseException,Microsoft.PowerShell.Commands.InvokeWebRequestCommand
+ 
