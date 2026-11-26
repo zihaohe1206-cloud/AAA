@@ -13,7 +13,7 @@
 
 1. **每日先看新方向。** `./tools/discover.ps1 -Since <上面的截止> -Interest … -HNStories -Reddit -YouTube -OutDir runs/<日>`，再 `./tools/merge-leads.ps1 -Dir runs/<日>`，按 Score 读前 12。用 `read-video.ps1` 读视频；派活提示词带防护前言（METHOD）。
 2. **排序复测。** 两个窗口都已盲评：11-19 至 11-26 胜 last30days（18 对 10），11-12 至 11-19 Score 排序 17/16 对按时间 2/4（[记录](experiments/rank-signal/RESULT.md)）。剩：Reddit 外链帖进不了前 12，看是否该给高分 Reddit 帖加权。主题项中文误杀已查：今天 V2EX 漏了 token 额度、AntiGravity 两条，已补词并改用字母边界（"AI编程"这类紧贴汉字的写法原先匹配不到），两次盲评的前 12 不变。
-3. **同类标记、日报从 merged.json 取候选、回滚演练。** 分片与合并已完成并有断源重跑测试；剩同类关系标记（与采用决定分开记）、日报取材接 merged.json、联网搜索 4 题预筛和回滚演练。现有 09:00 Codex 调度在验收前保持不动。
+3. **同类标记、日报从 merged.json 取候选、回滚演练。** 分片与合并已完成并有断源重跑测试；AGENTS 每日第 3 步已改为从 merged.json 前 12 取材；剩同类关系标记（与采用决定分开记）、联网搜索 4 题预筛和回滚演练。现有 09:00 Codex 调度在验收前保持不动。
 4. **交接测验定期复跑。** 11 月 27 日用 8 道新题测无历史会话：Codex、Claude 都 16/16（[记录](experiments/handoff-quiz/RESULT.md)）。大改文档后复跑，题目换成当期新增的规则。11 月 25 日的旧（`c1322bc`）新 METHOD 对照仍只在 Codex 做过。
 5. **复查本地检索。** 用新出现的中文任务测 `inventory.ps1` 跨语言漏检，保留旧新结果并复跑已有两个对照词。
 
