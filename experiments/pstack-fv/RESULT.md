@@ -43,3 +43,20 @@
 - **值得采用**：这个技能的价值不在 TLA+，而在流程。它要求从代码里挑最值钱的约定，要先看到检查失败，找到问题要如实报告，最后留下能重跑的验证技能。没有 Java 时，退路给出的检查仍然有效，三种独立破坏都抓到了。
 - **局限**：不覆盖多个发布进程并发、崩溃和文件系统故障。真正的模型检查要装 Java，属于机器范围安装，需要先问用户。目前只对一个目标跑过。
 - **配套技能**：pstack 里还有 `maintain-formal-verification-skill` 和 `statechart` 配套，这次没取。
+
+## 配套维护技能（同日晚）
+
+取 pstack 的 `maintain-formal-verification-skill`，同一固定提交，存于 [skill-maintain/SKILL.md](skill-maintain/SKILL.md)。它用来在代码改了而验证没跟着改时，把验证拉回和代码一致，并给每项检查下结论：仍同步、已更新、发现缺陷或受阻。
+
+在本仓库的临时克隆里造了两个场景，让 Codex（medium 档）照原件跑。提示里只给技能名和机器约束：
+
+| 场景 | 实际情况 | Codex 结论 |
+| --- | --- | --- |
+| A：改函数名并抽出归档函数，约定不变 | 检查照常通过，破坏开关的锚点失效 | 判为验证漂移，不是缺陷。它在副本里把锚点改指到新函数，证明破坏后有 4 次失败。写回技能被沙箱拒绝，如实报告受阻，没有推进同步提交。 |
+| B：比较从 `-gt` 改为 `-ge`，提交说明写“整理日期比较” | 21/50 次调用失败 | 判为缺陷，点名引入提交 `cfd5573`，验证不放宽。还多找出一个后果：同一期原样重发也会被拒。 |
+
+在真实仓库上让无头 Claude 冒烟：判为仍同步，读了同步提交之后的 4 个提交，破坏测试仍有 4 次失败。它建议把同步提交推进到 `a4d9560`，已照做。
+
+**结论**：采用，装到 [.agents/skills/maintain-formal-verification-skill](../../.agents/skills/maintain-formal-verification-skill/SKILL.md)，原样未改。三次判断都对，都没有为了通过而放宽验证。
+
+**新发现**：Codex 的 workspace-write 沙箱拒绝写 `.agents/`，`experiments/` 和其他新目录都能写。所以项目技能的安装和更新由 Claude 做，或者 Codex 先写到 `experiments/` 下，再由 Claude 复制过去。已写进 METHOD。
