@@ -1,5 +1,5 @@
 {
-  "mergedUtc": "2026-11-26T18:32:30.7748370+00:00",
+  "mergedUtc": "2026-11-26T19:11:47.5408555+00:00",
   "shards": [
     {
       "shard": "discover-hf-daily-papers.json",
@@ -364,13 +364,14 @@
       "Score": 5
     },
     {
-      "Key": "paper:2611.20218",
+      "Key": "gh:tokenwave-ai/swe-cowork-bench",
       "Known": false,
       "TimeUtc": "2026-11-18T14:39:33Z",
       "Title": "SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations [3]",
       "Url": "https://news.ycombinator.com/item?id=50546860",
-      "Project": "https://arxiv.org/abs/2611.20218",
+      "Project": "https://github.com/TokenWave-AI/swe-cowork-bench",
       "Sources": [
+        "HF Daily Papers",
         "HN"
       ],
       "Score": 5
@@ -468,18 +469,6 @@
       "Project": "https://github.com/rinkesh2010rpp/taster-ai",
       "Sources": [
         "HN"
-      ],
-      "Score": 5
-    },
-    {
-      "Key": "gh:tokenwave-ai/swe-cowork-bench",
-      "Known": false,
-      "TimeUtc": "2026-11-17T00:00:00Z",
-      "Title": "SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations",
-      "Url": "https://huggingface.co/papers/2611.20218",
-      "Project": "https://github.com/TokenWave-AI/swe-cowork-bench",
-      "Sources": [
-        "HF Daily Papers"
       ],
       "Score": 5
     },
@@ -690,6 +679,19 @@
       "Score": 4
     },
     {
+      "Key": "adeindex.com",
+      "Known": false,
+      "TimeUtc": "2026-11-19T01:33:52Z",
+      "Title": "Show HN: ADE Index – a sourced and ranked index of 975 agentic coding tools [25]",
+      "Url": "https://news.ycombinator.com/item?id=50554973",
+      "Project": "https://adeindex.com",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
       "Key": "gh:carol-lyh/jeveration",
       "Known": false,
       "TimeUtc": "2026-11-19T00:00:00Z",
@@ -702,96 +704,12 @@
       "Score": 4
     },
     {
-      "Key": "paper:2611.24362",
+      "Key": "paper:2611.23824",
       "Known": false,
       "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents",
-      "Url": "https://huggingface.co/papers/2611.24362",
+      "Title": "Evidence-Based Credit Assignment for Search-Augmented Language Models",
+      "Url": "https://huggingface.co/papers/2611.23824",
       "Project": null,
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:inclusionai/codeworldmodel",
-      "Known": false,
-      "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "Code World Model 2.0: Towards Infinite Controllable Video Generation",
-      "Url": "https://huggingface.co/papers/2611.22925",
-      "Project": "https://github.com/inclusionAI/CodeWorldModel",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:naver-ai/unfinished-bench",
-      "Known": false,
-      "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "Unfinished-Bench: Measuring Rule Violations by Persistent Agents in Realistic Work Environments",
-      "Url": "https://huggingface.co/papers/2611.17460",
-      "Project": "https://github.com/naver-ai/unfinished-bench",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:salesforceairesearch/bliplive",
-      "Known": false,
-      "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "BLIP-Live: Balancing Timeliness & Firing Precision in Proactive Streaming Video Agents",
-      "Url": "https://huggingface.co/papers/2611.21553",
-      "Project": "https://github.com/SalesforceAIResearch/BLIPLive",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:lijinzhao30/alive",
-      "Known": false,
-      "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "ALIVE: Making Streaming Video Models Interactive",
-      "Url": "https://huggingface.co/papers/2611.21366",
-      "Project": "https://github.com/lijinzhao30/ALIVE",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:afterglow231/tideway",
-      "Known": false,
-      "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "Tideway: Phase-Aware Tiered Memory Management for MoE Inference on Consumer Devices",
-      "Url": "https://huggingface.co/papers/2611.14848",
-      "Project": "https://github.com/Afterglow231/Tideway",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "paper:2611.23068",
-      "Known": false,
-      "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements",
-      "Url": "https://huggingface.co/papers/2611.23068",
-      "Project": null,
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:pzy2000/state_portal",
-      "Known": false,
-      "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "StatePortal: Agentic Checkpoint Synthesis for Testing Deep States in Interactive Software",
-      "Url": "https://huggingface.co/papers/2611.23257",
-      "Project": "https://github.com/pzy2000/State_Portal",
       "Sources": [
         "HF Daily Papers"
       ],
@@ -804,6 +722,18 @@
       "Title": "Choosing Quantized Code LLMs by File Size and Energy per Solved Task",
       "Url": "https://huggingface.co/papers/2611.17605",
       "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:game2player/game2player",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development",
+      "Url": "https://huggingface.co/papers/2611.24154",
+      "Project": "https://github.com/game2player/Game2Player",
       "Sources": [
         "HF Daily Papers"
       ],
@@ -834,84 +764,12 @@
       "Score": 4
     },
     {
-      "Key": "gh:agentscope-ai/piccolo",
-      "Known": false,
-      "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "Piccolo: Co-Evolving Decision Models and Data through Recursive Self-Improvement",
-      "Url": "https://huggingface.co/papers/2611.24651",
-      "Project": "https://github.com/agentscope-ai/Piccolo",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
       "Key": "gh:shengxiang-lin/pgpo",
       "Known": false,
       "TimeUtc": "2026-11-19T00:00:00Z",
       "Title": "PGPO: Prototype-Guided Progressive Obfuscation for Privacy-Preserving LLM-Enhanced Recommendation",
       "Url": "https://huggingface.co/papers/2611.23236",
       "Project": "https://github.com/Shengxiang-Lin/PGPO",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:tuandattt/hintwam_code",
-      "Known": false,
-      "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "HINT-WAM: Hindsight-Informed Training for World Action Models",
-      "Url": "https://huggingface.co/papers/2611.24789",
-      "Project": "https://github.com/tuandattt/hintwam_code",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "paper:2611.23388",
-      "Known": false,
-      "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "QDA: Closed-Loop LLM Quantization Design with Agents",
-      "Url": "https://huggingface.co/papers/2611.23388",
-      "Project": null,
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:game2player/game2player",
-      "Known": false,
-      "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development",
-      "Url": "https://huggingface.co/papers/2611.24154",
-      "Project": "https://github.com/game2player/Game2Player",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:xalp/latecomer",
-      "Known": false,
-      "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "Late Entry in Looped Language Models",
-      "Url": "https://huggingface.co/papers/2611.24576",
-      "Project": "https://github.com/Xalp/LateComer",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:middle-chunjie/anys1",
-      "Known": false,
-      "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "Thinking Fast, Anywhere: One System-1 for the Decision Points of Any Agent Workflow",
-      "Url": "https://huggingface.co/papers/2611.23751",
-      "Project": "https://github.com/middle-chunjie/AnyS1",
       "Sources": [
         "HF Daily Papers"
       ],
@@ -930,12 +788,132 @@
       "Score": 4
     },
     {
+      "Key": "gh:inclusionai/codeworldmodel",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Code World Model 2.0: Towards Infinite Controllable Video Generation",
+      "Url": "https://huggingface.co/papers/2611.22925",
+      "Project": "https://github.com/inclusionAI/CodeWorldModel",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:middle-chunjie/anys1",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Thinking Fast, Anywhere: One System-1 for the Decision Points of Any Agent Workflow",
+      "Url": "https://huggingface.co/papers/2611.23751",
+      "Project": "https://github.com/middle-chunjie/AnyS1",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.23388",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "QDA: Closed-Loop LLM Quantization Design with Agents",
+      "Url": "https://huggingface.co/papers/2611.23388",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:agentscope-ai/piccolo",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Piccolo: Co-Evolving Decision Models and Data through Recursive Self-Improvement",
+      "Url": "https://huggingface.co/papers/2611.24651",
+      "Project": "https://github.com/agentscope-ai/Piccolo",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.23068",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements",
+      "Url": "https://huggingface.co/papers/2611.23068",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:afterglow231/tideway",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Tideway: Phase-Aware Tiered Memory Management for MoE Inference on Consumer Devices",
+      "Url": "https://huggingface.co/papers/2611.14848",
+      "Project": "https://github.com/Afterglow231/Tideway",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:naver-ai/unfinished-bench",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Unfinished-Bench: Measuring Rule Violations by Persistent Agents in Realistic Work Environments",
+      "Url": "https://huggingface.co/papers/2611.17460",
+      "Project": "https://github.com/naver-ai/unfinished-bench",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:pzy2000/state_portal",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "StatePortal: Agentic Checkpoint Synthesis for Testing Deep States in Interactive Software",
+      "Url": "https://huggingface.co/papers/2611.23257",
+      "Project": "https://github.com/pzy2000/State_Portal",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:mapika/progress-substitutes-data",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "General progress substitutes for specific training data in language models",
+      "Url": "https://huggingface.co/papers/2611.24844",
+      "Project": "https://github.com/Mapika/progress-substitutes-data",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
       "Key": "paper:2611.22790",
       "Known": false,
       "TimeUtc": "2026-11-19T00:00:00Z",
       "Title": "NexSight: Verifiable Tasks for Fine-Grained Agentic Long-Video Understanding",
       "Url": "https://huggingface.co/papers/2611.22790",
       "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:xalp/latecomer",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Late Entry in Looped Language Models",
+      "Url": "https://huggingface.co/papers/2611.24576",
+      "Project": "https://github.com/Xalp/LateComer",
       "Sources": [
         "HF Daily Papers"
       ],
@@ -954,11 +932,35 @@
       "Score": 4
     },
     {
+      "Key": "paper:2611.24362",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents",
+      "Url": "https://huggingface.co/papers/2611.24362",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
       "Key": "paper:2611.22033",
       "Known": false,
       "TimeUtc": "2026-11-19T00:00:00Z",
       "Title": "Thinking Harder Doesn't Lead to Better Choices: Reasoning Effort Increases the Confidence but Not the Correctness of LLM Shopping Agents",
       "Url": "https://huggingface.co/papers/2611.22033",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.24102",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "IDEA: Intent-Dominance Evidence Audit for Inference-Time Backdoor Detection in GUI Agents",
+      "Url": "https://huggingface.co/papers/2611.24102",
       "Project": null,
       "Sources": [
         "HF Daily Papers"
@@ -978,36 +980,36 @@
       "Score": 4
     },
     {
-      "Key": "gh:mapika/progress-substitutes-data",
+      "Key": "gh:salesforceairesearch/bliplive",
       "Known": false,
       "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "General progress substitutes for specific training data in language models",
-      "Url": "https://huggingface.co/papers/2611.24844",
-      "Project": "https://github.com/Mapika/progress-substitutes-data",
+      "Title": "BLIP-Live: Balancing Timeliness & Firing Precision in Proactive Streaming Video Agents",
+      "Url": "https://huggingface.co/papers/2611.21553",
+      "Project": "https://github.com/SalesforceAIResearch/BLIPLive",
       "Sources": [
         "HF Daily Papers"
       ],
       "Score": 4
     },
     {
-      "Key": "paper:2611.24102",
+      "Key": "gh:lijinzhao30/alive",
       "Known": false,
       "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "IDEA: Intent-Dominance Evidence Audit for Inference-Time Backdoor Detection in GUI Agents",
-      "Url": "https://huggingface.co/papers/2611.24102",
-      "Project": null,
+      "Title": "ALIVE: Making Streaming Video Models Interactive",
+      "Url": "https://huggingface.co/papers/2611.21366",
+      "Project": "https://github.com/lijinzhao30/ALIVE",
       "Sources": [
         "HF Daily Papers"
       ],
       "Score": 4
     },
     {
-      "Key": "paper:2611.23824",
+      "Key": "gh:tuandattt/hintwam_code",
       "Known": false,
       "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "Evidence-Based Credit Assignment for Search-Augmented Language Models",
-      "Url": "https://huggingface.co/papers/2611.23824",
-      "Project": null,
+      "Title": "HINT-WAM: Hindsight-Informed Training for World Action Models",
+      "Url": "https://huggingface.co/papers/2611.24789",
+      "Project": "https://github.com/tuandattt/hintwam_code",
       "Sources": [
         "HF Daily Papers"
       ],
@@ -1296,6 +1298,30 @@
       "Score": 4
     },
     {
+      "Key": "paper:2611.22115",
+      "Known": false,
+      "TimeUtc": "2026-11-18T00:00:00Z",
+      "Title": "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks",
+      "Url": "https://huggingface.co/papers/2611.22115",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.19244",
+      "Known": false,
+      "TimeUtc": "2026-11-18T00:00:00Z",
+      "Title": "Agentic On-Policy Distillation Implicitly Reshapes LLMs' ReAct Patterns",
+      "Url": "https://huggingface.co/papers/2611.19244",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
       "Key": "gh:iquestlab/repofactory",
       "Known": false,
       "TimeUtc": "2026-11-18T00:00:00Z",
@@ -1320,36 +1346,12 @@
       "Score": 4
     },
     {
-      "Key": "paper:2611.19244",
-      "Known": false,
-      "TimeUtc": "2026-11-18T00:00:00Z",
-      "Title": "Agentic On-Policy Distillation Implicitly Reshapes LLMs' ReAct Patterns",
-      "Url": "https://huggingface.co/papers/2611.19244",
-      "Project": null,
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
       "Key": "gh:ssundaram21/self-org",
       "Known": false,
       "TimeUtc": "2026-11-18T00:00:00Z",
       "Title": "Do LLM Agents Still Need to Be Told How to Self-Improve?",
       "Url": "https://huggingface.co/papers/2611.23219",
       "Project": "https://github.com/ssundaram21/self-org",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "paper:2611.22115",
-      "Known": false,
-      "TimeUtc": "2026-11-18T00:00:00Z",
-      "Title": "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks",
-      "Url": "https://huggingface.co/papers/2611.22115",
-      "Project": null,
       "Sources": [
         "HF Daily Papers"
       ],
@@ -1380,12 +1382,12 @@
       "Score": 4
     },
     {
-      "Key": "gh:mahmoudsajjadi/pace",
+      "Key": "gh:renee-jia/trading-bot",
       "Known": false,
       "TimeUtc": "2026-11-17T00:00:00Z",
-      "Title": "More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs",
-      "Url": "https://huggingface.co/papers/2611.17610",
-      "Project": "https://github.com/mahmoudsajjadi/pace",
+      "Title": "Inside the Trading Loop: Markets, Models, and Moves with LLM Agents",
+      "Url": "https://huggingface.co/papers/2611.11657",
+      "Project": "https://github.com/renee-jia/trading-bot",
       "Sources": [
         "HF Daily Papers"
       ],
@@ -1404,12 +1406,12 @@
       "Score": 4
     },
     {
-      "Key": "gh:adastraabyssoque/accelerate-bench",
+      "Key": "gh:adminblackjack/outfitterbench",
       "Known": false,
       "TimeUtc": "2026-11-17T00:00:00Z",
-      "Title": "Accelerate Bench: Evaluating Agents for Application-Level Program Optimization",
-      "Url": "https://huggingface.co/papers/2611.20882",
-      "Project": "https://github.com/AdAstraAbyssoque/accelerate-bench",
+      "Title": "OutfitterBench: Evaluating LLM Agents on Long-Horizon Resource Allocation and Commitment Coordination",
+      "Url": "https://huggingface.co/papers/2611.17933",
+      "Project": "https://github.com/adminblackjack/OutfitterBench",
       "Sources": [
         "HF Daily Papers"
       ],
@@ -1428,12 +1430,36 @@
       "Score": 4
     },
     {
+      "Key": "gh:adastraabyssoque/accelerate-bench",
+      "Known": false,
+      "TimeUtc": "2026-11-17T00:00:00Z",
+      "Title": "Accelerate Bench: Evaluating Agents for Application-Level Program Optimization",
+      "Url": "https://huggingface.co/papers/2611.20882",
+      "Project": "https://github.com/AdAstraAbyssoque/accelerate-bench",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
       "Key": "gh:saintmachines/spillway",
       "Known": false,
       "TimeUtc": "2026-11-17T00:00:00Z",
       "Title": "SPILLWAY: Separating Target Admission from Sanitization to Defend Tool-Using Agents against Prompt Injection",
       "Url": "https://huggingface.co/papers/2611.07222",
       "Project": "https://github.com/saintmachines/spillway",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:mahmoudsajjadi/pace",
+      "Known": false,
+      "TimeUtc": "2026-11-17T00:00:00Z",
+      "Title": "More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs",
+      "Url": "https://huggingface.co/papers/2611.17610",
+      "Project": "https://github.com/mahmoudsajjadi/pace",
       "Sources": [
         "HF Daily Papers"
       ],
@@ -1452,48 +1478,12 @@
       "Score": 4
     },
     {
-      "Key": "gh:renee-jia/trading-bot",
-      "Known": false,
-      "TimeUtc": "2026-11-17T00:00:00Z",
-      "Title": "Inside the Trading Loop: Markets, Models, and Moves with LLM Agents",
-      "Url": "https://huggingface.co/papers/2611.11657",
-      "Project": "https://github.com/renee-jia/trading-bot",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:adminblackjack/outfitterbench",
-      "Known": false,
-      "TimeUtc": "2026-11-17T00:00:00Z",
-      "Title": "OutfitterBench: Evaluating LLM Agents on Long-Horizon Resource Allocation and Commitment Coordination",
-      "Url": "https://huggingface.co/papers/2611.17933",
-      "Project": "https://github.com/adminblackjack/OutfitterBench",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:vibeprevisbench/vibeprevisbench",
+      "Key": "paper:2611.16661",
       "Known": false,
       "TimeUtc": "2026-11-16T00:00:00Z",
-      "Title": "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender",
-      "Url": "https://huggingface.co/papers/2611.15789",
-      "Project": "https://github.com/vibeprevisbench/vibeprevisbench",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:mirix-ai/mirix",
-      "Known": false,
-      "TimeUtc": "2026-11-16T00:00:00Z",
-      "Title": "MIRIX-2.0: Multi-Agent Memory System",
-      "Url": "https://huggingface.co/papers/2611.12068",
-      "Project": "https://github.com/Mirix-AI/MIRIX",
+      "Title": "Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment Coordination",
+      "Url": "https://huggingface.co/papers/2611.16661",
+      "Project": null,
       "Sources": [
         "HF Daily Papers"
       ],
@@ -1505,66 +1495,6 @@
       "TimeUtc": "2026-11-16T00:00:00Z",
       "Title": "GH-AWTrace: A Large-Scale Dataset of GitHub Agentic Workflow Execution Logs",
       "Url": "https://huggingface.co/papers/2611.06866",
-      "Project": null,
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "paper:2611.17814",
-      "Known": false,
-      "TimeUtc": "2026-11-16T00:00:00Z",
-      "Title": "G-CAST: Governed Continual Self-Training for E-Commerce Agents under Evolving Demands",
-      "Url": "https://huggingface.co/papers/2611.17814",
-      "Project": null,
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:swe-rebench/trajectory-analyzer",
-      "Known": false,
-      "TimeUtc": "2026-11-16T00:00:00Z",
-      "Title": "Interpreting Coding Agents Through Their Behavioral Trajectories",
-      "Url": "https://huggingface.co/papers/2611.17440",
-      "Project": "https://github.com/SWE-rebench/trajectory-analyzer",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:rainbowluocs/gamer",
-      "Known": false,
-      "TimeUtc": "2026-11-16T00:00:00Z",
-      "Title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
-      "Url": "https://huggingface.co/papers/2611.18397",
-      "Project": "https://github.com/RainBowLuoCS/Gamer",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "paper:2611.18359",
-      "Known": false,
-      "TimeUtc": "2026-11-16T00:00:00Z",
-      "Title": "Envisioning Agentic Robotics: A New Era of Robotic Systems",
-      "Url": "https://huggingface.co/papers/2611.18359",
-      "Project": null,
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "paper:2611.16661",
-      "Known": false,
-      "TimeUtc": "2026-11-16T00:00:00Z",
-      "Title": "Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment Coordination",
-      "Url": "https://huggingface.co/papers/2611.16661",
       "Project": null,
       "Sources": [
         "HF Daily Papers"
@@ -1608,6 +1538,114 @@
       "Score": 4
     },
     {
+      "Key": "gh:rainbowluocs/gamer",
+      "Known": false,
+      "TimeUtc": "2026-11-16T00:00:00Z",
+      "Title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
+      "Url": "https://huggingface.co/papers/2611.18397",
+      "Project": "https://github.com/RainBowLuoCS/Gamer",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.18359",
+      "Known": false,
+      "TimeUtc": "2026-11-16T00:00:00Z",
+      "Title": "Envisioning Agentic Robotics: A New Era of Robotic Systems",
+      "Url": "https://huggingface.co/papers/2611.18359",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:vibeprevisbench/vibeprevisbench",
+      "Known": false,
+      "TimeUtc": "2026-11-16T00:00:00Z",
+      "Title": "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender",
+      "Url": "https://huggingface.co/papers/2611.15789",
+      "Project": "https://github.com/vibeprevisbench/vibeprevisbench",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:swe-rebench/trajectory-analyzer",
+      "Known": false,
+      "TimeUtc": "2026-11-16T00:00:00Z",
+      "Title": "Interpreting Coding Agents Through Their Behavioral Trajectories",
+      "Url": "https://huggingface.co/papers/2611.17440",
+      "Project": "https://github.com/SWE-rebench/trajectory-analyzer",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:mirix-ai/mirix",
+      "Known": false,
+      "TimeUtc": "2026-11-16T00:00:00Z",
+      "Title": "MIRIX-2.0: Multi-Agent Memory System",
+      "Url": "https://huggingface.co/papers/2611.12068",
+      "Project": "https://github.com/Mirix-AI/MIRIX",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.17814",
+      "Known": false,
+      "TimeUtc": "2026-11-16T00:00:00Z",
+      "Title": "G-CAST: Governed Continual Self-Training for E-Commerce Agents under Evolving Demands",
+      "Url": "https://huggingface.co/papers/2611.17814",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2610.41453",
+      "Known": false,
+      "TimeUtc": "2026-11-13T00:00:00Z",
+      "Title": "Evidence-Guided Recovery for AI Agents with Ambiguous Tool Outcomes and Partial Execution",
+      "Url": "https://huggingface.co/papers/2610.41453",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:jingjing12110/se-mmagents",
+      "Known": false,
+      "TimeUtc": "2026-11-13T00:00:00Z",
+      "Title": "A Cross-Scenario Survey and Analysis of Self-Evolving Multimodal Agents",
+      "Url": "https://huggingface.co/papers/2611.14256",
+      "Project": "https://github.com/jingjing12110/SE-MMAgents",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.10439",
+      "Known": false,
+      "TimeUtc": "2026-11-13T00:00:00Z",
+      "Title": "Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction",
+      "Url": "https://huggingface.co/papers/2611.10439",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
       "Key": "paper:2607.13920",
       "Known": false,
       "TimeUtc": "2026-11-13T00:00:00Z",
@@ -1632,30 +1670,6 @@
       "Score": 4
     },
     {
-      "Key": "paper:2611.10439",
-      "Known": false,
-      "TimeUtc": "2026-11-13T00:00:00Z",
-      "Title": "Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction",
-      "Url": "https://huggingface.co/papers/2611.10439",
-      "Project": null,
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:jingjing12110/se-mmagents",
-      "Known": false,
-      "TimeUtc": "2026-11-13T00:00:00Z",
-      "Title": "A Cross-Scenario Survey and Analysis of Self-Evolving Multimodal Agents",
-      "Url": "https://huggingface.co/papers/2611.14256",
-      "Project": "https://github.com/jingjing12110/SE-MMAgents",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
       "Key": "gh:zju-real/agent-r2",
       "Known": false,
       "TimeUtc": "2026-11-13T00:00:00Z",
@@ -1674,18 +1688,6 @@
       "Title": "HiVe-Mem: Interleaving Horizontal Memory Expansion and Vertical Evidence Composition for Multimodal Agents",
       "Url": "https://huggingface.co/papers/2611.12872",
       "Project": "https://github.com/ViktorAxelsen/HiVe-Mem",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "paper:2610.41453",
-      "Known": false,
-      "TimeUtc": "2026-11-13T00:00:00Z",
-      "Title": "Evidence-Guided Recovery for AI Agents with Ambiguous Tool Outcomes and Partial Execution",
-      "Url": "https://huggingface.co/papers/2610.41453",
-      "Project": null,
       "Sources": [
         "HF Daily Papers"
       ],
@@ -1932,7 +1934,7 @@
       "Score": 3
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0fp33",
+      "Key": "reddit:1y0fp33",
       "Known": false,
       "TimeUtc": "2026-11-19T17:43:08Z",
       "Title": "I made 45 models (and quants) draw a carVibe Coding [r/ClaudeAI 1]",
@@ -1944,7 +1946,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0fo2x",
+      "Key": "reddit:1y0fo2x",
       "Known": false,
       "TimeUtc": "2026-11-19T17:42:05Z",
       "Title": "My Claude limits on a tiny desk display, fed by the Claude Code status line [r/ClaudeCode 1]",
@@ -1956,7 +1958,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0fnyr",
+      "Key": "reddit:1y0fnyr",
       "Known": false,
       "TimeUtc": "2026-11-19T17:41:58Z",
       "Title": "I built an open-source, self-hosted AI SOC analyst that can’t touch your cloud creds [r/ClaudeCode 1]",
@@ -1968,7 +1970,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0fkyc",
+      "Key": "reddit:1y0fkyc",
       "Known": false,
       "TimeUtc": "2026-11-19T17:38:38Z",
       "Title": "i created a tool to reduce token usage by upto 148x, it works all locally [r/ClaudeAI 1]",
@@ -1980,7 +1982,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0fj60",
+      "Key": "reddit:1y0fj60",
       "Known": false,
       "TimeUtc": "2026-11-19T17:36:38Z",
       "Title": "I built a Claude-first notebook so I don’t have to dig through old chats or fiddle endlessly with Obsidian [r/ClaudeAI 1]",
@@ -1992,7 +1994,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0fa5q",
+      "Key": "reddit:1y0fa5q",
       "Known": false,
       "TimeUtc": "2026-11-19T17:27:26Z",
       "Title": "Claude 200 vs Google 200 [r/ClaudeAI 2]",
@@ -2004,7 +2006,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0f0k2",
+      "Key": "reddit:1y0f0k2",
       "Known": false,
       "TimeUtc": "2026-11-19T17:17:21Z",
       "Title": "Why is claude so bad at model creation and how can i help him get better? [r/ClaudeCode 1199]",
@@ -2016,7 +2018,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0ey18",
+      "Key": "reddit:1y0ey18",
       "Known": false,
       "TimeUtc": "2026-11-19T17:14:54Z",
       "Title": "Why is claude so bad at model creation and how can i help him get better? [r/ClaudeCode 1]",
@@ -2028,7 +2030,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0eiqx",
+      "Key": "reddit:1y0eiqx",
       "Known": false,
       "TimeUtc": "2026-11-19T16:59:31Z",
       "Title": "I measured where my Claude Code budget actually goes. The biggest cost wasn't what I expected. [r/ClaudeCode 1]",
@@ -2052,7 +2054,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0ebx7",
+      "Key": "reddit:1y0ebx7",
       "Known": false,
       "TimeUtc": "2026-11-19T16:52:11Z",
       "Title": "I made my kids' school fundraiser video in one morning with Claude Code, Hyperframes, and ElevenLabs [r/ClaudeCode 2]",
@@ -2064,7 +2066,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ChatGPTCoding/comments/1y0ebwx",
+      "Key": "reddit:1y0ebwx",
       "Known": false,
       "TimeUtc": "2026-11-19T16:52:10Z",
       "Title": "I got tired of CLAUDE.md, AGENTS.md and .cursorrules drifting apart, so I built a transpiler. Roast it. [r/ChatGPTCoding 3]",
@@ -2076,7 +2078,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0ebe2",
+      "Key": "reddit:1y0ebe2",
       "Known": false,
       "TimeUtc": "2026-11-19T16:51:33Z",
       "Title": "I gave Claude a phone. [r/ClaudeAI 455]",
@@ -2088,7 +2090,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0e802",
+      "Key": "reddit:1y0e802",
       "Known": false,
       "TimeUtc": "2026-11-19T16:47:45Z",
       "Title": "I measured where my Claude Code budget actually goes. The biggest cost wasn't what I expected. [r/ClaudeAI 1]",
@@ -2100,7 +2102,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0e40w",
+      "Key": "reddit:1y0e40w",
       "Known": false,
       "TimeUtc": "2026-11-19T16:43:29Z",
       "Title": "I built a self-updating YouTube + Instagram tracker in Notion with Claude Code (free, open source) [r/ClaudeAI 0]",
@@ -2112,7 +2114,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0e18r",
+      "Key": "reddit:1y0e18r",
       "Known": false,
       "TimeUtc": "2026-11-19T16:40:23Z",
       "Title": "Ok besides visuals (Claude clearly still king), what are your actual thoughts on Fable 5.2? It doesn't feel as good as the benchmarks say imho. [r/ClaudeAI 0]",
@@ -2124,7 +2126,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ChatGPTCoding/comments/1y0e0q9",
+      "Key": "reddit:1y0e0q9",
       "Known": false,
       "TimeUtc": "2026-11-19T16:39:50Z",
       "Title": "We built Drishya — an open-source local workspace to watch Codex & Claude Code work and review changes in one place [Free & OSS] [r/ChatGPTCoding 1]",
@@ -2136,7 +2138,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0e0js",
+      "Key": "reddit:1y0e0js",
       "Known": false,
       "TimeUtc": "2026-11-19T16:39:40Z",
       "Title": "I made 45 models (and quants) draw a car [r/ClaudeAI 1]",
@@ -2148,7 +2150,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0e02k",
+      "Key": "reddit:1y0e02k",
       "Known": false,
       "TimeUtc": "2026-11-19T16:39:10Z",
       "Title": "I wanted my Claude Code software factory to live in my project's repository. So I built an open-source tool for it. [r/ClaudeAI 1]",
@@ -2160,7 +2162,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0dzp0",
+      "Key": "reddit:1y0dzp0",
       "Known": false,
       "TimeUtc": "2026-11-19T16:38:45Z",
       "Title": "So this AI can make remarks but we cant [r/ClaudeAI 1]",
@@ -2172,7 +2174,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0dz51",
+      "Key": "reddit:1y0dz51",
       "Known": false,
       "TimeUtc": "2026-11-19T16:38:09Z",
       "Title": "I made my kids’ school fundraiser video in one morning with Claude Code, Hyperframes, and ElevenLabs [r/ClaudeAI 1]",
@@ -2184,7 +2186,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ChatGPTCoding/comments/1y0dy1a",
+      "Key": "reddit:1y0dy1a",
       "Known": false,
       "TimeUtc": "2026-11-19T16:36:52Z",
       "Title": "I just Cancelled Codex [r/ChatGPTCoding 34]",
@@ -2196,7 +2198,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0dwwm",
+      "Key": "reddit:1y0dwwm",
       "Known": false,
       "TimeUtc": "2026-11-19T16:35:39Z",
       "Title": "Built three open-source agent projects with Claude Code, two of which run on Claude: a phone-camera inventory checker, a notebook-to-podcast agent, and an LLM-ready spreadsheet [r/ClaudeAI 1]",
@@ -2208,7 +2210,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0ds4p",
+      "Key": "reddit:1y0ds4p",
       "Known": false,
       "TimeUtc": "2026-11-19T16:30:49Z",
       "Title": "How I got a landing page that doesn't look AI-generated, with Claude and Claude Code (+ looking for 5 alpha testers) [r/ClaudeCode 1]",
@@ -2220,7 +2222,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0dr12",
+      "Key": "reddit:1y0dr12",
       "Known": false,
       "TimeUtc": "2026-11-19T16:29:36Z",
       "Title": "I was about to spend hundreds on a 8 TB internal harddrive but then claude saved me [r/ClaudeAI 703]",
@@ -2232,7 +2234,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0do45",
+      "Key": "reddit:1y0do45",
       "Known": false,
       "TimeUtc": "2026-11-19T16:26:30Z",
       "Title": "We built an open-source app to watch what Claude Code reads, runs and edits, and review it next to your repo [r/ClaudeAI 1]",
@@ -2244,7 +2246,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0dmby",
+      "Key": "reddit:1y0dmby",
       "Known": false,
       "TimeUtc": "2026-11-19T16:24:33Z",
       "Title": "I made a Claude Code skill where one instruction turns into a finished app, tests, demo video and report, and the session stops only for human-only steps [r/ClaudeCode 1]",
@@ -2256,7 +2258,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0dkli",
+      "Key": "reddit:1y0dkli",
       "Known": false,
       "TimeUtc": "2026-11-19T16:22:53Z",
       "Title": "I built a free, open-source mod with Claude Code that shows your Claude Code agents live (model, cost, context) [r/ClaudeAI 1]",
@@ -2268,7 +2270,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ChatGPTCoding/comments/1y0dgvj",
+      "Key": "reddit:1y0dgvj",
       "Known": false,
       "TimeUtc": "2026-11-19T16:18:53Z",
       "Title": "I made Claude teach on a board. It draws while it talks, and you can interrupt it anytime. [r/ChatGPTCoding 1]",
@@ -2280,7 +2282,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0dc1k",
+      "Key": "reddit:1y0dc1k",
       "Known": false,
       "TimeUtc": "2026-11-19T16:13:56Z",
       "Title": "I kept losing track of what Claude Code and Codex were doing in my project, so I built a live map of it [r/ClaudeAI 1]",
@@ -2292,7 +2294,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0dam3",
+      "Key": "reddit:1y0dam3",
       "Known": false,
       "TimeUtc": "2026-11-19T16:12:21Z",
       "Title": "I kept losing track of what Claude Code and Codex were doing in my project, so I built a live map of it [r/ClaudeAI 0]",
@@ -2304,7 +2306,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/LocalLLaMA/comments/1y0daem",
+      "Key": "reddit:1y0daem",
       "Known": false,
       "TimeUtc": "2026-11-19T16:12:09Z",
       "Title": "LFM3-1.7B is the first small model that I think strong enough in medical long context work [r/LocalLLaMA 23]",
@@ -2316,7 +2318,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0d8ol",
+      "Key": "reddit:1y0d8ol",
       "Known": false,
       "TimeUtc": "2026-11-19T16:10:17Z",
       "Title": "After 860b tokens, I used and built what I believe the next \"IDE\" for engineers should be [r/ClaudeCode 1]",
@@ -2328,7 +2330,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0d5f4",
+      "Key": "reddit:1y0d5f4",
       "Known": false,
       "TimeUtc": "2026-11-19T16:06:36Z",
       "Title": "I built a native GUI window for Claude Code on Linux with Claude Code itself (I didn't write a line of code) [r/ClaudeAI 0]",
@@ -2340,7 +2342,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ChatGPTCoding/comments/1y0ct9t",
+      "Key": "reddit:1y0ct9t",
       "Known": false,
       "TimeUtc": "2026-11-19T15:53:55Z",
       "Title": "I connected Twitch chat to Codex and Unity so viewers can collectively make a game [r/ChatGPTCoding 1]",
@@ -2352,7 +2354,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0ckp0",
+      "Key": "reddit:1y0ckp0",
       "Known": false,
       "TimeUtc": "2026-11-19T15:44:47Z",
       "Title": "After 860b tokens, I used and built what I believe the next \"IDE\" for engineers should be [r/ClaudeAI 1]",
@@ -2364,7 +2366,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0cfzc",
+      "Key": "reddit:1y0cfzc",
       "Known": false,
       "TimeUtc": "2026-11-19T15:39:43Z",
       "Title": "Building an AI-first mobile app builder taught me something the no-code era never did (i will not promote)..... [r/ClaudeCode 1]",
@@ -2376,7 +2378,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/LocalLLaMA/comments/1y0cdbx",
+      "Key": "reddit:1y0cdbx",
       "Known": false,
       "TimeUtc": "2026-11-19T15:36:45Z",
       "Title": "Turnloom: an open-source coding agent for any OpenAI-compatible endpoint (Ollama included) that folds old tool output out of the prompt without losing it [r/LocalLLaMA 1]",
@@ -2388,7 +2390,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0cc5j",
+      "Key": "reddit:1y0cc5j",
       "Known": false,
       "TimeUtc": "2026-11-19T15:35:25Z",
       "Title": "Made a cheat sheet of the 9 Claude habits that survived the Fable 5.2 switch (and the 3 I dropped) [r/ClaudeAI 2]",
@@ -2400,7 +2402,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0cad4",
+      "Key": "reddit:1y0cad4",
       "Known": false,
       "TimeUtc": "2026-11-19T15:33:20Z",
       "Title": "Created an open source mod or the Claude code app, that adds a few useful things. [r/ClaudeAI 2]",
@@ -2412,7 +2414,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0c7t5",
+      "Key": "reddit:1y0c7t5",
       "Known": false,
       "TimeUtc": "2026-11-19T15:30:25Z",
       "Title": "Our CLAUDE.md, agents and slash commands are symlinks into one git repo [r/ClaudeCode 2]",
@@ -2424,7 +2426,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0c5ht",
+      "Key": "reddit:1y0c5ht",
       "Known": false,
       "TimeUtc": "2026-11-19T15:27:48Z",
       "Title": "Claude Opus 5.5 built the front end of my Mac app. Its job now: be the brain, while open models on your Mac do the legwork [r/ClaudeAI 1]",
@@ -2436,7 +2438,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0c26j",
+      "Key": "reddit:1y0c26j",
       "Known": false,
       "TimeUtc": "2026-11-19T15:23:54Z",
       "Title": "Code Generated vs Blender Models [r/ClaudeCode 1]",
@@ -2520,7 +2522,7 @@
       "Score": 2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0ffzz",
+      "Key": "reddit:1y0ffzz",
       "Known": false,
       "TimeUtc": "2026-11-19T17:33:21Z",
       "Title": "Claude Opus 5.5 made this in just few days... [r/ClaudeAI 1]",
@@ -2532,7 +2534,7 @@
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0f9ak",
+      "Key": "reddit:1y0f9ak",
       "Known": false,
       "TimeUtc": "2026-11-19T17:26:32Z",
       "Title": "iPad/tablet competitor to notebooklm for claude [r/ClaudeAI 1]",
@@ -2544,7 +2546,7 @@
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0f85u",
+      "Key": "reddit:1y0f85u",
       "Known": false,
       "TimeUtc": "2026-11-19T17:25:29Z",
       "Title": "How do you manage your skills in Claude Code? [r/ClaudeAI 1]",
@@ -2556,7 +2558,7 @@
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/LocalLLaMA/comments/1y0f78e",
+      "Key": "reddit:1y0f78e",
       "Known": false,
       "TimeUtc": "2026-11-19T17:24:24Z",
       "Title": "Talk to your own memory from your phone, and let every model you use read the same one [r/LocalLLaMA 1]",
@@ -2568,7 +2570,7 @@
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0erm4",
+      "Key": "reddit:1y0erm4",
       "Known": false,
       "TimeUtc": "2026-11-19T17:08:14Z",
       "Title": "Claude Course Recommendations [r/ClaudeAI 5]",
@@ -2580,7 +2582,7 @@
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0eq7n",
+      "Key": "reddit:1y0eq7n",
       "Known": false,
       "TimeUtc": "2026-11-19T17:06:51Z",
       "Title": "Claude Course Recommendations [r/ClaudeCode 2]",
@@ -2592,7 +2594,7 @@
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0eiio",
+      "Key": "reddit:1y0eiio",
       "Known": false,
       "TimeUtc": "2026-11-19T16:59:15Z",
       "Title": "Built with Claude Code: a full arcade game remake, from wave physics to TV remote support [r/ClaudeAI 1]",
@@ -2604,7 +2606,7 @@
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0egi1",
+      "Key": "reddit:1y0egi1",
       "Known": false,
       "TimeUtc": "2026-11-19T16:57:07Z",
       "Title": "What’s your Claude code setup to access from any location? [r/ClaudeCode 1]",
@@ -2616,7 +2618,7 @@
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0e8bm",
+      "Key": "reddit:1y0e8bm",
       "Known": false,
       "TimeUtc": "2026-11-19T16:48:07Z",
       "Title": "Claude found one-line fix for a bug a 15-year developer wrote off [r/ClaudeAI 65]",
@@ -2628,7 +2630,7 @@
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0e19o",
+      "Key": "reddit:1y0e19o",
       "Known": false,
       "TimeUtc": "2026-11-19T16:40:25Z",
       "Title": "Phantom usage in Claude Projects? [r/ClaudeCode 4]",
@@ -2640,7 +2642,7 @@
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0e171",
+      "Key": "reddit:1y0e171",
       "Known": false,
       "TimeUtc": "2026-11-19T16:40:19Z",
       "Title": "Really Need a 7-Day Claude Pro Guest Pass 🙏 [r/ClaudeAI 1]",
@@ -2652,7 +2654,7 @@
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0drc8",
+      "Key": "reddit:1y0drc8",
       "Known": false,
       "TimeUtc": "2026-11-19T16:29:58Z",
       "Title": "Claude human support? [r/ClaudeCode 1]",
@@ -2664,7 +2666,7 @@
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/ChatGPTCoding/comments/1y0dlxp",
+      "Key": "reddit:1y0dlxp",
       "Known": false,
       "TimeUtc": "2026-11-19T16:24:08Z",
       "Title": "ChatGPT read/write to Codex. How difficult could it be? [r/ChatGPTCoding 2]",
@@ -2676,7 +2678,7 @@
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/LocalLLaMA/comments/1y0dgs1",
+      "Key": "reddit:1y0dgs1",
       "Known": false,
       "TimeUtc": "2026-11-19T16:18:47Z",
       "Title": "What is the best model for making NSFW low-poly models and rig / skeleton animations? [r/LocalLLaMA 113]",
@@ -2688,7 +2690,7 @@
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0dcwx",
+      "Key": "reddit:1y0dcwx",
       "Known": false,
       "TimeUtc": "2026-11-19T16:14:55Z",
       "Title": "Claude link verification [r/ClaudeAI 1]",
@@ -2700,7 +2702,7 @@
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/ChatGPTCoding/comments/1y0crzt",
+      "Key": "reddit:1y0crzt",
       "Known": false,
       "TimeUtc": "2026-11-19T15:52:34Z",
       "Title": "What happens to the small apps you build with AI? [r/ChatGPTCoding 1]",
@@ -2712,7 +2714,7 @@
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0ckmd",
+      "Key": "reddit:1y0ckmd",
       "Known": false,
       "TimeUtc": "2026-11-19T15:44:43Z",
       "Title": "我是中国人，很想使用 claude [r/ClaudeAI 0]",
@@ -2724,7 +2726,7 @@
       "Score": 1
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0ccwx",
+      "Key": "reddit:1y0ccwx",
       "Known": false,
       "TimeUtc": "2026-11-19T15:36:19Z",
       "Title": "anthropic goes public. Drop your predictions for what changes for claude users in the next 12 months [r/ClaudeAI 242]",
@@ -2820,19 +2822,6 @@
       "Score": 1
     },
     {
-      "Key": "adeindex.com",
-      "Known": false,
-      "TimeUtc": "2026-11-19T01:33:52Z",
-      "Title": "Show HN: ADE Index – a sourced and ranked index of 975 agentic coding tools [25]",
-      "Url": "https://news.ycombinator.com/item?id=50554973",
-      "Project": "https://adeindex.com",
-      "Sources": [
-        "HN",
-        "Show HN"
-      ],
-      "Score": 1
-    },
-    {
       "Key": "gh:ai-sandbox/tabbiomed",
       "Known": false,
       "TimeUtc": "2026-11-19T00:00:00Z",
@@ -2893,7 +2882,7 @@
       "Score": 1
     },
     {
-      "Key": "youtube.com/watch?v=e_m99aR7_3Q",
+      "Key": "youtube:e_m99aR7_3Q",
       "Known": false,
       "TimeUtc": "2026-11-18T05:49:48Z",
       "Title": "Optimizing AI Agents: Prompts vs. Weights (GEPA, GRPO) – Stanford CS329Z [video] [3]",
@@ -3061,7 +3050,7 @@
       "Score": 0
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0c3kd",
+      "Key": "reddit:1y0c3kd",
       "Known": false,
       "TimeUtc": "2026-11-19T15:25:31Z",
       "Title": "Anthropic makes public debut on Nasdaq stock market [r/ClaudeAI 2303]",
@@ -3171,12 +3160,48 @@
       "Score": 0
     },
     {
-      "Key": "gh:yueeeeeeee/mrpd",
+      "Key": "gh:bruno686/criticnpu",
       "Known": false,
       "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "Replay, Don't Resample: Off-Policy Consolidation of Long-Horizon RL Experts",
-      "Url": "https://huggingface.co/papers/2611.24059",
-      "Project": "https://github.com/Yueeeeeeee/MRPD",
+      "Title": "Mechanistic Critics for Sample-Efficient NPU Design-Space Exploration",
+      "Url": "https://huggingface.co/papers/2611.24733",
+      "Project": "https://github.com/bruno686/CriticNPU",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "paper:2611.23808",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "PReMind: When Personal Memory Meets Visual Hazards",
+      "Url": "https://huggingface.co/papers/2611.23808",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:xiaoqian-shen/avtr",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "AVTR: Adaptive Multimodal Reasoning with Visual Imagination",
+      "Url": "https://huggingface.co/papers/2611.24161",
+      "Project": "https://github.com/xiaoqian-shen/AVTR",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "paper:2611.22382",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "RICoT: Recurrent Interleaved Chain-of-Thought for Page Stream Segmentation",
+      "Url": "https://huggingface.co/papers/2611.22382",
+      "Project": null,
       "Sources": [
         "HF Daily Papers"
       ],
@@ -3231,18 +3256,6 @@
       "Score": 0
     },
     {
-      "Key": "paper:2611.19200",
-      "Known": false,
-      "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "LogT: Logically Think with Images for Visual Search",
-      "Url": "https://huggingface.co/papers/2611.19200",
-      "Project": null,
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 0
-    },
-    {
       "Key": "gh:manifestro/kezek",
       "Known": false,
       "TimeUtc": "2026-11-19T00:00:00Z",
@@ -3255,12 +3268,12 @@
       "Score": 0
     },
     {
-      "Key": "gh:xiaoqian-shen/avtr",
+      "Key": "paper:2611.19200",
       "Known": false,
       "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "AVTR: Adaptive Multimodal Reasoning with Visual Imagination",
-      "Url": "https://huggingface.co/papers/2611.24161",
-      "Project": "https://github.com/xiaoqian-shen/AVTR",
+      "Title": "LogT: Logically Think with Images for Visual Search",
+      "Url": "https://huggingface.co/papers/2611.19200",
+      "Project": null,
       "Sources": [
         "HF Daily Papers"
       ],
@@ -3279,18 +3292,6 @@
       "Score": 0
     },
     {
-      "Key": "paper:2611.23994",
-      "Known": false,
-      "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "WaveView: The Novel View Is in the Noise",
-      "Url": "https://huggingface.co/papers/2611.23994",
-      "Project": null,
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 0
-    },
-    {
       "Key": "paper:2611.22287",
       "Known": false,
       "TimeUtc": "2026-11-19T00:00:00Z",
@@ -3303,11 +3304,11 @@
       "Score": 0
     },
     {
-      "Key": "paper:2611.23808",
+      "Key": "paper:2611.22673",
       "Known": false,
       "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "PReMind: When Personal Memory Meets Visual Hazards",
-      "Url": "https://huggingface.co/papers/2611.23808",
+      "Title": "FVScore: Specification-Driven Neuro-Symbolic Video Evaluation",
+      "Url": "https://huggingface.co/papers/2611.22673",
       "Project": null,
       "Sources": [
         "HF Daily Papers"
@@ -3315,60 +3316,24 @@
       "Score": 0
     },
     {
-      "Key": "gh:bruno686/criticnpu",
+      "Key": "gh:yueeeeeeee/mrpd",
       "Known": false,
       "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "Mechanistic Critics for Sample-Efficient NPU Design-Space Exploration",
-      "Url": "https://huggingface.co/papers/2611.24733",
-      "Project": "https://github.com/bruno686/CriticNPU",
+      "Title": "Replay, Don't Resample: Off-Policy Consolidation of Long-Horizon RL Experts",
+      "Url": "https://huggingface.co/papers/2611.24059",
+      "Project": "https://github.com/Yueeeeeeee/MRPD",
       "Sources": [
         "HF Daily Papers"
       ],
       "Score": 0
     },
     {
-      "Key": "gh:ideal-lab-sejong/prism_t",
+      "Key": "paper:2611.23994",
       "Known": false,
       "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "How Far Can Untrained Neural Networks Go in Anomaly Detection? From Tables to Pixels",
-      "Url": "https://huggingface.co/papers/2611.08136",
-      "Project": "https://github.com/ideal-lab-sejong/PRISM_T",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 0
-    },
-    {
-      "Key": "paper:2611.22382",
-      "Known": false,
-      "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "RICoT: Recurrent Interleaved Chain-of-Thought for Page Stream Segmentation",
-      "Url": "https://huggingface.co/papers/2611.22382",
+      "Title": "WaveView: The Novel View Is in the Noise",
+      "Url": "https://huggingface.co/papers/2611.23994",
       "Project": null,
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 0
-    },
-    {
-      "Key": "gh:magiclab-nus/bicat",
-      "Known": false,
-      "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "BiCAT: Bimanual Coordination Action Tokenization",
-      "Url": "https://huggingface.co/papers/2611.23499",
-      "Project": "https://github.com/MAGICLAB-NUS/BiCAT",
-      "Sources": [
-        "HF Daily Papers"
-      ],
-      "Score": 0
-    },
-    {
-      "Key": "gh:dualverse-ai/chorus",
-      "Known": false,
-      "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "Chorus: Shared N-gram Embeddings with Layer-wise Adaptation",
-      "Url": "https://huggingface.co/papers/2611.23386",
-      "Project": "https://github.com/dualverse-ai/chorus",
       "Sources": [
         "HF Daily Papers"
       ],
@@ -3387,12 +3352,36 @@
       "Score": 0
     },
     {
-      "Key": "paper:2611.22673",
+      "Key": "gh:dualverse-ai/chorus",
       "Known": false,
       "TimeUtc": "2026-11-19T00:00:00Z",
-      "Title": "FVScore: Specification-Driven Neuro-Symbolic Video Evaluation",
-      "Url": "https://huggingface.co/papers/2611.22673",
-      "Project": null,
+      "Title": "Chorus: Shared N-gram Embeddings with Layer-wise Adaptation",
+      "Url": "https://huggingface.co/papers/2611.23386",
+      "Project": "https://github.com/dualverse-ai/chorus",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:magiclab-nus/bicat",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "BiCAT: Bimanual Coordination Action Tokenization",
+      "Url": "https://huggingface.co/papers/2611.23499",
+      "Project": "https://github.com/MAGICLAB-NUS/BiCAT",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:ideal-lab-sejong/prism_t",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "How Far Can Untrained Neural Networks Go in Anomaly Detection? From Tables to Pixels",
+      "Url": "https://huggingface.co/papers/2611.08136",
+      "Project": "https://github.com/ideal-lab-sejong/PRISM_T",
       "Sources": [
         "HF Daily Papers"
       ],
@@ -3543,7 +3532,7 @@
       "Score": -1
     },
     {
-      "Key": "reddit.com/r/LocalLLaMA/comments/1y0et8t",
+      "Key": "reddit:1y0et8t",
       "Known": false,
       "TimeUtc": "2026-11-19T17:09:42Z",
       "Title": "We open-sourced a new mixing harness: Intern. On terminalbench: Opus+Hy4 Flash match Opus performance at ~half the cost [r/LocalLLaMA 32]",
@@ -3555,7 +3544,7 @@
       "Score": -2
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0eaej",
+      "Key": "reddit:1y0eaej",
       "Known": false,
       "TimeUtc": "2026-11-19T16:50:28Z",
       "Title": "Even after updating the app, I still have the 250k context window on fable 5.2. How to solve it? [r/ClaudeCode 1]",
@@ -3567,7 +3556,7 @@
       "Score": -2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0e5b3",
+      "Key": "reddit:1y0e5b3",
       "Known": false,
       "TimeUtc": "2026-11-19T16:44:55Z",
       "Title": "I made a free online advent calendar you fill yourself (doors open on their own day) [r/ClaudeAI 1]",
@@ -3579,7 +3568,7 @@
       "Score": -2
     },
     {
-      "Key": "reddit.com/r/LocalLLaMA/comments/1y0dofp",
+      "Key": "reddit:1y0dofp",
       "Known": false,
       "TimeUtc": "2026-11-19T16:26:51Z",
       "Title": "Hy4 Flash can beat Opus 5.5 on Terminal Bench with a new Open Source Harness. [r/LocalLLaMA 1]",
@@ -3591,7 +3580,7 @@
       "Score": -2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0d7il",
+      "Key": "reddit:1y0d7il",
       "Known": false,
       "TimeUtc": "2026-11-19T16:08:59Z",
       "Title": "I made a tool which my whole team uses (around 35+ coworkers) should I charge them for that? [r/ClaudeAI 0]",
@@ -3603,7 +3592,7 @@
       "Score": -2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0c10l",
+      "Key": "reddit:1y0c10l",
       "Known": false,
       "TimeUtc": "2026-11-19T15:22:35Z",
       "Title": "Does a new chat inside a Project read my other chats in that Project and eat into my usage limit? [r/ClaudeAI 1]",
@@ -3615,7 +3604,7 @@
       "Score": -2
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0fk4w",
+      "Key": "reddit:1y0fk4w",
       "Known": false,
       "TimeUtc": "2026-11-19T17:37:40Z",
       "Title": "Unable to select Fable 5.2, Opus 5.5 or Sonnet 5.5 [r/ClaudeAI 1]",
@@ -3627,7 +3616,7 @@
       "Score": -3
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0f4vx",
+      "Key": "reddit:1y0f4vx",
       "Known": false,
       "TimeUtc": "2026-11-19T17:21:46Z",
       "Title": "YOU DON'T SAY [r/ClaudeCode 534]",
@@ -3639,7 +3628,7 @@
       "Score": -3
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0ecj5",
+      "Key": "reddit:1y0ecj5",
       "Known": false,
       "TimeUtc": "2026-11-19T16:52:53Z",
       "Title": "Update: I remade my launch video after you called it too hectic [r/ClaudeCode 0]",
@@ -3651,7 +3640,7 @@
       "Score": -3
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0e9p7",
+      "Key": "reddit:1y0e9p7",
       "Known": false,
       "TimeUtc": "2026-11-19T16:49:41Z",
       "Title": "AGE VERIFICATION? [r/ClaudeAI 1]",
@@ -3663,7 +3652,7 @@
       "Score": -3
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0e7o7",
+      "Key": "reddit:1y0e7o7",
       "Known": false,
       "TimeUtc": "2026-11-19T16:47:22Z",
       "Title": "[ Removed by moderator ] [r/ClaudeAI 1]",
@@ -3675,7 +3664,7 @@
       "Score": -3
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0e6lr",
+      "Key": "reddit:1y0e6lr",
       "Known": false,
       "TimeUtc": "2026-11-19T16:46:23Z",
       "Title": "Built a site with every GTA radio station using Opus 5.5 [r/ClaudeCode 325]",
@@ -3687,7 +3676,7 @@
       "Score": -3
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0e5fr",
+      "Key": "reddit:1y0e5fr",
       "Known": false,
       "TimeUtc": "2026-11-19T16:45:05Z",
       "Title": "[ Removed by moderator ] [r/ClaudeAI 1]",
@@ -3699,7 +3688,7 @@
       "Score": -3
     },
     {
-      "Key": "reddit.com/r/LocalLLaMA/comments/1y0e59m",
+      "Key": "reddit:1y0e59m",
       "Known": false,
       "TimeUtc": "2026-11-19T16:44:52Z",
       "Title": "Kitten-TTS-2 Pico, Nano, Mini: SOTA super-tiny Apache 2.0 TTS, up to 16 languages (Pico is just 4 MB) [r/LocalLLaMA 397]",
@@ -3711,7 +3700,7 @@
       "Score": -3
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0dsoh",
+      "Key": "reddit:1y0dsoh",
       "Known": false,
       "TimeUtc": "2026-11-19T16:31:23Z",
       "Title": "[ Removed by moderator ] [r/ClaudeAI 1]",
@@ -3723,7 +3712,7 @@
       "Score": -3
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0dmxn",
+      "Key": "reddit:1y0dmxn",
       "Known": false,
       "TimeUtc": "2026-11-19T16:25:13Z",
       "Title": "[ Removed by moderator ] [r/ClaudeAI 1]",
@@ -3735,7 +3724,7 @@
       "Score": -3
     },
     {
-      "Key": "reddit.com/r/LocalLLaMA/comments/1y0dffj",
+      "Key": "reddit:1y0dffj",
       "Known": false,
       "TimeUtc": "2026-11-19T16:17:31Z",
       "Title": "Hy4-flash > QFN early impressions [r/LocalLLaMA 89]",
@@ -3747,7 +3736,7 @@
       "Score": -3
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0ddhw",
+      "Key": "reddit:1y0ddhw",
       "Known": false,
       "TimeUtc": "2026-11-19T16:15:35Z",
       "Title": "[ Removed by moderator ] [r/ClaudeAI 0]",
@@ -3759,7 +3748,7 @@
       "Score": -3
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0cr2g",
+      "Key": "reddit:1y0cr2g",
       "Known": false,
       "TimeUtc": "2026-11-19T15:51:39Z",
       "Title": "Guest Pass [r/ClaudeAI 1]",
@@ -3783,7 +3772,7 @@
       "Score": -3
     },
     {
-      "Key": "reddit.com/r/ClaudeCode/comments/1y0c2el",
+      "Key": "reddit:1y0c2el",
       "Known": false,
       "TimeUtc": "2026-11-19T15:24:08Z",
       "Title": "Excuse Me? [r/ClaudeCode 0]",
@@ -3819,7 +3808,7 @@
       "Score": -3
     },
     {
-      "Key": "reddit.com/r/ClaudeAI/comments/1y0ff0q",
+      "Key": "reddit:1y0ff0q",
       "Known": false,
       "TimeUtc": "2026-11-19T17:32:29Z",
       "Title": "Just bought ANT stock. Y'all BETTER never deprecate Opus 4.6 :) [r/ClaudeAI 1]",
