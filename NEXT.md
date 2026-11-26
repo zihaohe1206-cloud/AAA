@@ -21,7 +21,7 @@
 
 ## 已知缺口
 
-- Codex 可写沙箱起不动 MSIX 版 PowerShell 7，`start.ps1`、`inventory.ps1`、`publish-report.ps1` 在该沙箱未测；`test-report-dates.ps1` 在系统 5.1 下失败。
+- Codex 可写沙箱起不动 MSIX 版 PowerShell 7，所以 `start.ps1` 在沙箱里失败，它要检查 pwsh。11 月 27 日用 `powershell.exe -File` 在沙箱里测过，以下通过：`check-docs`、`inventory`、`knowledge`、`test-discover`、`test-report-dates`、`read-video`。`publish-report.ps1` 去掉了 5.1 下不能用的写法：中文字面量、`[DateOnly]`、三参数 `File.Move`、沙箱里加载不到的 `Get-FileHash`。现在 5.1、7 和沙箱 5.1 都能通过日期测试，测试还会核对拒绝原因。
 - B 站字幕要登录、音频 CDN 返回 567；抖音要 cookie。都没有绕过。
 - 采集覆盖上限（Codex 审查）：普通 HN 帖默认每个关键词 5 页、每页 200 条（`-HNPageBudget` 可调），超出会告警；Reddit 每版块最多翻 20 页（r/ClaudeAI 一周约 2600 帖会截断）；超大 YouTube 批次可能超过命令行长度；引用同一仓库的不同论文会被别名合并成一行。窗口是左闭右开 [Since, Until)。
 - 提示注入自测只用了无害、显眼的载荷；模型更新后复跑 `experiments/injection-canary/run.ps1`。
