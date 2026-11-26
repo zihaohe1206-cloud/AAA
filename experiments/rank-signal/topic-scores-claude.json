@@ -1,0 +1,5 @@
+[
+  {"id": "gh:tope-olajide/clockwork", "score": 1, "reason": "已打开（经 web-fetch 子代理）：有可运行的 TS 代码和 Kane CLI 技能，用浏览器回放来验证 AI 改动的思路可借鉴；但主体是游戏引擎，与编码 agent 只是弱相关，且看不到日期。"},
+  {"id": "gh:breaktroughf1/lockward", "score": 2, "reason": "已打开（经 web-fetch 子代理）：用 Go 写的离线 lockfile 和 CI 闸门，锁定 Claude Code/Codex 的技能、MCP、hooks 和规则文件，可用 brew/go install 安装后跑 init/lock/verify 复做；README 里只有 v0.2.3 版本号，提交日期未核实。"},
+  {"id": "gh:pierridotite/mobile-agent-testers", "score": 2, "reason": "已打开（经 web-fetch 子代理）：GitHub 模板，在 Actions 里让 Claude Code 带着不同用户角色探索 iOS/Android 模拟器，把走过的路径回放为测试；附 setup 脚本、技能和插件，可复做；成本数字是作者自述，日期未核实。"}
+]

@@ -34,6 +34,18 @@
 
 一致 15/23，相反 1 条。本站前 12 几乎全是带仓库的 Show HN，其中有离题项（独立游戏、窗口美化 App、纸质稍后读）；last30days 偏新闻和厂商公告。
 
+## 加主题项后复评
+
+针对离题 Show HN，`merge-leads.ps1` 加 `-Topic`：标题含 AI/agent/Claude/Codex/MCP/LLM 等词 +2，否则 −2。同一 h2h 池重排后前 12 换掉 3 条（SimDrop、纸质稍后读、窗口美化），换入 Clockwork、Lockward、mobile-agent-testers，只把这 3 条补给同两位评委（[JUDGE-topic.md](JUDGE-topic.md)）：两人都给 1/2/2。
+
+| 本站前 12 | Codex 总分 / 2 分 / 0 分 | Claude 总分 / 2 分 / 0 分 |
+| --- | --- | --- |
+| 原启发式 | 14 / 6 / 4 | 13 / 5 / 4 |
+| 加主题项 | **18** / 8 / 2 | **18** / 7 / 1 |
+| last30days 参照 | 10 / 4 / 6 | 10 / 3 / 5 |
+
+前 12 清单 [topic-top12.json](topic-top12.json)。HN 排序实验（rank.ps1 池）在改动后复算仍 12/12 一致。
+
 ## 结论与局限
 
 - 采用：启发式写进 [merge-leads.ps1](../../tools/merge-leads.ps1) 的 `Score`，新线索按 Score、再按时间排序。在同一池上复算，前 12 与实验完全一致（12/12）。

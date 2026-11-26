@@ -21,6 +21,6 @@
 
 | 方法 | 决定和依据 | 复查条件 |
 | --- | --- | --- |
-| [公开动态采样](tools/discover.ps1) + [分片合并排序](tools/merge-leads.ps1) | 采用。11 月 27 日加 `-HNStories`、`-YouTube`、`-OutDir`，合并按“作者原作 + 亲历标题”排序。同窗 12 条预算盲评：两位评委 13–14 分，last30days 10 分；排序本身比按时间/热度高 4–7 分。[对比记录](experiments/rank-signal/RESULT.md) | 换窗口复测；离题 Show HN 偏多时加主题约束。 |
+| [公开动态采样](tools/discover.ps1) + [分片合并排序](tools/merge-leads.ps1) | 采用。11 月 27 日加 `-HNStories`、`-Reddit`（Arctic Shift 公共归档）、`-YouTube`、`-OutDir`，合并按“主题相关 + 作者原作 + 亲历标题”排序。同窗 12 条预算盲评：两位评委都给 18 分，last30days 10 分；只看原作的排序比按时间/热度高 4–7 分，加主题项再高 4–5 分。[对比记录](experiments/rank-signal/RESULT.md) | 换窗口复测；离题 Show HN 偏多时加主题约束。 |
 | [last30days 4.6.0](https://github.com/mvanhorn/last30days-skill/tree/ed7ec6752b766ea3eb62239b374900764e9b5453) | 不整体接入，只借发现模式的 Reddit 公共归档思路。Codex 原件实操：免费免密钥，单次 5–17 秒；普通检索同窗不如本站，发现模式经 Reddit 归档补出 GigaChat 4 权重等本站没有的线索。[实测记录](experiments/last30days/RESULT.md) | Reddit 归档补源实验后决定；或上游发布明显改进。 |
 | [RSSHub](https://github.com/DIYgod/RSSHub) | 备选。能把网站变为订阅源，适合持续跟踪已经证明有价值的作者或栏目。 | 当网页跟踪出现具体缺口时，对该路由核对更新时间、覆盖与维护成本，再决定部署。 |

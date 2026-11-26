@@ -1,0 +1,17 @@
+[
+    {
+        "id":  "gh:tope-olajide/clockwork",
+        "score":  1,
+        "reason":  "仓库提供 11 月 25 日的验证记录和测试脚本，但内置 agent 主要服务游戏编辑器，实际 Kane 验证需要登录。"
+    },
+    {
+        "id":  "gh:breaktroughf1/lockward",
+        "score":  2,
+        "reason":  "11 月 26 日发布的 v0.2.3 有源码、签名发布件和 CI 示例，可复做 Claude Code 和 Codex 的技能及 MCP 配置锁定与漂移检查。"
+    },
+    {
+        "id":  "gh:pierridotite/mobile-agent-testers",
+        "score":  2,
+        "reason":  "11 月 26 日作者记录了 Android 回放的实质更新，仓库提供 Claude Code 测试工作流、示例轨迹和无需模型的 Maestro 回放方法。"
+    }
+]

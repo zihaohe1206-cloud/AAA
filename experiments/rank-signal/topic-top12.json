@@ -1,0 +1,62 @@
+[
+  {
+    "key": "gh:ishqdehlvi/wavelink",
+    "title": "Show HN: Open-source WhatsApp MCP plugin",
+    "url": "https://github.com/ishqDehlvi/wavelink"
+  },
+  {
+    "key": "gh:orcaryn/apargon",
+    "title": "Show HN: Apargon – Open-Source Claude \"Install as App\" for Any AI",
+    "url": "https://github.com/Orcaryn/Apargon"
+  },
+  {
+    "key": "gh:icons8/hub",
+    "title": "Show HN: Hub, an open-source coordinator for Claude Code and Codex sessions",
+    "url": "https://github.com/icons8/hub"
+  },
+  {
+    "key": "gh:edan-ais/agentkey",
+    "title": "Show HN: AgentKey, open source, agents log in without seeing passwords",
+    "url": "https://github.com/edan-ais/agentkey"
+  },
+  {
+    "key": "gh:wakeshift/server",
+    "title": "Show HN: Wakeshift – Open-Source MCP Events for Claude Code, Codex and More [4]",
+    "url": "https://github.com/wakeshift/server"
+  },
+  {
+    "key": "marcvscouto.itch.io/agi-robots-awake",
+    "title": "Show HN: AGI – Robots Awake, my first (vibecoded) indie shooter",
+    "url": "https://marcvscouto.itch.io/agi-robots-awake"
+  },
+  {
+    "key": "gh:harsh-1877/dev-mem",
+    "title": "Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents",
+    "url": "https://github.com/HarsH-1877/Dev-Mem"
+  },
+  {
+    "key": "gh:graphvein/graphvein",
+    "title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+    "url": "https://github.com/graphvein/graphvein/"
+  },
+  {
+    "key": "gh:doors-dev/neui",
+    "title": "Show HN: Neui – Go web apps with a built-in AI agent",
+    "url": "https://github.com/doors-dev/neui"
+  },
+  {
+    "key": "gh:tope-olajide/clockwork",
+    "title": "Show HN: Clockwork – 2D game engine with an AI agent verified by Kane CLI",
+    "url": "https://github.com/tope-olajide/clockwork"
+  },
+  {
+    "key": "gh:breaktroughf1/lockward",
+    "title": "Show HN: Lockward – a lockfile for skills and MCP servers your AI agent loads",
+    "url": "https://github.com/Breaktroughf1/lockward"
+  },
+  {
+    "key": "gh:pierridotite/mobile-agent-testers",
+    "title": "Show HN: AI agents explore your mobile app, then their paths replay as tests",
+    "url": "https://github.com/pierridotite/mobile-agent-testers"
+  }
+]
