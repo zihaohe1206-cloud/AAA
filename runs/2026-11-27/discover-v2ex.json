@@ -1,0 +1,87 @@
+{
+  "source": "V2EX",
+  "since": "2026-11-26T09:31:35.0000000+00:00",
+  "until": "2026-11-26T17:44:15.0000000+00:00",
+  "fetchedUtc": "2026-11-26T17:45:24.1151105+00:00",
+  "interest": [
+    "agent",
+    "skill",
+    "video",
+    "search",
+    "mcp",
+    "codex",
+    "claude"
+  ],
+  "leads": [
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-26T17:24:36Z",
+      "Title": "有没有可以帮做网站的",
+      "Url": "https://www.v2ex.com/t/1260172",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-26T16:48:42Z",
+      "Title": "[开源] 写完文档，一键投递多自媒体平台，自动传图+生成小红书/抖音 3:4 卡片，欢迎佬给项目点点 star",
+      "Url": "https://www.v2ex.com/t/1260170",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-26T15:56:41Z",
+      "Title": "用 3 小时 Vibe Coding 搓了个像素小游戏：《FDE 的 100 种死法》（含 100 个真实 B2B/AI 交付翻车原型）",
+      "Url": "https://www.v2ex.com/t/1260162",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-26T15:00:03Z",
+      "Title": "燃烧了 100 刀的 Gemini4Neon，我做了歌收公开来源的 AI 商业案例库（已整理 164 个产品与 48 篇开发者档案）",
+      "Url": "https://www.v2ex.com/t/1260155",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-26T14:44:37Z",
+      "Title": "[分享创造] MeldImage：免费的在线图片合并、长截图拼接和图片分割工具",
+      "Url": "https://www.v2ex.com/t/1260151",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-26T14:08:36Z",
+      "Title": "Token 花不完马上要重置的时候，大家一般是怎么处理的",
+      "Url": "https://www.v2ex.com/t/1260146",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-26T13:56:29Z",
+      "Title": "最近顺手弄了个类 toby 的浏览器书签、标签页管理插件",
+      "Url": "https://www.v2ex.com/t/1260141",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-26T13:51:04Z",
+      "Title": "做了一个监控 AntiGravity 重置的网站",
+      "Url": "https://www.v2ex.com/t/1260138",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-26T13:13:44Z",
+      "Title": "旧手机用上了",
+      "Url": "https://www.v2ex.com/t/1260128",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-26T12:16:17Z",
+      "Title": "os-optics v0.14.0 版本更新",
+      "Url": "https://www.v2ex.com/t/1260116",
+      "Project": null
+    }
+  ]
+}

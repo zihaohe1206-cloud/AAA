@@ -1,0 +1,87 @@
+{
+  "source": "Show HN",
+  "since": "2026-11-26T09:31:35.0000000+00:00",
+  "until": "2026-11-26T17:44:15.0000000+00:00",
+  "fetchedUtc": "2026-11-26T17:45:23.5571660+00:00",
+  "interest": [
+    "agent",
+    "skill",
+    "video",
+    "search",
+    "mcp",
+    "codex",
+    "claude"
+  ],
+  "leads": [
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T17:26:45Z",
+      "Title": "Show HN: Real-time lights and shadows in CSS 3D, no runtime JavaScript",
+      "Url": "https://news.ycombinator.com/item?id=50657424",
+      "Project": "https://k-adam.github.io/CSS3D-Renderer/demos/lights-out/index.html"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T17:22:37Z",
+      "Title": "Show HN: AGI – Robots Awake, my first (vibecoded) indie shooter",
+      "Url": "https://news.ycombinator.com/item?id=50657373",
+      "Project": "https://marcvscouto.itch.io/agi-robots-awake"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T17:20:32Z",
+      "Title": "Show HN: AR Thanksgiving Turkey Hand",
+      "Url": "https://news.ycombinator.com/item?id=50657349",
+      "Project": "https://www.highdimensionalcoconuts.com/Work/Sandbox/TurkeyHand/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T17:05:53Z",
+      "Title": "Show HN: BenchSaaS – 30 LLM configs across 8,850 live ERP/CRM runs",
+      "Url": "https://news.ycombinator.com/item?id=50657224",
+      "Project": "https://www.nocoly.com/landing/benchsaas/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T16:59:24Z",
+      "Title": "Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents",
+      "Url": "https://news.ycombinator.com/item?id=50657159",
+      "Project": "https://github.com/HarsH-1877/Dev-Mem"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T16:57:57Z",
+      "Title": "Show HN: Lean 4 and nanoda proof-compression bounties for AI agents ($0 gas)",
+      "Url": "https://news.ycombinator.com/item?id=50657140",
+      "Project": "https://swarm.tips/proofs/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T16:51:34Z",
+      "Title": "Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents",
+      "Url": "https://news.ycombinator.com/item?id=50657069",
+      "Project": "https://github.com/HarsH-1877/Dev-Mem"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T16:09:36Z",
+      "Title": "Show HN: Neui – Go web apps with a built-in AI agent",
+      "Url": "https://news.ycombinator.com/item?id=50656688",
+      "Project": "https://github.com/doors-dev/neui"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T16:03:33Z",
+      "Title": "Show HN: AutoCaptions – animated word-by-word captions for short videos",
+      "Url": "https://news.ycombinator.com/item?id=50656632",
+      "Project": "https://autocaptions.cc"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T15:21:32Z",
+      "Title": "Show HN: Clockwork – 2D game engine with an AI agent verified by Kane CLI",
+      "Url": "https://news.ycombinator.com/item?id=50656233",
+      "Project": "https://github.com/tope-olajide/clockwork"
+    }
+  ]
+}

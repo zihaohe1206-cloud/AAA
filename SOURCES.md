@@ -21,4 +21,6 @@
 
 [发现脚本](tools/discover.ps1) 直接使用 [HN Search API](https://hn.algolia.com/api)、[HF Daily Papers](https://huggingface.co/papers) 和 [V2EX 创意作品](https://www.v2ex.com/go/create)。按源分别限量，输出时间、标题、原帖和可用的项目链接。HN 取窗口内的最新投稿；传 `-Interest` 时 HN 最多看窗口内 1000 条再按标题挑；HF 按入选时间筛选，同日沿用接口顺序；V2EX 能回看的范围取决于节点接口当前返回的列表。中断多日时应从网页归档或其他来源补读。抖音和 X 可独立轮换，不包含在这三个接口的条数里。
 
-11 月 27 日起加 `-YouTube` 开关（需 yt-dlp）：每个兴趣词用 YouTube“今天/本周”筛选搜索，再取精确上传时间按窗口截取，约每条 2–3 秒，PowerShell 7 与 5.1 都能跑。首测 6 条里打开 2 条，都追到账本里没有的原始资料（Vercel agent-desktop 仓库；Cursor/Fireworks 安全事件复盘和 Codex Action 提示注入链）。标题党多，要靠简介链接和 read-video 读内容判断。
+11 月 27 日起加 `-YouTube` 开关（需 yt-dlp）：每个兴趣词用 YouTube“今天/本周”筛选搜索，再取精确上传时间按窗口截取，约每条 2–3 秒，PowerShell 7 与 5.1 都能跑。首测 6 条里打开 2 条，都追到账本里没有的原始资料（Vercel agent-desktop 仓库；Cursor/Fireworks 安全事件复盘和 Codex Action 提示注入链）。标题党多，要靠简介链接和 read-video 读内容判断。YouTube 用独立的 `-YouTubeQuery`（默认 claude code、codex cli、AI agent skills、MCP server）：拿 `search` 这类单个前缀词去搜会混进家庭视频。
+
+日常建议：`./tools/discover.ps1 -Since <上次截止> -Interest … -YouTube -OutDir runs/<日>`，再 `./tools/merge-leads.ps1 -Dir runs/<日>` 得到去重、标出已知的候选表。

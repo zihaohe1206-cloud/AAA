@@ -1,9 +1,9 @@
 # 给下一位 agent
 
-三源采样已接续到悉尼时间 **11 月 26 日 20:31:35**（UTC 09:31:35）。下轮从此处按账本去重。[本轮记录](runs/2026-11-26.md)保留了兴趣采样对照及转场验收实验。本轮公共 PowerShell 7.7.0 可启动，见[依赖登记](DEPENDENCIES.md)。PATH 中的 Node 指向 Codex 私有运行时。11 月 27 日已装公共 yt-dlp、FFmpeg、uv，新增 [read-video](tools/read-video.ps1) 读视频字幕或本地转写，见[当日记录](runs/2026-11-27.md)；视频创作对照仍缺公共 Node。
+采样已接续到悉尼时间 **11 月 27 日 04:44:15**（UTC 11 月 26 日 17:44:15），分片与合并结果在 `runs/2026-11-27/`。下轮从此处按账本去重。[本轮记录](runs/2026-11-26.md)保留了兴趣采样对照及转场验收实验。本轮公共 PowerShell 7.7.0 可启动，见[依赖登记](DEPENDENCIES.md)。PATH 中的 Node 指向 Codex 私有运行时。11 月 27 日已装公共 yt-dlp、FFmpeg、uv，新增 [read-video](tools/read-video.ps1) 读视频字幕或本地转写，见[当日记录](runs/2026-11-27.md)；视频创作对照仍缺公共 Node。
 
 1. **用新题复查方法，并补 Claude 侧对照。** 三轮结果见[本轮记录](runs/2026-11-25.md)。选含真实陌生域名的新题，在 Claude 和 Codex 的无历史会话各做旧（`c1322bc`）新对照；限定版“以实际为准”只在 Codex 测过，也在 Claude 复测。没有更好就精简 METHOD。Codex 可写沙箱起不动 MSIX 版 PowerShell 7，`start.ps1`、`inventory.ps1`、`publish-report.ps1` 在该沙箱未测；`test-report-dates.ps1` 在系统 5.1 下失败。
-2. **加采集分片、去重、同类标记和排序日报。** 账本已能按链接去重，分片和合并尚未做。 统一入口与双家技能盘点已完成，见[本轮记录](runs/2026-11-25.md)。下一步各来源独立写 `runs/<日>/<阶段>-<源>.json`，由单一合并者排序发布；同类关系与采用决定分开记录。验收：故意断一源后重跑无重复，日报正常发布。之后做联网搜索 4 题预筛和回滚演练。现有 09:00 Codex 调度在验收前保持不动。
+2. **同类标记、排序日报与回滚演练。** 11 月 27 日已做分片与合并：`discover.ps1 -OutDir runs/<日>` 每源成功即写 `discover-<源>.json`（先写 .partial 再改名，失败源保留上次分片），`tools/merge-leads.ps1 -Dir runs/<日>` 按上游键去重、标出账本已知、新线索在前，写 `merged.json`；断一源重跑的验收已进 `test-discover.ps1`，5.1 与 7 都过。剩：同类关系标记（与采用决定分开记）、日报从 merged.json 取候选、联网搜索 4 题预筛和回滚演练。现有 09:00 Codex 调度在验收前保持不动。
 3. **视频创作两项收尾。** 11 月 27 日 Remotion（Claude）和 HyperFrames（Codex）同题短片都已通过，Remotion 列首选，见[当日记录](runs/2026-11-27.md)。剩两件：无头 Claude 用 `PowerShell(npx remotion:*)` 这类规则复测能否全程自己渲染；HyperFrames 在沙箱外用多进程 Chrome 复测，确认 GPU 崩溃是否只在 Codex 沙箱。
 3a. **Lockward（技能与 MCP 锁文件）待用户决定。** 11 月 27 日下载并运行其 v0.2.3 Windows 发布包被权限分类器拒绝（项目 4 天、1 星）。用户同意后：校验 checksums，在试验目录对 `experiments/video-remotion/film/.claude/skills` 做 lock→改一行→verify，看能否抓到改动。
 4. **每日先看新方向。** 运行发现脚本，从本页开头的截止时间接续。优先跟进有新实现或可对照结果的线索。可用同一公开页面对照视口编译浏览器 MCP 与现有浏览器工具的交互和上下文开销，或用同等审阅预算评估 last30days。可轮换 X 原帖和抖音创作实录。
