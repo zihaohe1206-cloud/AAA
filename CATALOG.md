@@ -21,6 +21,6 @@
 
 | 方法 | 决定和依据 | 复查条件 |
 | --- | --- | --- |
-| [公开动态采样](tools/discover.ps1) | 采用。三个现成接口在一个 24 小时窗口返回 34 条样本，含可追到作者实现的陌生方向。无需账号。 | 有来源持续缺失、重复占满配额或新工具在同等审阅量下找到更多可核实的新项目时替换。 |
-| [last30days 4.6.0](https://github.com/mvanhorn/last30days-skill/tree/b903b1398bcdc1ba48a9b4b73371c5be44ffd60f/skills/last30days) | 候选。已核对上游技能入口、发现模式及 Python 3.12+ 要求。可用于比较跨社区趋势聚合；尚未安装或运行。 | 选公开数据源跑一个与现有方法重叠的窗口，比较前 12 条里新增且有原始证据的方向，以及数据来源和运行成本。 |
+| [公开动态采样](tools/discover.ps1) + [分片合并排序](tools/merge-leads.ps1) | 采用。11 月 27 日加 `-HNStories`、`-YouTube`、`-OutDir`，合并按“作者原作 + 亲历标题”排序。同窗 12 条预算盲评：两位评委 13–14 分，last30days 10 分；排序本身比按时间/热度高 4–7 分。[对比记录](experiments/rank-signal/RESULT.md) | 换窗口复测；离题 Show HN 偏多时加主题约束。 |
+| [last30days 4.6.0](https://github.com/mvanhorn/last30days-skill/tree/ed7ec6752b766ea3eb62239b374900764e9b5453) | 不整体接入，只借发现模式的 Reddit 公共归档思路。Codex 原件实操：免费免密钥，单次 5–17 秒；普通检索同窗不如本站，发现模式经 Reddit 归档补出 GigaChat 4 权重等本站没有的线索。[实测记录](experiments/last30days/RESULT.md) | Reddit 归档补源实验后决定；或上游发布明显改进。 |
 | [RSSHub](https://github.com/DIYgod/RSSHub) | 备选。能把网站变为订阅源，适合持续跟踪已经证明有价值的作者或栏目。 | 当网页跟踪出现具体缺口时，对该路由核对更新时间、覆盖与维护成本，再决定部署。 |

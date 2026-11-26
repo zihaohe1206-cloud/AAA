@@ -116,3 +116,4 @@
 {"date":"2026-11-27","key":"ethanflow.com/writing/what-broke-ai-agent-team","url":"https://ethanflow.com/writing/what-broke-ai-agent-team/","source":"技能检索","via":"gh:mvanhorn/last30days-skill","status":"seen","note":"27 天多 agent 团队复盘：交接文件、在岗标记、长轮询补读；与本站 Claude+Codex 协作直接相关"}
 {"date":"2026-11-27","key":"gh:spltek/harny","url":"https://github.com/spltek/harny","source":"技能检索","via":"gh:mvanhorn/last30days-skill","status":"seen","note":"v2.0.0 11-22，面向小模型/本地 LLM 的 VS Code agent"}
 {"date":"2026-11-27","key":"huggingface.co/ai-sage/GigaChat4-37B-A4B-GGUF","url":"https://huggingface.co/ai-sage/GigaChat4-37B-A4B-GGUF","source":"技能检索","via":"gh:mvanhorn/last30days-skill","status":"seen","note":"37B-A4B MoE GGUF，可本机试；基准为厂商自述"}
+{"date":"2026-11-27","key":"gh:mvanhorn/last30days-skill","url":"https://github.com/mvanhorn/last30days-skill","source":"技能检索","status":"rejected","changed":"CATALOG：不整体接入，只借 Reddit 归档思路","note":"同窗 12 条盲评本站 13/14 vs 10/10；发现模式的 Reddit 归档另做补源实验"}

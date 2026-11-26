@@ -23,8 +23,20 @@
 
 过程问题：Claude 评委第一次只看标题（想用 `gh api` 被权限拦下后放弃开页面），只看标题的评分天然偏向启发式，已弃用（保留为 `scores-claude-titleonly.json.bak`）；第二次因中文弯引号让 PowerShell 字符串提前结束而没跑起来，改单引号 here-string 后重跑。
 
+## 正面对比：本站 vs last30days（同窗、各 12 条）
+
+[h2h.ps1](h2h.ps1)：A = last30days 7 天主题输出的前 12 个聚类（Codex 前一轮跑出，`experiments/last30days/out/topic-7d.stdout`）；B = 本站 `discover.ps1`（默认三源 + `-HNStories`，兴趣词 agent/skill/mcp/claude/codex）分片后经 `merge-leads.ps1` 排序的前 12（空账本，两边都不因“已知”受罚）。并集 23 条（重合 1 条）打乱盲评，同两位评委，标准不变（[JUDGE-h2h.md](JUDGE-h2h.md)，计分 [h2h-score.ps1](h2h-score.ps1)）。
+
+| 评委 | 本站 总分 / 2 分 / 0 分 | last30days 总分 / 2 分 / 0 分 |
+| --- | --- | --- |
+| Claude（23/23 已打开） | **13** / 5 / 4 | 10 / 3 / 5 |
+| Codex | **14** / 6 / 4 | 10 / 4 / 6 |
+
+一致 15/23，相反 1 条。本站前 12 几乎全是带仓库的 Show HN，其中有离题项（独立游戏、窗口美化 App、纸质稍后读）；last30days 偏新闻和厂商公告。
+
 ## 结论与局限
 
 - 采用：启发式写进 [merge-leads.ps1](../../tools/merge-leads.ps1) 的 `Score`，新线索按 Score、再按时间排序。在同一池上复算，前 12 与实验完全一致（12/12）。
 - 局限：只有一个窗口、只测了 HN；启发式由 Claude 设计，Claude 也当了评委（Codex 评委结论相同）；上一轮 last30days 已知的 6 条好线索一条都没进启发式前 12——它找到的是另一批（主要是带仓库的 Show HN），有两条离题（记账 App、旅行博客）。另外 Codex 评委在两个仓库 README 里发现写给 agent 的安装/登录请求，已按防护前言列为可疑、未执行。
-- 下一步：换一周窗口、加入 V2EX/YouTube 再测；与 last30days 用同一评委、同一 12 条预算正面比较。
+- 正面对比本站胜（13–14 对 10），但只是一个窗口、一个主题；last30days 的发现模式（Reddit 归档）没参与。
+- 下一步：换一周窗口复测；给启发式加“与 agent 主题相关”的约束压掉离题 Show HN；试 Reddit 归档补源。

@@ -1,0 +1,187 @@
+[
+  {
+    "key": "ethanflow.com/writing/what-broke-ai-agent-team",
+    "title": "What broke in 27 days of running a team of AI agents on real work",
+    "url": "https://ethanflow.com/writing/what-broke-ai-agent-team",
+    "from": [
+      "l30"
+    ]
+  },
+  {
+    "key": "protocolis.co/paper",
+    "title": "Compiling web applications into verified operations for AI agents",
+    "url": "https://protocolis.co/paper",
+    "from": [
+      "l30"
+    ]
+  },
+  {
+    "key": "gh:rxliuli/sim-drop",
+    "title": "Show HN: SimDrop – Running iOS simulators in the macOS Finder sidebar",
+    "url": "https://github.com/rxliuli/sim-drop",
+    "from": [
+      "site"
+    ]
+  },
+  {
+    "key": "claude.com/resources/articles/zero-trust-for-ai-agents",
+    "title": "Zero Trust for AI Agents",
+    "url": "https://claude.com/resources/articles/zero-trust-for-ai-agents",
+    "from": [
+      "l30"
+    ]
+  },
+  {
+    "key": "gh:doors-dev/neui",
+    "title": "Show HN: Neui – Go web apps with a built-in AI agent",
+    "url": "https://github.com/doors-dev/neui",
+    "from": [
+      "site"
+    ]
+  },
+  {
+    "key": "gh:ishqdehlvi/wavelink",
+    "title": "Show HN: Open-source WhatsApp MCP plugin",
+    "url": "https://github.com/ishqDehlvi/wavelink",
+    "from": [
+      "site"
+    ]
+  },
+  {
+    "key": "aide.app/blog/self-improving-ai-agents",
+    "title": "We built self-improving AI agents for customer service",
+    "url": "https://aide.app/blog/self-improving-ai-agents",
+    "from": [
+      "l30"
+    ]
+  },
+  {
+    "key": "jurajb.dev/coding-agents-mostly-waiting",
+    "title": "My AI coding agents spend most of their time waiting",
+    "url": "https://jurajb.dev/coding-agents-mostly-waiting",
+    "from": [
+      "l30"
+    ]
+  },
+  {
+    "key": "dimmerswitch.app",
+    "title": "Show HN: I made an app that changes how any window looks",
+    "url": "https://dimmerswitch.app",
+    "from": [
+      "site"
+    ]
+  },
+  {
+    "key": "techstackups.com/articles/google-workspace-ai-agents-mcp",
+    "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+    "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
+    "from": [
+      "l30"
+    ]
+  },
+  {
+    "key": "ricapar.net/ClawDOS",
+    "title": "ClawDOS – An AI coding agent for DOS",
+    "url": "http://ricapar.net/ClawDOS",
+    "from": [
+      "l30"
+    ]
+  },
+  {
+    "key": "spectrum.ieee.org/epic-games-unreal-engine-ai",
+    "title": "Epic Games Turns to AI Coding for the Unreal Engine",
+    "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai",
+    "from": [
+      "l30"
+    ]
+  },
+  {
+    "key": "myscreenbreak.com",
+    "title": "Show HN: I posted a read-later-to-paper app here in 2020. Here's what happened",
+    "url": "https://www.myscreenbreak.com/",
+    "from": [
+      "site"
+    ]
+  },
+  {
+    "key": "superlogical.com/updates/public-testing-beginning",
+    "title": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+    "url": "https://superlogical.com/updates/public-testing-beginning",
+    "from": [
+      "l30"
+    ]
+  },
+  {
+    "key": "gh:wakeshift/server",
+    "title": "Show HN: Wakeshift – Open-Source MCP Events for Claude Code, Codex and More [4]",
+    "url": "https://github.com/wakeshift/server",
+    "from": [
+      "site"
+    ]
+  },
+  {
+    "key": "gh:graphvein/graphvein",
+    "title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+    "url": "https://github.com/graphvein/graphvein/",
+    "from": [
+      "site"
+    ]
+  },
+  {
+    "key": "marcvscouto.itch.io/agi-robots-awake",
+    "title": "Show HN: AGI – Robots Awake, my first (vibecoded) indie shooter",
+    "url": "https://marcvscouto.itch.io/agi-robots-awake",
+    "from": [
+      "site"
+    ]
+  },
+  {
+    "key": "gh:orcaryn/apargon",
+    "title": "Show HN: Apargon – Open-Source Claude \"Install as App\" for Any AI",
+    "url": "https://github.com/Orcaryn/Apargon",
+    "from": [
+      "site"
+    ]
+  },
+  {
+    "key": "gh:harsh-1877/dev-mem",
+    "title": "Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents",
+    "url": "https://github.com/HarsH-1877/Dev-Mem",
+    "from": [
+      "l30",
+      "site"
+    ]
+  },
+  {
+    "key": "gh:icons8/hub",
+    "title": "Show HN: Hub, an open-source coordinator for Claude Code and Codex sessions",
+    "url": "https://github.com/icons8/hub",
+    "from": [
+      "site"
+    ]
+  },
+  {
+    "key": "workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+    "title": "Google mandates MCP for AI agents accessing Workspace and restricts direct API",
+    "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+    "from": [
+      "l30"
+    ]
+  },
+  {
+    "key": "gh:edan-ais/agentkey",
+    "title": "Show HN: AgentKey, open source, agents log in without seeing passwords",
+    "url": "https://github.com/edan-ais/agentkey",
+    "from": [
+      "site"
+    ]
+  },
+  {
+    "key": "kudelskisecurity.com/research/sandboxing-coding-agents",
+    "title": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
+    "url": "https://kudelskisecurity.com/research/sandboxing-coding-agents",
+    "from": [
+      "l30"
+    ]
+  }
+]

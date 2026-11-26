@@ -1,0 +1,117 @@
+[
+    {
+        "id":  "ethanflow.com/writing/what-broke-ai-agent-team",
+        "score":  2,
+        "reason":  "原文直链打不开，但 HN 索引保存的作者原文摘录给出了 Claude Code 在上下文达到 70% 和 85% 时提醒、写交接文件并换会话的具体办法。"
+    },
+    {
+        "id":  "protocolis.co/paper",
+        "score":  1,
+        "reason":  "原文直链打不开，论文发布页的缓存和 HN 存档显示复现包可重算基准结果，但编译器实现未公开且试用须申请。"
+    },
+    {
+        "id":  "gh:rxliuli/sim-drop",
+        "score":  1,
+        "reason":  "近期仓库公开了 macOS Finder 扩展的源码和构建材料，可复做模拟器文件拖放，但与编码 agent 的工作流只有间接关系。"
+    },
+    {
+        "id":  "claude.com/resources/articles/zero-trust-for-ai-agents",
+        "score":  0,
+        "reason":  "Anthropic 原页标注 2026 年 5 月 27 日，是旧企业安全指南的再传播。"
+    },
+    {
+        "id":  "gh:doors-dev/neui",
+        "score":  2,
+        "reason":  "近期更新的 Go 框架公开了源码和示例，可复做在页面模板中声明 agent 能操作的控件和可调用的工具。"
+    },
+    {
+        "id":  "gh:ishqdehlvi/wavelink",
+        "score":  1,
+        "reason":  "近期仓库提供自托管 MCP 源码及 Docker Compose 配置，也支持 Claude Code，但用途主要是 WhatsApp 消息处理且需要配对账号。"
+    },
+    {
+        "id":  "aide.app/blog/self-improving-ai-agents",
+        "score":  0,
+        "reason":  "Aide 近期发布的是客服产品功能公告，页面展示了学习和撤销示例，未提供可独立复做的实现或评测。"
+    },
+    {
+        "id":  "jurajb.dev/coding-agents-mostly-waiting",
+        "score":  1,
+        "reason":  "原文直链打不开，HN 索引和公开摘要可确认主题及并行 worktree、并行测试与审查等做法，但原始计时记录和流程细节未核实。"
+    },
+    {
+        "id":  "dimmerswitch.app",
+        "score":  0,
+        "reason":  "原站打不开，按标题与 HN 索引判断是调整桌面窗口外观的工具，与编码 agent 无关。"
+    },
+    {
+        "id":  "techstackups.com/articles/google-workspace-ai-agents-mcp",
+        "score":  0,
+        "reason":  "原文打不开，标题和 HN 讨论存档显示这是对 Google Workspace 政策与 Gmail MCP 功能缺口的新闻解读。"
+    },
+    {
+        "id":  "ricapar.net/ClawDOS",
+        "score":  2,
+        "reason":  "近期公开的 DOS 编码 agent 提供源码、模拟器运行说明和离线模拟 API，可在没有原装 IBM PC 的条件下复做。"
+    },
+    {
+        "id":  "spectrum.ieee.org/epic-games-unreal-engine-ai",
+        "score":  0,
+        "reason":  "IEEE Spectrum 页面是关于 Epic 和游戏引擎行业采用 AI 编程的报道，未给出可复做的 agent 方法。"
+    },
+    {
+        "id":  "myscreenbreak.com",
+        "score":  0,
+        "reason":  "项目页展示的是把网页文章排版成纸质读物的浏览器扩展，与编码 agent 无关。"
+    },
+    {
+        "id":  "superlogical.com/updates/public-testing-beginning",
+        "score":  0,
+        "reason":  "原直链打不开，但作者站的 www 版本将 Rex 公开测试公告标为 2026 年 10 月 5 日，属于旧发布再传播。"
+    },
+    {
+        "id":  "gh:wakeshift/server",
+        "score":  2,
+        "reason":  "近期仓库提供可自托管的 MCP 事件服务、Docker Compose 示例和本地 webhook，可复做 Claude Code 或经连接器唤醒 Codex。"
+    },
+    {
+        "id":  "gh:graphvein/graphvein",
+        "score":  2,
+        "reason":  "近期 v0.1.0 预览版提供源码、只读 MCP 和公开样例，可让编码 agent 查询跨仓库调用链及变更影响。"
+    },
+    {
+        "id":  "marcvscouto.itch.io/agi-robots-awake",
+        "score":  0,
+        "reason":  "itch.io 原页提供可玩的射击游戏，但没有可复用的编码 agent 工具或开发方法。"
+    },
+    {
+        "id":  "gh:orcaryn/apargon",
+        "score":  2,
+        "reason":  "11 月 25 日发布的 v0.8.0 有源码和安装工件，仓库还提供 agent 技能和单文件 .papp 示例，可复做从编码 agent 到桌面应用的流程。"
+    },
+    {
+        "id":  "gh:harsh-1877/dev-mem",
+        "score":  0,
+        "reason":  "仓库公开了 SQLite 记忆与 agent hooks 的实现，但最近推送为 10 月 18 日，未核实到本轮的新发布或实质更新。"
+    },
+    {
+        "id":  "gh:icons8/hub",
+        "score":  2,
+        "reason":  "近期仓库提供源码、跨平台安装入口和快速入门，可以自托管并协调 Claude Code 与 Codex 会话。"
+    },
+    {
+        "id":  "workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+        "score":  2,
+        "reason":  "公告直链触发访问拦截，官方索引和开发文档确认 11 月 24 日正式发布 MCP 与 CLI，并提供供 Claude Code 或 Codex 接入的二进制及配置步骤。"
+    },
+    {
+        "id":  "gh:edan-ais/agentkey",
+        "score":  2,
+        "reason":  "近期仓库提供开源本地 SDK、审批界面和可运行的 Playwright 示例，可复做由用户批准且 agent 不接触密码的登录流程。"
+    },
+    {
+        "id":  "kudelskisecurity.com/research/sandboxing-coding-agents",
+        "score":  2,
+        "reason":  "11 月 23 日的原作列出四种编码 agent 沙箱的受测版本、启动示例和隔离检查项，可据此复做对比。"
+    }
+]
