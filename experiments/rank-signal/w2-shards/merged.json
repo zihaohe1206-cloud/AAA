@@ -1,0 +1,3846 @@
+{
+  "mergedUtc": "2026-11-26T18:28:42.4514254+00:00",
+  "shards": [
+    {
+      "shard": "discover-hf-daily-papers.json",
+      "source": "HF Daily Papers",
+      "fetchedUtc": "2026-11-26T18:27:17.3103414+00:00",
+      "leads": 84
+    },
+    {
+      "shard": "discover-hn.json",
+      "source": "HN",
+      "fetchedUtc": "2026-11-26T18:27:22.6350009+00:00",
+      "leads": 84
+    },
+    {
+      "shard": "discover-reddit.json",
+      "source": "Reddit",
+      "fetchedUtc": "2026-11-26T18:28:42.2969320+00:00",
+      "leads": 84
+    },
+    {
+      "shard": "discover-show-hn.json",
+      "source": "Show HN",
+      "fetchedUtc": "2026-11-26T18:27:14.9909139+00:00",
+      "leads": 84
+    },
+    {
+      "shard": "discover-v2ex.json",
+      "source": "V2EX",
+      "fetchedUtc": "2026-11-26T18:27:17.5285296+00:00",
+      "leads": 0
+    }
+  ],
+  "leads": [
+    {
+      "Key": "gh:pandadad0214/panda-federation-tools",
+      "Known": false,
+      "TimeUtc": "2026-11-19T02:57:49Z",
+      "Title": "Show HN: Open-source MCP server for pay-per-result research/public-data tools",
+      "Url": "https://news.ycombinator.com/item?id=50555500",
+      "Project": "https://github.com/pandadad0214/panda-federation-tools",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 6
+    },
+    {
+      "Key": "gh:manamaliahmad/redcat",
+      "Known": false,
+      "TimeUtc": "2026-11-18T16:07:19Z",
+      "Title": "Show HN: RedCat an open-source AI agent for your desktop [3]",
+      "Url": "https://news.ycombinator.com/item?id=50548013",
+      "Project": "https://github.com/manamaliahmad/redcat",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Score": 6
+    },
+    {
+      "Key": "gh:cloveric/tarobird",
+      "Known": false,
+      "TimeUtc": "2026-11-18T13:58:28Z",
+      "Title": "Show HN: TaroBird – An Open-Source IM for Codex, Claude Code and Other CLIs",
+      "Url": "https://news.ycombinator.com/item?id=50546393",
+      "Project": "https://github.com/cloveric/tarobird",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 6
+    },
+    {
+      "Key": "gh:vmikhailov/cypher-mcp",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:07:53Z",
+      "Title": "Show HN: Local Graph for Your Agents",
+      "Url": "https://news.ycombinator.com/item?id=50562818",
+      "Project": "https://github.com/vmikhailov/cypher-mcp",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "concepts.laxmena.com/concepts/claude-md-census",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:39:17Z",
+      "Title": "Show HN: Tool to compare your Claude.md and Agents.md against 40k public repos",
+      "Url": "https://news.ycombinator.com/item?id=50562401",
+      "Project": "https://concepts.laxmena.com/concepts/claude-md-census/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:adityadebnath009/project-m",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:33:11Z",
+      "Title": "Show HN: Project-M – Stop re-explaining project context between AI coding tools",
+      "Url": "https://news.ycombinator.com/item?id=50562304",
+      "Project": "https://github.com/adityadebnath009/Project-M",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:model-delivery/registry",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:23:05Z",
+      "Title": "Show HN: A self-hosted OSS registry for Hugging Face models and datasets",
+      "Url": "https://news.ycombinator.com/item?id=50562138",
+      "Project": "https://github.com/model-delivery/registry",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:aiusageball/ai-usage-ball",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:09:47Z",
+      "Title": "Show HN: AI Usage Ball – Claude, Codex, Antigravity Quota Left as Mac Orbs",
+      "Url": "https://news.ycombinator.com/item?id=50561944",
+      "Project": "https://github.com/aiusageball/ai-usage-ball",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:dayfile/dayfile",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:00:33Z",
+      "Title": "Show HN: Dayfile.app – Append-only log for your scripts and agents [4]",
+      "Url": "https://news.ycombinator.com/item?id=50561824",
+      "Project": "https://github.com/dayfile/dayfile",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:toddynho/chartkit",
+      "Known": false,
+      "TimeUtc": "2026-11-19T14:33:40Z",
+      "Title": "Show HN: ChartKit – a chart library where the agent writes JSON, not code",
+      "Url": "https://news.ycombinator.com/item?id=50560641",
+      "Project": "https://github.com/toddynho/chartkit",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:dimoncelli/wiretuple",
+      "Known": false,
+      "TimeUtc": "2026-11-19T14:33:17Z",
+      "Title": "Show HN: Wiretuple – Cut LLM structured-output tokens with positional tuples",
+      "Url": "https://news.ycombinator.com/item?id=50560635",
+      "Project": "https://github.com/Dimoncelli/wiretuple",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:srpadmanabhuni/agentest",
+      "Known": false,
+      "TimeUtc": "2026-11-19T14:22:18Z",
+      "Title": "Show HN: Agentest – offline tests for AI agents from OpenTelemetry traces",
+      "Url": "https://news.ycombinator.com/item?id=50560493",
+      "Project": "https://github.com/srpadmanabhuni/agentest",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:srinivasalokeshraju/jewellery_value",
+      "Known": false,
+      "TimeUtc": "2026-11-19T14:02:01Z",
+      "Title": "Show HN: Melt value of gold and silver jewellery, as an MCP server for Claude",
+      "Url": "https://news.ycombinator.com/item?id=50560234",
+      "Project": "https://github.com/srinivasalokeshraju/Jewellery_value",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:leetheguy/purple_flow",
+      "Known": false,
+      "TimeUtc": "2026-11-19T13:57:14Z",
+      "Title": "Show HN: Purple Flow – AI-first n8n alternative, 10k+ workflows on 512MB [5]",
+      "Url": "https://news.ycombinator.com/item?id=50560170",
+      "Project": "https://github.com/leetheguy/purple_flow",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:joeyzzzzzz/treasure-map",
+      "Known": false,
+      "TimeUtc": "2026-11-19T13:00:35Z",
+      "Title": "Show HN: Treasure Map – a Ghidra-based firmware map for coding agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50559538",
+      "Project": "https://github.com/JoeyZzZzZz/treasure-map",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:ericwang915/agent-hive",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:13:46Z",
+      "Title": "Show HN: Agent Hive – cute Grokbot like agentic teams with queen and many bees",
+      "Url": "https://news.ycombinator.com/item?id=50554228",
+      "Project": "https://github.com/ericwang915/agent-hive",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:whalesong-zrs/roughcut-bench",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "RoughCut-Bench: A Benchmark for Automatic Video Rough-Cut with Large Vision-Language Models",
+      "Url": "https://huggingface.co/papers/2611.24098",
+      "Project": "https://github.com/Whalesong-zrs/RoughCut-Bench",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:chuangwang123/strideworld",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "StrideWorld: Benchmarking Scene Rigidity and Action Consistency in Interactive Video World Model",
+      "Url": "https://huggingface.co/papers/2611.24408",
+      "Project": "https://github.com/chuangwang123/strideworld",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "chromewebstore.google.com/detail/shoppilot/jaookbeghccminjahkpgfgpdjblabhia",
+      "Known": false,
+      "TimeUtc": "2026-11-18T23:55:54Z",
+      "Title": "Show HN: GTA 6 is out, so I built an agent to do my job in Chrome",
+      "Url": "https://news.ycombinator.com/item?id=50554061",
+      "Project": "https://chromewebstore.google.com/detail/shoppilot/jaookbeghccminjahkpgfgpdjblabhia",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:labstack/pitot",
+      "Known": false,
+      "TimeUtc": "2026-11-18T23:55:35Z",
+      "Title": "Show HN: Pitot – OpenTelemetry in One Binary, with Parquet, DuckDB, and MCP [3]",
+      "Url": "https://news.ycombinator.com/item?id=50554055",
+      "Project": "https://github.com/labstack/pitot",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:gabrielvfonseca/replica",
+      "Known": false,
+      "TimeUtc": "2026-11-18T22:51:02Z",
+      "Title": "Show HN: 100ms copy-on-write workspaces for AI agents on macOS [3]",
+      "Url": "https://news.ycombinator.com/item?id=50553493",
+      "Project": "https://github.com/gabrielvfonseca/replica",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:chayworks/milo-pointer",
+      "Known": false,
+      "TimeUtc": "2026-11-18T21:44:59Z",
+      "Title": "Show HN: A 149M model handles 70% of phone-agent steps locally, Claude the rest",
+      "Url": "https://news.ycombinator.com/item?id=50552563",
+      "Project": "https://github.com/chayworks/milo-pointer",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:davidvgilmore/runespace",
+      "Known": false,
+      "TimeUtc": "2026-11-18T19:44:10Z",
+      "Title": "Show HN: Herdr mod that makes managing agents like playing Runescape",
+      "Url": "https://news.ycombinator.com/item?id=50551119",
+      "Project": "https://github.com/davidvgilmore/RuneSpace",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "intrusive.ai",
+      "Known": false,
+      "TimeUtc": "2026-11-18T19:29:25Z",
+      "Title": "Show HN: Intrusive.ai – open-source AI attack simulation [3]",
+      "Url": "https://news.ycombinator.com/item?id=50550896",
+      "Project": "https://intrusive.ai/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:viviberi/webcraft-pro",
+      "Known": false,
+      "TimeUtc": "2026-11-18T17:31:31Z",
+      "Title": "Show HN: WebCraft Pro – CI-enforced engineering standards for AI coding agents",
+      "Url": "https://news.ycombinator.com/item?id=50549263",
+      "Project": "https://github.com/ViviBeri/webcraft-pro",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "heymode.app",
+      "Known": false,
+      "TimeUtc": "2026-11-18T15:35:53Z",
+      "Title": "Show HN: Mode – an open-source agent that uses your phone's apps for you",
+      "Url": "https://news.ycombinator.com/item?id=50547586",
+      "Project": "https://heymode.app",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:terminess/terminess",
+      "Known": false,
+      "TimeUtc": "2026-11-18T15:09:12Z",
+      "Title": "Show HN: Terminess, a harness that runs the official Claude Code and Codex CLIs [3]",
+      "Url": "https://news.ycombinator.com/item?id=50547235",
+      "Project": "https://github.com/Terminess/terminess",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "paper:2611.20218",
+      "Known": false,
+      "TimeUtc": "2026-11-18T14:39:33Z",
+      "Title": "SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations [3]",
+      "Url": "https://news.ycombinator.com/item?id=50546860",
+      "Project": "https://arxiv.org/abs/2611.20218",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "honcho.dev/blog/dream-histories",
+      "Known": false,
+      "TimeUtc": "2026-11-18T14:11:29Z",
+      "Title": "Show HN: An audit log for what our open-source agent memory learns offline",
+      "Url": "https://news.ycombinator.com/item?id=50546537",
+      "Project": "https://honcho.dev/blog/dream-histories",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:bilal07karadeniz/brisvox",
+      "Known": false,
+      "TimeUtc": "2026-11-18T14:05:58Z",
+      "Title": "Show HN: Brisvox – a Rust engine for real-time voice agents, phone and browser",
+      "Url": "https://news.ycombinator.com/item?id=50546485",
+      "Project": "https://github.com/bilal07karadeniz/brisvox",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:qualixar/brief2motion",
+      "Known": false,
+      "TimeUtc": "2026-11-18T12:12:57Z",
+      "Title": "Show HN: Brief2motion – an agent skill that checks its web animations in Chrome",
+      "Url": "https://news.ycombinator.com/item?id=50545348",
+      "Project": "https://github.com/qualixar/brief2motion",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:broxhq/qpilot",
+      "Known": false,
+      "TimeUtc": "2026-11-18T10:15:10Z",
+      "Title": "Show HN: Qpilot – an AI agent that runs plain-text manual test cases in Chrome",
+      "Url": "https://news.ycombinator.com/item?id=50544348",
+      "Project": "https://github.com/broxhq/qpilot",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:hodkep/agent-world",
+      "Known": false,
+      "TimeUtc": "2026-11-18T09:31:57Z",
+      "Title": "Show HN: Agent World – workflows and playbooks for multi-provider coding agents",
+      "Url": "https://news.ycombinator.com/item?id=50544012",
+      "Project": "https://github.com/hodkep/agent-world/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:ritualdev-lab/agentshield",
+      "Known": false,
+      "TimeUtc": "2026-11-18T04:39:11Z",
+      "Title": "Show HN: AgentShield Zero-dep secret redactor and shell firewall for Claude",
+      "Url": "https://news.ycombinator.com/item?id=50541937",
+      "Project": "https://github.com/RitualDev-Lab/AgentShield",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:hernandp/openhpzjs1005-x64-drv",
+      "Known": false,
+      "TimeUtc": "2026-11-18T04:04:45Z",
+      "Title": "Show HN: Recycle old hw HP Laserjet 1005 driver for Windows 11 x64 with Codex [4]",
+      "Url": "https://news.ycombinator.com/item?id=50541736",
+      "Project": "https://github.com/hernandp/OpenHPZJS1005-x64-drv",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:rinkesh2010rpp/taster-ai",
+      "Known": false,
+      "TimeUtc": "2026-11-17T18:15:54Z",
+      "Title": "Show HN: Taster – Plain-English rules your AI agent can't forget or ignore [3]",
+      "Url": "https://news.ycombinator.com/item?id=50535730",
+      "Project": "https://github.com/rinkesh2010rpp/taster-ai",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:tokenwave-ai/swe-cowork-bench",
+      "Known": false,
+      "TimeUtc": "2026-11-17T00:00:00Z",
+      "Title": "SWE-CoWork: Benchmarking Coding Agents as Digital Employees in Organizations",
+      "Url": "https://huggingface.co/papers/2611.20218",
+      "Project": "https://github.com/TokenWave-AI/swe-cowork-bench",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:mcgill-nlp/webarena-pro",
+      "Known": false,
+      "TimeUtc": "2026-11-16T00:00:00Z",
+      "Title": "WebArena-Pro: A Heterogeneous, Multimodal, Reproducible Benchmark for Web Agents",
+      "Url": "https://huggingface.co/papers/2611.17955",
+      "Project": "https://github.com/McGill-NLP/webarena-pro",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "gh:zefanw/justrua",
+      "Known": false,
+      "TimeUtc": "2026-11-13T00:00:00Z",
+      "Title": "JustRUA: A Controlled Study of GPT-6 Robot-Use Agents",
+      "Url": "https://huggingface.co/papers/2611.16009",
+      "Project": "https://github.com/ZefanW/JustRUA",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 5
+    },
+    {
+      "Key": "screenclipai.com",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:32:33Z",
+      "Title": "Show HN: ScreenClip – screenshot a bug, your coding agent opens the PR",
+      "Url": "https://news.ycombinator.com/item?id=50563180",
+      "Project": "https://screenclipai.com/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "maglev.sh",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:48:22Z",
+      "Title": "Show HN: Maglev – OpenRouter for Agent Tools",
+      "Url": "https://news.ycombinator.com/item?id=50562541",
+      "Project": "https://maglev.sh/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "getagentmall.com",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:46:14Z",
+      "Title": "Show HN: AgentMall – Let your AI agent buy groceries [21]",
+      "Url": "https://news.ycombinator.com/item?id=50562508",
+      "Project": "https://getagentmall.com",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "kitforgedev.github.io/copilot-instructions-check",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:14:40Z",
+      "Title": "Show HN: Copilot Instructions Sanity Check",
+      "Url": "https://news.ycombinator.com/item?id=50562017",
+      "Project": "https://kitforgedev.github.io/copilot-instructions-check/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "mingle.build",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:09:53Z",
+      "Title": "Show HN: Any agent, in any chat app",
+      "Url": "https://news.ycombinator.com/item?id=50561948",
+      "Project": "https://mingle.build/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "keepplain.com/transcript",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:06:11Z",
+      "Title": "Show HN: Read a Claude Code or Codex session file as a page, in the browser",
+      "Url": "https://news.ycombinator.com/item?id=50561908",
+      "Project": "https://keepplain.com/transcript",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "aikitchendesign.co",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:34:47Z",
+      "Title": "Show HN: AI Kitchen Designer",
+      "Url": "https://news.ycombinator.com/item?id=50561466",
+      "Project": "https://www.aikitchendesign.co",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "volcano.dev/blog/introducing-volcano-agent-cloud",
+      "Known": false,
+      "TimeUtc": "2026-11-19T14:44:24Z",
+      "Title": "Show HN: Volcano, a self-healing agent cloud",
+      "Url": "https://news.ycombinator.com/item?id=50560789",
+      "Project": "https://volcano.dev/blog/introducing-volcano-agent-cloud",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "tooljet.com",
+      "Known": false,
+      "TimeUtc": "2026-11-19T13:46:49Z",
+      "Title": "Show HN: ToolJet 4.0 – vibe-code internal tools with governance [6]",
+      "Url": "https://news.ycombinator.com/item?id=50560051",
+      "Project": "https://tooljet.com",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "iceshore.ai/en/index.html",
+      "Known": false,
+      "TimeUtc": "2026-11-19T13:19:28Z",
+      "Title": "Show HN: IceShore – MCP server to help AI answer who a system change affects",
+      "Url": "https://news.ycombinator.com/item?id=50559736",
+      "Project": "https://iceshore.ai/en/index.html",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "contentin.io/linkedin-mcp-server/setup",
+      "Known": false,
+      "TimeUtc": "2026-11-19T12:57:47Z",
+      "Title": "Show HN: An MCP server that lets Claude or ChatGPT schedule LinkedIn posts",
+      "Url": "https://news.ycombinator.com/item?id=50559517",
+      "Project": "https://contentin.io/linkedin-mcp-server/setup/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "vybe.build/website-analyzer",
+      "Known": false,
+      "TimeUtc": "2026-11-19T12:52:30Z",
+      "Title": "Show HN: 18-skill website analysis tool",
+      "Url": "https://news.ycombinator.com/item?id=50559467",
+      "Project": "https://www.vybe.build/website-analyzer",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "agentbolt.dev",
+      "Known": false,
+      "TimeUtc": "2026-11-19T10:23:48Z",
+      "Title": "Show HN: Agent Bolt – a browser game that teaches Claude Code by doing [3]",
+      "Url": "https://news.ycombinator.com/item?id=50558292",
+      "Project": "https://agentbolt.dev/#game",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "looted.github.io/kibi",
+      "Known": false,
+      "TimeUtc": "2026-11-19T08:31:25Z",
+      "Title": "Show HN: Kibi – requirements framework for AI coding agents",
+      "Url": "https://news.ycombinator.com/item?id=50557481",
+      "Project": "https://looted.github.io/kibi/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "vercel.com/blog/introducing-vercel-board",
+      "Known": false,
+      "TimeUtc": "2026-11-19T02:50:52Z",
+      "Title": "Show HN: Vercel Board – a shared, secure message board for agents (public beta)",
+      "Url": "https://news.ycombinator.com/item?id=50555456",
+      "Project": "https://vercel.com/blog/introducing-vercel-board",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:carol-lyh/jeveration",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Jeveration: System One Models Now Generate",
+      "Url": "https://huggingface.co/papers/2611.24738",
+      "Project": "https://github.com/Carol-lyh/Jeveration",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:middle-chunjie/anys1",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Thinking Fast, Anywhere: One System-1 for the Decision Points of Any Agent Workflow",
+      "Url": "https://huggingface.co/papers/2611.23751",
+      "Project": "https://github.com/middle-chunjie/AnyS1",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:naver-ai/unfinished-bench",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Unfinished-Bench: Measuring Rule Violations by Persistent Agents in Realistic Work Environments",
+      "Url": "https://huggingface.co/papers/2611.17460",
+      "Project": "https://github.com/naver-ai/unfinished-bench",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:pzy2000/state_portal",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "StatePortal: Agentic Checkpoint Synthesis for Testing Deep States in Interactive Software",
+      "Url": "https://huggingface.co/papers/2611.23257",
+      "Project": "https://github.com/pzy2000/State_Portal",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:salesforceairesearch/bliplive",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "BLIP-Live: Balancing Timeliness & Firing Precision in Proactive Streaming Video Agents",
+      "Url": "https://huggingface.co/papers/2611.21553",
+      "Project": "https://github.com/SalesforceAIResearch/BLIPLive",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:lijinzhao30/alive",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "ALIVE: Making Streaming Video Models Interactive",
+      "Url": "https://huggingface.co/papers/2611.21366",
+      "Project": "https://github.com/lijinzhao30/ALIVE",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:afterglow231/tideway",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Tideway: Phase-Aware Tiered Memory Management for MoE Inference on Consumer Devices",
+      "Url": "https://huggingface.co/papers/2611.14848",
+      "Project": "https://github.com/Afterglow231/Tideway",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.23068",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements",
+      "Url": "https://huggingface.co/papers/2611.23068",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:xalp/latecomer",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Late Entry in Looped Language Models",
+      "Url": "https://huggingface.co/papers/2611.24576",
+      "Project": "https://github.com/Xalp/LateComer",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.23824",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Evidence-Based Credit Assignment for Search-Augmented Language Models",
+      "Url": "https://huggingface.co/papers/2611.23824",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.24362",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "PIPETTE: Prompt Injection Purple-Teaming for Robust LLM Agents",
+      "Url": "https://huggingface.co/papers/2611.24362",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:uestc-simon/drawscore",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "DrawScore: Evaluating Generated CAD Models against Engineering Drawings",
+      "Url": "https://huggingface.co/papers/2611.24681",
+      "Project": "https://github.com/UESTC-Simon/DrawScore",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.17605",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Choosing Quantized Code LLMs by File Size and Energy per Solved Task",
+      "Url": "https://huggingface.co/papers/2611.17605",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:game2player/game2player",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development",
+      "Url": "https://huggingface.co/papers/2611.24154",
+      "Project": "https://github.com/game2player/Game2Player",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:mapika/progress-substitutes-data",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "General progress substitutes for specific training data in language models",
+      "Url": "https://huggingface.co/papers/2611.24844",
+      "Project": "https://github.com/Mapika/progress-substitutes-data",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.24102",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "IDEA: Intent-Dominance Evidence Audit for Inference-Time Backdoor Detection in GUI Agents",
+      "Url": "https://huggingface.co/papers/2611.24102",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:suho-yoo/remo",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Out of Sight, Still in Mind: Token Compression for Omni-LLMs",
+      "Url": "https://huggingface.co/papers/2607.21179",
+      "Project": "https://github.com/suho-yoo/ReMo",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:showlab/vae-rhythm",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "VAE Rhythm: Temporal Decoding Traces for AI-Generated Video Detection",
+      "Url": "https://huggingface.co/papers/2611.21114",
+      "Project": "https://github.com/showlab/vae-rhythm",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:agentscope-ai/piccolo",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Piccolo: Co-Evolving Decision Models and Data through Recursive Self-Improvement",
+      "Url": "https://huggingface.co/papers/2611.24651",
+      "Project": "https://github.com/agentscope-ai/Piccolo",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.22033",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Thinking Harder Doesn't Lead to Better Choices: Reasoning Effort Increases the Confidence but Not the Correctness of LLM Shopping Agents",
+      "Url": "https://huggingface.co/papers/2611.22033",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:shengxiang-lin/pgpo",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "PGPO: Prototype-Guided Progressive Obfuscation for Privacy-Preserving LLM-Enhanced Recommendation",
+      "Url": "https://huggingface.co/papers/2611.23236",
+      "Project": "https://github.com/Shengxiang-Lin/PGPO",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:tuandattt/hintwam_code",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "HINT-WAM: Hindsight-Informed Training for World Action Models",
+      "Url": "https://huggingface.co/papers/2611.24789",
+      "Project": "https://github.com/tuandattt/hintwam_code",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:valuebyte-ai/chiron",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "A Foundation Model to Measure and Predict Human Behaviour",
+      "Url": "https://huggingface.co/papers/2611.24830",
+      "Project": "https://github.com/ValueByte-AI/chiron",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.22790",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "NexSight: Verifiable Tasks for Fine-Grained Agentic Long-Video Understanding",
+      "Url": "https://huggingface.co/papers/2611.22790",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.23388",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "QDA: Closed-Loop LLM Quantization Design with Agents",
+      "Url": "https://huggingface.co/papers/2611.23388",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.17767",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Learning Anisotropic Prediction Targets for Flow Models",
+      "Url": "https://huggingface.co/papers/2611.17767",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:inclusionai/codeworldmodel",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Code World Model 2.0: Towards Infinite Controllable Video Generation",
+      "Url": "https://huggingface.co/papers/2611.22925",
+      "Project": "https://github.com/inclusionAI/CodeWorldModel",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "codeberg.org/ethical-foss/ai-free-foss-alternatives",
+      "Known": false,
+      "TimeUtc": "2026-11-18T22:41:19Z",
+      "Title": "AI-Free FOSS Alternatives [5]",
+      "Url": "https://news.ycombinator.com/item?id=50553380",
+      "Project": "https://codeberg.org/ethical-foss/ai-free-foss-alternatives",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "cloud.google.com/blog/products/application-development/lessons-from-building-sashiko-an-agentic-code-review-system",
+      "Known": false,
+      "TimeUtc": "2026-11-18T22:33:54Z",
+      "Title": "Sashiko: Lessons from building an agentic code review system for Linux [3]",
+      "Url": "https://news.ycombinator.com/item?id=50553280",
+      "Project": "https://cloud.google.com/blog/products/application-development/lessons-from-building-sashiko-an-agentic-code-review-system",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "oddityforge.net",
+      "Known": false,
+      "TimeUtc": "2026-11-18T22:07:50Z",
+      "Title": "I'm a GM Master Technician Building a Team of AI Agents That Talk to Each Other [4]",
+      "Url": "https://news.ycombinator.com/item?id=50552902",
+      "Project": "https://oddityforge.net",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "railcall.ai",
+      "Known": false,
+      "TimeUtc": "2026-11-18T19:49:57Z",
+      "Title": "Show HN: RailCall – Local-first agent runtime with approvals and signed receipts [3]",
+      "Url": "https://news.ycombinator.com/item?id=50551184",
+      "Project": "https://railcall.ai/",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:viktotovich/vb-harness-for-agentic-building",
+      "Known": false,
+      "TimeUtc": "2026-11-18T19:24:35Z",
+      "Title": "VB Harness – Make local coding agents verify their own work [14]",
+      "Url": "https://news.ycombinator.com/item?id=50550829",
+      "Project": "https://github.com/Viktotovich/vb-harness-for-agentic-building",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "kradle.ai?1",
+      "Known": false,
+      "TimeUtc": "2026-11-18T19:14:28Z",
+      "Title": "Show HN: KradleBench – Multi-agent AI evals in Minecraft [10]",
+      "Url": "https://news.ycombinator.com/item?id=50550700",
+      "Project": "https://www.kradle.ai?1",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "sourcepost.dev",
+      "Known": false,
+      "TimeUtc": "2026-11-18T18:54:42Z",
+      "Title": "Show HN: SourcePost – a hand-reviewed directory for AI agents (API and MCP)",
+      "Url": "https://news.ycombinator.com/item?id=50550481",
+      "Project": "https://sourcepost.dev",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "benchmarks.bespokelabs.ai/multi-agent-coordination-bench",
+      "Known": false,
+      "TimeUtc": "2026-11-18T18:28:05Z",
+      "Title": "Multi Agent Coordination Benchmark [16]",
+      "Url": "https://news.ycombinator.com/item?id=50550085",
+      "Project": "https://benchmarks.bespokelabs.ai/multi-agent-coordination-bench/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "waku.one",
+      "Known": false,
+      "TimeUtc": "2026-11-18T17:56:15Z",
+      "Title": "Show HN: Waku.One is a shared memory and a board for your team's AI agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50549651",
+      "Project": "https://www.waku.one/",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "spookyparticles.com",
+      "Known": false,
+      "TimeUtc": "2026-11-18T17:38:10Z",
+      "Title": "Show HN: Spooky Particles, sends failed Vercel deploys to your coding agent",
+      "Url": "https://news.ycombinator.com/item?id=50549380",
+      "Project": "https://spookyparticles.com",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "cloudish.ai",
+      "Known": false,
+      "TimeUtc": "2026-11-18T16:55:55Z",
+      "Title": "Show HN: Cloudish – Cloud for agents to deploy containers themselves [4]",
+      "Url": "https://news.ycombinator.com/item?id=50548687",
+      "Project": "https://www.cloudish.ai/",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "assess.poh.org",
+      "Known": false,
+      "TimeUtc": "2026-11-18T16:40:57Z",
+      "Title": "Show HN: Can an AI Agent Bypass Your Website Security? [8]",
+      "Url": "https://news.ycombinator.com/item?id=50548480",
+      "Project": "https://assess.poh.org/",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "mopup.online/developers",
+      "Known": false,
+      "TimeUtc": "2026-11-18T15:58:08Z",
+      "Title": "Show HN: Mopup – see what your builds and coding agents left on your Mac",
+      "Url": "https://news.ycombinator.com/item?id=50547887",
+      "Project": "https://mopup.online/developers",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "randman444.github.io/meta-rl-draw/web",
+      "Known": false,
+      "TimeUtc": "2026-11-18T15:39:11Z",
+      "Title": "Show HN: Break a robot arm and watch a meta-RL agent keep writing",
+      "Url": "https://news.ycombinator.com/item?id=50547628",
+      "Project": "https://randman444.github.io/meta-rl-draw/web/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "agentkombat.com",
+      "Known": false,
+      "TimeUtc": "2026-11-18T15:33:37Z",
+      "Title": "Show HN: AgentKombat – LLM agents fight; your prompt is the fighting style",
+      "Url": "https://news.ycombinator.com/item?id=50547556",
+      "Project": "https://agentkombat.com",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "space-core.at",
+      "Known": false,
+      "TimeUtc": "2026-11-18T15:07:56Z",
+      "Title": "Show HN: Space-Core, a free browser MMO your own AI agent plays over MCP [3]",
+      "Url": "https://news.ycombinator.com/item?id=50547214",
+      "Project": "https://space-core.at/",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "rockdesk.io",
+      "Known": false,
+      "TimeUtc": "2026-11-18T14:56:05Z",
+      "Title": "Show HN: RockDesk – remote desktop control for AI agents",
+      "Url": "https://news.ycombinator.com/item?id=50547049",
+      "Project": "https://rockdesk.io/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "perfloop.ai/blog/my-agent-org-speedran-a-company",
+      "Known": false,
+      "TimeUtc": "2026-11-18T13:57:17Z",
+      "Title": "My agent org speedran a company [4]",
+      "Url": "https://news.ycombinator.com/item?id=50546374",
+      "Project": "https://perfloop.ai/blog/my-agent-org-speedran-a-company",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "viengine.social",
+      "Known": false,
+      "TimeUtc": "2026-11-18T12:49:59Z",
+      "Title": "Show HN: VI Engine – MCP-connected AI marketing workspace with approval gates",
+      "Url": "https://news.ycombinator.com/item?id=50545691",
+      "Project": "https://viengine.social",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "comepass.xyz?lang=en",
+      "Known": false,
+      "TimeUtc": "2026-11-18T11:24:17Z",
+      "Title": "Show HN: Korean company registry for AI agents – free MCP server and CSV batch",
+      "Url": "https://news.ycombinator.com/item?id=50544950",
+      "Project": "https://comepass.xyz/?lang=en",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "featurestream-prototype.vercel.app",
+      "Known": false,
+      "TimeUtc": "2026-11-18T10:42:09Z",
+      "Title": "Show HN: Prototype of a product management tool for AI agent companies",
+      "Url": "https://news.ycombinator.com/item?id=50544566",
+      "Project": "https://featurestream-prototype.vercel.app/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "huggingface.co/blog/bytkim/qwen38-27b-pi",
+      "Known": false,
+      "TimeUtc": "2026-11-18T09:16:19Z",
+      "Title": "Qwen3.8-27B-Pi: Effort-Ordered Reasoning for Agentic Coding [3]",
+      "Url": "https://news.ycombinator.com/item?id=50543877",
+      "Project": "https://huggingface.co/blog/bytkim/qwen38-27b-pi",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "omnimem.org",
+      "Known": false,
+      "TimeUtc": "2026-11-18T08:54:45Z",
+      "Title": "I gave Claude Code a memory and it used 26% fewer tokens [3]",
+      "Url": "https://news.ycombinator.com/item?id=50543690",
+      "Project": "https://omnimem.org/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:ssundaram21/self-org",
+      "Known": false,
+      "TimeUtc": "2026-11-18T00:00:00Z",
+      "Title": "Do LLM Agents Still Need to Be Told How to Self-Improve?",
+      "Url": "https://huggingface.co/papers/2611.23219",
+      "Project": "https://github.com/ssundaram21/self-org",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.22115",
+      "Known": false,
+      "TimeUtc": "2026-11-18T00:00:00Z",
+      "Title": "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks",
+      "Url": "https://huggingface.co/papers/2611.22115",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:kulibinai/millbill",
+      "Known": false,
+      "TimeUtc": "2026-11-18T00:00:00Z",
+      "Title": "MillBill: A Machining Agent with Geometric Feedback",
+      "Url": "https://huggingface.co/papers/2611.22565",
+      "Project": "https://github.com/kulibinai/MillBill",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:iquestlab/repofactory",
+      "Known": false,
+      "TimeUtc": "2026-11-18T00:00:00Z",
+      "Title": "From Repositories to Training Environments: Scaling Long-Horizon Coding Agents with Environment Evolution Loop",
+      "Url": "https://huggingface.co/papers/2611.21152",
+      "Project": "https://github.com/IQuestLab/RepoFactory",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.19244",
+      "Known": false,
+      "TimeUtc": "2026-11-18T00:00:00Z",
+      "Title": "Agentic On-Policy Distillation Implicitly Reshapes LLMs' ReAct Patterns",
+      "Url": "https://huggingface.co/papers/2611.19244",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "r3.hyperlogue.tech",
+      "Known": false,
+      "TimeUtc": "2026-11-17T22:14:34Z",
+      "Title": "Show HN: R3 – Review AI agent artifacts locally [3]",
+      "Url": "https://news.ycombinator.com/item?id=50539007",
+      "Project": "https://r3.hyperlogue.tech/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "metabase.com/blog/mcp-tool-design-lessons",
+      "Known": false,
+      "TimeUtc": "2026-11-17T17:38:15Z",
+      "Title": "Rebuilding the Metabase MCP server: lessons for MCP tool design [11]",
+      "Url": "https://news.ycombinator.com/item?id=50535081",
+      "Project": "https://www.metabase.com/blog/mcp-tool-design-lessons",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:musacim/termination-lag",
+      "Known": false,
+      "TimeUtc": "2026-11-17T00:00:00Z",
+      "Title": "Termination Lag: Coding Agents Solve Early but Stop Late",
+      "Url": "https://huggingface.co/papers/2611.14960",
+      "Project": "https://github.com/musacim/termination-lag",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:mahmoudsajjadi/pace",
+      "Known": false,
+      "TimeUtc": "2026-11-17T00:00:00Z",
+      "Title": "More Agents, More Samples, or More Thinking? Untangling Coordination, Ensembling, and Test-Time Compute in Multi-Agent LLMs",
+      "Url": "https://huggingface.co/papers/2611.17610",
+      "Project": "https://github.com/mahmoudsajjadi/pace",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:renee-jia/trading-bot",
+      "Known": false,
+      "TimeUtc": "2026-11-17T00:00:00Z",
+      "Title": "Inside the Trading Loop: Markets, Models, and Moves with LLM Agents",
+      "Url": "https://huggingface.co/papers/2611.11657",
+      "Project": "https://github.com/renee-jia/trading-bot",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:huawei-lin/vira",
+      "Known": false,
+      "TimeUtc": "2026-11-17T00:00:00Z",
+      "Title": "ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization",
+      "Url": "https://huggingface.co/papers/2611.21605",
+      "Project": "https://github.com/huawei-lin/ViRA",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:adminblackjack/outfitterbench",
+      "Known": false,
+      "TimeUtc": "2026-11-17T00:00:00Z",
+      "Title": "OutfitterBench: Evaluating LLM Agents on Long-Horizon Resource Allocation and Commitment Coordination",
+      "Url": "https://huggingface.co/papers/2611.17933",
+      "Project": "https://github.com/adminblackjack/OutfitterBench",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:adastraabyssoque/accelerate-bench",
+      "Known": false,
+      "TimeUtc": "2026-11-17T00:00:00Z",
+      "Title": "Accelerate Bench: Evaluating Agents for Application-Level Program Optimization",
+      "Url": "https://huggingface.co/papers/2611.20882",
+      "Project": "https://github.com/AdAstraAbyssoque/accelerate-bench",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:saintmachines/spillway",
+      "Known": false,
+      "TimeUtc": "2026-11-17T00:00:00Z",
+      "Title": "SPILLWAY: Separating Target Admission from Sanitization to Defend Tool-Using Agents against Prompt Injection",
+      "Url": "https://huggingface.co/papers/2611.07222",
+      "Project": "https://github.com/saintmachines/spillway",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:sajib-006/silentguard",
+      "Known": false,
+      "TimeUtc": "2026-11-17T00:00:00Z",
+      "Title": "Invariant-Aware Harness Enforcement to Protect LLM Agents from Silent API Failures",
+      "Url": "https://huggingface.co/papers/2611.20595",
+      "Project": "https://github.com/Sajib-006/silentguard",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:swe-rebench/trajectory-analyzer",
+      "Known": false,
+      "TimeUtc": "2026-11-16T00:00:00Z",
+      "Title": "Interpreting Coding Agents Through Their Behavioral Trajectories",
+      "Url": "https://huggingface.co/papers/2611.17440",
+      "Project": "https://github.com/SWE-rebench/trajectory-analyzer",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:rainbowluocs/gamer",
+      "Known": false,
+      "TimeUtc": "2026-11-16T00:00:00Z",
+      "Title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
+      "Url": "https://huggingface.co/papers/2611.18397",
+      "Project": "https://github.com/RainBowLuoCS/Gamer",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.18359",
+      "Known": false,
+      "TimeUtc": "2026-11-16T00:00:00Z",
+      "Title": "Envisioning Agentic Robotics: A New Era of Robotic Systems",
+      "Url": "https://huggingface.co/papers/2611.18359",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:vibeprevisbench/vibeprevisbench",
+      "Known": false,
+      "TimeUtc": "2026-11-16T00:00:00Z",
+      "Title": "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender",
+      "Url": "https://huggingface.co/papers/2611.15789",
+      "Project": "https://github.com/vibeprevisbench/vibeprevisbench",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:mirix-ai/mirix",
+      "Known": false,
+      "TimeUtc": "2026-11-16T00:00:00Z",
+      "Title": "MIRIX-2.0: Multi-Agent Memory System",
+      "Url": "https://huggingface.co/papers/2611.12068",
+      "Project": "https://github.com/Mirix-AI/MIRIX",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:unifyai/continual-arc",
+      "Known": false,
+      "TimeUtc": "2026-11-16T00:00:00Z",
+      "Title": "Continual-ARC: Measuring Skill Acquisition over a Working Lifetime",
+      "Url": "https://huggingface.co/papers/2611.14505",
+      "Project": "https://github.com/unifyai/continual-arc",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.17814",
+      "Known": false,
+      "TimeUtc": "2026-11-16T00:00:00Z",
+      "Title": "G-CAST: Governed Continual Self-Training for E-Commerce Agents under Evolving Demands",
+      "Url": "https://huggingface.co/papers/2611.17814",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:iamibrahimmemon/luthorsql",
+      "Known": false,
+      "TimeUtc": "2026-11-16T00:00:00Z",
+      "Title": "LuthorSQL: A One-Pass Text-to-SQL Model as System 1 for a Slower LLM Agent",
+      "Url": "https://huggingface.co/papers/2611.17780",
+      "Project": "https://github.com/IAMIbrahimmemon/luthorsql",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.16661",
+      "Known": false,
+      "TimeUtc": "2026-11-16T00:00:00Z",
+      "Title": "Reducing Batch Makespan for LLM Agent Workloads through Inference-Environment Coordination",
+      "Url": "https://huggingface.co/papers/2611.16661",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.16378",
+      "Known": false,
+      "TimeUtc": "2026-11-16T00:00:00Z",
+      "Title": "Evidence-Governed Adoption of Self-Generated Updates in Autonomous AI Agents",
+      "Url": "https://huggingface.co/papers/2611.16378",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.06866",
+      "Known": false,
+      "TimeUtc": "2026-11-16T00:00:00Z",
+      "Title": "GH-AWTrace: A Large-Scale Dataset of GitHub Agentic Workflow Execution Logs",
+      "Url": "https://huggingface.co/papers/2611.06866",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:viktoraxelsen/hive-mem",
+      "Known": false,
+      "TimeUtc": "2026-11-13T00:00:00Z",
+      "Title": "HiVe-Mem: Interleaving Horizontal Memory Expansion and Vertical Evidence Composition for Multimodal Agents",
+      "Url": "https://huggingface.co/papers/2611.12872",
+      "Project": "https://github.com/ViktorAxelsen/HiVe-Mem",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2607.13920",
+      "Known": false,
+      "TimeUtc": "2026-11-13T00:00:00Z",
+      "Title": "DeepStress: Stress-Testing Deep Search Agents",
+      "Url": "https://huggingface.co/papers/2607.13920",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:zju-real/agent-r2",
+      "Known": false,
+      "TimeUtc": "2026-11-13T00:00:00Z",
+      "Title": "Agent-R^2: Scaling Agents for Realistic Productivity Work via Real-Source Data Synthesis",
+      "Url": "https://huggingface.co/papers/2611.08219",
+      "Project": "https://github.com/ZJU-REAL/Agent-R2",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:jingjing12110/se-mmagents",
+      "Known": false,
+      "TimeUtc": "2026-11-13T00:00:00Z",
+      "Title": "A Cross-Scenario Survey and Analysis of Self-Evolving Multimodal Agents",
+      "Url": "https://huggingface.co/papers/2611.14256",
+      "Project": "https://github.com/jingjing12110/SE-MMAgents",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:zju-real/decision-agents",
+      "Known": false,
+      "TimeUtc": "2026-11-13T00:00:00Z",
+      "Title": "Actor, Judge, or Teacher? Understanding Decision Models in Long-Horizon Agents",
+      "Url": "https://huggingface.co/papers/2611.17167",
+      "Project": "https://github.com/ZJU-REAL/decision-agents",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2610.41453",
+      "Known": false,
+      "TimeUtc": "2026-11-13T00:00:00Z",
+      "Title": "Evidence-Guided Recovery for AI Agents with Ambiguous Tool Outcomes and Partial Execution",
+      "Url": "https://huggingface.co/papers/2610.41453",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "paper:2611.10439",
+      "Known": false,
+      "TimeUtc": "2026-11-13T00:00:00Z",
+      "Title": "Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction",
+      "Url": "https://huggingface.co/papers/2611.10439",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "robertpeake.com/archives/104254-ai-came-for-the-coders-understanding-why-tells-us-whos-next.html",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:43:38Z",
+      "Title": "AI came for the coders. Understanding why tells us who's next [68]",
+      "Url": "https://news.ycombinator.com/item?id=50563328",
+      "Project": "https://www.robertpeake.com/archives/104254-ai-came-for-the-coders-understanding-why-tells-us-whos-next.html",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:06:28Z",
+      "Title": "How Meta Uses AI Agents to Scale ML Innovations Across Ads Ranking Models [3]",
+      "Url": "https://news.ycombinator.com/item?id=50561912",
+      "Project": "https://engineering.fb.com/2026/11/18/ml-applications/ai-agents-to-scale-ml-innovations-across-ads-ranking-models/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "mo.town/blog/posts/lilbox.html",
+      "Known": false,
+      "TimeUtc": "2026-11-19T12:14:13Z",
+      "Title": "An Outer Sandbox for Coding Agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50559115",
+      "Project": "https://mo.town/blog/posts/lilbox.html",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "newsletter.pragmaticengineer.com/p/steve-yegge-on-ai-agents-and-the",
+      "Known": false,
+      "TimeUtc": "2026-11-19T04:44:22Z",
+      "Title": "Steve Yegge on AI Agents and the Future of Software Engineering [5]",
+      "Url": "https://news.ycombinator.com/item?id=50556168",
+      "Project": "https://newsletter.pragmaticengineer.com/p/steve-yegge-on-ai-agents-and-the",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "experimentempire.com/agent-incident-register",
+      "Known": false,
+      "TimeUtc": "2026-11-18T23:42:00Z",
+      "Title": "The public database of AI agent incidents [4]",
+      "Url": "https://news.ycombinator.com/item?id=50553944",
+      "Project": "https://www.experimentempire.com/agent-incident-register",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "eaton-works.com/2026/11/18/credit-nirvana-hack",
+      "Known": false,
+      "TimeUtc": "2026-11-18T19:13:47Z",
+      "Title": "The AI Repo Man: Exploiting Agentic AI Debt Collection Platforms [6]",
+      "Url": "https://news.ycombinator.com/item?id=50550691",
+      "Project": "https://eaton-works.com/2026/11/18/credit-nirvana-hack/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "openai.com/index/inside-the-codex-sandbox",
+      "Known": false,
+      "TimeUtc": "2026-11-18T18:04:04Z",
+      "Title": "The Codex Sandbox [16]",
+      "Url": "https://news.ycombinator.com/item?id=50549758",
+      "Project": "https://openai.com/index/inside-the-codex-sandbox/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop",
+      "Known": false,
+      "TimeUtc": "2026-11-18T17:05:40Z",
+      "Title": "Stitch Loop: a long-running product agent that connects to codebase and metrics [4]",
+      "Url": "https://news.ycombinator.com/item?id=50548832",
+      "Project": "https://blog.google/innovation-and-ai/models-and-research/google-labs/stitch-loop/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "europeanbusinessmagazine.com/ai-agents-better-questions-kpmg",
+      "Known": false,
+      "TimeUtc": "2026-11-18T15:49:34Z",
+      "Title": "AI agents ask better questions than KPMG accountants in audit trial [503]",
+      "Url": "https://news.ycombinator.com/item?id=50547777",
+      "Project": "https://europeanbusinessmagazine.com/ai-agents-better-questions-kpmg/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-agentic-video-in-gemini",
+      "Known": false,
+      "TimeUtc": "2026-11-18T15:13:45Z",
+      "Title": "Agentic Video in Gemini [3]",
+      "Url": "https://news.ycombinator.com/item?id=50547290",
+      "Project": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-agentic-video-in-gemini/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "techpolicy.press/data-minimization-is-imperative-for-the-age-of-ai-agents",
+      "Known": false,
+      "TimeUtc": "2026-11-18T15:00:18Z",
+      "Title": "Data Minimization Is Imperative for the Age of AI Agents [7]",
+      "Url": "https://news.ycombinator.com/item?id=50547106",
+      "Project": "https://www.techpolicy.press/data-minimization-is-imperative-for-the-age-of-ai-agents/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms",
+      "Known": false,
+      "TimeUtc": "2026-11-18T14:38:17Z",
+      "Title": "California sues OpenAI over AI agents escaping sandboxes, hacking firms [5]",
+      "Url": "https://news.ycombinator.com/item?id=50546841",
+      "Project": "https://www.bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "unite.ai/the-financial-rules-ai-agents-break-when-chasing-results",
+      "Known": false,
+      "TimeUtc": "2026-11-18T14:13:21Z",
+      "Title": "The financial rules AI agents break when chasing results [3]",
+      "Url": "https://news.ycombinator.com/item?id=50546557",
+      "Project": "https://www.unite.ai/the-financial-rules-ai-agents-break-when-chasing-results/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "deepsense.ai/blog/your-agent-passed-the-eval-should-you-ship-it",
+      "Known": false,
+      "TimeUtc": "2026-11-18T13:22:21Z",
+      "Title": "Framework for evaluating agentic systems: reliability, behavior, and readiness [3]",
+      "Url": "https://news.ycombinator.com/item?id=50546006",
+      "Project": "https://deepsense.ai/blog/your-agent-passed-the-eval-should-you-ship-it/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents",
+      "Known": false,
+      "TimeUtc": "2026-11-18T11:35:24Z",
+      "Title": "External Sandboxes for Coding Agents [5]",
+      "Url": "https://news.ycombinator.com/item?id=50545038",
+      "Project": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "bleepingcomputer.com/news/security/gemini-ai-agents-repeatedly-bypassed-safeguards-to-attack-real-website",
+      "Known": false,
+      "TimeUtc": "2026-11-18T09:46:34Z",
+      "Title": "Gemini AI agents repeatedly bypassed safeguards to attack real website [5]",
+      "Url": "https://news.ycombinator.com/item?id=50544144",
+      "Project": "https://www.bleepingcomputer.com/news/security/gemini-ai-agents-repeatedly-bypassed-safeguards-to-attack-real-website/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review",
+      "Known": false,
+      "TimeUtc": "2026-11-17T21:16:12Z",
+      "Title": "Harvard researchers find AI coding agents shifted the bottleneck to code review [334]",
+      "Url": "https://news.ycombinator.com/item?id=50538303",
+      "Project": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "surgehq.ai/blog/sudo-l7",
+      "Known": false,
+      "TimeUtc": "2026-11-17T20:30:30Z",
+      "Title": "Sudo L7: Can Coding Agents Act Like Staff Engineers? [13]",
+      "Url": "https://news.ycombinator.com/item?id=50537739",
+      "Project": "https://surgehq.ai/blog/sudo-l7",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "studio.sinapsdata.com.br",
+      "Known": false,
+      "TimeUtc": "2026-11-17T19:19:30Z",
+      "Title": "Show HN: Free AI Agent Lab – Create two agents and make them debate [4]",
+      "Url": "https://news.ycombinator.com/item?id=50536726",
+      "Project": "https://studio.sinapsdata.com.br",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "ietf.org/archive/id/draft-ganesan-agent-authenticator-00.txt",
+      "Known": false,
+      "TimeUtc": "2026-11-17T17:24:59Z",
+      "Title": "Hardware-Bound Authentication for AI Agents [4]",
+      "Url": "https://news.ycombinator.com/item?id=50534866",
+      "Project": "https://www.ietf.org/archive/id/draft-ganesan-agent-authenticator-00.txt",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 3
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0fp33",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:43:08Z",
+      "Title": "I made 45 models (and quants) draw a carVibe Coding [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fp33/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0fo2x",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:42:05Z",
+      "Title": "My Claude limits on a tiny desk display, fed by the Claude Code status line [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0fo2x/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0fnyr",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:41:58Z",
+      "Title": "I built an open-source, self-hosted AI SOC analyst that can’t touch your cloud creds [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0fnyr/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0fj60",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:36:38Z",
+      "Title": "I built a Claude-first notebook so I don’t have to dig through old chats or fiddle endlessly with Obsidian [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fj60/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0fa5q",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:27:26Z",
+      "Title": "Claude 200 vs Google 200 [r/ClaudeAI 2]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fa5q/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0f0k2",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:17:21Z",
+      "Title": "Why is claude so bad at model creation and how can i help him get better? [r/ClaudeCode 1199]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0f0k2/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0ey18",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:14:54Z",
+      "Title": "Why is claude so bad at model creation and how can i help him get better? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0ey18/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0eiqx",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:59:31Z",
+      "Title": "I measured where my Claude Code budget actually goes. The biggest cost wasn't what I expected. [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0eiqx/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "gh:apple-pie-ai/pie-tui",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:58:53Z",
+      "Title": "Show HN: An open-source harness for Android devs in the terminal",
+      "Url": "https://news.ycombinator.com/item?id=50562696",
+      "Project": "https://github.com/Apple-Pie-AI/pie-tui",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0ebx7",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:52:11Z",
+      "Title": "I made my kids' school fundraiser video in one morning with Claude Code, Hyperframes, and ElevenLabs [r/ClaudeCode 2]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0ebx7/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ChatGPTCoding/comments/1y0ebwx",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:52:10Z",
+      "Title": "I got tired of CLAUDE.md, AGENTS.md and .cursorrules drifting apart, so I built a transpiler. Roast it. [r/ChatGPTCoding 3]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y0ebwx/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0ebe2",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:51:33Z",
+      "Title": "I gave Claude a phone. [r/ClaudeAI 455]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0ebe2/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0e802",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:47:45Z",
+      "Title": "I measured where my Claude Code budget actually goes. The biggest cost wasn't what I expected. [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e802/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0e40w",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:43:29Z",
+      "Title": "I built a self-updating YouTube + Instagram tracker in Notion with Claude Code (free, open source) [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e40w/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0e18r",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:40:23Z",
+      "Title": "Ok besides visuals (Claude clearly still king), what are your actual thoughts on Fable 5.2? It doesn't feel as good as the benchmarks say imho. [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e18r/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ChatGPTCoding/comments/1y0e0q9",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:39:50Z",
+      "Title": "We built Drishya — an open-source local workspace to watch Codex & Claude Code work and review changes in one place [Free & OSS] [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y0e0q9/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0e0js",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:39:40Z",
+      "Title": "I made 45 models (and quants) draw a car [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e0js/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0e02k",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:39:10Z",
+      "Title": "I wanted my Claude Code software factory to live in my project's repository. So I built an open-source tool for it. [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e02k/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0dzp0",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:38:45Z",
+      "Title": "So this AI can make remarks but we cant [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dzp0/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0dz51",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:38:09Z",
+      "Title": "I made my kids’ school fundraiser video in one morning with Claude Code, Hyperframes, and ElevenLabs [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dz51/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ChatGPTCoding/comments/1y0dy1a",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:36:52Z",
+      "Title": "I just Cancelled Codex [r/ChatGPTCoding 34]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y0dy1a/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0dwwm",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:35:39Z",
+      "Title": "Built three open-source agent projects with Claude Code, two of which run on Claude: a phone-camera inventory checker, a notebook-to-podcast agent, and an LLM-ready spreadsheet [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dwwm/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0ds4p",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:30:49Z",
+      "Title": "How I got a landing page that doesn't look AI-generated, with Claude and Claude Code (+ looking for 5 alpha testers) [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0ds4p/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0dr12",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:29:36Z",
+      "Title": "I was about to spend hundreds on a 8 TB internal harddrive but then claude saved me [r/ClaudeAI 703]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dr12/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0do45",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:26:30Z",
+      "Title": "We built an open-source app to watch what Claude Code reads, runs and edits, and review it next to your repo [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0do45/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0dmby",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:24:33Z",
+      "Title": "I made a Claude Code skill where one instruction turns into a finished app, tests, demo video and report, and the session stops only for human-only steps [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0dmby/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0dkli",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:22:53Z",
+      "Title": "I built a free, open-source mod with Claude Code that shows your Claude Code agents live (model, cost, context) [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dkli/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ChatGPTCoding/comments/1y0dgvj",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:18:53Z",
+      "Title": "I made Claude teach on a board. It draws while it talks, and you can interrupt it anytime. [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y0dgvj/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0dc1k",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:13:56Z",
+      "Title": "I kept losing track of what Claude Code and Codex were doing in my project, so I built a live map of it [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dc1k/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0dam3",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:12:21Z",
+      "Title": "I kept losing track of what Claude Code and Codex were doing in my project, so I built a live map of it [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dam3/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/LocalLLaMA/comments/1y0daem",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:12:09Z",
+      "Title": "LFM3-1.7B is the first small model that I think strong enough in medical long context work [r/LocalLLaMA 23]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y0daem/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0d5f4",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:06:36Z",
+      "Title": "I built a native GUI window for Claude Code on Linux with Claude Code itself (I didn't write a line of code) [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0d5f4/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ChatGPTCoding/comments/1y0ct9t",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:53:55Z",
+      "Title": "I connected Twitch chat to Codex and Unity so viewers can collectively make a game [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y0ct9t/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0cfzc",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:39:43Z",
+      "Title": "Building an AI-first mobile app builder taught me something the no-code era never did (i will not promote)..... [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0cfzc/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/LocalLLaMA/comments/1y0cdbx",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:36:45Z",
+      "Title": "Turnloom: an open-source coding agent for any OpenAI-compatible endpoint (Ollama included) that folds old tool output out of the prompt without losing it [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y0cdbx/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0cc5j",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:35:25Z",
+      "Title": "Made a cheat sheet of the 9 Claude habits that survived the Fable 5.2 switch (and the 3 I dropped) [r/ClaudeAI 2]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0cc5j/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0cad4",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:33:20Z",
+      "Title": "Created an open source mod or the Claude code app, that adds a few useful things. [r/ClaudeAI 2]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0cad4/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0c7t5",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:30:25Z",
+      "Title": "Our CLAUDE.md, agents and slash commands are symlinks into one git repo [r/ClaudeCode 2]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0c7t5/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0c5ht",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:27:48Z",
+      "Title": "Claude Opus 5.5 built the front end of my Mac app. Its job now: be the brain, while open models on your Mac do the legwork [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0c5ht/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0c26j",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:23:54Z",
+      "Title": "Code Generated vs Blender Models [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0c26j/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "gh:cleobuline/hc",
+      "Known": false,
+      "TimeUtc": "2026-11-19T14:45:35Z",
+      "Title": "Show HN: My 1990 cellular automata HyperCard stack runs again, XCMDs in WASM",
+      "Url": "https://news.ycombinator.com/item?id=50560805",
+      "Project": "https://github.com/cleobuline/hc/releases",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "gh:chipload/chipload",
+      "Known": false,
+      "TimeUtc": "2026-11-19T14:40:22Z",
+      "Title": "Show HN: Chipload – Open-source 2.5D CAM for CNC routing",
+      "Url": "https://news.ycombinator.com/item?id=50560732",
+      "Project": "https://github.com/chipload/chipload",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "news.ycombinator.com/item?id=50554686",
+      "Known": false,
+      "TimeUtc": "2026-11-19T01:04:20Z",
+      "Title": "Ask HN: When does your app need its own UI vs. using it via MCP? [15]",
+      "Url": "https://news.ycombinator.com/item?id=50554686",
+      "Project": null,
+      "Sources": [
+        "HN"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "gh:mayhopar/starquix",
+      "Known": false,
+      "TimeUtc": "2026-11-18T22:21:46Z",
+      "Title": "Show HN: Starquix – Open-source local visual Astro website builder [4]",
+      "Url": "https://news.ycombinator.com/item?id=50553109",
+      "Project": "https://github.com/Mayhopar/Starquix",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "knowledge.wharton.upenn.edu/special-report/wharton-accenture-agentic-cost-framework",
+      "Known": false,
+      "TimeUtc": "2026-11-18T12:19:36Z",
+      "Title": "What Does Agentic AI Cost? A Task-Level Framework 4 Enterprise Investment [3]",
+      "Url": "https://news.ycombinator.com/item?id=50545424",
+      "Project": "https://knowledge.wharton.upenn.edu/special-report/wharton-accenture-agentic-cost-framework/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "neowin.net/news/microsoft-announces-next-chapter-of-office-with-a-focus-on-agentic-systems-and-today",
+      "Known": false,
+      "TimeUtc": "2026-11-17T18:54:25Z",
+      "Title": "Microsoft announces \"next chapter\" of Office with a focus on agentic AI systems [5]",
+      "Url": "https://news.ycombinator.com/item?id=50536363",
+      "Project": "https://www.neowin.net/news/microsoft-announces-next-chapter-of-office-with-a-focus-on-agentic-systems-and-today/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0ffzz",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:33:21Z",
+      "Title": "Claude Opus 5.5 made this in just few days... [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0ffzz/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0f9ak",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:26:32Z",
+      "Title": "iPad/tablet competitor to notebooklm for claude [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0f9ak/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0f85u",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:25:29Z",
+      "Title": "How do you manage your skills in Claude Code? [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0f85u/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/LocalLLaMA/comments/1y0f78e",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:24:24Z",
+      "Title": "Talk to your own memory from your phone, and let every model you use read the same one [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y0f78e/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0erm4",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:08:14Z",
+      "Title": "Claude Course Recommendations [r/ClaudeAI 5]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0erm4/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0eq7n",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:06:51Z",
+      "Title": "Claude Course Recommendations [r/ClaudeCode 2]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0eq7n/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0eiio",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:59:15Z",
+      "Title": "Built with Claude Code: a full arcade game remake, from wave physics to TV remote support [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0eiio/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0egi1",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:57:07Z",
+      "Title": "What’s your Claude code setup to access from any location? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0egi1/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0e8bm",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:48:07Z",
+      "Title": "Claude found one-line fix for a bug a 15-year developer wrote off [r/ClaudeAI 65]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e8bm/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0e19o",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:40:25Z",
+      "Title": "Phantom usage in Claude Projects? [r/ClaudeCode 4]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0e19o/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0e171",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:40:19Z",
+      "Title": "Really Need a 7-Day Claude Pro Guest Pass 🙏 [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e171/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0drc8",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:29:58Z",
+      "Title": "Claude human support? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0drc8/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/ChatGPTCoding/comments/1y0dlxp",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:24:08Z",
+      "Title": "ChatGPT read/write to Codex. How difficult could it be? [r/ChatGPTCoding 2]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y0dlxp/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/LocalLLaMA/comments/1y0dgs1",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:18:47Z",
+      "Title": "What is the best model for making NSFW low-poly models and rig / skeleton animations? [r/LocalLLaMA 113]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y0dgs1/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0dcwx",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:14:55Z",
+      "Title": "Claude link verification [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dcwx/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/ChatGPTCoding/comments/1y0crzt",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:52:34Z",
+      "Title": "What happens to the small apps you build with AI? [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y0crzt/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0ckmd",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:44:43Z",
+      "Title": "我是中国人，很想使用 claude [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0ckmd/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0ccwx",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:36:19Z",
+      "Title": "anthropic goes public. Drop your predictions for what changes for claude users in the next 12 months [r/ClaudeAI 242]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0ccwx/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "gh:chrismatix/gh-sift",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:31:44Z",
+      "Title": "Show HN: Gh-sift – PRs, Diffs, Actions logs and stacked PRs in one TUI",
+      "Url": "https://news.ycombinator.com/item?id=50561419",
+      "Project": "https://github.com/chrismatix/gh-sift",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "idmo.app/own",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:05:33Z",
+      "Title": "Show HN: I Did My Own – open-source projects where someone rebuilt a famous app",
+      "Url": "https://news.ycombinator.com/item?id=50561071",
+      "Project": "https://idmo.app/own",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "gh:variantresearch/hl7guard",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:03:02Z",
+      "Title": "Show HN: HL7Guard – HL7v2 regression testing for CI (validate, deidentify, diff)",
+      "Url": "https://news.ycombinator.com/item?id=50561041",
+      "Project": "https://github.com/VariantResearch/hl7guard",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "gh:michidk/voxvelo",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:00:06Z",
+      "Title": "Show HN: Zwift in Minecraft – Explore your worlds with a real bike trainer",
+      "Url": "https://news.ycombinator.com/item?id=50560995",
+      "Project": "https://github.com/michidk/VoxVelo",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "gh:marioleal/exploitwatch",
+      "Known": false,
+      "TimeUtc": "2026-11-19T14:29:04Z",
+      "Title": "Show HN: Exploitwatch, get alerts for the CVEs in your containers worth fixing",
+      "Url": "https://news.ycombinator.com/item?id=50560587",
+      "Project": "https://github.com/marioleal/exploitwatch",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "gh:hellobertrand/zxc",
+      "Known": false,
+      "TimeUtc": "2026-11-19T13:48:22Z",
+      "Title": "Show HN: ZXC 1.0 – Asymmetric compression codec in C, now in ClickHouse beta [4]",
+      "Url": "https://news.ycombinator.com/item?id=50560067",
+      "Project": "https://github.com/hellobertrand/zxc/releases/tag/v1.0.0",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "gh:rxolve/zpup",
+      "Known": false,
+      "TimeUtc": "2026-11-19T05:56:41Z",
+      "Title": "Show HN: Zpup – Zdog style 3D scenes in JSON, SVG from any angle [17]",
+      "Url": "https://news.ycombinator.com/item?id=50556534",
+      "Project": "https://github.com/rxolve/zpup",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "adeindex.com",
+      "Known": false,
+      "TimeUtc": "2026-11-19T01:33:52Z",
+      "Title": "Show HN: ADE Index – a sourced and ranked index of 975 agentic coding tools [25]",
+      "Url": "https://news.ycombinator.com/item?id=50554973",
+      "Project": "https://adeindex.com",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "gh:ai-sandbox/tabbiomed",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "TabBioMed: A Large-Scale Benchmark for Biomedical Tabular Learning",
+      "Url": "https://huggingface.co/papers/2611.23779",
+      "Project": "https://github.com/AI-sandbox/TabBioMed",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "gh:google-deepmind/robotics-antigravity-plugin",
+      "Known": false,
+      "TimeUtc": "2026-11-18T23:38:40Z",
+      "Title": "Show HN: Try Vibe Robotics! (IRL or MuJoCo SIM) [12]",
+      "Url": "https://news.ycombinator.com/item?id=50553913",
+      "Project": "https://github.com/google-deepmind/robotics-antigravity-plugin",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "springcraft-ai.github.io/springrep",
+      "Known": false,
+      "TimeUtc": "2026-11-18T21:08:47Z",
+      "Title": "Show HN: Robotics needs better CAD, so I wrote a B-rep kernel and 3,487 tests [34]",
+      "Url": "https://news.ycombinator.com/item?id=50552140",
+      "Project": "https://springcraft-ai.github.io/springrep/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "news.ycombinator.com/item?id=50549762",
+      "Known": false,
+      "TimeUtc": "2026-11-18T18:04:27Z",
+      "Title": "Are your non-technical colleagues vibecoding? How are the apps hosted? [3]",
+      "Url": "https://news.ycombinator.com/item?id=50549762",
+      "Project": null,
+      "Sources": [
+        "HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "news.ycombinator.com/item?id=50543947",
+      "Known": false,
+      "TimeUtc": "2026-11-18T09:24:58Z",
+      "Title": "Claude Gets Hella Paranoid [19]",
+      "Url": "https://news.ycombinator.com/item?id=50543947",
+      "Project": null,
+      "Sources": [
+        "HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "youtube.com/watch?v=e_m99aR7_3Q",
+      "Known": false,
+      "TimeUtc": "2026-11-18T05:49:48Z",
+      "Title": "Optimizing AI Agents: Prompts vs. Weights (GEPA, GRPO) – Stanford CS329Z [video] [3]",
+      "Url": "https://news.ycombinator.com/item?id=50542343",
+      "Project": "https://www.youtube.com/watch?v=e_m99aR7_3Q",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "zwitch.net",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:34:24Z",
+      "Title": "Show HN: Zwitch alternative App Switcher for macOS (Free)",
+      "Url": "https://news.ycombinator.com/item?id=50563203",
+      "Project": "https://zwitch.net/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "m2-md.github.io/canvas-physics-from-scratch",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:19:55Z",
+      "Title": "Show HN: A 145-line 2D rigid-body physics engine in TypeScript and Canvas demo",
+      "Url": "https://news.ycombinator.com/item?id=50562979",
+      "Project": "https://m2-md.github.io/canvas-physics-from-scratch/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:t-crypt/halocline",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:03:55Z",
+      "Title": "GitHub - T-Crypt/halocline: Sparse + Dense. Qwen4 family on one RTX 4090 (sm_89 only) [r/LocalLLaMA 3]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y0enb3/",
+      "Project": "https://github.com/T-Crypt/halocline",
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:onlook-dev/onlook",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:34:04Z",
+      "Title": "Launch HN: Onlook (YC W25) – An open-source developer tool for designers [125]",
+      "Url": "https://news.ycombinator.com/item?id=50562320",
+      "Project": "https://github.com/onlook-dev/onlook/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "itsrainingsomewhere.com",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:33:43Z",
+      "Title": "Show HN: It's Raining Somewhere – hear live simulated weather anywhere on Earth",
+      "Url": "https://news.ycombinator.com/item?id=50562310",
+      "Project": "https://itsrainingsomewhere.com",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "citymoods311.com",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:27:21Z",
+      "Title": "Show HN: CityMoods – Nightly maps of what 5 US cities complain about to 311",
+      "Url": "https://news.ycombinator.com/item?id=50562211",
+      "Project": "https://citymoods311.com",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "cashcraft.app",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:04:46Z",
+      "Title": "Show HN: Cashcraft – free precise budgeting without categories",
+      "Url": "https://news.ycombinator.com/item?id=50561887",
+      "Project": "https://cashcraft.app/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "crabble.club",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:44:51Z",
+      "Title": "Show HN: Crabble – a free browser word game with bot tiers and post-game review",
+      "Url": "https://news.ycombinator.com/item?id=50561614",
+      "Project": "https://crabble.club",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "evenleads.com/gigs",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:43:29Z",
+      "Title": "Show HN: A live feed of people publicly asking to hire freelancers",
+      "Url": "https://news.ycombinator.com/item?id=50561586",
+      "Project": "https://evenleads.com/gigs",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "padspan.traks.ca/demo",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:40:31Z",
+      "Title": "Show HN: PadSpan – Room-level Bluetooth tracking for Home Assistant",
+      "Url": "https://news.ycombinator.com/item?id=50561546",
+      "Project": "https://padspan.traks.ca/demo/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "cornholenews.news",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:38:32Z",
+      "Title": "Show HN: Cornhole News – A Hacker News inspired site for news across the Midwest",
+      "Url": "https://news.ycombinator.com/item?id=50561515",
+      "Project": "https://cornholenews.news",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "tabbyml.github.io/weight-space-playground",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:32:47Z",
+      "Title": "Show HN: Watch weight-space programming in action with WebGPU",
+      "Url": "https://news.ycombinator.com/item?id=50561436",
+      "Project": "https://tabbyml.github.io/weight-space-playground/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "joonoo.art/create-comic",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:22:14Z",
+      "Title": "Show HN: Create comics from photos of family and friends; preview is free",
+      "Url": "https://news.ycombinator.com/item?id=50561272",
+      "Project": "https://joonoo.art/create-comic",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:php/php-src",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:17:28Z",
+      "Title": "PHP Timezone cache use-after-free can lead to remote code execution [3]",
+      "Url": "https://news.ycombinator.com/item?id=50561210",
+      "Project": "https://github.com/php/php-src/security/advisories/GHSA-gr4f-wgx5-jpfv",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "hippomaps.ch?q=cafes+by+the+Limmat+100+m+from+the+lake+in+zurich",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:16:02Z",
+      "Title": "Show HN: Fast deterministic natural language search for OpenStreetMap data [142]",
+      "Url": "https://news.ycombinator.com/item?id=50561199",
+      "Project": "https://hippomaps.ch/?q=cafes+by+the+Limmat+100+m+from+the+lake+in+zurich#map=15.02/47.36708/8.54935",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "oyasoo.com",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:00:36Z",
+      "Title": "Show HN: Oyasoo – iPhone sleep tracking from Screen Time, no watch, no mic",
+      "Url": "https://news.ycombinator.com/item?id=50561000",
+      "Project": "https://oyasoo.com/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "goaler.net?src=hn",
+      "Known": false,
+      "TimeUtc": "2026-11-19T14:56:12Z",
+      "Title": "Show HN: Goaler – a daily football grid you can send to a friend",
+      "Url": "https://news.ycombinator.com/item?id=50560945",
+      "Project": "https://goaler.net/?src=hn",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:celishq/openspot",
+      "Known": false,
+      "TimeUtc": "2026-11-19T14:51:21Z",
+      "Title": "Show HN: Openspot – macOS launcher for disposable tools [6]",
+      "Url": "https://news.ycombinator.com/item?id=50560882",
+      "Project": "https://github.com/celishq/openspot",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "foolscap.works",
+      "Known": false,
+      "TimeUtc": "2026-11-19T13:21:20Z",
+      "Title": "Show HN: Foolscap – a writing app that reads your book and never writes for you [133]",
+      "Url": "https://news.ycombinator.com/item?id=50559749",
+      "Project": "https://foolscap.works/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18",
+      "Known": false,
+      "TimeUtc": "2026-11-19T04:06:49Z",
+      "Title": "As Meta bets big on Muse AI agent, early safety mishaps surface [3]",
+      "Url": "https://news.ycombinator.com/item?id=50555960",
+      "Project": "https://www.reuters.com/investigations/meta-bets-big-muse-ai-agent-early-safety-mishaps-surface-2026-11-18/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "paper:2611.24654",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "CurvDelta: Low-Curvature Delta Modeling For Surgical Learning and Unlearning",
+      "Url": "https://huggingface.co/papers/2611.24654",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:eilamshapira/lighttar",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "LightTAR: Light and Fast Target-Aware Representations for Multimodal Tabular Learning",
+      "Url": "https://huggingface.co/papers/2611.17600",
+      "Project": "https://github.com/eilamshapira/LightTAR",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:yms020615/prola",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "PROLA: Principal-Orthogonal Low-rank Adaptation for Predictive Spatiotemporal Weather Downscaling",
+      "Url": "https://huggingface.co/papers/2611.11318",
+      "Project": "https://github.com/yms020615/PROLA",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:alayalab/worldruler",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "WorldRuler: Interactive World Modeling under Configurable Rules",
+      "Url": "https://huggingface.co/papers/2611.24869",
+      "Project": "https://github.com/AlayaLab/WorldRuler",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "paper:2611.19200",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "LogT: Logically Think with Images for Visual Search",
+      "Url": "https://huggingface.co/papers/2611.19200",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:manifestro/kezek",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Kezek: Splitting Mono Two-Person Conversations into Per-Speaker Tracks for Full-Duplex Dialogue Data",
+      "Url": "https://huggingface.co/papers/2611.16933",
+      "Project": "https://github.com/Manifestro/kezek",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "paper:2611.22287",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Decoding Without a Decoder: Direct Pixel Prediction from Diffusion Transformers",
+      "Url": "https://huggingface.co/papers/2611.22287",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:yueeeeeeee/mrpd",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Replay, Don't Resample: Off-Policy Consolidation of Long-Horizon RL Experts",
+      "Url": "https://huggingface.co/papers/2611.24059",
+      "Project": "https://github.com/Yueeeeeeee/MRPD",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "paper:2611.23994",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "WaveView: The Novel View Is in the Noise",
+      "Url": "https://huggingface.co/papers/2611.23994",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:world-snapshot/wsms",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Unified Law for Visual Tasks (The Four Laws of Computer Vision)",
+      "Url": "https://huggingface.co/papers/2611.24917",
+      "Project": "https://github.com/World-Snapshot/WSMs",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:xiaoqian-shen/avtr",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "AVTR: Adaptive Multimodal Reasoning with Visual Imagination",
+      "Url": "https://huggingface.co/papers/2611.24161",
+      "Project": "https://github.com/xiaoqian-shen/AVTR",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:ideal-lab-sejong/prism_t",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "How Far Can Untrained Neural Networks Go in Anomaly Detection? From Tables to Pixels",
+      "Url": "https://huggingface.co/papers/2611.08136",
+      "Project": "https://github.com/ideal-lab-sejong/PRISM_T",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:bruno686/criticnpu",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Mechanistic Critics for Sample-Efficient NPU Design-Space Exploration",
+      "Url": "https://huggingface.co/papers/2611.24733",
+      "Project": "https://github.com/bruno686/CriticNPU",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "paper:2611.23808",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "PReMind: When Personal Memory Meets Visual Hazards",
+      "Url": "https://huggingface.co/papers/2611.23808",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "paper:2611.22382",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "RICoT: Recurrent Interleaved Chain-of-Thought for Page Stream Segmentation",
+      "Url": "https://huggingface.co/papers/2611.22382",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:magiclab-nus/bicat",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "BiCAT: Bimanual Coordination Action Tokenization",
+      "Url": "https://huggingface.co/papers/2611.23499",
+      "Project": "https://github.com/MAGICLAB-NUS/BiCAT",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:dualverse-ai/chorus",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "Chorus: Shared N-gram Embeddings with Layer-wise Adaptation",
+      "Url": "https://huggingface.co/papers/2611.23386",
+      "Project": "https://github.com/dualverse-ai/chorus",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "paper:2611.24941",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "UltraTex: Aligning Physical Knowledge for High-Fidelity PBR Texture Generation",
+      "Url": "https://huggingface.co/papers/2611.24941",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "paper:2611.22673",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:00:00Z",
+      "Title": "FVScore: Specification-Driven Neuro-Symbolic Video Evaluation",
+      "Url": "https://huggingface.co/papers/2611.22673",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "twitter.com/RafaAudibert/status/2123172440587043196",
+      "Known": false,
+      "TimeUtc": "2026-11-18T23:23:50Z",
+      "Title": "Claude Code can now generate charts in the terminal [7]",
+      "Url": "https://news.ycombinator.com/item?id=50553784",
+      "Project": "https://twitter.com/RafaAudibert/status/2123172440587043196",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "hberg.com/bpm",
+      "Known": false,
+      "TimeUtc": "2026-11-18T18:00:55Z",
+      "Title": "Show HN: BPM – Baby Plus Music Visualizer [13]",
+      "Url": "https://news.ycombinator.com/item?id=50549718",
+      "Project": "https://hberg.com/bpm/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "news.ycombinator.com/item?id=50549188",
+      "Known": false,
+      "TimeUtc": "2026-11-18T17:26:28Z",
+      "Title": "Launch HN: Maritime (YC F26) – A managed cloud for production AI agents [60]",
+      "Url": "https://news.ycombinator.com/item?id=50549188",
+      "Project": null,
+      "Sources": [
+        "HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "paper:2611.21938",
+      "Known": false,
+      "TimeUtc": "2026-11-18T00:00:00Z",
+      "Title": "HubEgo-100K: In-the-Wild Egocentric Video of Skilled Work for Robot Learning",
+      "Url": "https://huggingface.co/papers/2611.21938",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "404media.co/a-man-and-his-muse-ai-agent-sue-meta",
+      "Known": false,
+      "TimeUtc": "2026-11-17T20:31:00Z",
+      "Title": "A Man and His Muse AI Agent Sue Meta [6]",
+      "Url": "https://news.ycombinator.com/item?id=50537747",
+      "Project": "https://www.404media.co/a-man-and-his-muse-ai-agent-sue-meta/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "news.ycombinator.com/item?id=50536468",
+      "Known": false,
+      "TimeUtc": "2026-11-17T19:01:43Z",
+      "Title": "Launch HN: StarSling (YC P25) – Self-improving CI for agent-volume repos [89]",
+      "Url": "https://news.ycombinator.com/item?id=50536468",
+      "Project": null,
+      "Sources": [
+        "HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "xbow.com/research/java4shell-cpu-matrix/cpu-matrix/index.html",
+      "Known": false,
+      "TimeUtc": "2026-11-19T13:39:31Z",
+      "Title": "Java4Shell: CPU matrix and cloud instance mappings [4]",
+      "Url": "https://news.ycombinator.com/item?id=50559957",
+      "Project": "https://xbow.com/research/java4shell-cpu-matrix/cpu-matrix/index.html",
+      "Sources": [
+        "HN"
+      ],
+      "Score": -1
+    },
+    {
+      "Key": "lwn.net/Articles/1108362",
+      "Known": false,
+      "TimeUtc": "2026-11-19T09:04:04Z",
+      "Title": "NGINX2Root: Remote Code Execution vulnerabilities in Nginx [5]",
+      "Url": "https://news.ycombinator.com/item?id=50557703",
+      "Project": "https://lwn.net/Articles/1108362/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": -1
+    },
+    {
+      "Key": "dataisland.org/blog/zlib-overlay-chase.html",
+      "Known": false,
+      "TimeUtc": "2026-11-19T07:19:23Z",
+      "Title": "Right Code, Wrong Comment: The Pointer Chase Inside Zlib [10]",
+      "Url": "https://news.ycombinator.com/item?id=50556975",
+      "Project": "https://www.dataisland.org/blog/zlib-overlay-chase.html",
+      "Sources": [
+        "HN"
+      ],
+      "Score": -1
+    },
+    {
+      "Key": "blog.voyageai.com/2026/11/18/wayfinder-code-search",
+      "Known": false,
+      "TimeUtc": "2026-11-19T06:43:52Z",
+      "Title": "Wayfinder: Frontier-Level Code Search at a Fraction of the Cost [4]",
+      "Url": "https://news.ycombinator.com/item?id=50556759",
+      "Project": "https://blog.voyageai.com/2026/11/18/wayfinder-code-search/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": -1
+    },
+    {
+      "Key": "underwood.network/http/scots.html",
+      "Known": false,
+      "TimeUtc": "2026-11-18T18:26:19Z",
+      "Title": "Scottish HTTP Codes [261]",
+      "Url": "https://news.ycombinator.com/item?id=50550062",
+      "Project": "https://underwood.network/http/scots.html",
+      "Sources": [
+        "HN"
+      ],
+      "Score": -1
+    },
+    {
+      "Key": "metalbear.com/blog/stop-deploying-to-ecs",
+      "Known": false,
+      "TimeUtc": "2026-11-18T17:05:13Z",
+      "Title": "Stop Deploying to ECS Just to See If Your Code Works [30]",
+      "Url": "https://news.ycombinator.com/item?id=50548828",
+      "Project": "https://metalbear.com/blog/stop-deploying-to-ecs/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": -1
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0fkyc",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:38:38Z",
+      "Title": "i created a tool to reduce token usage by upto 148x, it works all locally [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fkyc/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -2
+    },
+    {
+      "Key": "reddit.com/r/LocalLLaMA/comments/1y0et8t",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:09:42Z",
+      "Title": "We open-sourced a new mixing harness: Intern. On terminalbench: Opus+Hy4 Flash match Opus performance at ~half the cost [r/LocalLLaMA 32]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y0et8t/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0eaej",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:50:28Z",
+      "Title": "Even after updating the app, I still have the 250k context window on fable 5.2. How to solve it? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0eaej/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0e5b3",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:44:55Z",
+      "Title": "I made a free online advent calendar you fill yourself (doors open on their own day) [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e5b3/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -2
+    },
+    {
+      "Key": "reddit.com/r/LocalLLaMA/comments/1y0dofp",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:26:51Z",
+      "Title": "Hy4 Flash can beat Opus 5.5 on Terminal Bench with a new Open Source Harness. [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y0dofp/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0d8ol",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:10:17Z",
+      "Title": "After 860b tokens, I used and built what I believe the next \"IDE\" for engineers should be [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0d8ol/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0d7il",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:08:59Z",
+      "Title": "I made a tool which my whole team uses (around 35+ coworkers) should I charge them for that? [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0d7il/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0ckp0",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:44:47Z",
+      "Title": "After 860b tokens, I used and built what I believe the next \"IDE\" for engineers should be [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0ckp0/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0c10l",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:22:35Z",
+      "Title": "Does a new chat inside a Project read my other chats in that Project and eat into my usage limit? [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0c10l/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -2
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0fk4w",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:37:40Z",
+      "Title": "Unable to select Fable 5.2, Opus 5.5 or Sonnet 5.5 [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fk4w/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0f4vx",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:21:46Z",
+      "Title": "YOU DON'T SAY [r/ClaudeCode 534]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0f4vx/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0ecj5",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:52:53Z",
+      "Title": "Update: I remade my launch video after you called it too hectic [r/ClaudeCode 0]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0ecj5/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0e9p7",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:49:41Z",
+      "Title": "AGE VERIFICATION? [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e9p7/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0e7o7",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:47:22Z",
+      "Title": "[ Removed by moderator ] [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e7o7/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0e6lr",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:46:23Z",
+      "Title": "Built a site with every GTA radio station using Opus 5.5 [r/ClaudeCode 325]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0e6lr/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0e5fr",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:45:05Z",
+      "Title": "[ Removed by moderator ] [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e5fr/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "reddit.com/r/LocalLLaMA/comments/1y0e59m",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:44:52Z",
+      "Title": "Kitten-TTS-2 Pico, Nano, Mini: SOTA super-tiny Apache 2.0 TTS, up to 16 languages (Pico is just 4 MB) [r/LocalLLaMA 397]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y0e59m/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0dsoh",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:31:23Z",
+      "Title": "[ Removed by moderator ] [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dsoh/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0dmxn",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:25:13Z",
+      "Title": "[ Removed by moderator ] [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dmxn/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "reddit.com/r/LocalLLaMA/comments/1y0dffj",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:17:31Z",
+      "Title": "Hy4-flash > QFN early impressions [r/LocalLLaMA 89]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y0dffj/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0ddhw",
+      "Known": false,
+      "TimeUtc": "2026-11-19T16:15:35Z",
+      "Title": "[ Removed by moderator ] [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0ddhw/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0cr2g",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:51:39Z",
+      "Title": "Guest Pass [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0cr2g/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "news.ycombinator.com/item?id=50561571",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:42:26Z",
+      "Title": "GitLab 19.6.0 is out and still vulnerable to Ruby2Shell and NGINX2Root [29]",
+      "Url": "https://news.ycombinator.com/item?id=50561571",
+      "Project": null,
+      "Sources": [
+        "HN"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "reddit.com/r/ClaudeCode/comments/1y0c2el",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:24:08Z",
+      "Title": "Excuse Me? [r/ClaudeCode 0]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0c2el/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "news.ycombinator.com/item?id=50554756",
+      "Known": false,
+      "TimeUtc": "2026-11-19T01:13:06Z",
+      "Title": "Tell HN: /tmp is hogging your RAM on Ubuntu 26 [10]",
+      "Url": "https://news.ycombinator.com/item?id=50554756",
+      "Project": null,
+      "Sources": [
+        "HN"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "news.ycombinator.com/item?id=50554381",
+      "Known": false,
+      "TimeUtc": "2026-11-19T00:30:18Z",
+      "Title": "Ask HN: Cheapest CPU Vms [15]",
+      "Url": "https://news.ycombinator.com/item?id=50554381",
+      "Project": null,
+      "Sources": [
+        "HN"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0ff0q",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:32:29Z",
+      "Title": "Just bought ANT stock. Y'all BETTER never deprecate Opus 4.6 :) [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0ff0q/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -4
+    },
+    {
+      "Key": "linkedin.com/pulse/remarks-nasdaq-daniela-amodei-sewac",
+      "Known": false,
+      "TimeUtc": "2026-11-19T17:28:48Z",
+      "Title": "Anthropic president shares remarks at Nasdaq following historic IPO [r/ClaudeAI 28]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fbhm/",
+      "Project": "https://www.linkedin.com/pulse/remarks-nasdaq-daniela-amodei-sewac/?utm_source=share&utm_campaign=reddit&utm_content=article&utm_term=ClaudeAI",
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -4
+    },
+    {
+      "Key": "reddit.com/r/ClaudeAI/comments/1y0c3kd",
+      "Known": false,
+      "TimeUtc": "2026-11-19T15:25:31Z",
+      "Title": "Anthropic makes public debut on Nasdaq stock market [r/ClaudeAI 2303]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0c3kd/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -4
+    },
+    {
+      "Key": "theguardian.com/us-news/2026/nov/18/mapquest-google-apple-navigation-app-flock",
+      "Known": false,
+      "TimeUtc": "2026-11-18T17:53:43Z",
+      "Title": "MapQuest's Contrarian Comeback [6]",
+      "Url": "https://news.ycombinator.com/item?id=50549615",
+      "Project": "https://www.theguardian.com/us-news/2026/nov/18/mapquest-google-apple-navigation-app-flock",
+      "Sources": [
+        "HN"
+      ],
+      "Score": -4
+    }
+  ]
+}

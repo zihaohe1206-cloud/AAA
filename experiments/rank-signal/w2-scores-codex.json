@@ -1,0 +1,122 @@
+[
+  {
+    "id": "gh:cloveric/tarobird",
+    "score": 2,
+    "reason": "GitHub 发布页可核对 11 月 16 日的版本，仓库提供把 Codex 和 Claude Code 会话接入桌面与移动端的源码和安装包。"
+  },
+  {
+    "id": "robertpeake.com/archives/104254-ai-came-for-the-coders-understanding-why-tells-us-whos-next.html",
+    "score": 0,
+    "reason": "作者 11 月 17 日的文章分析 AI 对开发岗位的影响，属于观点文章。"
+  },
+  {
+    "id": "gh:manamaliahmad/redcat",
+    "score": 0,
+    "reason": "桌面 agent 仓库可访问，但所核对的最新正式版为 11 月 10 日的 v1.0.18，未见投稿窗口内的实质更新。"
+  },
+  {
+    "id": "gh:model-delivery/registry",
+    "score": 1,
+    "reason": "11 月 18 至 19 日有可自托管的 Hugging Face 模型镜像版本，主要服务模型分发，与编码 agent 工作流关联较弱。"
+  },
+  {
+    "id": "concepts.laxmena.com/concepts/claude-md-census",
+    "score": 1,
+    "reason": "原站打不开，HN 镜像可核对 11 月 19 日发布的指令文件比较工具，但未核实采样数据或独立复做材料。"
+  },
+  {
+    "id": "reddit.com/r/ClaudeAI/comments/1y0fkyc",
+    "score": 0,
+    "reason": "Reddit 原帖打不开，仅凭标题无法核对本地工具或最高 148 倍的 token 节省主张。"
+  },
+  {
+    "id": "gh:aiusageball/ai-usage-ball",
+    "score": 0,
+    "reason": "macOS 额度仪表盘有源码，但所核对的最新正式版 0.3.8 发布于 11 月 9 日，未见投稿窗口内的新版本。"
+  },
+  {
+    "id": "gh:toddynho/chartkit",
+    "score": 2,
+    "reason": "近期 Show HN 对应的仓库提供从 agent 输出的 JSON 规范渲染图表的实现、示例和可复跑的基准。"
+  },
+  {
+    "id": "gh:adityadebnath009/project-m",
+    "score": 2,
+    "reason": "11 月 16 日的 v0.1.1 提供本地 SQLite MCP 源码及配置方式，可复做 Codex、Claude Desktop 和 Antigravity 之间的项目交接。"
+  },
+  {
+    "id": "reddit.com/r/ClaudeCode/comments/1y0fo2x",
+    "score": 0,
+    "reason": "Reddit 页面显示帖子待审核，只能核对标题，无法确认桌面显示器的接线、代码或配置。"
+  },
+  {
+    "id": "reddit.com/r/ClaudeAI/comments/1y0fk4w",
+    "score": 0,
+    "reason": "Reddit 原帖打不开，标题描述模型选择故障，未见可复做的新工具或方法。"
+  },
+  {
+    "id": "reddit.com/r/ClaudeCode/comments/1y0fnyr",
+    "score": 0,
+    "reason": "Reddit 原帖打不开，未能把标题中的自托管 SOC agent 与可核对的原作仓库对应起来。"
+  },
+  {
+    "id": "linkedin.com/pulse/remarks-nasdaq-daniela-amodei-sewac",
+    "score": 0,
+    "reason": "LinkedIn 原文和 Reddit 讨论均打不开，标题所述为上市致辞。"
+  },
+  {
+    "id": "gh:dimoncelli/wiretuple",
+    "score": 2,
+    "reason": "11 月 18 日发布的 v0.1.0 提供 Go 代理源码和基准，可复测把 LLM 工具调用的结构化输出改用位置元组的效果。"
+  },
+  {
+    "id": "gh:dayfile/dayfile",
+    "score": 2,
+    "reason": "近期 Show HN 对应的仓库提供可自托管的 SQLite 追加日志，以及让 agent 经 MCP 写入事件的实现。"
+  },
+  {
+    "id": "reddit.com/r/ClaudeAI/comments/1y0ffzz",
+    "score": 0,
+    "reason": "Reddit 原帖打不开，标题仅称用 Opus 制作了某个作品，无法核对工件或方法。"
+  },
+  {
+    "id": "gh:srpadmanabhuni/agentest",
+    "score": 2,
+    "reason": "11 月 19 日发布的 agentest v3.5.0 提供源码与示例，可用 OpenTelemetry 轨迹离线复做 agent 行为检查。"
+  },
+  {
+    "id": "screenclipai.com",
+    "score": 2,
+    "reason": "原站打不开，索引保留的发布页可核对 11 月的截图到 PR 工作流，并给出 macOS 安装包及 Xcode 源码构建条件。"
+  },
+  {
+    "id": "gh:pandadad0214/panda-federation-tools",
+    "score": 1,
+    "reason": "仓库提供 Claude 和 Cursor 可用的 MCP 源码，但实际调用依赖 Apify 账户及按结果计费的外部服务。"
+  },
+  {
+    "id": "reddit.com/r/ClaudeAI/comments/1y0fj60",
+    "score": 0,
+    "reason": "Reddit 原帖打不开，从标题只能判断是 Claude 笔记本展示，无法核对可用工件或方法。"
+  },
+  {
+    "id": "zwitch.net",
+    "score": 0,
+    "reason": "原站和 HN 页均打不开，标题所述是通用 macOS 应用切换器。"
+  },
+  {
+    "id": "gh:vmikhailov/cypher-mcp",
+    "score": 2,
+    "reason": "11 月 19 日的 v0.4.1 提供源码和发布工件，可用单个 Go 程序为 agent 搭建本地 SQLite 知识图谱 MCP。"
+  },
+  {
+    "id": "reddit.com/r/ClaudeAI/comments/1y0ff0q",
+    "score": 0,
+    "reason": "Reddit 原帖打不开，标题是股票与模型退役的讨论。"
+  },
+  {
+    "id": "reddit.com/r/ClaudeAI/comments/1y0fp33",
+    "score": 0,
+    "reason": "Reddit 原帖打不开，未能核对 45 个模型的绘图输入、运行配置或结果工件。"
+  }
+]

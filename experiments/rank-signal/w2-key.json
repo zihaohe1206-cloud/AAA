@@ -1,0 +1,218 @@
+[
+  {
+    "key": "gh:cloveric/tarobird",
+    "title": "Show HN: TaroBird – An Open-Source IM for Codex, Claude Code and Other CLIs",
+    "url": "https://github.com/cloveric/tarobird",
+    "disc": "https://news.ycombinator.com/item?id=50546393",
+    "from": [
+      "score"
+    ]
+  },
+  {
+    "key": "robertpeake.com/archives/104254-ai-came-for-the-coders-understanding-why-tells-us-whos-next.html",
+    "title": "AI came for the coders. Understanding why tells us who's next",
+    "url": "https://www.robertpeake.com/archives/104254-ai-came-for-the-coders-understanding-why-tells-us-whos-next.html",
+    "disc": "https://news.ycombinator.com/item?id=50563328",
+    "from": [
+      "newest"
+    ]
+  },
+  {
+    "key": "gh:manamaliahmad/redcat",
+    "title": "Show HN: RedCat an open-source AI agent for your desktop",
+    "url": "https://github.com/manamaliahmad/redcat",
+    "disc": "https://news.ycombinator.com/item?id=50548013",
+    "from": [
+      "score"
+    ]
+  },
+  {
+    "key": "gh:model-delivery/registry",
+    "title": "Show HN: A self-hosted OSS registry for Hugging Face models and datasets",
+    "url": "https://github.com/model-delivery/registry",
+    "disc": "https://news.ycombinator.com/item?id=50562138",
+    "from": [
+      "score"
+    ]
+  },
+  {
+    "key": "concepts.laxmena.com/concepts/claude-md-census",
+    "title": "Show HN: Tool to compare your Claude.md and Agents.md against 40k public repos",
+    "url": "https://concepts.laxmena.com/concepts/claude-md-census/",
+    "disc": "https://news.ycombinator.com/item?id=50562401",
+    "from": [
+      "score"
+    ]
+  },
+  {
+    "key": "reddit.com/r/ClaudeAI/comments/1y0fkyc",
+    "title": "i created a tool to reduce token usage by upto 148x, it works all locally",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fkyc/",
+    "disc": "https://www.reddit.com/r/ClaudeAI/comments/1y0fkyc/",
+    "from": [
+      "newest"
+    ]
+  },
+  {
+    "key": "gh:aiusageball/ai-usage-ball",
+    "title": "Show HN: AI Usage Ball – Claude, Codex, Antigravity Quota Left as Mac Orbs",
+    "url": "https://github.com/aiusageball/ai-usage-ball",
+    "disc": "https://news.ycombinator.com/item?id=50561944",
+    "from": [
+      "score"
+    ]
+  },
+  {
+    "key": "gh:toddynho/chartkit",
+    "title": "Show HN: ChartKit – a chart library where the agent writes JSON, not code",
+    "url": "https://github.com/toddynho/chartkit",
+    "disc": "https://news.ycombinator.com/item?id=50560641",
+    "from": [
+      "score"
+    ]
+  },
+  {
+    "key": "gh:adityadebnath009/project-m",
+    "title": "Show HN: Project-M – Stop re-explaining project context between AI coding tools",
+    "url": "https://github.com/adityadebnath009/Project-M",
+    "disc": "https://news.ycombinator.com/item?id=50562304",
+    "from": [
+      "score"
+    ]
+  },
+  {
+    "key": "reddit.com/r/ClaudeCode/comments/1y0fo2x",
+    "title": "My Claude limits on a tiny desk display, fed by the Claude Code status line",
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y0fo2x/",
+    "disc": "https://www.reddit.com/r/ClaudeCode/comments/1y0fo2x/",
+    "from": [
+      "newest"
+    ]
+  },
+  {
+    "key": "reddit.com/r/ClaudeAI/comments/1y0fk4w",
+    "title": "Unable to select Fable 5.2, Opus 5.5 or Sonnet 5.5",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fk4w/",
+    "disc": "https://www.reddit.com/r/ClaudeAI/comments/1y0fk4w/",
+    "from": [
+      "newest"
+    ]
+  },
+  {
+    "key": "reddit.com/r/ClaudeCode/comments/1y0fnyr",
+    "title": "I built an open-source, self-hosted AI SOC analyst that can’t touch your cloud creds",
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1y0fnyr/",
+    "disc": "https://www.reddit.com/r/ClaudeCode/comments/1y0fnyr/",
+    "from": [
+      "newest"
+    ]
+  },
+  {
+    "key": "linkedin.com/pulse/remarks-nasdaq-daniela-amodei-sewac",
+    "title": "Anthropic president shares remarks at Nasdaq following historic IPO",
+    "url": "https://www.linkedin.com/pulse/remarks-nasdaq-daniela-amodei-sewac/?utm_source=share&utm_campaign=reddit&utm_content=article&utm_term=ClaudeAI",
+    "disc": "https://www.reddit.com/r/ClaudeAI/comments/1y0fbhm/",
+    "from": [
+      "newest"
+    ]
+  },
+  {
+    "key": "gh:dimoncelli/wiretuple",
+    "title": "Show HN: Wiretuple – Cut LLM structured-output tokens with positional tuples",
+    "url": "https://github.com/Dimoncelli/wiretuple",
+    "disc": "https://news.ycombinator.com/item?id=50560635",
+    "from": [
+      "score"
+    ]
+  },
+  {
+    "key": "gh:dayfile/dayfile",
+    "title": "Show HN: Dayfile.app – Append-only log for your scripts and agents",
+    "url": "https://github.com/dayfile/dayfile",
+    "disc": "https://news.ycombinator.com/item?id=50561824",
+    "from": [
+      "score"
+    ]
+  },
+  {
+    "key": "reddit.com/r/ClaudeAI/comments/1y0ffzz",
+    "title": "Claude Opus 5.5 made this in just few days...",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1y0ffzz/",
+    "disc": "https://www.reddit.com/r/ClaudeAI/comments/1y0ffzz/",
+    "from": [
+      "newest"
+    ]
+  },
+  {
+    "key": "gh:srpadmanabhuni/agentest",
+    "title": "Show HN: Agentest – offline tests for AI agents from OpenTelemetry traces",
+    "url": "https://github.com/srpadmanabhuni/agentest",
+    "disc": "https://news.ycombinator.com/item?id=50560493",
+    "from": [
+      "score"
+    ]
+  },
+  {
+    "key": "screenclipai.com",
+    "title": "Show HN: ScreenClip – screenshot a bug, your coding agent opens the PR",
+    "url": "https://screenclipai.com/",
+    "disc": "https://news.ycombinator.com/item?id=50563180",
+    "from": [
+      "newest"
+    ]
+  },
+  {
+    "key": "gh:pandadad0214/panda-federation-tools",
+    "title": "Show HN: Open-source MCP server for pay-per-result research/public-data tools",
+    "url": "https://github.com/pandadad0214/panda-federation-tools",
+    "disc": "https://news.ycombinator.com/item?id=50555500",
+    "from": [
+      "score"
+    ]
+  },
+  {
+    "key": "reddit.com/r/ClaudeAI/comments/1y0fj60",
+    "title": "I built a Claude-first notebook so I don’t have to dig through old chats or fiddle endlessly with Obsidian",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fj60/",
+    "disc": "https://www.reddit.com/r/ClaudeAI/comments/1y0fj60/",
+    "from": [
+      "newest"
+    ]
+  },
+  {
+    "key": "zwitch.net",
+    "title": "Show HN: Zwitch alternative App Switcher for macOS (Free)",
+    "url": "https://zwitch.net/",
+    "disc": "https://news.ycombinator.com/item?id=50563203",
+    "from": [
+      "newest"
+    ]
+  },
+  {
+    "key": "gh:vmikhailov/cypher-mcp",
+    "title": "Show HN: Local Graph for Your Agents",
+    "url": "https://github.com/vmikhailov/cypher-mcp",
+    "disc": "https://news.ycombinator.com/item?id=50562818",
+    "from": [
+      "score"
+    ]
+  },
+  {
+    "key": "reddit.com/r/ClaudeAI/comments/1y0ff0q",
+    "title": "Just bought ANT stock. Y'all BETTER never deprecate Opus 4.6 :)",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1y0ff0q/",
+    "disc": "https://www.reddit.com/r/ClaudeAI/comments/1y0ff0q/",
+    "from": [
+      "newest"
+    ]
+  },
+  {
+    "key": "reddit.com/r/ClaudeAI/comments/1y0fp33",
+    "title": "I made 45 models (and quants) draw a carVibe Coding",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fp33/",
+    "disc": "https://www.reddit.com/r/ClaudeAI/comments/1y0fp33/",
+    "from": [
+      "newest"
+    ]
+  }
+]

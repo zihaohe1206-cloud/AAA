@@ -1,0 +1,603 @@
+{
+  "source": "Reddit",
+  "since": "2026-11-12T17:43:50.0000000+00:00",
+  "until": "2026-11-19T17:43:50.0000000+00:00",
+  "fetchedUtc": "2026-11-26T18:28:42.2969320+00:00",
+  "interest": [
+    "agent",
+    "skill",
+    "mcp",
+    "claude",
+    "codex"
+  ],
+  "leads": [
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:43:08Z",
+      "Title": "I made 45 models (and quants) draw a carVibe Coding [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fp33/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:42:05Z",
+      "Title": "My Claude limits on a tiny desk display, fed by the Claude Code status line [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0fo2x/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:41:58Z",
+      "Title": "I built an open-source, self-hosted AI SOC analyst that can’t touch your cloud creds [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0fnyr/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:38:38Z",
+      "Title": "i created a tool to reduce token usage by upto 148x, it works all locally [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fkyc/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:37:40Z",
+      "Title": "Unable to select Fable 5.2, Opus 5.5 or Sonnet 5.5 [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fk4w/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:36:38Z",
+      "Title": "I built a Claude-first notebook so I don’t have to dig through old chats or fiddle endlessly with Obsidian [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fj60/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:33:21Z",
+      "Title": "Claude Opus 5.5 made this in just few days... [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0ffzz/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:32:29Z",
+      "Title": "Just bought ANT stock. Y'all BETTER never deprecate Opus 4.6 :) [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0ff0q/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:28:48Z",
+      "Title": "Anthropic president shares remarks at Nasdaq following historic IPO [r/ClaudeAI 28]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fbhm/",
+      "Project": "https://www.linkedin.com/pulse/remarks-nasdaq-daniela-amodei-sewac/?utm_source=share&utm_campaign=reddit&utm_content=article&utm_term=ClaudeAI"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:27:26Z",
+      "Title": "Claude 200 vs Google 200 [r/ClaudeAI 2]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0fa5q/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:26:32Z",
+      "Title": "iPad/tablet competitor to notebooklm for claude [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0f9ak/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:25:29Z",
+      "Title": "How do you manage your skills in Claude Code? [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0f85u/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:24:24Z",
+      "Title": "Talk to your own memory from your phone, and let every model you use read the same one [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y0f78e/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:21:46Z",
+      "Title": "YOU DON'T SAY [r/ClaudeCode 534]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0f4vx/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:17:21Z",
+      "Title": "Why is claude so bad at model creation and how can i help him get better? [r/ClaudeCode 1199]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0f0k2/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:14:54Z",
+      "Title": "Why is claude so bad at model creation and how can i help him get better? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0ey18/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:09:42Z",
+      "Title": "We open-sourced a new mixing harness: Intern. On terminalbench: Opus+Hy4 Flash match Opus performance at ~half the cost [r/LocalLLaMA 32]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y0et8t/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:08:14Z",
+      "Title": "Claude Course Recommendations [r/ClaudeAI 5]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0erm4/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:06:51Z",
+      "Title": "Claude Course Recommendations [r/ClaudeCode 2]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0eq7n/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T17:03:55Z",
+      "Title": "GitHub - T-Crypt/halocline: Sparse + Dense. Qwen4 family on one RTX 4090 (sm_89 only) [r/LocalLLaMA 3]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y0enb3/",
+      "Project": "https://github.com/T-Crypt/halocline"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:59:31Z",
+      "Title": "I measured where my Claude Code budget actually goes. The biggest cost wasn't what I expected. [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0eiqx/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:59:15Z",
+      "Title": "Built with Claude Code: a full arcade game remake, from wave physics to TV remote support [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0eiio/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:57:07Z",
+      "Title": "What’s your Claude code setup to access from any location? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0egi1/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:52:53Z",
+      "Title": "Update: I remade my launch video after you called it too hectic [r/ClaudeCode 0]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0ecj5/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:52:11Z",
+      "Title": "I made my kids' school fundraiser video in one morning with Claude Code, Hyperframes, and ElevenLabs [r/ClaudeCode 2]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0ebx7/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:52:10Z",
+      "Title": "I got tired of CLAUDE.md, AGENTS.md and .cursorrules drifting apart, so I built a transpiler. Roast it. [r/ChatGPTCoding 3]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y0ebwx/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:51:33Z",
+      "Title": "I gave Claude a phone. [r/ClaudeAI 455]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0ebe2/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:50:28Z",
+      "Title": "Even after updating the app, I still have the 250k context window on fable 5.2. How to solve it? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0eaej/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:49:41Z",
+      "Title": "AGE VERIFICATION? [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e9p7/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:48:07Z",
+      "Title": "Claude found one-line fix for a bug a 15-year developer wrote off [r/ClaudeAI 65]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e8bm/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:47:45Z",
+      "Title": "I measured where my Claude Code budget actually goes. The biggest cost wasn't what I expected. [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e802/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:47:22Z",
+      "Title": "[ Removed by moderator ] [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e7o7/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:46:23Z",
+      "Title": "Built a site with every GTA radio station using Opus 5.5 [r/ClaudeCode 325]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0e6lr/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:45:05Z",
+      "Title": "[ Removed by moderator ] [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e5fr/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:44:55Z",
+      "Title": "I made a free online advent calendar you fill yourself (doors open on their own day) [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e5b3/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:44:52Z",
+      "Title": "Kitten-TTS-2 Pico, Nano, Mini: SOTA super-tiny Apache 2.0 TTS, up to 16 languages (Pico is just 4 MB) [r/LocalLLaMA 397]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y0e59m/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:43:29Z",
+      "Title": "I built a self-updating YouTube + Instagram tracker in Notion with Claude Code (free, open source) [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e40w/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:40:25Z",
+      "Title": "Phantom usage in Claude Projects? [r/ClaudeCode 4]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0e19o/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:40:23Z",
+      "Title": "Ok besides visuals (Claude clearly still king), what are your actual thoughts on Fable 5.2? It doesn't feel as good as the benchmarks say imho. [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e18r/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:40:19Z",
+      "Title": "Really Need a 7-Day Claude Pro Guest Pass 🙏 [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e171/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:39:50Z",
+      "Title": "We built Drishya — an open-source local workspace to watch Codex & Claude Code work and review changes in one place [Free & OSS] [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y0e0q9/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:39:40Z",
+      "Title": "I made 45 models (and quants) draw a car [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e0js/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:39:10Z",
+      "Title": "I wanted my Claude Code software factory to live in my project's repository. So I built an open-source tool for it. [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0e02k/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:38:45Z",
+      "Title": "So this AI can make remarks but we cant [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dzp0/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:38:09Z",
+      "Title": "I made my kids’ school fundraiser video in one morning with Claude Code, Hyperframes, and ElevenLabs [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dz51/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:36:52Z",
+      "Title": "I just Cancelled Codex [r/ChatGPTCoding 34]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y0dy1a/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:35:39Z",
+      "Title": "Built three open-source agent projects with Claude Code, two of which run on Claude: a phone-camera inventory checker, a notebook-to-podcast agent, and an LLM-ready spreadsheet [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dwwm/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:31:23Z",
+      "Title": "[ Removed by moderator ] [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dsoh/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:30:49Z",
+      "Title": "How I got a landing page that doesn't look AI-generated, with Claude and Claude Code (+ looking for 5 alpha testers) [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0ds4p/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:29:58Z",
+      "Title": "Claude human support? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0drc8/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:29:36Z",
+      "Title": "I was about to spend hundreds on a 8 TB internal harddrive but then claude saved me [r/ClaudeAI 703]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dr12/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:26:51Z",
+      "Title": "Hy4 Flash can beat Opus 5.5 on Terminal Bench with a new Open Source Harness. [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y0dofp/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:26:30Z",
+      "Title": "We built an open-source app to watch what Claude Code reads, runs and edits, and review it next to your repo [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0do45/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:25:13Z",
+      "Title": "[ Removed by moderator ] [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dmxn/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:24:33Z",
+      "Title": "I made a Claude Code skill where one instruction turns into a finished app, tests, demo video and report, and the session stops only for human-only steps [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0dmby/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:24:08Z",
+      "Title": "ChatGPT read/write to Codex. How difficult could it be? [r/ChatGPTCoding 2]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y0dlxp/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:22:53Z",
+      "Title": "I built a free, open-source mod with Claude Code that shows your Claude Code agents live (model, cost, context) [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dkli/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:18:53Z",
+      "Title": "I made Claude teach on a board. It draws while it talks, and you can interrupt it anytime. [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y0dgvj/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:18:47Z",
+      "Title": "What is the best model for making NSFW low-poly models and rig / skeleton animations? [r/LocalLLaMA 113]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y0dgs1/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:17:31Z",
+      "Title": "Hy4-flash > QFN early impressions [r/LocalLLaMA 89]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y0dffj/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:15:35Z",
+      "Title": "[ Removed by moderator ] [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0ddhw/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:14:55Z",
+      "Title": "Claude link verification [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dcwx/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:13:56Z",
+      "Title": "I kept losing track of what Claude Code and Codex were doing in my project, so I built a live map of it [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dc1k/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:12:21Z",
+      "Title": "I kept losing track of what Claude Code and Codex were doing in my project, so I built a live map of it [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0dam3/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:12:09Z",
+      "Title": "LFM3-1.7B is the first small model that I think strong enough in medical long context work [r/LocalLLaMA 23]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y0daem/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:10:17Z",
+      "Title": "After 860b tokens, I used and built what I believe the next \"IDE\" for engineers should be [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0d8ol/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:08:59Z",
+      "Title": "I made a tool which my whole team uses (around 35+ coworkers) should I charge them for that? [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0d7il/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T16:06:36Z",
+      "Title": "I built a native GUI window for Claude Code on Linux with Claude Code itself (I didn't write a line of code) [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0d5f4/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T15:53:55Z",
+      "Title": "I connected Twitch chat to Codex and Unity so viewers can collectively make a game [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y0ct9t/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T15:52:34Z",
+      "Title": "What happens to the small apps you build with AI? [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y0crzt/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T15:51:39Z",
+      "Title": "Guest Pass [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0cr2g/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T15:44:47Z",
+      "Title": "After 860b tokens, I used and built what I believe the next \"IDE\" for engineers should be [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0ckp0/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T15:44:43Z",
+      "Title": "我是中国人，很想使用 claude [r/ClaudeAI 0]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0ckmd/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T15:39:43Z",
+      "Title": "Building an AI-first mobile app builder taught me something the no-code era never did (i will not promote)..... [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0cfzc/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T15:36:45Z",
+      "Title": "Turnloom: an open-source coding agent for any OpenAI-compatible endpoint (Ollama included) that folds old tool output out of the prompt without losing it [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y0cdbx/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T15:36:19Z",
+      "Title": "anthropic goes public. Drop your predictions for what changes for claude users in the next 12 months [r/ClaudeAI 242]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0ccwx/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T15:35:25Z",
+      "Title": "Made a cheat sheet of the 9 Claude habits that survived the Fable 5.2 switch (and the 3 I dropped) [r/ClaudeAI 2]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0cc5j/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T15:33:20Z",
+      "Title": "Created an open source mod or the Claude code app, that adds a few useful things. [r/ClaudeAI 2]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0cad4/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T15:30:25Z",
+      "Title": "Our CLAUDE.md, agents and slash commands are symlinks into one git repo [r/ClaudeCode 2]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0c7t5/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T15:27:48Z",
+      "Title": "Claude Opus 5.5 built the front end of my Mac app. Its job now: be the brain, while open models on your Mac do the legwork [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0c5ht/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T15:25:31Z",
+      "Title": "Anthropic makes public debut on Nasdaq stock market [r/ClaudeAI 2303]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0c3kd/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T15:24:08Z",
+      "Title": "Excuse Me? [r/ClaudeCode 0]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0c2el/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T15:23:54Z",
+      "Title": "Code Generated vs Blender Models [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y0c26j/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-19T15:22:35Z",
+      "Title": "Does a new chat inside a Project read my other chats in that Project and eat into my usage limit? [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y0c10l/",
+      "Project": null
+    }
+  ]
+}

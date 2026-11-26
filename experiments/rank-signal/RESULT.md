@@ -46,6 +46,17 @@
 
 前 12 清单 [topic-top12.json](topic-top12.json)。HN 排序实验（rank.ps1 池）在改动后复算仍 12/12 一致。
 
+## 第二个窗口（UTC 11-12 至 11-19，含 Reddit）
+
+[window2.ps1](window2.ps1)：`discover.ps1 -HNStories -Reddit`（YouTube 不能回看，V2EX 接口只给当前列表，本窗口均无条目），合并 316 条（HF 84、HN 83、Reddit 84、Show HN 65）。比较 `merge-leads.ps1` 的 Score 顺序与按时间顺序各前 12，并集 24 条、无重合，盲评同两位评委（[JUDGE-w2.md](JUDGE-w2.md)）。
+
+| 前 12 | Codex 总分 / 2 分 / 0 分 | Claude 总分 / 2 分 / 0 分 |
+| --- | --- | --- |
+| Score 排序 | **17** / 7 / 2 | **16** / 5 / 1 |
+| 按时间 | 2 / 1 / 11 | 4 / 1 / 9 |
+
+Score 前 12 全是 Show HN，Reddit 一条没进（多为站内帖，按讨论页 −1）。Claude 这次只打开 15/24 个页面，证据弱于上一轮。
+
 ## 结论与局限
 
 - 采用：启发式写进 [merge-leads.ps1](../../tools/merge-leads.ps1) 的 `Score`，新线索按 Score、再按时间排序。在同一池上复算，前 12 与实验完全一致（12/12）。
