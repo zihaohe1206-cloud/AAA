@@ -1,18 +1,56 @@
 {
   "source": "YouTube",
   "since": "2026-11-26T09:31:35.0000000+00:00",
-  "until": "2026-11-26T19:09:58.8259998+00:00",
-  "fetchedUtc": "2026-11-26T19:10:46.9059801+00:00",
+  "until": "2026-11-26T22:00:18.0000000+00:00",
+  "fetchedUtc": "2026-11-26T22:02:48.9555985+00:00",
   "interest": [
     "agent",
+    "workflow",
     "skill",
-    "video",
     "search",
-    "mcp",
-    "codex",
-    "claude"
+    "eval",
+    "benchmark",
+    "context",
+    "工具",
+    "检索",
+    "提示词"
   ],
   "leads": [
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-26T21:00:03Z",
+      "Title": "NEW Claude Agent OS Changes EVERYTHING! (Julian Goldie SEO)",
+      "Url": "https://www.youtube.com/watch?v=lY0aUJFSG1Y",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-26T20:59:47Z",
+      "Title": "Build an MCP Server and a Tool Loop From Scratch (TypeScript, Ollama, Human Approval) (Sharif Alam)",
+      "Url": "https://www.youtube.com/watch?v=4iOdc-L3TBE",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-26T20:57:47Z",
+      "Title": "Claude Certified Architect (Episode 3 of 10): Build Your Own MCP Server (HERE AND NOW AI)",
+      "Url": "https://www.youtube.com/watch?v=fOke0ejFngk",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-26T20:24:20Z",
+      "Title": "Hook your LLM to the real world: building an MCP server from scratch - Fr��d��ric Harper (Nerdearla)",
+      "Url": "https://www.youtube.com/watch?v=d9-H4oO-xFU",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-26T19:24:17Z",
+      "Title": "Building an AI Trading Bot with Claude AI Agents (Full Tutorial) (Rickey Bridges)",
+      "Url": "https://www.youtube.com/watch?v=KTyN3mjh8l4",
+      "Project": null
+    },
     {
       "Source": "YouTube",
       "TimeUtc": "2026-11-26T15:55:30Z",

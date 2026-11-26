@@ -1,18 +1,105 @@
 {
   "source": "Show HN",
   "since": "2026-11-26T09:31:35.0000000+00:00",
-  "until": "2026-11-26T19:09:58.8259998+00:00",
-  "fetchedUtc": "2026-11-26T19:09:59.3830045+00:00",
+  "until": "2026-11-26T22:00:18.0000000+00:00",
+  "fetchedUtc": "2026-11-26T22:02:14.9624436+00:00",
   "interest": [
     "agent",
+    "workflow",
     "skill",
-    "video",
     "search",
-    "mcp",
-    "codex",
-    "claude"
+    "eval",
+    "benchmark",
+    "context",
+    "工具",
+    "检索",
+    "提示词"
   ],
   "leads": [
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T21:25:12Z",
+      "Title": "Show HN: Scrivenn – Literature Beyond Words",
+      "Url": "https://news.ycombinator.com/item?id=50659990",
+      "Project": "https://scrivenn.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T21:22:31Z",
+      "Title": "Show HN: Hyper-Personalized Career Development and Job Search",
+      "Url": "https://news.ycombinator.com/item?id=50659963",
+      "Project": "https://mettlespark.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T21:21:43Z",
+      "Title": "Show HN: Dart-TS Bridge",
+      "Url": "https://news.ycombinator.com/item?id=50659956",
+      "Project": "https://github.com/AdityaJandu/rpc-dart"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T21:17:20Z",
+      "Title": "Show HN: I Built 90s Style Low Cost Ads Concept with Rotate Ad Exchange",
+      "Url": "https://news.ycombinator.com/item?id=50659922",
+      "Project": "https://rotate.ad/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T21:02:55Z",
+      "Title": "Show HN: Potluck – a small, algorithm-free way to share what you love",
+      "Url": "https://news.ycombinator.com/item?id=50659784",
+      "Project": "https://potluckpicks.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T20:55:36Z",
+      "Title": "Show HN: AgentDesign – Make your coding agent draw each screen before it codes",
+      "Url": "https://news.ycombinator.com/item?id=50659697",
+      "Project": "https://getagentdesign.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T20:52:40Z",
+      "Title": "Show HN: OIM – Multilingual interactive images inside a signed PNG (Apache-2.0)",
+      "Url": "https://news.ycombinator.com/item?id=50659669",
+      "Project": "https://github.com/oim-media/oim"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T20:47:33Z",
+      "Title": "Show HN: Single Calendar – Sync multiple Google calendars",
+      "Url": "https://news.ycombinator.com/item?id=50659618",
+      "Project": "https://singlecalendar.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T20:44:34Z",
+      "Title": "Show HN: Resolving the black hole singularity with a pure-P(X) khronon bounce",
+      "Url": "https://news.ycombinator.com/item?id=50659586",
+      "Project": "https://cwtractors.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T20:31:06Z",
+      "Title": "Show HN: Décor does HTML widgets for the Mac (you know, like in the old days)",
+      "Url": "https://news.ycombinator.com/item?id=50659437",
+      "Project": "https://stgm.github.io/decor/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T20:28:30Z",
+      "Title": "Show HN: Explore the 17M-line Lean proof of the Riemann Hypothesis",
+      "Url": "https://news.ycombinator.com/item?id=50659404",
+      "Project": "https://maic.me/alpoge/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-26T20:20:39Z",
+      "Title": "Show HN: Footprint – Visual electronics learning, encyclopedia, and part search",
+      "Url": "https://news.ycombinator.com/item?id=50659294",
+      "Project": "https://usefootprint.app/"
+    },
     {
       "Source": "Show HN",
       "TimeUtc": "2026-11-26T18:53:17Z",

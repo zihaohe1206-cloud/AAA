@@ -1,18 +1,42 @@
 {
   "source": "HN",
   "since": "2026-11-26T17:44:15.0000000+00:00",
-  "until": "2026-11-26T19:09:58.8259998+00:00",
-  "fetchedUtc": "2026-11-26T19:10:03.2926996+00:00",
+  "until": "2026-11-26T22:00:18.0000000+00:00",
+  "fetchedUtc": "2026-11-26T22:01:21.1582792+00:00",
   "interest": [
     "agent",
+    "workflow",
     "skill",
-    "video",
     "search",
-    "mcp",
-    "codex",
-    "claude"
+    "eval",
+    "benchmark",
+    "context",
+    "工具",
+    "检索",
+    "提示词"
   ],
   "leads": [
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-26T21:16:20Z",
+      "Title": "On Being a Doctor: Shining a Light on the Dark Side [5]",
+      "Url": "https://news.ycombinator.com/item?id=50659916",
+      "Project": "https://www.acpjournals.org/doi/10.7326/M15-1144"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-26T19:53:58Z",
+      "Title": "The USA as a Civilizations-esque map [66]",
+      "Url": "https://news.ycombinator.com/item?id=50658997",
+      "Project": "https://karpathy.ai/usaciv/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-26T19:50:04Z",
+      "Title": "DietPi released a new version v10.9 [7]",
+      "Url": "https://news.ycombinator.com/item?id=50658963",
+      "Project": null
+    },
     {
       "Source": "HN",
       "TimeUtc": "2026-11-26T18:28:30Z",

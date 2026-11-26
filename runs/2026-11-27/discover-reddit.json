@@ -1,18 +1,98 @@
 {
   "source": "Reddit",
   "since": "2026-11-26T17:44:15.0000000+00:00",
-  "until": "2026-11-26T19:09:58.8259998+00:00",
-  "fetchedUtc": "2026-11-26T19:10:14.3014306+00:00",
+  "until": "2026-11-26T22:00:18.0000000+00:00",
+  "fetchedUtc": "2026-11-26T22:01:33.0907710+00:00",
   "interest": [
     "agent",
+    "workflow",
     "skill",
-    "video",
     "search",
-    "mcp",
-    "codex",
-    "claude"
+    "eval",
+    "benchmark",
+    "context",
+    "工具",
+    "检索",
+    "提示词"
   ],
   "leads": [
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T22:00:15Z",
+      "Title": "GTA VI has no mouse and keyboard support on Xbox, so Claude helped me to build an adapter [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y6cwsc/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T21:56:45Z",
+      "Title": "Inkling 2 Mini on llama.cpp CUDA/HIP now usable [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y6cuab/",
+      "Project": "https://github.com/ggml-org/llama.cpp/pull/33063"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T21:31:21Z",
+      "Title": "I built an AI agent skill with 32 UI design styles, 64 color palettes and interactive examples to help coding agents create better interfaces [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y6cbo2/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T20:23:30Z",
+      "Title": "The State of Agentic AI: Shit with Good Formatting [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y6av17/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T20:15:22Z",
+      "Title": "[ Removed by moderator ] [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y6aoik/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T20:07:19Z",
+      "Title": "Made a real-time strategic game, inspired by the recent King Tide on the Pacific Northwest coast [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y6ai3w/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T20:03:57Z",
+      "Title": "Claude for Open Source, anyone approved a second time after reapplying? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y6afet/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T19:41:48Z",
+      "Title": "PSA for non-technical builders: [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y69xxx/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T19:24:17Z",
+      "Title": "Why parallel AI coding agents break standard Git (and how we solved it with Tree-Sitter & MWIS graph    optimization) [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y69jk2/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T19:24:13Z",
+      "Title": "For Sale: custom AI inference server — 2x RTX PRO 6000 Blackwell (192GB VRAM), 96-core Threadripper PRO 9995WX, 1TB DDR5 ECC — $120,000, western NC pickup or insured freight [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y69jhx/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T19:23:29Z",
+      "Title": "For professionals with 1,000+ hours of Claude experience: What advice would you give to beginners? [r/ClaudeAI 26]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y69iyt/",
+      "Project": null
+    },
     {
       "Source": "Reddit",
       "TimeUtc": "2026-11-26T19:07:15Z",

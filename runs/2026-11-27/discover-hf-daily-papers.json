@@ -1,16 +1,19 @@
 {
   "source": "HF Daily Papers",
   "since": "2026-11-26T09:31:35.0000000+00:00",
-  "until": "2026-11-26T19:09:58.8259998+00:00",
-  "fetchedUtc": "2026-11-26T19:09:59.7270752+00:00",
+  "until": "2026-11-26T22:00:18.0000000+00:00",
+  "fetchedUtc": "2026-11-26T22:02:15.3190569+00:00",
   "interest": [
     "agent",
+    "workflow",
     "skill",
-    "video",
     "search",
-    "mcp",
-    "codex",
-    "claude"
+    "eval",
+    "benchmark",
+    "context",
+    "工具",
+    "检索",
+    "提示词"
   ],
   "leads": []
 }

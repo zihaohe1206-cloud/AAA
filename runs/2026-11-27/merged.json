@@ -1,41 +1,41 @@
 {
-  "mergedUtc": "2026-11-26T19:11:47.5972444+00:00",
+  "mergedUtc": "2026-11-26T22:02:49.1606483+00:00",
   "shards": [
     {
       "shard": "discover-hf-daily-papers.json",
       "source": "HF Daily Papers",
-      "fetchedUtc": "2026-11-26T19:09:59.7270752+00:00",
+      "fetchedUtc": "2026-11-26T22:02:15.3190569+00:00",
       "leads": 0
     },
     {
       "shard": "discover-hn.json",
       "source": "HN",
-      "fetchedUtc": "2026-11-26T19:10:03.2926996+00:00",
-      "leads": 2
+      "fetchedUtc": "2026-11-26T22:01:21.1582792+00:00",
+      "leads": 5
     },
     {
       "shard": "discover-reddit.json",
       "source": "Reddit",
-      "fetchedUtc": "2026-11-26T19:10:14.3014306+00:00",
-      "leads": 19
+      "fetchedUtc": "2026-11-26T22:01:33.0907710+00:00",
+      "leads": 30
     },
     {
       "shard": "discover-show-hn.json",
       "source": "Show HN",
-      "fetchedUtc": "2026-11-26T19:09:59.3830045+00:00",
-      "leads": 20
+      "fetchedUtc": "2026-11-26T22:02:14.9624436+00:00",
+      "leads": 32
     },
     {
       "shard": "discover-v2ex.json",
       "source": "V2EX",
-      "fetchedUtc": "2026-11-26T19:09:59.9466021+00:00",
+      "fetchedUtc": "2026-11-26T22:02:15.5636647+00:00",
       "leads": 10
     },
     {
       "shard": "discover-youtube.json",
       "source": "YouTube",
-      "fetchedUtc": "2026-11-26T19:10:46.9059801+00:00",
-      "leads": 5
+      "fetchedUtc": "2026-11-26T22:02:48.9555985+00:00",
+      "leads": 10
     }
   ],
   "leads": [
@@ -78,22 +78,22 @@
     {
       "Key": "gh:ggml-org/llama.cpp",
       "Known": false,
-      "TimeUtc": "2026-11-26T19:06:08Z",
-      "Title": "CUDA: fuse the Inkling 2 short conv, depth mix, loop controller, L2 clip and situ chains by am17an · Pull Request #33060 · ggml-org/llama.cpp [r/LocalLLaMA 1]",
-      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y694i0/",
-      "Project": "https://github.com/ggml-org/llama.cpp/pull/33060",
+      "TimeUtc": "2026-11-26T21:56:45Z",
+      "Title": "Inkling 2 Mini on llama.cpp CUDA/HIP now usable [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y6cuab/",
+      "Project": "https://github.com/ggml-org/llama.cpp/pull/33063",
       "Sources": [
         "Reddit"
       ],
       "Score": 4
     },
     {
-      "Key": "runtimenotes.com/blog/debugging-a-slow-zola-blog-with-an-agentic-performance-test-harness",
+      "Key": "getagentdesign.com",
       "Known": false,
-      "TimeUtc": "2026-11-26T18:43:54Z",
-      "Title": "Show HN: Debugging a slow Zola blog with an agentic performance test harness",
-      "Url": "https://news.ycombinator.com/item?id=50658266",
-      "Project": "https://runtimenotes.com/blog/debugging-a-slow-zola-blog-with-an-agentic-performance-test-harness/",
+      "TimeUtc": "2026-11-26T20:55:36Z",
+      "Title": "Show HN: AgentDesign – Make your coding agent draw each screen before it codes",
+      "Url": "https://news.ycombinator.com/item?id=50659697",
+      "Project": "https://getagentdesign.com/",
       "Sources": [
         "Show HN"
       ],
@@ -134,6 +134,42 @@
         "Show HN"
       ],
       "Score": 4
+    },
+    {
+      "Key": "reddit:1y6cbo2",
+      "Known": false,
+      "TimeUtc": "2026-11-26T21:31:21Z",
+      "Title": "I built an AI agent skill with 32 UI design styles, 64 color palettes and interactive examples to help coding agents create better interfaces [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y6cbo2/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit:1y6afet",
+      "Known": false,
+      "TimeUtc": "2026-11-26T20:03:57Z",
+      "Title": "Claude for Open Source, anyone approved a second time after reapplying? [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y6afet/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
+    },
+    {
+      "Key": "reddit:1y69jk2",
+      "Known": false,
+      "TimeUtc": "2026-11-26T19:24:17Z",
+      "Title": "Why parallel AI coding agents break standard Git (and how we solved it with Tree-Sitter & MWIS graph    optimization) [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y69jk2/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 2
     },
     {
       "Key": "reddit:1y693mt",
@@ -256,6 +292,90 @@
       "Score": 2
     },
     {
+      "Key": "reddit:1y6cwsc",
+      "Known": false,
+      "TimeUtc": "2026-11-26T22:00:15Z",
+      "Title": "GTA VI has no mouse and keyboard support on Xbox, so Claude helped me to build an adapter [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y6cwsc/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "gh:adityajandu/rpc-dart",
+      "Known": false,
+      "TimeUtc": "2026-11-26T21:21:43Z",
+      "Title": "Show HN: Dart-TS Bridge",
+      "Url": "https://news.ycombinator.com/item?id=50659956",
+      "Project": "https://github.com/AdityaJandu/rpc-dart",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "rotate.ad",
+      "Known": false,
+      "TimeUtc": "2026-11-26T21:17:20Z",
+      "Title": "Show HN: I Built 90s Style Low Cost Ads Concept with Rotate Ad Exchange",
+      "Url": "https://news.ycombinator.com/item?id=50659922",
+      "Project": "https://rotate.ad/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "gh:oim-media/oim",
+      "Known": false,
+      "TimeUtc": "2026-11-26T20:52:40Z",
+      "Title": "Show HN: OIM – Multilingual interactive images inside a signed PNG (Apache-2.0)",
+      "Url": "https://news.ycombinator.com/item?id=50659669",
+      "Project": "https://github.com/oim-media/oim",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit:1y6av17",
+      "Known": false,
+      "TimeUtc": "2026-11-26T20:23:30Z",
+      "Title": "The State of Agentic AI: Shit with Good Formatting [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y6av17/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit:1y69jhx",
+      "Known": false,
+      "TimeUtc": "2026-11-26T19:24:13Z",
+      "Title": "For Sale: custom AI inference server — 2x RTX PRO 6000 Blackwell (192GB VRAM), 96-core Threadripper PRO 9995WX, 1TB DDR5 ECC — $120,000, western NC pickup or insured freight [r/LocalLLaMA 1]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y69jhx/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "reddit:1y69iyt",
+      "Known": false,
+      "TimeUtc": "2026-11-26T19:23:29Z",
+      "Title": "For professionals with 1,000+ hours of Claude experience: What advice would you give to beginners? [r/ClaudeAI 26]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y69iyt/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
+    },
+    {
       "Key": "reddit:1y695gn",
       "Known": false,
       "TimeUtc": "2026-11-26T19:07:15Z",
@@ -285,18 +405,6 @@
       "TimeUtc": "2026-11-26T18:58:17Z",
       "Title": "Tired of telling your AI coding tool the same thing twice? [r/ClaudeAI 1]",
       "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y68xvw/",
-      "Project": null,
-      "Sources": [
-        "Reddit"
-      ],
-      "Score": 1
-    },
-    {
-      "Key": "reddit:1y68xdk",
-      "Known": false,
-      "TimeUtc": "2026-11-26T18:57:40Z",
-      "Title": "Made a skill that turns Claude Code into a Shorts studio: script, voiceover, word-by-word captions, rendered locally [r/ClaudeAI 1]",
-      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y68xdk/",
       "Project": null,
       "Sources": [
         "Reddit"
@@ -422,6 +530,162 @@
         "YouTube"
       ],
       "Score": 1
+    },
+    {
+      "Key": "scrivenn.com",
+      "Known": false,
+      "TimeUtc": "2026-11-26T21:25:12Z",
+      "Title": "Show HN: Scrivenn – Literature Beyond Words",
+      "Url": "https://news.ycombinator.com/item?id=50659990",
+      "Project": "https://scrivenn.com",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "mettlespark.com",
+      "Known": false,
+      "TimeUtc": "2026-11-26T21:22:31Z",
+      "Title": "Show HN: Hyper-Personalized Career Development and Job Search",
+      "Url": "https://news.ycombinator.com/item?id=50659963",
+      "Project": "https://mettlespark.com/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "potluckpicks.com",
+      "Known": false,
+      "TimeUtc": "2026-11-26T21:02:55Z",
+      "Title": "Show HN: Potluck – a small, algorithm-free way to share what you love",
+      "Url": "https://news.ycombinator.com/item?id=50659784",
+      "Project": "https://potluckpicks.com",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "youtube:lY0aUJFSG1Y",
+      "Known": false,
+      "TimeUtc": "2026-11-26T21:00:03Z",
+      "Title": "NEW Claude Agent OS Changes EVERYTHING! (Julian Goldie SEO)",
+      "Url": "https://www.youtube.com/watch?v=lY0aUJFSG1Y",
+      "Project": null,
+      "Sources": [
+        "YouTube"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "youtube:4iOdc-L3TBE",
+      "Known": false,
+      "TimeUtc": "2026-11-26T20:59:47Z",
+      "Title": "Build an MCP Server and a Tool Loop From Scratch (TypeScript, Ollama, Human Approval) (Sharif Alam)",
+      "Url": "https://www.youtube.com/watch?v=4iOdc-L3TBE",
+      "Project": null,
+      "Sources": [
+        "YouTube"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "youtube:fOke0ejFngk",
+      "Known": false,
+      "TimeUtc": "2026-11-26T20:57:47Z",
+      "Title": "Claude Certified Architect (Episode 3 of 10): Build Your Own MCP Server (HERE AND NOW AI)",
+      "Url": "https://www.youtube.com/watch?v=fOke0ejFngk",
+      "Project": null,
+      "Sources": [
+        "YouTube"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "singlecalendar.com",
+      "Known": false,
+      "TimeUtc": "2026-11-26T20:47:33Z",
+      "Title": "Show HN: Single Calendar – Sync multiple Google calendars",
+      "Url": "https://news.ycombinator.com/item?id=50659618",
+      "Project": "https://singlecalendar.com",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "cwtractors.com",
+      "Known": false,
+      "TimeUtc": "2026-11-26T20:44:34Z",
+      "Title": "Show HN: Resolving the black hole singularity with a pure-P(X) khronon bounce",
+      "Url": "https://news.ycombinator.com/item?id=50659586",
+      "Project": "https://cwtractors.com",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "stgm.github.io/decor",
+      "Known": false,
+      "TimeUtc": "2026-11-26T20:31:06Z",
+      "Title": "Show HN: Décor does HTML widgets for the Mac (you know, like in the old days)",
+      "Url": "https://news.ycombinator.com/item?id=50659437",
+      "Project": "https://stgm.github.io/decor/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "maic.me/alpoge",
+      "Known": false,
+      "TimeUtc": "2026-11-26T20:28:30Z",
+      "Title": "Show HN: Explore the 17M-line Lean proof of the Riemann Hypothesis",
+      "Url": "https://news.ycombinator.com/item?id=50659404",
+      "Project": "https://maic.me/alpoge/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "youtube:d9-H4oO-xFU",
+      "Known": false,
+      "TimeUtc": "2026-11-26T20:24:20Z",
+      "Title": "Hook your LLM to the real world: building an MCP server from scratch - Fr��d��ric Harper (Nerdearla)",
+      "Url": "https://www.youtube.com/watch?v=d9-H4oO-xFU",
+      "Project": null,
+      "Sources": [
+        "YouTube"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "usefootprint.app",
+      "Known": false,
+      "TimeUtc": "2026-11-26T20:20:39Z",
+      "Title": "Show HN: Footprint – Visual electronics learning, encyclopedia, and part search",
+      "Url": "https://news.ycombinator.com/item?id=50659294",
+      "Project": "https://usefootprint.app/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "youtube:KTyN3mjh8l4",
+      "Known": false,
+      "TimeUtc": "2026-11-26T19:24:17Z",
+      "Title": "Building an AI Trading Bot with Claude AI Agents (Full Tutorial) (Rickey Bridges)",
+      "Url": "https://www.youtube.com/watch?v=KTyN3mjh8l4",
+      "Project": null,
+      "Sources": [
+        "YouTube"
+      ],
+      "Score": 0
     },
     {
       "Key": "fileswiss.app",
@@ -568,6 +832,42 @@
       "Score": 0
     },
     {
+      "Key": "acpjournals.org/doi/10.7326/M15-1144",
+      "Known": false,
+      "TimeUtc": "2026-11-26T21:16:20Z",
+      "Title": "On Being a Doctor: Shining a Light on the Dark Side [5]",
+      "Url": "https://news.ycombinator.com/item?id=50659916",
+      "Project": "https://www.acpjournals.org/doi/10.7326/M15-1144",
+      "Sources": [
+        "HN"
+      ],
+      "Score": -1
+    },
+    {
+      "Key": "karpathy.ai/usaciv",
+      "Known": false,
+      "TimeUtc": "2026-11-26T19:53:58Z",
+      "Title": "The USA as a Civilizations-esque map [66]",
+      "Url": "https://news.ycombinator.com/item?id=50658997",
+      "Project": "https://karpathy.ai/usaciv/",
+      "Sources": [
+        "HN"
+      ],
+      "Score": -1
+    },
+    {
+      "Key": "news.ycombinator.com/item?id=50658963",
+      "Known": false,
+      "TimeUtc": "2026-11-26T19:50:04Z",
+      "Title": "DietPi released a new version v10.9 [7]",
+      "Url": "https://news.ycombinator.com/item?id=50658963",
+      "Project": null,
+      "Sources": [
+        "HN"
+      ],
+      "Score": -2
+    },
+    {
       "Key": "v2ex.com/t/1260116",
       "Known": false,
       "TimeUtc": "2026-11-26T12:16:17Z",
@@ -578,6 +878,42 @@
         "V2EX"
       ],
       "Score": -2
+    },
+    {
+      "Key": "reddit:1y6aoik",
+      "Known": false,
+      "TimeUtc": "2026-11-26T20:15:22Z",
+      "Title": "[ Removed by moderator ] [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y6aoik/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "reddit:1y6ai3w",
+      "Known": false,
+      "TimeUtc": "2026-11-26T20:07:19Z",
+      "Title": "Made a real-time strategic game, inspired by the recent King Tide on the Pacific Northwest coast [r/ClaudeCode 1]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y6ai3w/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
+    },
+    {
+      "Key": "reddit:1y69xxx",
+      "Known": false,
+      "TimeUtc": "2026-11-26T19:41:48Z",
+      "Title": "PSA for non-technical builders: [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y69xxx/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": -3
     },
     {
       "Key": "reddit:1y695ax",
@@ -698,6 +1034,30 @@
         "Show HN"
       ],
       "Score": 5
+    },
+    {
+      "Key": "runtimenotes.com/blog/debugging-a-slow-zola-blog-with-an-agentic-performance-test-harness",
+      "Known": true,
+      "TimeUtc": "2026-11-26T18:43:54Z",
+      "Title": "Show HN: Debugging a slow Zola blog with an agentic performance test harness",
+      "Url": "https://news.ycombinator.com/item?id=50658266",
+      "Project": "https://runtimenotes.com/blog/debugging-a-slow-zola-blog-with-an-agentic-performance-test-harness/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "reddit:1y68xdk",
+      "Known": true,
+      "TimeUtc": "2026-11-26T18:57:40Z",
+      "Title": "Made a skill that turns Claude Code into a Shorts studio: script, voiceover, word-by-word captions, rendered locally [r/ClaudeAI 1]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y68xdk/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Score": 1
     }
   ]
 }
