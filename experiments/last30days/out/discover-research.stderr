@@ -1,0 +1,333 @@
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search=""Sber GigaChat" 4" sources=[reddit,hackernews,github,polymarket]
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="llm agent vendor incentives" sources=[reddit,hackernews,github,polymarket]
+[Planner]   sq1 label=primary search="glm-5.4 coding model" sources=[reddit,hackernews,github,polymarket]
+[Planner]   sq1 label=primary search=""Google Cogentic" research papers" sources=[reddit,hackernews,github,polymarket]
+[HN] Searching for 'sber gigachat 4' (raw: '"Sber GigaChat" 4', since 2026-11-19, count=30)
+[DEBUG] GET https://hn.algolia.com/api/v1/search?query=sber+gigachat+4&tags=story&numericFilters=created_at_i%3E1795046400%2Ccreated_at_i%3C1795737600&hitsPerPage=60&optionalWords=gigachat+4
+[RedditKeyless] site search skipped (skipped-cached)
+[RedditKeyless] site search skipped (skipped-cached)
+[PM] Searching for 'Sber GigaChat 4' with terms: ['Sber GigaChat 4'] (limit=20)
+[RedditKeyless] site search skipped (skipped-cached)
+[HN] Searching for 'glm 5.4 coding model' (raw: 'glm-5.4 coding model', since 2026-11-19, count=30)
+[HN] Searching for 'google cogentic research papers' (raw: '"Google Cogentic" research papers', since 2026-11-19, count=30)
+[DEBUG] GET https://gamma-api.polymarket.com/public-search?q=Sber+GigaChat+4&sort=volume&events_status=active&keep_closed_markets=0&limit_per_type=20
+[DEBUG] GET https://hn.algolia.com/api/v1/search?query=glm+5.4+coding+model&tags=story&numericFilters=created_at_i%3E1795046400%2Ccreated_at_i%3C1795737600&hitsPerPage=60&optionalWords=5.4+coding+model
+[PM] Searching for 'LLM agent vendor incentives' with terms: ['LLM agent vendor incentives'] (limit=20)
+[RedditKeyless] site search skipped (skipped-cached)
+[DEBUG] GET https://search.brave.com/search?q=site%3Areddit.com+LLM+agent+vendor+incentives&source=web&tf=pw
+[PM] Searching for 'GLM-5.4 coding model' with terms: ['GLM-5.4 coding model'] (limit=20)
+[DEBUG] GET https://gamma-api.polymarket.com/public-search?q=LLM+agent+vendor+incentives&sort=volume&events_status=active&keep_closed_markets=0&limit_per_type=20
+[DEBUG] GET https://hn.algolia.com/api/v1/search?query=google+cogentic+research+papers&tags=story&numericFilters=created_at_i%3E1795046400%2Ccreated_at_i%3C1795737600&hitsPerPage=60&optionalWords=cogentic+research+papers
+[GitHub] No GitHub token; using the unauthenticated REST tier (low rate limit)
+[PM] Searching for 'Google Cogentic research papers' with terms: ['Google Cogentic research papers'] (limit=20)
+[GitHub] No GitHub token; using the unauthenticated REST tier (low rate limit)
+[GitHub] Searching for '"sber gigachat" 4' (raw: '"Sber GigaChat" 4', since 2026-11-19, count=10)
+[DEBUG] GET https://search.brave.com/search?q=site%3Areddit.com+Google+Cogentic+research+papers&source=web&tf=pw
+[HN] Searching for 'llm agent vendor incentives' (raw: 'llm agent vendor incentives', since 2026-11-19, count=30)
+[GitHub] No GitHub token; using the unauthenticated REST tier (low rate limit)
+[DEBUG] GET https://search.brave.com/search?q=site%3Areddit.com+Sber+GigaChat+4&source=web&tf=pw
+[DEBUG] GET https://search.brave.com/search?q=site%3Areddit.com+GLM-5.4+coding+model&source=web&tf=pw
+[DEBUG] GET https://gamma-api.polymarket.com/public-search?q=GLM-5.4+coding+model&sort=volume&events_status=active&keep_closed_markets=0&limit_per_type=20
+[GitHub] Searching for 'glm-5.4 coding model' (raw: 'glm-5.4 coding model', since 2026-11-19, count=10)
+[GitHub] No GitHub token; using the unauthenticated REST tier (low rate limit)
+[DEBUG] GET https://gamma-api.polymarket.com/public-search?q=Google+Cogentic+research+papers&sort=volume&events_status=active&keep_closed_markets=0&limit_per_type=20
+[GitHub] Searching for '"google cogentic" research papers' (raw: '"Google Cogentic" research papers', since 2026-11-19, count=10)
+[GitHub] Searching for 'llm agent vendor incentives' (raw: 'llm agent vendor incentives', since 2026-11-19, count=10)
+[DEBUG] GET https://hn.algolia.com/api/v1/search?query=llm+agent+vendor+incentives&tags=story&numericFilters=created_at_i%3E1795046400%2Ccreated_at_i%3C1795737600&hitsPerPage=60&optionalWords=agent+vendor+incentives
+[DEBUG] HTTP Error 429: Too Many Requests
+[DEBUG] Error body: <!doctype html> <html class="" lang="en-us"> <head> <meta charset="utf-8" /> <!-- The page's url-cloak sid nonce, for the head script below (empty off the SERP). --> <meta name="url-cloak-nonce" conte
+[DEBUG] Rate limited (429). Waiting 3.0s before retry 2/2
+[DEBUG] HTTP Error 429: Too Many Requests
+[DEBUG] Error body: <!doctype html> <html class="" lang="en-us"> <head> <meta charset="utf-8" /> <!-- The page's url-cloak sid nonce, for the head script below (empty off the SERP). --> <meta name="url-cloak-nonce" conte
+[DEBUG] Rate limited (429). Waiting 3.0s before retry 2/2
+[DEBUG] HTTP Error 429: Too Many Requests
+[DEBUG] Error body: <!doctype html> <html class="" lang="en-us"> <head> <meta charset="utf-8" /> <!-- The page's url-cloak sid nonce, for the head script below (empty off the SERP). --> <meta name="url-cloak-nonce" conte
+[DEBUG] Rate limited (429). Waiting 3.0s before retry 2/2
+[DEBUG] HTTP Error 429: Too Many Requests
+[DEBUG] Error body: <!doctype html> <html class="" lang="en-us"> <head> <meta charset="utf-8" /> <!-- The page's url-cloak sid nonce, for the head script below (empty off the SERP). --> <meta name="url-cloak-nonce" conte
+[DEBUG] Rate limited (429). Waiting 3.0s before retry 2/2
+[DEBUG] Response: 200 (51216 bytes)
+[HN] Filtered 12/27 low-engagement stories
+[HN] Found 15 stories
+[HN] Prefix filter removed 10/15 false-positive hits for 'glm-5.4 coding model'
+[HN] Enriching top 5 stories with comments
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50609685
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50608662
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50607775
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50641114
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50654686
+[DEBUG] Response: 200 (5516 bytes)
+[HN] Filtered 1/1 low-engagement stories
+[HN] Found 0 stories
+[DEBUG] Response: 200 (54671 bytes)
+[HN] Filtered 13/60 low-engagement stories
+[HN] Found 30 stories
+[HN] Prefix filter removed 5/30 false-positive hits for '"Google Cogentic" research papers'
+[HN] Enriching top 5 stories with comments
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50570479
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50642086
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50577901
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50562101
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50653477
+[DEBUG] Response: 200 (98280 bytes)
+[HN] Filtered 18/60 low-engagement stories
+[HN] Found 30 stories
+[HN] Prefix filter removed 11/30 false-positive hits for 'llm agent vendor incentives'
+[HN] Enriching top 5 stories with comments
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50627340
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50599762
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50637871
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50615520
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50583117
+[DEBUG] Response: 200 (339 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50641114.json
+[GitHub] Found 10 issues/PRs
+[GitHub] Dropped 10 of 10 results not about 'llm agent vendor incentives'
+[DEBUG] Response: 200 (13451 bytes)
+[PM] Found 1 unique events across 1 searches
+[PM] Filtered 1 events that do not name 'GLM-5.4 coding model'
+[GitHub] Found 10 issues/PRs
+[GitHub] Dropped 5 of 10 results not about 'glm-5.4 coding model'
+[GitHub] relevance prune dropped 1 of 5 items below the relevance/engagement floor
+[GitHub] Found 10 issues/PRs
+[GitHub] Dropped 6 of 10 results not about 'google cogentic research papers'
+[GitHub] Found 10 issues/PRs
+[GitHub] Dropped 10 of 10 results not about 'sber gigachat 4'
+[DEBUG] Response: 200 (341 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50654686.json
+[DEBUG] Response: 200 (4852 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50608662.json
+[DEBUG] Response: 200 (50686 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50653477.json
+[DEBUG] Response: 200 (15303 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50615520.json
+[DEBUG] Response: 200 (34844 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50637871.json
+[DEBUG] Response: 200 (225 bytes)
+[DEBUG] Response: 200 (10979 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50583117.json
+[DEBUG] Response: 200 (240 bytes)
+[DEBUG] Response: 200 (38442 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50599762.json
+[DEBUG] Response: 200 (36968 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50562101.json
+[DEBUG] Response: 200 (446036 bytes)
+[PM] Found 1 unique events across 1 searches
+[PM] Filtered 1 events that do not name 'Sber GigaChat 4'
+[DEBUG] Response: 200 (230 bytes)
+[DEBUG] Response: 200 (575685 bytes)
+[PM] Found 13 unique events across 1 searches
+[PM] Filtered 13 events that do not name 'LLM agent vendor incentives'
+[DEBUG] Response: 200 (123388 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50577901.json
+[DEBUG] Response: 200 (633 bytes)
+[DEBUG] Response: 200 (5150 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50607775.json
+[DEBUG] Response: 200 (356 bytes)
+[DEBUG] Response: 200 (415 bytes)
+[DEBUG] Response: 200 (433 bytes)
+[DEBUG] Response: 200 (699 bytes)
+[DEBUG] Response: 200 (129080 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50570479.json
+[DEBUG] Response: 200 (206939 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50642086.json
+[DEBUG] Response: 200 (396 bytes)
+[DEBUG] Response: 200 (2965977 bytes)
+[PM] Found 20 unique events across 1 searches
+[PM] Filtered 20 events that do not name 'Google Cogentic research papers'
+[DEBUG] Response: 200 (276770 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50627340.json
+[DEBUG] Response: 200 (307 bytes)
+[DEBUG] Response: 200 (512 bytes)
+[DEBUG] Response: 200 (625 bytes)
+[DEBUG] Response: 200 (631 bytes)
+[Hacker News] relevance prune dropped 22 of 25 items below the relevance/engagement floor
+[DEBUG] Response: 200 (214682 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50609685.json
+[DEBUG] Response: 200 (1523 bytes)
+[Hacker News] relevance prune dropped 17 of 19 items below the relevance/engagement floor
+[DEBUG] Response: 200 (861 bytes)
+[Hacker News] relevance prune dropped 1 of 5 items below the relevance/engagement floor
+[DEBUG] HTTP Error 429: Too Many Requests
+[DEBUG] Error body: <!doctype html> <html class="" lang="en-us"> <head> <meta charset="utf-8" /> <!-- The page's url-cloak sid nonce, for the head script below (empty off the SERP). --> <meta name="url-cloak-nonce" conte
+[DEBUG] get_text failed (HTTP 429: Too Many Requests): https://search.brave.com/search?q=site%3Areddit.com+Google+Cogentic+research+papers&source=web&tf=pw
+[DEBUG] GET https://html.duckduckgo.com/html/?q=site%3Areddit.com+Google+Cogentic+research+papers&df=w
+[DEBUG] HTTP Error 429: Too Many Requests
+[DEBUG] Error body: <!doctype html> <html class="" lang="en-us"> <head> <meta charset="utf-8" /> <!-- The page's url-cloak sid nonce, for the head script below (empty off the SERP). --> <meta name="url-cloak-nonce" conte
+[DEBUG] get_text failed (HTTP 429: Too Many Requests): https://search.brave.com/search?q=site%3Areddit.com+GLM-5.4+coding+model&source=web&tf=pw
+[DEBUG] GET https://html.duckduckgo.com/html/?q=site%3Areddit.com+GLM-5.4+coding+model&df=w
+[DEBUG] Response: 202 (15069 bytes)
+[DEBUG] GET https://www.startpage.com/sp/search?query=site%3Areddit.com+Google+Cogentic+research+papers&with_date=w
+[DEBUG] Response: 202 (15217 bytes)
+[DEBUG] GET https://www.startpage.com/sp/search?query=site%3Areddit.com+GLM-5.4+coding+model&with_date=w
+[DEBUG] HTTP Error 429: Too Many Requests
+[DEBUG] Error body: <!doctype html> <html class="" lang="en-us"> <head> <meta charset="utf-8" /> <!-- The page's url-cloak sid nonce, for the head script below (empty off the SERP). --> <meta name="url-cloak-nonce" conte
+[DEBUG] get_text failed (HTTP 429: Too Many Requests): https://search.brave.com/search?q=site%3Areddit.com+LLM+agent+vendor+incentives&source=web&tf=pw
+[DEBUG] GET https://www.startpage.com/sp/search?query=site%3Areddit.com+LLM+agent+vendor+incentives&with_date=w
+[DEBUG] HTTP Error 429: Too Many Requests
+[DEBUG] Error body: <!doctype html> <html class="" lang="en-us"> <head> <meta charset="utf-8" /> <!-- The page's url-cloak sid nonce, for the head script below (empty off the SERP). --> <meta name="url-cloak-nonce" conte
+[DEBUG] get_text failed (HTTP 429: Too Many Requests): https://search.brave.com/search?q=site%3Areddit.com+Sber+GigaChat+4&source=web&tf=pw
+[DEBUG] GET https://www.startpage.com/sp/search?query=site%3Areddit.com+Sber+GigaChat+4&with_date=w
+[DEBUG] Response: 200 (22107 bytes)
+[RedditWeb] 0 threads from 1 web queries (brave throttled, ddg throttled, startpage throttled; 0 non-thread links skipped)
+[RedditKeyless] Tier 1 (site search) 0 posts; host 0; web floor 0; no listings
+[PM] Filtered 20 events that do not name 'Google Cogentic research papers'
+[DEBUG] Response: 200 (22107 bytes)
+[RedditWeb] 0 threads from 1 web queries (brave throttled, ddg throttled, startpage throttled; 0 non-thread links skipped)
+[RedditKeyless] Tier 1 (site search) 0 posts; host 0; web floor 0; no listings
+[PM] Filtered 1 events that do not name 'GLM-5.4 coding model'
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="hosted coding model trust" sources=[reddit,hackernews,github,polymarket]
+[RedditKeyless] site search skipped (skipped-cached)
+[RedditWeb] 0 threads from 1 web queries (brave skipped, ddg skipped, startpage skipped; 0 non-thread links skipped)
+[HN] Searching for 'hosted coding model trust' (raw: 'hosted coding model trust', since 2026-11-19, count=30)
+[RedditKeyless] Tier 1 (site search) 0 posts; host 0; web floor 0; no listings
+[DEBUG] GET https://hn.algolia.com/api/v1/search?query=hosted+coding+model+trust&tags=story&numericFilters=created_at_i%3E1795046400%2Ccreated_at_i%3C1795737600&hitsPerPage=60&optionalWords=coding+model+trust
+[PM] Searching for 'Hosted coding model trust' with terms: ['Hosted coding model trust'] (limit=20)
+[DEBUG] GET https://gamma-api.polymarket.com/public-search?q=Hosted+coding+model+trust&sort=volume&events_status=active&keep_closed_markets=0&limit_per_type=20
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search=""Tiiny Pocket" local inference" sources=[reddit,hackernews,github,polymarket]
+[RedditKeyless] site search skipped (skipped-cached)
+[RedditWeb] 0 threads from 1 web queries (brave skipped, ddg skipped, startpage skipped; 0 non-thread links skipped)
+[HN] Searching for 'tiiny pocket local inference' (raw: '"Tiiny Pocket" local inference', since 2026-11-19, count=30)
+[GitHub] No GitHub token; using the unauthenticated REST tier (low rate limit)
+[DEBUG] GET https://hn.algolia.com/api/v1/search?query=tiiny+pocket+local+inference&tags=story&numericFilters=created_at_i%3E1795046400%2Ccreated_at_i%3C1795737600&hitsPerPage=60&optionalWords=pocket+local+inference
+[GitHub] Searching for 'hosted coding model trust' (raw: 'hosted coding model trust', since 2026-11-19, count=10)
+[RedditKeyless] Tier 1 (site search) 0 posts; host 0; web floor 0; no listings
+[PM] Searching for 'Tiiny Pocket local inference' with terms: ['Tiiny Pocket local inference'] (limit=20)
+[DEBUG] GET https://gamma-api.polymarket.com/public-search?q=Tiiny+Pocket+local+inference&sort=volume&events_status=active&keep_closed_markets=0&limit_per_type=20
+[GitHub] No GitHub token; using the unauthenticated REST tier (low rate limit)
+[GitHub] Searching for '"tiiny pocket" local inference' (raw: '"Tiiny Pocket" local inference', since 2026-11-19, count=10)
+[DEBUG] Response: 200 (22106 bytes)
+[RedditWeb] 0 threads from 1 web queries (brave throttled, ddg skipped, startpage throttled; 0 non-thread links skipped)
+[RedditKeyless] Tier 1 (site search) 0 posts; host 0; web floor 0; no listings
+[HN] Searching for 'llm agent vendor' (raw: 'llm agent vendor', since 2026-11-19, count=30)
+[DEBUG] GET https://hn.algolia.com/api/v1/search?query=llm+agent+vendor&tags=story&numericFilters=created_at_i%3E1795046400%2Ccreated_at_i%3C1795737600&hitsPerPage=60&optionalWords=agent+vendor
+[PM] Filtered 13 events that do not name 'LLM agent vendor incentives'
+[GitHub] No GitHub token; using the unauthenticated REST tier (low rate limit)
+[GitHub] Searching for 'llm agent vendor' (raw: 'llm agent vendor', since 2026-11-19, count=10)
+[DEBUG] Response: 200 (22107 bytes)
+[RedditWeb] 0 threads from 1 web queries (brave throttled, ddg skipped, startpage throttled; 0 non-thread links skipped)
+[RedditKeyless] Tier 1 (site search) 0 posts; host 0; web floor 0; no listings
+[HN] Searching for 'sber gigachat 4' (raw: 'sber gigachat 4', since 2026-11-19, count=30)
+[DEBUG] GET https://hn.algolia.com/api/v1/search?query=sber+gigachat+4&tags=story&numericFilters=created_at_i%3E1795046400%2Ccreated_at_i%3C1795737600&hitsPerPage=60&optionalWords=gigachat+4
+[PM] Filtered 1 events that do not name 'Sber GigaChat 4'
+[GitHub] No GitHub token; using the unauthenticated REST tier (low rate limit)
+[GitHub] Searching for 'sber gigachat 4' (raw: 'sber gigachat 4', since 2026-11-19, count=10)
+[GitHub] 403 rate limited or forbidden: https://api.github.com/search/issues?q=is%3Apublic+sber+gigachat+4+created%3A2026-11-19..2026-11-26&sort=reactions&order=desc&per_page=10
+[GitHub] Found 0 issues/PRs
+[DEBUG] Response: 200 (5516 bytes)
+[HN] Filtered 1/1 low-engagement stories
+[HN] Found 0 stories
+[DEBUG] Response: 200 (112395 bytes)
+[HN] Filtered 33/49 low-engagement stories
+[HN] Found 16 stories
+[HN] Prefix filter removed 9/16 false-positive hits for 'hosted coding model trust'
+[HN] Enriching top 5 stories with comments
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50594132
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50566495
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50618750
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50602388
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50636448
+[GitHub] Found 10 issues/PRs
+[GitHub] Dropped 10 of 10 results not about 'hosted coding model trust'
+[GitHub] Found 10 issues/PRs
+[GitHub] Dropped 10 of 10 results not about 'llm agent vendor incentives'
+[DEBUG] Response: 200 (98184 bytes)
+[HN] Filtered 18/60 low-engagement stories
+[HN] Found 30 stories
+[HN] Prefix filter removed 12/30 false-positive hits for 'llm agent vendor'
+[HN] Enriching top 5 stories with comments
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50627340
+[DEBUG] Response: 200 (33491 bytes)
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50599762
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50637871
+[HN] Filtered 10/19 low-engagement stories
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50615520
+[HN] Found 9 stories
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50554908
+[HN] Prefix filter removed 9/9 false-positive hits for '"Tiiny Pocket" local inference'
+[DEBUG] Response: 200 (423 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50618750.json
+[DEBUG] Response: 200 (125644 bytes)
+[PM] Found 1 unique events across 1 searches
+[PM] Filtered 1 events that do not name 'Hosted coding model trust'
+[DEBUG] Response: 200 (1489 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50602388.json
+[DEBUG] Response: 200 (15422 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50566495.json
+[DEBUG] Response: 200 (15303 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50615520.json
+[DEBUG] Response: 200 (309 bytes)
+[DEBUG] Response: 200 (268 bytes)
+[DEBUG] Response: 200 (34844 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50637871.json
+[DEBUG] Response: 200 (14923 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50594132.json
+[DEBUG] Response: 200 (333 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50636448.json
+[DEBUG] Response: 200 (4601 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50554908.json
+[DEBUG] Response: 200 (283 bytes)
+[DEBUG] Response: 200 (1368671 bytes)
+[PM] Found 20 unique events across 1 searches
+[PM] Filtered 20 events that do not name 'Tiiny Pocket local inference'
+[HN] Searching for 'tiiny pocket local' (raw: 'tiiny pocket local', since 2026-11-19, count=30)
+[DEBUG] GET https://hn.algolia.com/api/v1/search?query=tiiny+pocket+local&tags=story&numericFilters=created_at_i%3E1795046400%2Ccreated_at_i%3C1795737600&hitsPerPage=60&optionalWords=pocket+local
+[PM] Filtered 20 events that do not name 'Tiiny Pocket local inference'
+[GitHub] No GitHub token; using the unauthenticated REST tier (low rate limit)
+[GitHub] Searching for 'tiiny pocket local' (raw: 'tiiny pocket local', since 2026-11-19, count=10)
+[GitHub] 403 rate limited or forbidden: https://api.github.com/search/issues?q=is%3Apublic+tiiny+pocket+local+created%3A2026-11-19..2026-11-26&sort=reactions&order=desc&per_page=10
+[DEBUG] Response: 200 (356 bytes)
+[DEBUG] Response: 200 (415 bytes)
+[DEBUG] Response: 200 (356 bytes)
+[DEBUG] Response: 200 (276770 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50627340.json
+[DEBUG] Response: 200 (237 bytes)
+[Hacker News] relevance prune dropped 6 of 7 items below the relevance/engagement floor
+[HN] Searching for 'hosted coding model' (raw: 'hosted coding model', since 2026-11-19, count=30)
+[DEBUG] GET https://hn.algolia.com/api/v1/search?query=hosted+coding+model&tags=story&numericFilters=created_at_i%3E1795046400%2Ccreated_at_i%3C1795737600&hitsPerPage=60&optionalWords=coding+model
+[PM] Filtered 1 events that do not name 'Hosted coding model trust'
+[GitHub] No GitHub token; using the unauthenticated REST tier (low rate limit)
+[GitHub] Searching for 'hosted coding model' (raw: 'hosted coding model', since 2026-11-19, count=10)
+[GitHub] 403 rate limited or forbidden: https://api.github.com/search/issues?q=is%3Apublic+hosted+coding+model+created%3A2026-11-19..2026-11-26&sort=reactions&order=desc&per_page=10
+[DEBUG] Response: 200 (258 bytes)
+[DEBUG] Response: 200 (38442 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50599762.json
+[DEBUG] Response: 200 (33369 bytes)
+[HN] Filtered 10/19 low-engagement stories
+[HN] Found 9 stories
+[HN] Prefix filter removed 9/9 false-positive hits for 'tiiny pocket local'
+[DEBUG] Response: 200 (1523 bytes)
+[DEBUG] Response: 200 (699 bytes)
+[Hacker News] relevance prune dropped 16 of 18 items below the relevance/engagement floor
+[DEBUG] Response: 200 (112360 bytes)
+[HN] Filtered 33/49 low-engagement stories
+[HN] Found 16 stories
+[HN] Prefix filter removed 9/16 false-positive hits for 'hosted coding model'
+[HN] Enriching top 5 stories with comments
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50594132
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50566495
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50618750
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50602388
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50636448
+[DEBUG] Response: 200 (423 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50618750.json
+[DEBUG] Response: 200 (333 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50636448.json
+[DEBUG] Response: 200 (1489 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50602388.json
+[DEBUG] Response: 200 (15422 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50566495.json
+[DEBUG] Response: 200 (14923 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50594132.json
+[DEBUG] Response: 200 (309 bytes)
+[DEBUG] Response: 200 (237 bytes)
+[DEBUG] Response: 200 (268 bytes)
+[DEBUG] Response: 200 (283 bytes)
+[DEBUG] Response: 200 (356 bytes)
+[Hacker News] relevance prune dropped 5 of 7 items below the relevance/engagement floor

@@ -1,0 +1,1882 @@
+{
+  "artifacts": {
+    "corpus_in_export": false,
+    "grounding": [],
+    "hiring_signals_mode": false,
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "AI coding agents skills and tools",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "trustpilot_domain": "",
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review"
+      ],
+      "score": 47.5120634920635,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review"
+    },
+    {
+      "candidate_ids": [
+        "http://ricapar.net/ClawDOS"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "http://ricapar.net/ClawDOS"
+      ],
+      "score": 45.0465625,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "ClawDOS \u2013 An AI coding agent for DOS"
+    },
+    {
+      "candidate_ids": [
+        "https://github.com/markdown-viewer/skills"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://github.com/markdown-viewer/skills"
+      ],
+      "score": 41.22806451612903,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "Skills for AI coding agents to create diagrams in Markdown"
+    },
+    {
+      "candidate_ids": [
+        "https://jurajb.dev/coding-agents-mostly-waiting"
+      ],
+      "cluster_id": "cluster-5",
+      "representative_ids": [
+        "https://jurajb.dev/coding-agents-mostly-waiting"
+      ],
+      "score": 40.644590163934424,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "My AI coding agents spend most of their time waiting"
+    },
+    {
+      "candidate_ids": [
+        "https://kudelskisecurity.com/research/sandboxing-coding-agents"
+      ],
+      "cluster_id": "cluster-6",
+      "representative_ids": [
+        "https://kudelskisecurity.com/research/sandboxing-coding-agents"
+      ],
+      "score": 38.889117647058825,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell"
+    },
+    {
+      "candidate_ids": [
+        "https://superlogical.com/updates/public-testing-beginning"
+      ],
+      "cluster_id": "cluster-7",
+      "representative_ids": [
+        "https://superlogical.com/updates/public-testing-beginning"
+      ],
+      "score": 37.312835820895515,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents"
+    },
+    {
+      "candidate_ids": [
+        "https://github.com/HarsH-1877/Dev-Mem"
+      ],
+      "cluster_id": "cluster-8",
+      "representative_ids": [
+        "https://github.com/HarsH-1877/Dev-Mem"
+      ],
+      "score": 37.08696969696969,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI coding agents"
+    },
+    {
+      "candidate_ids": [
+        "https://ploy.ai/blog/ploy-ai-gateway"
+      ],
+      "cluster_id": "cluster-9",
+      "representative_ids": [
+        "https://ploy.ai/blog/ploy-ai-gateway"
+      ],
+      "score": 36.865797101449274,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "With AI Gateway, coding agents perform bulk tasks 8x faster and 20x cheaper"
+    },
+    {
+      "candidate_ids": [
+        "https://github.com/simbaTmotsi/simba-skills"
+      ],
+      "cluster_id": "cluster-4",
+      "representative_ids": [
+        "https://github.com/simbaTmotsi/simba-skills"
+      ],
+      "score": 41.03153846153846,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "Skills that stop AI coding agents from touching production"
+    },
+    {
+      "candidate_ids": [
+        "https://github.com/gitseed-dev/gitseed"
+      ],
+      "cluster_id": "cluster-10",
+      "representative_ids": [
+        "https://github.com/gitseed-dev/gitseed"
+      ],
+      "score": 35.99285714285713,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "GitSeed \u2013 Self-hosted control plane for AI coding agents"
+    },
+    {
+      "candidate_ids": [
+        "https://pleasedonotescape.com"
+      ],
+      "cluster_id": "cluster-11",
+      "representative_ids": [
+        "https://pleasedonotescape.com"
+      ],
+      "score": 35.338055555555556,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "Pleasedonotescape.com: A dataset of sandboxes for AI coding agents"
+    },
+    {
+      "candidate_ids": [
+        "https://harny.dev"
+      ],
+      "cluster_id": "cluster-12",
+      "representative_ids": [
+        "https://harny.dev"
+      ],
+      "score": 33.46028169014084,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "Show HN: Harny \u2013 AI coding agent for VSCodium/VS Code tuned for small/local LLMs"
+    },
+    {
+      "candidate_ids": [
+        "https://github.com/ShareX/ShareX/issues/8986"
+      ],
+      "cluster_id": "cluster-13",
+      "representative_ids": [
+        "https://github.com/ShareX/ShareX/issues/8986"
+      ],
+      "score": 0.0,
+      "sources": [
+        "github"
+      ],
+      "title": "Properly disclose AI usage in the project"
+    },
+    {
+      "candidate_ids": [
+        "https://github.com/alvr-org/ALVR/issues/3440"
+      ],
+      "cluster_id": "cluster-14",
+      "representative_ids": [
+        "https://github.com/alvr-org/ALVR/issues/3440"
+      ],
+      "score": 0.0,
+      "sources": [
+        "github"
+      ],
+      "title": "Sanitize ALVR from AI generated code (de-sloppification)"
+    }
+  ],
+  "errors_by_source": {
+    "reddit": "no path served; search blocked; brave throttled; ddg throttled; startpage throttled"
+  },
+  "freshness_verdicts": [],
+  "generated_at": "2026-11-26T17:45:09.293344+00:00",
+  "items_by_source": {
+    "github": [
+      {
+        "author": "blryface",
+        "body": "Properly disclose AI usage in the project\n<!-- It is quite obvious almost if not all of the recent commits aren't made by a human being. This is too much work in too little time for a single person.\n\n<img width=\"1440\" height=\"900\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/3cdb4b39-dfc6-4237-a7eb-dbe157d46a4f\" />\n\nAdding in",
+        "container": "ShareX/ShareX",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 48,
+          "reactions": 53
+        },
+        "engagement_score": 43,
+        "freshness": 61,
+        "item_id": "GH7",
+        "local_rank_score": 0.3515,
+        "local_relevance": 0.24,
+        "metadata": {
+          "date_is_snapshot": false,
+          "is_pr": false,
+          "labels": [],
+          "state": "open",
+          "top_comments": []
+        },
+        "published_at": "2026-11-07",
+        "relevance_hint": 0.93,
+        "snippet": "<!-- It is quite obvious almost if not all of the recent commits aren't made by a human being. This is too much work in too little time for a single person.\n\n<img width=\"1440\" height=\"900\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/3cdb4b39-dfc6-4237-a7eb-dbe157d46a4f\" />\n\nAdding in",
+        "source": "github",
+        "source_quality": 0.6,
+        "title": "Properly disclose AI usage in the project",
+        "url": "https://github.com/ShareX/ShareX/issues/8986",
+        "why_relevant": "GitHub issue: Properly disclose AI usage in the project"
+      },
+      {
+        "author": "zmerp",
+        "body": "Sanitize ALVR from AI generated code (de-sloppification)\nWe want to remove as much as possible the footprint of AI in the ALVR codebase. A new `main` branch will be created to replace the `master` branch.\n\nFirst of all, the task is virtually impossible to be comprehensive, as would be trying to catch 100% of the AI use from future contributions. So this t",
+        "container": "alvr-org/ALVR",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 39,
+          "reactions": 41
+        },
+        "engagement_score": 40,
+        "freshness": 45,
+        "item_id": "GH8",
+        "local_rank_score": 0.2825,
+        "local_relevance": 0.2,
+        "metadata": {
+          "date_is_snapshot": false,
+          "is_pr": false,
+          "labels": [],
+          "state": "closed",
+          "top_comments": []
+        },
+        "published_at": "2026-10-30",
+        "relevance_hint": 0.91,
+        "snippet": "We want to remove as much as possible the footprint of AI in the ALVR codebase. A new `main` branch will be created to replace the `master` branch.\n\nFirst of all, the task is virtually impossible to be comprehensive, as would be trying to catch 100% of the AI use from future contributions. So this t",
+        "source": "github",
+        "source_quality": 0.6,
+        "title": "Sanitize ALVR from AI generated code (de-sloppification)",
+        "url": "https://github.com/alvr-org/ALVR/issues/3440",
+        "why_relevant": "GitHub issue: Sanitize ALVR from AI generated code (de-sloppification)"
+      }
+    ],
+    "hackernews": [
+      {
+        "author": "jurajbla",
+        "body": "My AI coding agents spend most of their time waiting",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0,
+          "points": 4
+        },
+        "engagement_score": 14,
+        "freshness": 94,
+        "item_id": "50614258",
+        "local_rank_score": 0.548,
+        "local_relevance": 0.46,
+        "metadata": {
+          "comment_insights": [],
+          "hn_url": "https://news.ycombinator.com/item?id=50614258",
+          "top_comments": []
+        },
+        "published_at": "2026-11-23",
+        "relevance_hint": 0.94,
+        "snippet": "My AI coding agents spend most of their time waiting",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "My AI coding agents spend most of their time waiting",
+        "url": "https://jurajb.dev/coding-agents-mostly-waiting/",
+        "why_relevant": "HN story about My AI coding agents spend most of their time waiting"
+      },
+      {
+        "author": "ankitg12",
+        "body": "Skills for AI coding agents to create diagrams in Markdown",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0,
+          "points": 4
+        },
+        "engagement_score": 14,
+        "freshness": 79,
+        "item_id": "50514667",
+        "local_rank_score": 0.543,
+        "local_relevance": 0.51,
+        "metadata": {
+          "comment_insights": [],
+          "hn_url": "https://news.ycombinator.com/item?id=50514667",
+          "top_comments": []
+        },
+        "published_at": "2026-11-16",
+        "relevance_hint": 0.93,
+        "snippet": "Skills for AI coding agents to create diagrams in Markdown",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "Skills for AI coding agents to create diagrams in Markdown",
+        "url": "https://github.com/markdown-viewer/skills",
+        "why_relevant": "HN story about Skills for AI coding agents to create diagrams in Markdown"
+      },
+      {
+        "author": "judahmeek",
+        "body": "Harvard researchers find AI coding agents shifted the bottleneck to code review\nI find AI writes code as least as well as I do (with 25yoe). So I'm now mostly reviewing. But I also find it reviews code better for issues than I do. A LOT better than I do. Now, finding \"issues\" isn't the only reason to review. It's also for understanding. But for \"issue finding\" my agent can just... For a couple of year I have been reviewing code in my team  and my job is only to review and coach other junior/intermediate members of the team - not to develop new features myself. The problem with AI is the merge requests now contain more code and often the chosen solution is overblown/overdesign... All I do all day is review ai written code. my own or teammates. I really do not enjoy it.",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 472,
+          "points": 334
+        },
+        "engagement_score": 96,
+        "freshness": 82,
+        "item_id": "50538303",
+        "local_rank_score": 0.5349999999999999,
+        "local_relevance": 0.36,
+        "metadata": {
+          "comment_insights": [
+            "I find AI writes code as least as well as I do (with 25yoe)",
+            "For a couple of year I have been reviewing code in my team  and my job is only to review and coach other junior/intermediate members of the team - not to develop new features myself",
+            "All I do all day is review ai written code",
+            "A lot of this university research on AI feels dated",
+            "The problem is that when nobody writes code or feels ownership over it anymore, nobody will be qualified to or really interested in doing the code reviews"
+          ],
+          "hn_url": "https://news.ycombinator.com/item?id=50538303",
+          "top_comments": [
+            {
+              "author": "alkonaut",
+              "date": "",
+              "excerpt": "I find AI writes code as least as well as I do (with 25yoe). So I'm now mostly reviewing. But I also find it reviews code better for issues than I do. A LOT better than I do. Now, finding \"issues\" isn't the only reason to review. It's also for understanding. But for \"issue finding\" my agent can just...",
+              "url": "https://news.ycombinator.com/item?id=50543695"
+            },
+            {
+              "author": "littlecranky67",
+              "date": "",
+              "excerpt": "For a couple of year I have been reviewing code in my team  and my job is only to review and coach other junior/intermediate members of the team - not to develop new features myself. The problem with AI is the merge requests now contain more code and often the chosen solution is overblown/overdesign...",
+              "url": "https://news.ycombinator.com/item?id=50544119"
+            },
+            {
+              "author": "AlwaysRock",
+              "date": "",
+              "excerpt": "All I do all day is review ai written code. my own or teammates. I really do not enjoy it.",
+              "url": "https://news.ycombinator.com/item?id=50541141"
+            },
+            {
+              "author": "lz400",
+              "date": "",
+              "excerpt": "A lot of this university research on AI feels dated. This is something we all faced months ago. Many times they're also reaching conclusions using obsolete models, etc. Feels like things move too fast for traditional research cycles to catch up to AI dev",
+              "url": "https://news.ycombinator.com/item?id=50539755"
+            },
+            {
+              "author": "jacobgorm",
+              "date": "",
+              "excerpt": "The problem is that when nobody writes code or feels ownership over it anymore, nobody will be qualified to or really interested in doing the code reviews. The way forward could involve dropping code reviews altogether. You could argue that the useful pingpong between coder and reviewers has been re...",
+              "url": "https://news.ycombinator.com/item?id=50539629"
+            }
+          ]
+        },
+        "published_at": "2026-11-17",
+        "relevance_hint": 1.0,
+        "snippet": "I find AI writes code as least as well as I do (with 25yoe). So I'm now mostly reviewing. But I also find it reviews code better for issues than I do. A LOT better than I do. Now, finding \"issues\" isn't the only reason to review. It's also for understanding. But for \"issue finding\" my agent can just... For a couple of year I have been reviewing code in my team and my job is only to review and coach other junior/intermediate members of the team - not to develop new features myself. The problem with AI is the merge requests now contain more code and often the chosen solution is overblown/overdesign... All I do all day is review...",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
+        "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
+        "why_relevant": "HN story about Harvard researchers find AI coding agents shifted the bottle"
+      },
+      {
+        "author": "Ricapar",
+        "body": "ClawDOS \u2013 An AI coding agent for DOS\nSeriously speaking, I feel the market is sorely lacking an Agent for the large number of existing devices running WinXP, Win7, and the like.\nNot for developing on them, but for all kinds of debugging work it would be very useful; nowadays I'm used to just directing an Agent for everything. It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :) I wonder how far people could take DOS with today's knowledge.",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 53,
+          "points": 176
+        },
+        "engagement_score": 75,
+        "freshness": 89,
+        "item_id": "50586292",
+        "local_rank_score": 0.5315000000000001,
+        "local_relevance": 0.36,
+        "metadata": {
+          "comment_insights": [
+            "Seriously speaking, I feel the market is sorely lacking an Agent for the large number of existing devices running WinXP, Win7, and the like.",
+            "It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :)",
+            "I wonder how far people could take DOS with today's knowledge.",
+            "Thanks for this!",
+            "I'd like a freepascal, zig or odin coding agent that can run natively on a pentium3 with 1G ram natively on either cpu or gpu - on dos, freebsd or linux at > 10 t/s"
+          ],
+          "hn_url": "https://news.ycombinator.com/item?id=50586292",
+          "top_comments": [
+            {
+              "author": "linzhangrun",
+              "date": "",
+              "excerpt": "Seriously speaking, I feel the market is sorely lacking an Agent for the large number of existing devices running WinXP, Win7, and the like.\nNot for developing on them, but for all kinds of debugging work it would be very useful; nowadays I'm used to just directing an Agent for everything.",
+              "url": "https://news.ycombinator.com/item?id=50586979"
+            },
+            {
+              "author": "Tiberium",
+              "date": "",
+              "excerpt": "It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :)",
+              "url": "https://news.ycombinator.com/item?id=50586705"
+            },
+            {
+              "author": "jnpnj",
+              "date": "",
+              "excerpt": "I wonder how far people could take DOS with today's knowledge.",
+              "url": "https://news.ycombinator.com/item?id=50588305"
+            },
+            {
+              "author": "zooloo99",
+              "date": "",
+              "excerpt": "Thanks for this!\nI spent a couple of hours this evening getting this up and working on my 1996 Toshiba Libretto 50CT subnotebook.\nRuns nice and zippy on a Pentium!\nI've left a GitHub issue with some notes and a couple of PRs with some bug fixes, hopefully they're useful for anyone else playing aroun...",
+              "url": "https://news.ycombinator.com/item?id=50627952"
+            },
+            {
+              "author": "fsiefken",
+              "date": "",
+              "excerpt": "I'd like a freepascal, zig or odin coding agent that can run natively on a pentium3 with 1G ram natively on either cpu or gpu - on dos, freebsd or linux at > 10 t/s. \ncan this conceivably be done and how?\nGemini says it can be done.\nI also think the ai compression algorithms focus on PPM, BWT or CM ...",
+              "url": "https://news.ycombinator.com/item?id=50589151"
+            }
+          ]
+        },
+        "published_at": "2026-11-21",
+        "relevance_hint": 1.0,
+        "snippet": "Seriously speaking, I feel the market is sorely lacking an Agent for the large number of existing devices running WinXP, Win7, and the like.\nNot for developing on them, but for all kinds of debugging work it would be very useful; nowadays I'm used to just directing an Agent for everything. It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :) I wonder how far people could take DOS with today's knowledge.",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "ClawDOS \u2013 An AI coding agent for DOS",
+        "url": "http://ricapar.net/ClawDOS/",
+        "why_relevant": "HN story about ClawDOS \u2013 An AI coding agent for DOS"
+      },
+      {
+        "author": "simbaTmotsi",
+        "body": "Skills that stop AI coding agents from touching production",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 1,
+          "points": 3
+        },
+        "engagement_score": 17,
+        "freshness": 73,
+        "item_id": "50490160",
+        "local_rank_score": 0.531,
+        "local_relevance": 0.51,
+        "metadata": {
+          "comment_insights": [],
+          "hn_url": "https://news.ycombinator.com/item?id=50490160",
+          "top_comments": []
+        },
+        "published_at": "2026-11-13",
+        "relevance_hint": 0.9,
+        "snippet": "Skills that stop AI coding agents from touching production",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "Skills that stop AI coding agents from touching production",
+        "url": "https://github.com/simbaTmotsi/simba-skills",
+        "why_relevant": "HN story about Skills that stop AI coding agents from touching production"
+      },
+      {
+        "author": "HarsH_1877",
+        "body": "Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI coding agents",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0,
+          "points": 3
+        },
+        "engagement_score": 12,
+        "freshness": 100,
+        "item_id": "50657069",
+        "local_rank_score": 0.5025,
+        "local_relevance": 0.37,
+        "metadata": {
+          "comment_insights": [],
+          "hn_url": "https://news.ycombinator.com/item?id=50657069",
+          "top_comments": []
+        },
+        "published_at": "2026-11-26",
+        "relevance_hint": 0.85,
+        "snippet": "Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI coding agents",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI coding agents",
+        "url": "https://github.com/HarsH-1877/Dev-Mem",
+        "why_relevant": "HN story about Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI"
+      },
+      {
+        "author": "vismit2000",
+        "body": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0,
+          "points": 3
+        },
+        "engagement_score": 12,
+        "freshness": 94,
+        "item_id": "50610138",
+        "local_rank_score": 0.5005,
+        "local_relevance": 0.39,
+        "metadata": {
+          "comment_insights": [],
+          "hn_url": "https://news.ycombinator.com/item?id=50610138",
+          "top_comments": []
+        },
+        "published_at": "2026-11-23",
+        "relevance_hint": 0.84,
+        "snippet": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+        "url": "https://www.superlogical.com/updates/public-testing-beginning",
+        "why_relevant": "HN story about Rex: Hashimoto's New Terminal Emulator and Multiplexer for A"
+      },
+      {
+        "author": "spiridow",
+        "body": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell\nAwesome article. I will see if i can couple up this approach with my BasePit.com agent hook. keep posting All of this just makes me wish for a capabilities based OS instead.",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 2,
+          "points": 13
+        },
+        "engagement_score": 31,
+        "freshness": 94,
+        "item_id": "50611099",
+        "local_rank_score": 0.5,
+        "local_relevance": 0.36,
+        "metadata": {
+          "comment_insights": [
+            "Awesome article",
+            "All of this just makes me wish for a capabilities based OS instead."
+          ],
+          "hn_url": "https://news.ycombinator.com/item?id=50611099",
+          "top_comments": [
+            {
+              "author": "shwetasym",
+              "date": "",
+              "excerpt": "Awesome article. I will see if i can couple up this approach with my BasePit.com agent hook. keep posting",
+              "url": "https://news.ycombinator.com/item?id=50639158"
+            },
+            {
+              "author": "spartanatreyu",
+              "date": "",
+              "excerpt": "All of this just makes me wish for a capabilities based OS instead.",
+              "url": "https://news.ycombinator.com/item?id=50623453"
+            }
+          ]
+        },
+        "published_at": "2026-11-23",
+        "relevance_hint": 1.0,
+        "snippet": "Awesome article. I will see if i can couple up this approach with my BasePit.com agent hook. keep posting All of this just makes me wish for a capabilities based OS instead.",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
+        "url": "https://kudelskisecurity.com/research/sandboxing-coding-agents",
+        "why_relevant": "HN story about Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsa"
+      },
+      {
+        "author": "Lorenzo45",
+        "body": "With AI Gateway, coding agents perform bulk tasks 8x faster and 20x cheaper",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0,
+          "points": 7
+        },
+        "engagement_score": 18,
+        "freshness": 85,
+        "item_id": "50564625",
+        "local_rank_score": 0.47750000000000004,
+        "local_relevance": 0.38,
+        "metadata": {
+          "comment_insights": [],
+          "hn_url": "https://news.ycombinator.com/item?id=50564625",
+          "top_comments": []
+        },
+        "published_at": "2026-11-19",
+        "relevance_hint": 0.97,
+        "snippet": "With AI Gateway, coding agents perform bulk tasks 8x faster and 20x cheaper",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "With AI Gateway, coding agents perform bulk tasks 8x faster and 20x cheaper",
+        "url": "https://ploy.ai/blog/ploy-ai-gateway",
+        "why_relevant": "HN story about With AI Gateway, coding agents perform bulk tasks 8x faster"
+      },
+      {
+        "author": "tseed",
+        "body": "GitSeed \u2013 Self-hosted control plane for AI coding agents",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0,
+          "points": 3
+        },
+        "engagement_score": 12,
+        "freshness": 77,
+        "item_id": "50508614",
+        "local_rank_score": 0.4645,
+        "local_relevance": 0.4,
+        "metadata": {
+          "comment_insights": [],
+          "hn_url": "https://news.ycombinator.com/item?id=50508614",
+          "top_comments": []
+        },
+        "published_at": "2026-11-15",
+        "relevance_hint": 0.83,
+        "snippet": "GitSeed \u2013 Self-hosted control plane for AI coding agents",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "GitSeed \u2013 Self-hosted control plane for AI coding agents",
+        "url": "https://github.com/gitseed-dev/gitseed",
+        "why_relevant": "HN story about GitSeed \u2013 Self-hosted control plane for AI coding agents"
+      },
+      {
+        "author": "spltek",
+        "body": "Show HN: Harny \u2013 AI coding agent for VSCodium/VS Code tuned for small/local LLMs",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0,
+          "points": 4
+        },
+        "engagement_score": 14,
+        "freshness": 95,
+        "item_id": "50625336",
+        "local_rank_score": 0.44,
+        "local_relevance": 0.29,
+        "metadata": {
+          "comment_insights": [],
+          "hn_url": "https://news.ycombinator.com/item?id=50625336",
+          "top_comments": []
+        },
+        "published_at": "2026-11-24",
+        "relevance_hint": 0.84,
+        "snippet": "Show HN: Harny \u2013 AI coding agent for VSCodium/VS Code tuned for small/local LLMs",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "Show HN: Harny \u2013 AI coding agent for VSCodium/VS Code tuned for small/local LLMs",
+        "url": "https://harny.dev/",
+        "why_relevant": "HN story about Show HN: Harny \u2013 AI coding agent for VSCodium/VS Code tuned"
+      },
+      {
+        "author": "luispa",
+        "body": "Pleasedonotescape.com: A dataset of sandboxes for AI coding agents",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 1,
+          "points": 3
+        },
+        "engagement_score": 17,
+        "freshness": 59,
+        "item_id": "50397594",
+        "local_rank_score": 0.43100000000000005,
+        "local_relevance": 0.41,
+        "metadata": {
+          "comment_insights": [],
+          "hn_url": "https://news.ycombinator.com/item?id=50397594",
+          "top_comments": []
+        },
+        "published_at": "2026-11-06",
+        "relevance_hint": 0.89,
+        "snippet": "Pleasedonotescape.com: A dataset of sandboxes for AI coding agents",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "Pleasedonotescape.com: A dataset of sandboxes for AI coding agents",
+        "url": "https://pleasedonotescape.com/",
+        "why_relevant": "HN story about Pleasedonotescape.com: A dataset of sandboxes for AI coding"
+      }
+    ],
+    "polymarket": [],
+    "reddit": []
+  },
+  "library_context": [],
+  "provider_runtime": {
+    "planner_model": "deterministic",
+    "reasoning_provider": "local",
+    "rerank_model": "local-score"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "jobs_queries": [],
+    "notes": [
+      "fallback-plan"
+    ],
+    "person_identity_anchors": [],
+    "person_run": false,
+    "raw_topic": "AI coding agents skills and tools",
+    "source_weights": {
+      "github": 0.25,
+      "hackernews": 0.25,
+      "polymarket": 0.25,
+      "reddit": 0.25
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to AI coding agents skills and tools, especially about ai coding agents?",
+        "search_query": "ai coding agents",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "github",
+          "polymarket"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-10-27",
+  "range_to": "2026-11-26",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review",
+      "cluster_id": "cluster-1",
+      "engagement": 96,
+      "explanation": "fallback-local-score",
+      "final_score": 47.5120634920635,
+      "freshness": 82,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "50538303",
+      "local_relevance": 0.36,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50538303",
+            "native_rank": 3,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-10-27",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 3
+      },
+      "rerank_score": 33.2,
+      "rrf_score": 0.003968253968253968,
+      "snippet": "I find AI writes code as least as well as I do (with 25yoe). So I'm now mostly reviewing. But I also find it reviews code better for issues than I do. A LOT better than I do. Now, finding \"issues\" isn't the only reason to review. It's also for understanding. But for \"issue finding\" my agent can just... For a couple of year I have been reviewing code in my team and my job is only to review and coach other junior/intermediate members of the team - not to develop new features myself. The problem with AI is the merge requests now contain more code and often the chosen solution is overblown/overdesign... All I do all day is review...",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "judahmeek",
+          "body": "Harvard researchers find AI coding agents shifted the bottleneck to code review\nI find AI writes code as least as well as I do (with 25yoe). So I'm now mostly reviewing. But I also find it reviews code better for issues than I do. A LOT better than I do. Now, finding \"issues\" isn't the only reason to review. It's also for understanding. But for \"issue finding\" my agent can just... For a couple of year I have been reviewing code in my team  and my job is only to review and coach other junior/intermediate members of the team - not to develop new features myself. The problem with AI is the merge requests now contain more code and often the chosen solution is overblown/overdesign... All I do all day is review ai written code. my own or teammates. I really do not enjoy it.",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 472,
+            "points": 334
+          },
+          "engagement_score": 96,
+          "freshness": 82,
+          "item_id": "50538303",
+          "local_rank_score": 0.5349999999999999,
+          "local_relevance": 0.36,
+          "metadata": {
+            "comment_insights": [
+              "I find AI writes code as least as well as I do (with 25yoe)",
+              "For a couple of year I have been reviewing code in my team  and my job is only to review and coach other junior/intermediate members of the team - not to develop new features myself",
+              "All I do all day is review ai written code",
+              "A lot of this university research on AI feels dated",
+              "The problem is that when nobody writes code or feels ownership over it anymore, nobody will be qualified to or really interested in doing the code reviews"
+            ],
+            "hn_url": "https://news.ycombinator.com/item?id=50538303",
+            "top_comments": [
+              {
+                "author": "alkonaut",
+                "date": "",
+                "excerpt": "I find AI writes code as least as well as I do (with 25yoe). So I'm now mostly reviewing. But I also find it reviews code better for issues than I do. A LOT better than I do. Now, finding \"issues\" isn't the only reason to review. It's also for understanding. But for \"issue finding\" my agent can just...",
+                "url": "https://news.ycombinator.com/item?id=50543695"
+              },
+              {
+                "author": "littlecranky67",
+                "date": "",
+                "excerpt": "For a couple of year I have been reviewing code in my team  and my job is only to review and coach other junior/intermediate members of the team - not to develop new features myself. The problem with AI is the merge requests now contain more code and often the chosen solution is overblown/overdesign...",
+                "url": "https://news.ycombinator.com/item?id=50544119"
+              },
+              {
+                "author": "AlwaysRock",
+                "date": "",
+                "excerpt": "All I do all day is review ai written code. my own or teammates. I really do not enjoy it.",
+                "url": "https://news.ycombinator.com/item?id=50541141"
+              },
+              {
+                "author": "lz400",
+                "date": "",
+                "excerpt": "A lot of this university research on AI feels dated. This is something we all faced months ago. Many times they're also reaching conclusions using obsolete models, etc. Feels like things move too fast for traditional research cycles to catch up to AI dev",
+                "url": "https://news.ycombinator.com/item?id=50539755"
+              },
+              {
+                "author": "jacobgorm",
+                "date": "",
+                "excerpt": "The problem is that when nobody writes code or feels ownership over it anymore, nobody will be qualified to or really interested in doing the code reviews. The way forward could involve dropping code reviews altogether. You could argue that the useful pingpong between coder and reviewers has been re...",
+                "url": "https://news.ycombinator.com/item?id=50539629"
+              }
+            ]
+          },
+          "published_at": "2026-11-17",
+          "relevance_hint": 1.0,
+          "snippet": "I find AI writes code as least as well as I do (with 25yoe). So I'm now mostly reviewing. But I also find it reviews code better for issues than I do. A LOT better than I do. Now, finding \"issues\" isn't the only reason to review. It's also for understanding. But for \"issue finding\" my agent can just... For a couple of year I have been reviewing code in my team and my job is only to review and coach other junior/intermediate members of the team - not to develop new features myself. The problem with AI is the merge requests now contain more code and often the chosen solution is overblown/overdesign... All I do all day is review...",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
+          "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
+          "why_relevant": "HN story about Harvard researchers find AI coding agents shifted the bottle"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
+      "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/"
+    },
+    {
+      "candidate_id": "http://ricapar.net/ClawDOS",
+      "cluster_id": "cluster-2",
+      "engagement": 75,
+      "explanation": "fallback-local-score",
+      "final_score": 45.0465625,
+      "freshness": 89,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "50586292",
+      "local_relevance": 0.36,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50586292",
+            "native_rank": 4,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-10-27",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 4
+      },
+      "rerank_score": 33.2,
+      "rrf_score": 0.00390625,
+      "snippet": "Seriously speaking, I feel the market is sorely lacking an Agent for the large number of existing devices running WinXP, Win7, and the like.\nNot for developing on them, but for all kinds of debugging work it would be very useful; nowadays I'm used to just directing an Agent for everything. It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :) I wonder how far people could take DOS with today's knowledge.",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "Ricapar",
+          "body": "ClawDOS \u2013 An AI coding agent for DOS\nSeriously speaking, I feel the market is sorely lacking an Agent for the large number of existing devices running WinXP, Win7, and the like.\nNot for developing on them, but for all kinds of debugging work it would be very useful; nowadays I'm used to just directing an Agent for everything. It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :) I wonder how far people could take DOS with today's knowledge.",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 53,
+            "points": 176
+          },
+          "engagement_score": 75,
+          "freshness": 89,
+          "item_id": "50586292",
+          "local_rank_score": 0.5315000000000001,
+          "local_relevance": 0.36,
+          "metadata": {
+            "comment_insights": [
+              "Seriously speaking, I feel the market is sorely lacking an Agent for the large number of existing devices running WinXP, Win7, and the like.",
+              "It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :)",
+              "I wonder how far people could take DOS with today's knowledge.",
+              "Thanks for this!",
+              "I'd like a freepascal, zig or odin coding agent that can run natively on a pentium3 with 1G ram natively on either cpu or gpu - on dos, freebsd or linux at > 10 t/s"
+            ],
+            "hn_url": "https://news.ycombinator.com/item?id=50586292",
+            "top_comments": [
+              {
+                "author": "linzhangrun",
+                "date": "",
+                "excerpt": "Seriously speaking, I feel the market is sorely lacking an Agent for the large number of existing devices running WinXP, Win7, and the like.\nNot for developing on them, but for all kinds of debugging work it would be very useful; nowadays I'm used to just directing an Agent for everything.",
+                "url": "https://news.ycombinator.com/item?id=50586979"
+              },
+              {
+                "author": "Tiberium",
+                "date": "",
+                "excerpt": "It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :)",
+                "url": "https://news.ycombinator.com/item?id=50586705"
+              },
+              {
+                "author": "jnpnj",
+                "date": "",
+                "excerpt": "I wonder how far people could take DOS with today's knowledge.",
+                "url": "https://news.ycombinator.com/item?id=50588305"
+              },
+              {
+                "author": "zooloo99",
+                "date": "",
+                "excerpt": "Thanks for this!\nI spent a couple of hours this evening getting this up and working on my 1996 Toshiba Libretto 50CT subnotebook.\nRuns nice and zippy on a Pentium!\nI've left a GitHub issue with some notes and a couple of PRs with some bug fixes, hopefully they're useful for anyone else playing aroun...",
+                "url": "https://news.ycombinator.com/item?id=50627952"
+              },
+              {
+                "author": "fsiefken",
+                "date": "",
+                "excerpt": "I'd like a freepascal, zig or odin coding agent that can run natively on a pentium3 with 1G ram natively on either cpu or gpu - on dos, freebsd or linux at > 10 t/s. \ncan this conceivably be done and how?\nGemini says it can be done.\nI also think the ai compression algorithms focus on PPM, BWT or CM ...",
+                "url": "https://news.ycombinator.com/item?id=50589151"
+              }
+            ]
+          },
+          "published_at": "2026-11-21",
+          "relevance_hint": 1.0,
+          "snippet": "Seriously speaking, I feel the market is sorely lacking an Agent for the large number of existing devices running WinXP, Win7, and the like.\nNot for developing on them, but for all kinds of debugging work it would be very useful; nowadays I'm used to just directing an Agent for everything. It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :) I wonder how far people could take DOS with today's knowledge.",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "ClawDOS \u2013 An AI coding agent for DOS",
+          "url": "http://ricapar.net/ClawDOS/",
+          "why_relevant": "HN story about ClawDOS \u2013 An AI coding agent for DOS"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "ClawDOS \u2013 An AI coding agent for DOS",
+      "url": "http://ricapar.net/ClawDOS/"
+    },
+    {
+      "candidate_id": "https://github.com/markdown-viewer/skills",
+      "cluster_id": "cluster-3",
+      "engagement": 14,
+      "explanation": "fallback-local-score",
+      "final_score": 41.22806451612903,
+      "freshness": 79,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 12.45,
+      "item_id": "50514667",
+      "local_relevance": 0.51,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50514667",
+            "native_rank": 2,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-10-27",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 2
+      },
+      "rerank_score": 43.699999999999996,
+      "rrf_score": 0.004032258064516129,
+      "snippet": "Skills for AI coding agents to create diagrams in Markdown",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "ankitg12",
+          "body": "Skills for AI coding agents to create diagrams in Markdown",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0,
+            "points": 4
+          },
+          "engagement_score": 14,
+          "freshness": 79,
+          "item_id": "50514667",
+          "local_rank_score": 0.543,
+          "local_relevance": 0.51,
+          "metadata": {
+            "comment_insights": [],
+            "hn_url": "https://news.ycombinator.com/item?id=50514667",
+            "top_comments": []
+          },
+          "published_at": "2026-11-16",
+          "relevance_hint": 0.93,
+          "snippet": "Skills for AI coding agents to create diagrams in Markdown",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "Skills for AI coding agents to create diagrams in Markdown",
+          "url": "https://github.com/markdown-viewer/skills",
+          "why_relevant": "HN story about Skills for AI coding agents to create diagrams in Markdown"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Skills for AI coding agents to create diagrams in Markdown",
+      "url": "https://github.com/markdown-viewer/skills"
+    },
+    {
+      "candidate_id": "https://github.com/simbaTmotsi/simba-skills",
+      "cluster_id": "cluster-4",
+      "engagement": 17,
+      "explanation": "fallback-local-score",
+      "final_score": 41.03153846153846,
+      "freshness": 73,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 12.45,
+      "item_id": "50490160",
+      "local_relevance": 0.51,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50490160",
+            "native_rank": 5,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-10-27",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 5
+      },
+      "rerank_score": 43.699999999999996,
+      "rrf_score": 0.0038461538461538464,
+      "snippet": "Skills that stop AI coding agents from touching production",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "simbaTmotsi",
+          "body": "Skills that stop AI coding agents from touching production",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 1,
+            "points": 3
+          },
+          "engagement_score": 17,
+          "freshness": 73,
+          "item_id": "50490160",
+          "local_rank_score": 0.531,
+          "local_relevance": 0.51,
+          "metadata": {
+            "comment_insights": [],
+            "hn_url": "https://news.ycombinator.com/item?id=50490160",
+            "top_comments": []
+          },
+          "published_at": "2026-11-13",
+          "relevance_hint": 0.9,
+          "snippet": "Skills that stop AI coding agents from touching production",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "Skills that stop AI coding agents from touching production",
+          "url": "https://github.com/simbaTmotsi/simba-skills",
+          "why_relevant": "HN story about Skills that stop AI coding agents from touching production"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Skills that stop AI coding agents from touching production",
+      "url": "https://github.com/simbaTmotsi/simba-skills"
+    },
+    {
+      "candidate_id": "https://jurajb.dev/coding-agents-mostly-waiting",
+      "cluster_id": "cluster-5",
+      "engagement": 14,
+      "explanation": "fallback-local-score",
+      "final_score": 40.644590163934424,
+      "freshness": 94,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 14.25,
+      "item_id": "50614258",
+      "local_relevance": 0.46,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50614258",
+            "native_rank": 1,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-10-27",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 1
+      },
+      "rerank_score": 40.199999999999996,
+      "rrf_score": 0.004098360655737705,
+      "snippet": "My AI coding agents spend most of their time waiting",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "jurajbla",
+          "body": "My AI coding agents spend most of their time waiting",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0,
+            "points": 4
+          },
+          "engagement_score": 14,
+          "freshness": 94,
+          "item_id": "50614258",
+          "local_rank_score": 0.548,
+          "local_relevance": 0.46,
+          "metadata": {
+            "comment_insights": [],
+            "hn_url": "https://news.ycombinator.com/item?id=50614258",
+            "top_comments": []
+          },
+          "published_at": "2026-11-23",
+          "relevance_hint": 0.94,
+          "snippet": "My AI coding agents spend most of their time waiting",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "My AI coding agents spend most of their time waiting",
+          "url": "https://jurajb.dev/coding-agents-mostly-waiting/",
+          "why_relevant": "HN story about My AI coding agents spend most of their time waiting"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "My AI coding agents spend most of their time waiting",
+      "url": "https://jurajb.dev/coding-agents-mostly-waiting/"
+    },
+    {
+      "candidate_id": "https://kudelskisecurity.com/research/sandboxing-coding-agents",
+      "cluster_id": "cluster-6",
+      "engagement": 31,
+      "explanation": "fallback-local-score",
+      "final_score": 38.889117647058825,
+      "freshness": 94,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "50611099",
+      "local_relevance": 0.36,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50611099",
+            "native_rank": 8,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-10-27",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 8
+      },
+      "rerank_score": 33.2,
+      "rrf_score": 0.003676470588235294,
+      "snippet": "Awesome article. I will see if i can couple up this approach with my BasePit.com agent hook. keep posting All of this just makes me wish for a capabilities based OS instead.",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "spiridow",
+          "body": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell\nAwesome article. I will see if i can couple up this approach with my BasePit.com agent hook. keep posting All of this just makes me wish for a capabilities based OS instead.",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 2,
+            "points": 13
+          },
+          "engagement_score": 31,
+          "freshness": 94,
+          "item_id": "50611099",
+          "local_rank_score": 0.5,
+          "local_relevance": 0.36,
+          "metadata": {
+            "comment_insights": [
+              "Awesome article",
+              "All of this just makes me wish for a capabilities based OS instead."
+            ],
+            "hn_url": "https://news.ycombinator.com/item?id=50611099",
+            "top_comments": [
+              {
+                "author": "shwetasym",
+                "date": "",
+                "excerpt": "Awesome article. I will see if i can couple up this approach with my BasePit.com agent hook. keep posting",
+                "url": "https://news.ycombinator.com/item?id=50639158"
+              },
+              {
+                "author": "spartanatreyu",
+                "date": "",
+                "excerpt": "All of this just makes me wish for a capabilities based OS instead.",
+                "url": "https://news.ycombinator.com/item?id=50623453"
+              }
+            ]
+          },
+          "published_at": "2026-11-23",
+          "relevance_hint": 1.0,
+          "snippet": "Awesome article. I will see if i can couple up this approach with my BasePit.com agent hook. keep posting All of this just makes me wish for a capabilities based OS instead.",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
+          "url": "https://kudelskisecurity.com/research/sandboxing-coding-agents",
+          "why_relevant": "HN story about Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsa"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
+      "url": "https://kudelskisecurity.com/research/sandboxing-coding-agents"
+    },
+    {
+      "candidate_id": "https://superlogical.com/updates/public-testing-beginning",
+      "cluster_id": "cluster-7",
+      "engagement": 12,
+      "explanation": "fallback-local-score",
+      "final_score": 37.312835820895515,
+      "freshness": 94,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 7.35,
+      "item_id": "50610138",
+      "local_relevance": 0.39,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50610138",
+            "native_rank": 7,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-10-27",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 7
+      },
+      "rerank_score": 35.3,
+      "rrf_score": 0.0037313432835820895,
+      "snippet": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "vismit2000",
+          "body": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0,
+            "points": 3
+          },
+          "engagement_score": 12,
+          "freshness": 94,
+          "item_id": "50610138",
+          "local_rank_score": 0.5005,
+          "local_relevance": 0.39,
+          "metadata": {
+            "comment_insights": [],
+            "hn_url": "https://news.ycombinator.com/item?id=50610138",
+            "top_comments": []
+          },
+          "published_at": "2026-11-23",
+          "relevance_hint": 0.84,
+          "snippet": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+          "url": "https://www.superlogical.com/updates/public-testing-beginning",
+          "why_relevant": "HN story about Rex: Hashimoto's New Terminal Emulator and Multiplexer for A"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+      "url": "https://www.superlogical.com/updates/public-testing-beginning"
+    },
+    {
+      "candidate_id": "https://github.com/HarsH-1877/Dev-Mem",
+      "cluster_id": "cluster-8",
+      "engagement": 12,
+      "explanation": "fallback-local-score",
+      "final_score": 37.08696969696969,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 7.65,
+      "item_id": "50657069",
+      "local_relevance": 0.37,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50657069",
+            "native_rank": 6,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-10-27",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 6
+      },
+      "rerank_score": 33.9,
+      "rrf_score": 0.003787878787878788,
+      "snippet": "Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI coding agents",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "HarsH_1877",
+          "body": "Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI coding agents",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0,
+            "points": 3
+          },
+          "engagement_score": 12,
+          "freshness": 100,
+          "item_id": "50657069",
+          "local_rank_score": 0.5025,
+          "local_relevance": 0.37,
+          "metadata": {
+            "comment_insights": [],
+            "hn_url": "https://news.ycombinator.com/item?id=50657069",
+            "top_comments": []
+          },
+          "published_at": "2026-11-26",
+          "relevance_hint": 0.85,
+          "snippet": "Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI coding agents",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI coding agents",
+          "url": "https://github.com/HarsH-1877/Dev-Mem",
+          "why_relevant": "HN story about Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI coding agents",
+      "url": "https://github.com/HarsH-1877/Dev-Mem"
+    },
+    {
+      "candidate_id": "https://ploy.ai/blog/ploy-ai-gateway",
+      "cluster_id": "cluster-9",
+      "engagement": 18,
+      "explanation": "fallback-local-score",
+      "final_score": 36.865797101449274,
+      "freshness": 85,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 7.35,
+      "item_id": "50564625",
+      "local_relevance": 0.38,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50564625",
+            "native_rank": 9,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-10-27",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 9
+      },
+      "rerank_score": 34.599999999999994,
+      "rrf_score": 0.0036231884057971015,
+      "snippet": "With AI Gateway, coding agents perform bulk tasks 8x faster and 20x cheaper",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "Lorenzo45",
+          "body": "With AI Gateway, coding agents perform bulk tasks 8x faster and 20x cheaper",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0,
+            "points": 7
+          },
+          "engagement_score": 18,
+          "freshness": 85,
+          "item_id": "50564625",
+          "local_rank_score": 0.47750000000000004,
+          "local_relevance": 0.38,
+          "metadata": {
+            "comment_insights": [],
+            "hn_url": "https://news.ycombinator.com/item?id=50564625",
+            "top_comments": []
+          },
+          "published_at": "2026-11-19",
+          "relevance_hint": 0.97,
+          "snippet": "With AI Gateway, coding agents perform bulk tasks 8x faster and 20x cheaper",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "With AI Gateway, coding agents perform bulk tasks 8x faster and 20x cheaper",
+          "url": "https://ploy.ai/blog/ploy-ai-gateway",
+          "why_relevant": "HN story about With AI Gateway, coding agents perform bulk tasks 8x faster"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "With AI Gateway, coding agents perform bulk tasks 8x faster and 20x cheaper",
+      "url": "https://ploy.ai/blog/ploy-ai-gateway"
+    },
+    {
+      "candidate_id": "https://github.com/gitseed-dev/gitseed",
+      "cluster_id": "cluster-10",
+      "engagement": 12,
+      "explanation": "fallback-local-score",
+      "final_score": 35.99285714285713,
+      "freshness": 77,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 13.05,
+      "item_id": "50508614",
+      "local_relevance": 0.4,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50508614",
+            "native_rank": 10,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-10-27",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 10
+      },
+      "rerank_score": 36.0,
+      "rrf_score": 0.0035714285714285713,
+      "snippet": "GitSeed \u2013 Self-hosted control plane for AI coding agents",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "tseed",
+          "body": "GitSeed \u2013 Self-hosted control plane for AI coding agents",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0,
+            "points": 3
+          },
+          "engagement_score": 12,
+          "freshness": 77,
+          "item_id": "50508614",
+          "local_rank_score": 0.4645,
+          "local_relevance": 0.4,
+          "metadata": {
+            "comment_insights": [],
+            "hn_url": "https://news.ycombinator.com/item?id=50508614",
+            "top_comments": []
+          },
+          "published_at": "2026-11-15",
+          "relevance_hint": 0.83,
+          "snippet": "GitSeed \u2013 Self-hosted control plane for AI coding agents",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "GitSeed \u2013 Self-hosted control plane for AI coding agents",
+          "url": "https://github.com/gitseed-dev/gitseed",
+          "why_relevant": "HN story about GitSeed \u2013 Self-hosted control plane for AI coding agents"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "GitSeed \u2013 Self-hosted control plane for AI coding agents",
+      "url": "https://github.com/gitseed-dev/gitseed"
+    },
+    {
+      "candidate_id": "https://pleasedonotescape.com",
+      "cluster_id": "cluster-11",
+      "engagement": 17,
+      "explanation": "fallback-local-score",
+      "final_score": 35.338055555555556,
+      "freshness": 59,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 10.05,
+      "item_id": "50397594",
+      "local_relevance": 0.41,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50397594",
+            "native_rank": 12,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-10-27",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 12
+      },
+      "rerank_score": 36.7,
+      "rrf_score": 0.003472222222222222,
+      "snippet": "Pleasedonotescape.com: A dataset of sandboxes for AI coding agents",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "luispa",
+          "body": "Pleasedonotescape.com: A dataset of sandboxes for AI coding agents",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 1,
+            "points": 3
+          },
+          "engagement_score": 17,
+          "freshness": 59,
+          "item_id": "50397594",
+          "local_rank_score": 0.43100000000000005,
+          "local_relevance": 0.41,
+          "metadata": {
+            "comment_insights": [],
+            "hn_url": "https://news.ycombinator.com/item?id=50397594",
+            "top_comments": []
+          },
+          "published_at": "2026-11-06",
+          "relevance_hint": 0.89,
+          "snippet": "Pleasedonotescape.com: A dataset of sandboxes for AI coding agents",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "Pleasedonotescape.com: A dataset of sandboxes for AI coding agents",
+          "url": "https://pleasedonotescape.com/",
+          "why_relevant": "HN story about Pleasedonotescape.com: A dataset of sandboxes for AI coding"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Pleasedonotescape.com: A dataset of sandboxes for AI coding agents",
+      "url": "https://pleasedonotescape.com/"
+    },
+    {
+      "candidate_id": "https://harny.dev",
+      "cluster_id": "cluster-12",
+      "engagement": 14,
+      "explanation": "fallback-local-score",
+      "final_score": 33.46028169014084,
+      "freshness": 95,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 5.8500000000000005,
+      "item_id": "50625336",
+      "local_relevance": 0.29,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50625336",
+            "native_rank": 11,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-10-27",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 11
+      },
+      "rerank_score": 28.299999999999997,
+      "rrf_score": 0.0035211267605633804,
+      "snippet": "Show HN: Harny \u2013 AI coding agent for VSCodium/VS Code tuned for small/local LLMs",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "spltek",
+          "body": "Show HN: Harny \u2013 AI coding agent for VSCodium/VS Code tuned for small/local LLMs",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0,
+            "points": 4
+          },
+          "engagement_score": 14,
+          "freshness": 95,
+          "item_id": "50625336",
+          "local_rank_score": 0.44,
+          "local_relevance": 0.29,
+          "metadata": {
+            "comment_insights": [],
+            "hn_url": "https://news.ycombinator.com/item?id=50625336",
+            "top_comments": []
+          },
+          "published_at": "2026-11-24",
+          "relevance_hint": 0.84,
+          "snippet": "Show HN: Harny \u2013 AI coding agent for VSCodium/VS Code tuned for small/local LLMs",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "Show HN: Harny \u2013 AI coding agent for VSCodium/VS Code tuned for small/local LLMs",
+          "url": "https://harny.dev/",
+          "why_relevant": "HN story about Show HN: Harny \u2013 AI coding agent for VSCodium/VS Code tuned"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Show HN: Harny \u2013 AI coding agent for VSCodium/VS Code tuned for small/local LLMs",
+      "url": "https://harny.dev/"
+    },
+    {
+      "candidate_id": "https://github.com/ShareX/ShareX/issues/8986",
+      "cluster_id": "cluster-13",
+      "engagement": 43,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 61,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "GH7",
+      "local_relevance": 0.24,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "GH7",
+            "native_rank": 1,
+            "source": "github",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-10-27",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:github": 1
+      },
+      "rerank_score": 0.0,
+      "rrf_score": 0.004098360655737705,
+      "snippet": "<!-- It is quite obvious almost if not all of the recent commits aren't made by a human being. This is too much work in too little time for a single person.\n\n<img width=\"1440\" height=\"900\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/3cdb4b39-dfc6-4237-a7eb-dbe157d46a4f\" />\n\nAdding in",
+      "source": "github",
+      "source_items": [
+        {
+          "author": "blryface",
+          "body": "Properly disclose AI usage in the project\n<!-- It is quite obvious almost if not all of the recent commits aren't made by a human being. This is too much work in too little time for a single person.\n\n<img width=\"1440\" height=\"900\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/3cdb4b39-dfc6-4237-a7eb-dbe157d46a4f\" />\n\nAdding in",
+          "container": "ShareX/ShareX",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 48,
+            "reactions": 53
+          },
+          "engagement_score": 43,
+          "freshness": 61,
+          "item_id": "GH7",
+          "local_rank_score": 0.3515,
+          "local_relevance": 0.24,
+          "metadata": {
+            "date_is_snapshot": false,
+            "is_pr": false,
+            "labels": [],
+            "state": "open",
+            "top_comments": []
+          },
+          "published_at": "2026-11-07",
+          "relevance_hint": 0.93,
+          "snippet": "<!-- It is quite obvious almost if not all of the recent commits aren't made by a human being. This is too much work in too little time for a single person.\n\n<img width=\"1440\" height=\"900\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/3cdb4b39-dfc6-4237-a7eb-dbe157d46a4f\" />\n\nAdding in",
+          "source": "github",
+          "source_quality": 0.6,
+          "title": "Properly disclose AI usage in the project",
+          "url": "https://github.com/ShareX/ShareX/issues/8986",
+          "why_relevant": "GitHub issue: Properly disclose AI usage in the project"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "github"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Properly disclose AI usage in the project",
+      "url": "https://github.com/ShareX/ShareX/issues/8986"
+    },
+    {
+      "candidate_id": "https://github.com/alvr-org/ALVR/issues/3440",
+      "cluster_id": "cluster-14",
+      "engagement": 40,
+      "explanation": "fallback-local-score (entity-miss demotion)",
+      "final_score": 0.0,
+      "freshness": 45,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "GH8",
+      "local_relevance": 0.2,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "GH8",
+            "native_rank": 2,
+            "source": "github",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-10-27",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:github": 2
+      },
+      "rerank_score": 0.0,
+      "rrf_score": 0.004032258064516129,
+      "snippet": "We want to remove as much as possible the footprint of AI in the ALVR codebase. A new `main` branch will be created to replace the `master` branch.\n\nFirst of all, the task is virtually impossible to be comprehensive, as would be trying to catch 100% of the AI use from future contributions. So this t",
+      "source": "github",
+      "source_items": [
+        {
+          "author": "zmerp",
+          "body": "Sanitize ALVR from AI generated code (de-sloppification)\nWe want to remove as much as possible the footprint of AI in the ALVR codebase. A new `main` branch will be created to replace the `master` branch.\n\nFirst of all, the task is virtually impossible to be comprehensive, as would be trying to catch 100% of the AI use from future contributions. So this t",
+          "container": "alvr-org/ALVR",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 39,
+            "reactions": 41
+          },
+          "engagement_score": 40,
+          "freshness": 45,
+          "item_id": "GH8",
+          "local_rank_score": 0.2825,
+          "local_relevance": 0.2,
+          "metadata": {
+            "date_is_snapshot": false,
+            "is_pr": false,
+            "labels": [],
+            "state": "closed",
+            "top_comments": []
+          },
+          "published_at": "2026-10-30",
+          "relevance_hint": 0.91,
+          "snippet": "We want to remove as much as possible the footprint of AI in the ALVR codebase. A new `main` branch will be created to replace the `master` branch.\n\nFirst of all, the task is virtually impossible to be comprehensive, as would be trying to catch 100% of the AI use from future contributions. So this t",
+          "source": "github",
+          "source_quality": 0.6,
+          "title": "Sanitize ALVR from AI generated code (de-sloppification)",
+          "url": "https://github.com/alvr-org/ALVR/issues/3440",
+          "why_relevant": "GitHub issue: Sanitize ALVR from AI generated code (de-sloppification)"
+        }
+      ],
+      "source_quality": 0.6,
+      "sources": [
+        "github"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Sanitize ALVR from AI generated code (de-sloppification)",
+      "url": "https://github.com/alvr-org/ALVR/issues/3440"
+    }
+  ],
+  "source_status": {
+    "github": {
+      "at": "2026-11-26T17:45:02.668147Z",
+      "attempted": true,
+      "items_returned": 2,
+      "source": "github",
+      "state": "ok"
+    },
+    "hackernews": {
+      "at": "2026-11-26T17:45:09.193692Z",
+      "attempted": true,
+      "items_returned": 12,
+      "source": "hackernews",
+      "state": "ok"
+    },
+    "polymarket": {
+      "at": "2026-11-26T17:45:03.648273Z",
+      "attempted": true,
+      "items_returned": 0,
+      "source": "polymarket",
+      "state": "no-results"
+    },
+    "reddit": {
+      "at": "2026-11-26T17:45:06.799331Z",
+      "attempted": true,
+      "detail": "no path served; search blocked; brave throttled; ddg throttled; startpage throttled",
+      "fix_hint": "doctor",
+      "items_returned": 0,
+      "source": "reddit",
+      "state": "unreachable"
+    }
+  },
+  "topic": "AI coding agents skills and tools",
+  "warnings": [
+    "Top evidence is highly concentrated in one source.",
+    "Some sources failed: reddit"
+  ]
+}

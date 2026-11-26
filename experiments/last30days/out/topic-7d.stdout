@@ -1,0 +1,1692 @@
+{
+  "artifacts": {
+    "corpus_in_export": false,
+    "grounding": [],
+    "hiring_signals_mode": false,
+    "plan_source": "deterministic",
+    "pre_research_flags_present": false,
+    "resolved": {
+      "context": "",
+      "entity": "AI coding agents skills and tools",
+      "github_repos": [],
+      "github_user": "",
+      "subreddits": [],
+      "trustpilot_domain": "",
+      "x_handle": ""
+    }
+  },
+  "clusters": [
+    {
+      "candidate_ids": [
+        "https://techstackups.com/articles/google-workspace-ai-agents-mcp"
+      ],
+      "cluster_id": "cluster-1",
+      "representative_ids": [
+        "https://techstackups.com/articles/google-workspace-ai-agents-mcp"
+      ],
+      "score": 46.04459016393443,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email"
+    },
+    {
+      "candidate_ids": [
+        "http://ricapar.net/ClawDOS"
+      ],
+      "cluster_id": "cluster-2",
+      "representative_ids": [
+        "http://ricapar.net/ClawDOS"
+      ],
+      "score": 41.66285714285715,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "ClawDOS \u2013 An AI coding agent for DOS"
+    },
+    {
+      "candidate_ids": [
+        "https://spectrum.ieee.org/epic-games-unreal-engine-ai"
+      ],
+      "cluster_id": "cluster-3",
+      "representative_ids": [
+        "https://spectrum.ieee.org/epic-games-unreal-engine-ai"
+      ],
+      "score": 41.180281690140845,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "Epic Games Turns to AI Coding for the Unreal Engine"
+    },
+    {
+      "candidate_ids": [
+        "https://protocolis.co/paper"
+      ],
+      "cluster_id": "cluster-4",
+      "representative_ids": [
+        "https://protocolis.co/paper"
+      ],
+      "score": 39.02283582089552,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "Compiling web applications into verified operations for AI agents"
+    },
+    {
+      "candidate_ids": [
+        "https://ethanflow.com/writing/what-broke-ai-agent-team"
+      ],
+      "cluster_id": "cluster-5",
+      "representative_ids": [
+        "https://ethanflow.com/writing/what-broke-ai-agent-team"
+      ],
+      "score": 38.82806451612903,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "What broke in 27 days of running a team of AI agents on real work"
+    },
+    {
+      "candidate_ids": [
+        "https://jurajb.dev/coding-agents-mostly-waiting"
+      ],
+      "cluster_id": "cluster-6",
+      "representative_ids": [
+        "https://jurajb.dev/coding-agents-mostly-waiting"
+      ],
+      "score": 38.5965625,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "My AI coding agents spend most of their time waiting"
+    },
+    {
+      "candidate_ids": [
+        "https://kudelskisecurity.com/research/sandboxing-coding-agents"
+      ],
+      "cluster_id": "cluster-7",
+      "representative_ids": [
+        "https://kudelskisecurity.com/research/sandboxing-coding-agents"
+      ],
+      "score": 38.17696969696969,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell"
+    },
+    {
+      "candidate_ids": [
+        "https://github.com/HarsH-1877/Dev-Mem"
+      ],
+      "cluster_id": "cluster-8",
+      "representative_ids": [
+        "https://github.com/HarsH-1877/Dev-Mem"
+      ],
+      "score": 37.13206349206349,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI coding agents"
+    },
+    {
+      "candidate_ids": [
+        "https://aide.app/blog/self-improving-ai-agents"
+      ],
+      "cluster_id": "cluster-9",
+      "representative_ids": [
+        "https://aide.app/blog/self-improving-ai-agents"
+      ],
+      "score": 36.35153846153846,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "We built self-improving AI agents for customer service"
+    },
+    {
+      "candidate_ids": [
+        "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
+      ],
+      "cluster_id": "cluster-10",
+      "representative_ids": [
+        "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
+      ],
+      "score": 35.45579710144927,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "Google mandates MCP for AI agents accessing Workspace and restricts direct API"
+    },
+    {
+      "candidate_ids": [
+        "https://superlogical.com/updates/public-testing-beginning"
+      ],
+      "cluster_id": "cluster-11",
+      "representative_ids": [
+        "https://superlogical.com/updates/public-testing-beginning"
+      ],
+      "score": 35.299117647058814,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents"
+    },
+    {
+      "candidate_ids": [
+        "https://claude.com/resources/articles/zero-trust-for-ai-agents"
+      ],
+      "cluster_id": "cluster-12",
+      "representative_ids": [
+        "https://claude.com/resources/articles/zero-trust-for-ai-agents"
+      ],
+      "score": 34.25805555555556,
+      "sources": [
+        "hackernews"
+      ],
+      "title": "Zero Trust for AI Agents"
+    }
+  ],
+  "errors_by_source": {
+    "github": "GitHub unauthenticated request returned no data (anon rate limit or unprocessable query; set GITHUB_TOKEN or run gh auth login)",
+    "reddit": "no path served; search skipped-cached; brave throttled; ddg throttled; startpage throttled"
+  },
+  "freshness_verdicts": [],
+  "generated_at": "2026-11-26T17:45:57.887390+00:00",
+  "items_by_source": {
+    "github": [],
+    "hackernews": [
+      {
+        "author": "ritzaco",
+        "body": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email\nAt Fastmail we believe it's your data, so up to you what you want to do with it and who you want to give access to. (Of course, you are also responsible for what your agents do.)\nOur MCP server continues to be available for all (no \"partner only\" tools), and if you want to do something even more pow... They are concerned about \"human confirmation\" in their request path, but MCP already has a primitive for exactly this: elicitation lets a server pause a tool call and ask the user to confirm before it proceeds. As a send message tool could be gated behind an elicitation, so making it partner-only se... I've been thinking about moving away from Google's infrastructure for quite some time.\nAre there any good alternatives for personal and business use cases (email/drive/docs)?\nI'd appreciate any advice.",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 107,
+          "points": 93
+        },
+        "engagement_score": 74,
+        "freshness": 100,
+        "item_id": "50653477",
+        "local_rank_score": 0.5579999999999999,
+        "local_relevance": 0.36,
+        "metadata": {
+          "comment_insights": [
+            "At Fastmail we believe it's your data, so up to you what you want to do with it and who you want to give access to",
+            "They are concerned about \"human confirmation\" in their request path, but MCP already has a primitive for exactly this: elicitation lets a server pause a tool call and ask the user to confirm before it",
+            "I've been thinking about moving away from Google's infrastructure for quite some time.",
+            "Well..",
+            "Wow"
+          ],
+          "hn_url": "https://news.ycombinator.com/item?id=50653477",
+          "top_comments": [
+            {
+              "author": "nmjenkins",
+              "date": "",
+              "excerpt": "At Fastmail we believe it's your data, so up to you what you want to do with it and who you want to give access to. (Of course, you are also responsible for what your agents do.)\nOur MCP server continues to be available for all (no \"partner only\" tools), and if you want to do something even more pow...",
+              "url": "https://news.ycombinator.com/item?id=50654101"
+            },
+            {
+              "author": "perdy",
+              "date": "",
+              "excerpt": "They are concerned about \"human confirmation\" in their request path, but MCP already has a primitive for exactly this: elicitation lets a server pause a tool call and ask the user to confirm before it proceeds. As a send message tool could be gated behind an elicitation, so making it partner-only se...",
+              "url": "https://news.ycombinator.com/item?id=50654225"
+            },
+            {
+              "author": "k9294",
+              "date": "",
+              "excerpt": "I've been thinking about moving away from Google's infrastructure for quite some time.\nAre there any good alternatives for personal and business use cases (email/drive/docs)?\nI'd appreciate any advice.",
+              "url": "https://news.ycombinator.com/item?id=50654039"
+            },
+            {
+              "author": "skeledrew",
+              "date": "",
+              "excerpt": "Well... just have a custom GMail app that can be used by agents. That's pretty much my goto pattern: build things that allow both human and agents to use them together. Any place that's anti-AI or similar will have to find a way to distinguish, which won't be possible if the agent use pattern is sim...",
+              "url": "https://news.ycombinator.com/item?id=50654452"
+            },
+            {
+              "author": "mattmight",
+              "date": "",
+              "excerpt": "Wow. What a slap in the face. This is enough to get me to rethink my entire decades-long relationship with Google.\nAre there any agent-friendly alternatives to Docs and Drive? Or do I need to create one?",
+              "url": "https://news.ycombinator.com/item?id=50654042"
+            }
+          ]
+        },
+        "published_at": "2026-11-26",
+        "relevance_hint": 0.89,
+        "snippet": "At Fastmail we believe it's your data, so up to you what you want to do with it and who you want to give access to. (Of course, you are also responsible for what your agents do.) Our MCP server continues to be available for all (no \"partner only\" tools), and if you want to do something even more pow... They are concerned about \"human confirmation\" in their request path, but MCP already has a primitive for exactly this: elicitation lets a server pause a tool call and ask the user to confirm before it proceeds. As a send message tool could be gated behind an elicitation, so making it partner-only se... I've been thinking about moving away from Google's...",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+        "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+        "why_relevant": "HN story about Google Will Make AI Agents Use Its MCP Servers. The Gmail On"
+      },
+      {
+        "author": "ethan-ys",
+        "body": "What broke in 27 days of running a team of AI agents on real work",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 3,
+          "points": 5
+        },
+        "engagement_score": 26,
+        "freshness": 100,
+        "item_id": "50654863",
+        "local_rank_score": 0.51,
+        "local_relevance": 0.36,
+        "metadata": {
+          "comment_insights": [],
+          "hn_url": "https://news.ycombinator.com/item?id=50654863",
+          "top_comments": []
+        },
+        "published_at": "2026-11-26",
+        "relevance_hint": 0.66,
+        "snippet": "What broke in 27 days of running a team of AI agents on real work",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "What broke in 27 days of running a team of AI agents on real work",
+        "url": "https://ethanflow.com/writing/what-broke-ai-agent-team/",
+        "why_relevant": "HN story about What broke in 27 days of running a team of AI agents on real"
+      },
+      {
+        "author": "HarsH_1877",
+        "body": "Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI coding agents",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0,
+          "points": 3
+        },
+        "engagement_score": 12,
+        "freshness": 100,
+        "item_id": "50657069",
+        "local_rank_score": 0.5025,
+        "local_relevance": 0.37,
+        "metadata": {
+          "comment_insights": [],
+          "hn_url": "https://news.ycombinator.com/item?id=50657069",
+          "top_comments": []
+        },
+        "published_at": "2026-11-26",
+        "relevance_hint": 0.97,
+        "snippet": "Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI coding agents",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI coding agents",
+        "url": "https://github.com/HarsH-1877/Dev-Mem",
+        "why_relevant": "HN story about Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI"
+      },
+      {
+        "author": "jurajbla",
+        "body": "My AI coding agents spend most of their time waiting",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0,
+          "points": 4
+        },
+        "engagement_score": 14,
+        "freshness": 74,
+        "item_id": "50614258",
+        "local_rank_score": 0.49800000000000005,
+        "local_relevance": 0.46,
+        "metadata": {
+          "comment_insights": [],
+          "hn_url": "https://news.ycombinator.com/item?id=50614258",
+          "top_comments": []
+        },
+        "published_at": "2026-11-23",
+        "relevance_hint": 0.99,
+        "snippet": "My AI coding agents spend most of their time waiting",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "My AI coding agents spend most of their time waiting",
+        "url": "https://jurajb.dev/coding-agents-mostly-waiting/",
+        "why_relevant": "HN story about My AI coding agents spend most of their time waiting"
+      },
+      {
+        "author": "ziyadb",
+        "body": "We built self-improving AI agents for customer service",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 1,
+          "points": 5
+        },
+        "engagement_score": 21,
+        "freshness": 100,
+        "item_id": "50655280",
+        "local_rank_score": 0.47900000000000004,
+        "local_relevance": 0.32,
+        "metadata": {
+          "comment_insights": [],
+          "hn_url": "https://news.ycombinator.com/item?id=50655280",
+          "top_comments": []
+        },
+        "published_at": "2026-11-26",
+        "relevance_hint": 0.64,
+        "snippet": "We built self-improving AI agents for customer service",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "We built self-improving AI agents for customer service",
+        "url": "https://aide.app/blog/self-improving-ai-agents",
+        "why_relevant": "HN story about We built self-improving AI agents for customer service"
+      },
+      {
+        "author": "spiridow",
+        "body": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 2,
+          "points": 13
+        },
+        "engagement_score": 31,
+        "freshness": 74,
+        "item_id": "50611099",
+        "local_rank_score": 0.46950000000000003,
+        "local_relevance": 0.39,
+        "metadata": {
+          "comment_insights": [],
+          "hn_url": "https://news.ycombinator.com/item?id=50611099",
+          "top_comments": []
+        },
+        "published_at": "2026-11-23",
+        "relevance_hint": 1.0,
+        "snippet": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
+        "url": "https://kudelskisecurity.com/research/sandboxing-coding-agents",
+        "why_relevant": "HN story about Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsa"
+      },
+      {
+        "author": "vahagnb",
+        "body": "Compiling web applications into verified operations for AI agents",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 14,
+          "points": 34
+        },
+        "engagement_score": 51,
+        "freshness": 82,
+        "item_id": "50632998",
+        "local_rank_score": 0.464,
+        "local_relevance": 0.32,
+        "metadata": {
+          "comment_insights": [],
+          "hn_url": "https://news.ycombinator.com/item?id=50632998",
+          "top_comments": []
+        },
+        "published_at": "2026-11-24",
+        "relevance_hint": 0.84,
+        "snippet": "Compiling web applications into verified operations for AI agents",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "Compiling web applications into verified operations for AI agents",
+        "url": "https://protocolis.co/paper/",
+        "why_relevant": "HN story about Compiling web applications into verified operations for AI a"
+      },
+      {
+        "author": "vismit2000",
+        "body": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0,
+          "points": 3
+        },
+        "engagement_score": 12,
+        "freshness": 74,
+        "item_id": "50610138",
+        "local_rank_score": 0.4505,
+        "local_relevance": 0.39,
+        "metadata": {
+          "comment_insights": [],
+          "hn_url": "https://news.ycombinator.com/item?id=50610138",
+          "top_comments": []
+        },
+        "published_at": "2026-11-23",
+        "relevance_hint": 0.96,
+        "snippet": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+        "url": "https://www.superlogical.com/updates/public-testing-beginning",
+        "why_relevant": "HN story about Rex: Hashimoto's New Terminal Emulator and Multiplexer for A"
+      },
+      {
+        "author": "flrngel",
+        "body": "Google mandates MCP for AI agents accessing Workspace and restricts direct API",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 3,
+          "points": 6
+        },
+        "engagement_score": 27,
+        "freshness": 91,
+        "item_id": "50637725",
+        "local_rank_score": 0.4495,
+        "local_relevance": 0.3,
+        "metadata": {
+          "comment_insights": [],
+          "hn_url": "https://news.ycombinator.com/item?id=50637725",
+          "top_comments": []
+        },
+        "published_at": "2026-11-25",
+        "relevance_hint": 0.72,
+        "snippet": "Google mandates MCP for AI agents accessing Workspace and restricts direct API",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "Google mandates MCP for AI agents accessing Workspace and restricts direct API",
+        "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+        "why_relevant": "HN story about Google mandates MCP for AI agents accessing Workspace and re"
+      },
+      {
+        "author": "Ricapar",
+        "body": "ClawDOS \u2013 An AI coding agent for DOS\nSeriously speaking, I feel the market is sorely lacking an Agent for the large number of existing devices running WinXP, Win7, and the like.\nNot for developing on them, but for all kinds of debugging work it would be very useful; nowadays I'm used to just directing an Agent for everything. It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :) I wonder how far people could take DOS with today's knowledge.",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 53,
+          "points": 176
+        },
+        "engagement_score": 75,
+        "freshness": 56,
+        "item_id": "50586292",
+        "local_rank_score": 0.449,
+        "local_relevance": 0.36,
+        "metadata": {
+          "comment_insights": [
+            "Seriously speaking, I feel the market is sorely lacking an Agent for the large number of existing devices running WinXP, Win7, and the like.",
+            "It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :)",
+            "I wonder how far people could take DOS with today's knowledge.",
+            "Thanks for this!",
+            "I'd like a freepascal, zig or odin coding agent that can run natively on a pentium3 with 1G ram natively on either cpu or gpu - on dos, freebsd or linux at > 10 t/s"
+          ],
+          "hn_url": "https://news.ycombinator.com/item?id=50586292",
+          "top_comments": [
+            {
+              "author": "linzhangrun",
+              "date": "",
+              "excerpt": "Seriously speaking, I feel the market is sorely lacking an Agent for the large number of existing devices running WinXP, Win7, and the like.\nNot for developing on them, but for all kinds of debugging work it would be very useful; nowadays I'm used to just directing an Agent for everything.",
+              "url": "https://news.ycombinator.com/item?id=50586979"
+            },
+            {
+              "author": "Tiberium",
+              "date": "",
+              "excerpt": "It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :)",
+              "url": "https://news.ycombinator.com/item?id=50586705"
+            },
+            {
+              "author": "jnpnj",
+              "date": "",
+              "excerpt": "I wonder how far people could take DOS with today's knowledge.",
+              "url": "https://news.ycombinator.com/item?id=50588305"
+            },
+            {
+              "author": "zooloo99",
+              "date": "",
+              "excerpt": "Thanks for this!\nI spent a couple of hours this evening getting this up and working on my 1996 Toshiba Libretto 50CT subnotebook.\nRuns nice and zippy on a Pentium!\nI've left a GitHub issue with some notes and a couple of PRs with some bug fixes, hopefully they're useful for anyone else playing aroun...",
+              "url": "https://news.ycombinator.com/item?id=50627952"
+            },
+            {
+              "author": "fsiefken",
+              "date": "",
+              "excerpt": "I'd like a freepascal, zig or odin coding agent that can run natively on a pentium3 with 1G ram natively on either cpu or gpu - on dos, freebsd or linux at > 10 t/s. \ncan this conceivably be done and how?\nGemini says it can be done.\nI also think the ai compression algorithms focus on PPM, BWT or CM ...",
+              "url": "https://news.ycombinator.com/item?id=50589151"
+            }
+          ]
+        },
+        "published_at": "2026-11-21",
+        "relevance_hint": 1.0,
+        "snippet": "Seriously speaking, I feel the market is sorely lacking an Agent for the large number of existing devices running WinXP, Win7, and the like.\nNot for developing on them, but for all kinds of debugging work it would be very useful; nowadays I'm used to just directing an Agent for everything. It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :) I wonder how far people could take DOS with today's knowledge.",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "ClawDOS \u2013 An AI coding agent for DOS",
+        "url": "http://ricapar.net/ClawDOS/",
+        "why_relevant": "HN story about ClawDOS \u2013 An AI coding agent for DOS"
+      },
+      {
+        "author": "rbanffy",
+        "body": "Epic Games Turns to AI Coding for the Unreal Engine\nAs much as epic seems to like AI coding, they are still failing at the basics. I develop games with them, and know other devs who also do, all of us using AI extensively. None of us use the official unreal engine MCPs and similar tools, because they are simply almost useless. We all run our own, and... Start with fixing basic problems with the engine that show up in almost every game that utilizes it.\nI think the launch of GTA VI shows the value in having your own engine. I don\u2019t believe that game would have been possible to make with Unreal in its current form, even with a small army working on i... I recently spent a couple days making a music video inside Godot engine using Claude, and in the end it was a perfect implementation of the vision I had in my head, but it also gave me a weird feeling. Is it MY art? It doesn't feel right, so I tossed out the project and I'm not releasing it.\nI will ...",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 61,
+          "points": 58
+        },
+        "engagement_score": 66,
+        "freshness": 48,
+        "item_id": "50573681",
+        "local_rank_score": 0.446,
+        "local_relevance": 0.4,
+        "metadata": {
+          "comment_insights": [
+            "As much as epic seems to like AI coding, they are still failing at the basics",
+            "Start with fixing basic problems with the engine that show up in almost every game that utilizes it.",
+            "I recently spent a couple days making a music video inside Godot engine using Claude, and in the end it was a perfect implementation of the vision I had in my head, but it also gave me a weird feeling",
+            "I've stopped consuming new media...pretty much anything after 2023 unless it's verifiable anti-AI",
+            "As an experiment I am vibe coding a 3d engine where I try to implement things used in AAA games without ever looking at the code"
+          ],
+          "hn_url": "https://news.ycombinator.com/item?id=50573681",
+          "top_comments": [
+            {
+              "author": "vblanco",
+              "date": "",
+              "excerpt": "As much as epic seems to like AI coding, they are still failing at the basics. I develop games with them, and know other devs who also do, all of us using AI extensively. None of us use the official unreal engine MCPs and similar tools, because they are simply almost useless. We all run our own, and...",
+              "url": "https://news.ycombinator.com/item?id=50575474"
+            },
+            {
+              "author": "Grombobulous",
+              "date": "",
+              "excerpt": "Start with fixing basic problems with the engine that show up in almost every game that utilizes it.\nI think the launch of GTA VI shows the value in having your own engine. I don\u2019t believe that game would have been possible to make with Unreal in its current form, even with a small army working on i...",
+              "url": "https://news.ycombinator.com/item?id=50574897"
+            },
+            {
+              "author": "_spduchamp",
+              "date": "",
+              "excerpt": "I recently spent a couple days making a music video inside Godot engine using Claude, and in the end it was a perfect implementation of the vision I had in my head, but it also gave me a weird feeling. Is it MY art? It doesn't feel right, so I tossed out the project and I'm not releasing it.\nI will ...",
+              "url": "https://news.ycombinator.com/item?id=50575571"
+            },
+            {
+              "author": "bemtevi",
+              "date": "",
+              "excerpt": "I've stopped consuming new media...pretty much anything after 2023 unless it's verifiable anti-AI. Luckily there are a LOT of games out there that are AI-free, like ROMs of old console games and stuff. It's just no longer fun to experience something that another person (or group of people) didn't ma...",
+              "url": "https://news.ycombinator.com/item?id=50574862"
+            },
+            {
+              "author": "holoduke",
+              "date": "",
+              "excerpt": "As an experiment I am vibe coding a 3d engine where I try to implement things used in AAA games without ever looking at the code. The goals is to get GTA6 quality graphics. Its amazing what you can get already. But reality is that things are still very hard. For example a displacement effect like yo...",
+              "url": "https://news.ycombinator.com/item?id=50575195"
+            }
+          ]
+        },
+        "published_at": "2026-11-20",
+        "relevance_hint": 0.86,
+        "snippet": "As much as epic seems to like AI coding, they are still failing at the basics. I develop games with them, and know other devs who also do, all of us using AI extensively. None of us use the official unreal engine MCPs and similar tools, because they are simply almost useless. We all run our own, and... Start with fixing basic problems with the engine that show up in almost every game that utilizes it. I think the launch of GTA VI shows the value in having your own engine. I don\u2019t believe that game would have been possible to make with Unreal in its current form, even with a small army working on i... I recently spent a...",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "Epic Games Turns to AI Coding for the Unreal Engine",
+        "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai",
+        "why_relevant": "HN story about Epic Games Turns to AI Coding for the Unreal Engine"
+      },
+      {
+        "author": "7777777phil",
+        "body": "Zero Trust for AI Agents",
+        "container": "Hacker News",
+        "date_confidence": "high",
+        "engagement": {
+          "comments": 0,
+          "points": 6
+        },
+        "engagement_score": 17,
+        "freshness": 65,
+        "item_id": "50598527",
+        "local_rank_score": 0.42000000000000004,
+        "local_relevance": 0.37,
+        "metadata": {
+          "comment_insights": [],
+          "hn_url": "https://news.ycombinator.com/item?id=50598527",
+          "top_comments": []
+        },
+        "published_at": "2026-11-22",
+        "relevance_hint": 0.7,
+        "snippet": "Zero Trust for AI Agents",
+        "source": "hackernews",
+        "source_quality": 0.8,
+        "title": "Zero Trust for AI Agents",
+        "url": "https://claude.com/resources/articles/zero-trust-for-ai-agents",
+        "why_relevant": "HN story about Zero Trust for AI Agents"
+      }
+    ],
+    "polymarket": [],
+    "reddit": []
+  },
+  "library_context": [],
+  "provider_runtime": {
+    "planner_model": "deterministic",
+    "reasoning_provider": "local",
+    "rerank_model": "local-score"
+  },
+  "query_plan": {
+    "cluster_mode": "none",
+    "freshness_mode": "evergreen_ok",
+    "intent": "concept",
+    "jobs_queries": [],
+    "notes": [
+      "fallback-plan"
+    ],
+    "person_identity_anchors": [],
+    "person_run": false,
+    "raw_topic": "AI coding agents skills and tools",
+    "source_weights": {
+      "github": 0.25,
+      "hackernews": 0.25,
+      "polymarket": 0.25,
+      "reddit": 0.25
+    },
+    "subqueries": [
+      {
+        "label": "primary",
+        "ranking_query": "What recent evidence from the last 30 days is most relevant to AI coding agents skills and tools, especially about ai coding agents?",
+        "search_query": "ai coding agents",
+        "sources": [
+          "reddit",
+          "hackernews",
+          "github",
+          "polymarket"
+        ],
+        "weight": 1.0
+      }
+    ]
+  },
+  "range_from": "2026-11-19",
+  "range_to": "2026-11-26",
+  "ranked_candidates": [
+    {
+      "candidate_id": "https://techstackups.com/articles/google-workspace-ai-agents-mcp",
+      "cluster_id": "cluster-1",
+      "engagement": 74,
+      "explanation": "fallback-local-score",
+      "final_score": 46.04459016393443,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "50653477",
+      "local_relevance": 0.36,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50653477",
+            "native_rank": 1,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-11-19",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 1
+      },
+      "rerank_score": 33.2,
+      "rrf_score": 0.004098360655737705,
+      "snippet": "At Fastmail we believe it's your data, so up to you what you want to do with it and who you want to give access to. (Of course, you are also responsible for what your agents do.) Our MCP server continues to be available for all (no \"partner only\" tools), and if you want to do something even more pow... They are concerned about \"human confirmation\" in their request path, but MCP already has a primitive for exactly this: elicitation lets a server pause a tool call and ask the user to confirm before it proceeds. As a send message tool could be gated behind an elicitation, so making it partner-only se... I've been thinking about moving away from Google's...",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "ritzaco",
+          "body": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email\nAt Fastmail we believe it's your data, so up to you what you want to do with it and who you want to give access to. (Of course, you are also responsible for what your agents do.)\nOur MCP server continues to be available for all (no \"partner only\" tools), and if you want to do something even more pow... They are concerned about \"human confirmation\" in their request path, but MCP already has a primitive for exactly this: elicitation lets a server pause a tool call and ask the user to confirm before it proceeds. As a send message tool could be gated behind an elicitation, so making it partner-only se... I've been thinking about moving away from Google's infrastructure for quite some time.\nAre there any good alternatives for personal and business use cases (email/drive/docs)?\nI'd appreciate any advice.",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 107,
+            "points": 93
+          },
+          "engagement_score": 74,
+          "freshness": 100,
+          "item_id": "50653477",
+          "local_rank_score": 0.5579999999999999,
+          "local_relevance": 0.36,
+          "metadata": {
+            "comment_insights": [
+              "At Fastmail we believe it's your data, so up to you what you want to do with it and who you want to give access to",
+              "They are concerned about \"human confirmation\" in their request path, but MCP already has a primitive for exactly this: elicitation lets a server pause a tool call and ask the user to confirm before it",
+              "I've been thinking about moving away from Google's infrastructure for quite some time.",
+              "Well..",
+              "Wow"
+            ],
+            "hn_url": "https://news.ycombinator.com/item?id=50653477",
+            "top_comments": [
+              {
+                "author": "nmjenkins",
+                "date": "",
+                "excerpt": "At Fastmail we believe it's your data, so up to you what you want to do with it and who you want to give access to. (Of course, you are also responsible for what your agents do.)\nOur MCP server continues to be available for all (no \"partner only\" tools), and if you want to do something even more pow...",
+                "url": "https://news.ycombinator.com/item?id=50654101"
+              },
+              {
+                "author": "perdy",
+                "date": "",
+                "excerpt": "They are concerned about \"human confirmation\" in their request path, but MCP already has a primitive for exactly this: elicitation lets a server pause a tool call and ask the user to confirm before it proceeds. As a send message tool could be gated behind an elicitation, so making it partner-only se...",
+                "url": "https://news.ycombinator.com/item?id=50654225"
+              },
+              {
+                "author": "k9294",
+                "date": "",
+                "excerpt": "I've been thinking about moving away from Google's infrastructure for quite some time.\nAre there any good alternatives for personal and business use cases (email/drive/docs)?\nI'd appreciate any advice.",
+                "url": "https://news.ycombinator.com/item?id=50654039"
+              },
+              {
+                "author": "skeledrew",
+                "date": "",
+                "excerpt": "Well... just have a custom GMail app that can be used by agents. That's pretty much my goto pattern: build things that allow both human and agents to use them together. Any place that's anti-AI or similar will have to find a way to distinguish, which won't be possible if the agent use pattern is sim...",
+                "url": "https://news.ycombinator.com/item?id=50654452"
+              },
+              {
+                "author": "mattmight",
+                "date": "",
+                "excerpt": "Wow. What a slap in the face. This is enough to get me to rethink my entire decades-long relationship with Google.\nAre there any agent-friendly alternatives to Docs and Drive? Or do I need to create one?",
+                "url": "https://news.ycombinator.com/item?id=50654042"
+              }
+            ]
+          },
+          "published_at": "2026-11-26",
+          "relevance_hint": 0.89,
+          "snippet": "At Fastmail we believe it's your data, so up to you what you want to do with it and who you want to give access to. (Of course, you are also responsible for what your agents do.) Our MCP server continues to be available for all (no \"partner only\" tools), and if you want to do something even more pow... They are concerned about \"human confirmation\" in their request path, but MCP already has a primitive for exactly this: elicitation lets a server pause a tool call and ask the user to confirm before it proceeds. As a send message tool could be gated behind an elicitation, so making it partner-only se... I've been thinking about moving away from Google's...",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+          "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+          "why_relevant": "HN story about Google Will Make AI Agents Use Its MCP Servers. The Gmail On"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
+    },
+    {
+      "candidate_id": "http://ricapar.net/ClawDOS",
+      "cluster_id": "cluster-2",
+      "engagement": 75,
+      "explanation": "fallback-local-score",
+      "final_score": 41.66285714285715,
+      "freshness": 56,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "50586292",
+      "local_relevance": 0.36,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50586292",
+            "native_rank": 10,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-11-19",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 10
+      },
+      "rerank_score": 33.2,
+      "rrf_score": 0.0035714285714285713,
+      "snippet": "Seriously speaking, I feel the market is sorely lacking an Agent for the large number of existing devices running WinXP, Win7, and the like.\nNot for developing on them, but for all kinds of debugging work it would be very useful; nowadays I'm used to just directing an Agent for everything. It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :) I wonder how far people could take DOS with today's knowledge.",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "Ricapar",
+          "body": "ClawDOS \u2013 An AI coding agent for DOS\nSeriously speaking, I feel the market is sorely lacking an Agent for the large number of existing devices running WinXP, Win7, and the like.\nNot for developing on them, but for all kinds of debugging work it would be very useful; nowadays I'm used to just directing an Agent for everything. It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :) I wonder how far people could take DOS with today's knowledge.",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 53,
+            "points": 176
+          },
+          "engagement_score": 75,
+          "freshness": 56,
+          "item_id": "50586292",
+          "local_rank_score": 0.449,
+          "local_relevance": 0.36,
+          "metadata": {
+            "comment_insights": [
+              "Seriously speaking, I feel the market is sorely lacking an Agent for the large number of existing devices running WinXP, Win7, and the like.",
+              "It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :)",
+              "I wonder how far people could take DOS with today's knowledge.",
+              "Thanks for this!",
+              "I'd like a freepascal, zig or odin coding agent that can run natively on a pentium3 with 1G ram natively on either cpu or gpu - on dos, freebsd or linux at > 10 t/s"
+            ],
+            "hn_url": "https://news.ycombinator.com/item?id=50586292",
+            "top_comments": [
+              {
+                "author": "linzhangrun",
+                "date": "",
+                "excerpt": "Seriously speaking, I feel the market is sorely lacking an Agent for the large number of existing devices running WinXP, Win7, and the like.\nNot for developing on them, but for all kinds of debugging work it would be very useful; nowadays I'm used to just directing an Agent for everything.",
+                "url": "https://news.ycombinator.com/item?id=50586979"
+              },
+              {
+                "author": "Tiberium",
+                "date": "",
+                "excerpt": "It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :)",
+                "url": "https://news.ycombinator.com/item?id=50586705"
+              },
+              {
+                "author": "jnpnj",
+                "date": "",
+                "excerpt": "I wonder how far people could take DOS with today's knowledge.",
+                "url": "https://news.ycombinator.com/item?id=50588305"
+              },
+              {
+                "author": "zooloo99",
+                "date": "",
+                "excerpt": "Thanks for this!\nI spent a couple of hours this evening getting this up and working on my 1996 Toshiba Libretto 50CT subnotebook.\nRuns nice and zippy on a Pentium!\nI've left a GitHub issue with some notes and a couple of PRs with some bug fixes, hopefully they're useful for anyone else playing aroun...",
+                "url": "https://news.ycombinator.com/item?id=50627952"
+              },
+              {
+                "author": "fsiefken",
+                "date": "",
+                "excerpt": "I'd like a freepascal, zig or odin coding agent that can run natively on a pentium3 with 1G ram natively on either cpu or gpu - on dos, freebsd or linux at > 10 t/s. \ncan this conceivably be done and how?\nGemini says it can be done.\nI also think the ai compression algorithms focus on PPM, BWT or CM ...",
+                "url": "https://news.ycombinator.com/item?id=50589151"
+              }
+            ]
+          },
+          "published_at": "2026-11-21",
+          "relevance_hint": 1.0,
+          "snippet": "Seriously speaking, I feel the market is sorely lacking an Agent for the large number of existing devices running WinXP, Win7, and the like.\nNot for developing on them, but for all kinds of debugging work it would be very useful; nowadays I'm used to just directing an Agent for everything. It feels very cute and mischievous to start agents in unusual environments (DOS, Linux running on a feature phone, Windows 95, etc) and see how they react :) I wonder how far people could take DOS with today's knowledge.",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "ClawDOS \u2013 An AI coding agent for DOS",
+          "url": "http://ricapar.net/ClawDOS/",
+          "why_relevant": "HN story about ClawDOS \u2013 An AI coding agent for DOS"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "ClawDOS \u2013 An AI coding agent for DOS",
+      "url": "http://ricapar.net/ClawDOS/"
+    },
+    {
+      "candidate_id": "https://spectrum.ieee.org/epic-games-unreal-engine-ai",
+      "cluster_id": "cluster-3",
+      "engagement": 66,
+      "explanation": "fallback-local-score",
+      "final_score": 41.180281690140845,
+      "freshness": 48,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 0.0,
+      "item_id": "50573681",
+      "local_relevance": 0.4,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50573681",
+            "native_rank": 11,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-11-19",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 11
+      },
+      "rerank_score": 36.0,
+      "rrf_score": 0.0035211267605633804,
+      "snippet": "As much as epic seems to like AI coding, they are still failing at the basics. I develop games with them, and know other devs who also do, all of us using AI extensively. None of us use the official unreal engine MCPs and similar tools, because they are simply almost useless. We all run our own, and... Start with fixing basic problems with the engine that show up in almost every game that utilizes it. I think the launch of GTA VI shows the value in having your own engine. I don\u2019t believe that game would have been possible to make with Unreal in its current form, even with a small army working on i... I recently spent a...",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "rbanffy",
+          "body": "Epic Games Turns to AI Coding for the Unreal Engine\nAs much as epic seems to like AI coding, they are still failing at the basics. I develop games with them, and know other devs who also do, all of us using AI extensively. None of us use the official unreal engine MCPs and similar tools, because they are simply almost useless. We all run our own, and... Start with fixing basic problems with the engine that show up in almost every game that utilizes it.\nI think the launch of GTA VI shows the value in having your own engine. I don\u2019t believe that game would have been possible to make with Unreal in its current form, even with a small army working on i... I recently spent a couple days making a music video inside Godot engine using Claude, and in the end it was a perfect implementation of the vision I had in my head, but it also gave me a weird feeling. Is it MY art? It doesn't feel right, so I tossed out the project and I'm not releasing it.\nI will ...",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 61,
+            "points": 58
+          },
+          "engagement_score": 66,
+          "freshness": 48,
+          "item_id": "50573681",
+          "local_rank_score": 0.446,
+          "local_relevance": 0.4,
+          "metadata": {
+            "comment_insights": [
+              "As much as epic seems to like AI coding, they are still failing at the basics",
+              "Start with fixing basic problems with the engine that show up in almost every game that utilizes it.",
+              "I recently spent a couple days making a music video inside Godot engine using Claude, and in the end it was a perfect implementation of the vision I had in my head, but it also gave me a weird feeling",
+              "I've stopped consuming new media...pretty much anything after 2023 unless it's verifiable anti-AI",
+              "As an experiment I am vibe coding a 3d engine where I try to implement things used in AAA games without ever looking at the code"
+            ],
+            "hn_url": "https://news.ycombinator.com/item?id=50573681",
+            "top_comments": [
+              {
+                "author": "vblanco",
+                "date": "",
+                "excerpt": "As much as epic seems to like AI coding, they are still failing at the basics. I develop games with them, and know other devs who also do, all of us using AI extensively. None of us use the official unreal engine MCPs and similar tools, because they are simply almost useless. We all run our own, and...",
+                "url": "https://news.ycombinator.com/item?id=50575474"
+              },
+              {
+                "author": "Grombobulous",
+                "date": "",
+                "excerpt": "Start with fixing basic problems with the engine that show up in almost every game that utilizes it.\nI think the launch of GTA VI shows the value in having your own engine. I don\u2019t believe that game would have been possible to make with Unreal in its current form, even with a small army working on i...",
+                "url": "https://news.ycombinator.com/item?id=50574897"
+              },
+              {
+                "author": "_spduchamp",
+                "date": "",
+                "excerpt": "I recently spent a couple days making a music video inside Godot engine using Claude, and in the end it was a perfect implementation of the vision I had in my head, but it also gave me a weird feeling. Is it MY art? It doesn't feel right, so I tossed out the project and I'm not releasing it.\nI will ...",
+                "url": "https://news.ycombinator.com/item?id=50575571"
+              },
+              {
+                "author": "bemtevi",
+                "date": "",
+                "excerpt": "I've stopped consuming new media...pretty much anything after 2023 unless it's verifiable anti-AI. Luckily there are a LOT of games out there that are AI-free, like ROMs of old console games and stuff. It's just no longer fun to experience something that another person (or group of people) didn't ma...",
+                "url": "https://news.ycombinator.com/item?id=50574862"
+              },
+              {
+                "author": "holoduke",
+                "date": "",
+                "excerpt": "As an experiment I am vibe coding a 3d engine where I try to implement things used in AAA games without ever looking at the code. The goals is to get GTA6 quality graphics. Its amazing what you can get already. But reality is that things are still very hard. For example a displacement effect like yo...",
+                "url": "https://news.ycombinator.com/item?id=50575195"
+              }
+            ]
+          },
+          "published_at": "2026-11-20",
+          "relevance_hint": 0.86,
+          "snippet": "As much as epic seems to like AI coding, they are still failing at the basics. I develop games with them, and know other devs who also do, all of us using AI extensively. None of us use the official unreal engine MCPs and similar tools, because they are simply almost useless. We all run our own, and... Start with fixing basic problems with the engine that show up in almost every game that utilizes it. I think the launch of GTA VI shows the value in having your own engine. I don\u2019t believe that game would have been possible to make with Unreal in its current form, even with a small army working on i... I recently spent a...",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "Epic Games Turns to AI Coding for the Unreal Engine",
+          "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai",
+          "why_relevant": "HN story about Epic Games Turns to AI Coding for the Unreal Engine"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Epic Games Turns to AI Coding for the Unreal Engine",
+      "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai"
+    },
+    {
+      "candidate_id": "https://protocolis.co/paper",
+      "cluster_id": "cluster-4",
+      "engagement": 51,
+      "explanation": "fallback-local-score",
+      "final_score": 39.02283582089552,
+      "freshness": 82,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 20.35,
+      "item_id": "50632998",
+      "local_relevance": 0.32,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50632998",
+            "native_rank": 7,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-11-19",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 7
+      },
+      "rerank_score": 30.4,
+      "rrf_score": 0.0037313432835820895,
+      "snippet": "Compiling web applications into verified operations for AI agents",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "vahagnb",
+          "body": "Compiling web applications into verified operations for AI agents",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 14,
+            "points": 34
+          },
+          "engagement_score": 51,
+          "freshness": 82,
+          "item_id": "50632998",
+          "local_rank_score": 0.464,
+          "local_relevance": 0.32,
+          "metadata": {
+            "comment_insights": [],
+            "hn_url": "https://news.ycombinator.com/item?id=50632998",
+            "top_comments": []
+          },
+          "published_at": "2026-11-24",
+          "relevance_hint": 0.84,
+          "snippet": "Compiling web applications into verified operations for AI agents",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "Compiling web applications into verified operations for AI agents",
+          "url": "https://protocolis.co/paper/",
+          "why_relevant": "HN story about Compiling web applications into verified operations for AI a"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Compiling web applications into verified operations for AI agents",
+      "url": "https://protocolis.co/paper/"
+    },
+    {
+      "candidate_id": "https://ethanflow.com/writing/what-broke-ai-agent-team",
+      "cluster_id": "cluster-5",
+      "engagement": 26,
+      "explanation": "fallback-local-score",
+      "final_score": 38.82806451612903,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 20.35,
+      "item_id": "50654863",
+      "local_relevance": 0.36,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50654863",
+            "native_rank": 2,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-11-19",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 2
+      },
+      "rerank_score": 33.2,
+      "rrf_score": 0.004032258064516129,
+      "snippet": "What broke in 27 days of running a team of AI agents on real work",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "ethan-ys",
+          "body": "What broke in 27 days of running a team of AI agents on real work",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 3,
+            "points": 5
+          },
+          "engagement_score": 26,
+          "freshness": 100,
+          "item_id": "50654863",
+          "local_rank_score": 0.51,
+          "local_relevance": 0.36,
+          "metadata": {
+            "comment_insights": [],
+            "hn_url": "https://news.ycombinator.com/item?id=50654863",
+            "top_comments": []
+          },
+          "published_at": "2026-11-26",
+          "relevance_hint": 0.66,
+          "snippet": "What broke in 27 days of running a team of AI agents on real work",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "What broke in 27 days of running a team of AI agents on real work",
+          "url": "https://ethanflow.com/writing/what-broke-ai-agent-team/",
+          "why_relevant": "HN story about What broke in 27 days of running a team of AI agents on real"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "What broke in 27 days of running a team of AI agents on real work",
+      "url": "https://ethanflow.com/writing/what-broke-ai-agent-team/"
+    },
+    {
+      "candidate_id": "https://jurajb.dev/coding-agents-mostly-waiting",
+      "cluster_id": "cluster-6",
+      "engagement": 14,
+      "explanation": "fallback-local-score",
+      "final_score": 38.5965625,
+      "freshness": 74,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 14.25,
+      "item_id": "50614258",
+      "local_relevance": 0.46,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50614258",
+            "native_rank": 4,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-11-19",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 4
+      },
+      "rerank_score": 40.199999999999996,
+      "rrf_score": 0.00390625,
+      "snippet": "My AI coding agents spend most of their time waiting",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "jurajbla",
+          "body": "My AI coding agents spend most of their time waiting",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0,
+            "points": 4
+          },
+          "engagement_score": 14,
+          "freshness": 74,
+          "item_id": "50614258",
+          "local_rank_score": 0.49800000000000005,
+          "local_relevance": 0.46,
+          "metadata": {
+            "comment_insights": [],
+            "hn_url": "https://news.ycombinator.com/item?id=50614258",
+            "top_comments": []
+          },
+          "published_at": "2026-11-23",
+          "relevance_hint": 0.99,
+          "snippet": "My AI coding agents spend most of their time waiting",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "My AI coding agents spend most of their time waiting",
+          "url": "https://jurajb.dev/coding-agents-mostly-waiting/",
+          "why_relevant": "HN story about My AI coding agents spend most of their time waiting"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "My AI coding agents spend most of their time waiting",
+      "url": "https://jurajb.dev/coding-agents-mostly-waiting/"
+    },
+    {
+      "candidate_id": "https://kudelskisecurity.com/research/sandboxing-coding-agents",
+      "cluster_id": "cluster-7",
+      "engagement": 31,
+      "explanation": "fallback-local-score",
+      "final_score": 38.17696969696969,
+      "freshness": 74,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 6.1499999999999995,
+      "item_id": "50611099",
+      "local_relevance": 0.39,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50611099",
+            "native_rank": 6,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-11-19",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 6
+      },
+      "rerank_score": 35.3,
+      "rrf_score": 0.003787878787878788,
+      "snippet": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "spiridow",
+          "body": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 2,
+            "points": 13
+          },
+          "engagement_score": 31,
+          "freshness": 74,
+          "item_id": "50611099",
+          "local_rank_score": 0.46950000000000003,
+          "local_relevance": 0.39,
+          "metadata": {
+            "comment_insights": [],
+            "hn_url": "https://news.ycombinator.com/item?id=50611099",
+            "top_comments": []
+          },
+          "published_at": "2026-11-23",
+          "relevance_hint": 1.0,
+          "snippet": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
+          "url": "https://kudelskisecurity.com/research/sandboxing-coding-agents",
+          "why_relevant": "HN story about Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsa"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
+      "url": "https://kudelskisecurity.com/research/sandboxing-coding-agents"
+    },
+    {
+      "candidate_id": "https://github.com/HarsH-1877/Dev-Mem",
+      "cluster_id": "cluster-8",
+      "engagement": 12,
+      "explanation": "fallback-local-score",
+      "final_score": 37.13206349206349,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 7.65,
+      "item_id": "50657069",
+      "local_relevance": 0.37,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50657069",
+            "native_rank": 3,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-11-19",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 3
+      },
+      "rerank_score": 33.9,
+      "rrf_score": 0.003968253968253968,
+      "snippet": "Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI coding agents",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "HarsH_1877",
+          "body": "Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI coding agents",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0,
+            "points": 3
+          },
+          "engagement_score": 12,
+          "freshness": 100,
+          "item_id": "50657069",
+          "local_rank_score": 0.5025,
+          "local_relevance": 0.37,
+          "metadata": {
+            "comment_insights": [],
+            "hn_url": "https://news.ycombinator.com/item?id=50657069",
+            "top_comments": []
+          },
+          "published_at": "2026-11-26",
+          "relevance_hint": 0.97,
+          "snippet": "Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI coding agents",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI coding agents",
+          "url": "https://github.com/HarsH-1877/Dev-Mem",
+          "why_relevant": "HN story about Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Show HN: Dev-Mem \u2013 Local-first SQLite knowledge graph for AI coding agents",
+      "url": "https://github.com/HarsH-1877/Dev-Mem"
+    },
+    {
+      "candidate_id": "https://aide.app/blog/self-improving-ai-agents",
+      "cluster_id": "cluster-9",
+      "engagement": 21,
+      "explanation": "fallback-local-score",
+      "final_score": 36.35153846153846,
+      "freshness": 100,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 13.65,
+      "item_id": "50655280",
+      "local_relevance": 0.32,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50655280",
+            "native_rank": 5,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-11-19",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 5
+      },
+      "rerank_score": 30.4,
+      "rrf_score": 0.0038461538461538464,
+      "snippet": "We built self-improving AI agents for customer service",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "ziyadb",
+          "body": "We built self-improving AI agents for customer service",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 1,
+            "points": 5
+          },
+          "engagement_score": 21,
+          "freshness": 100,
+          "item_id": "50655280",
+          "local_rank_score": 0.47900000000000004,
+          "local_relevance": 0.32,
+          "metadata": {
+            "comment_insights": [],
+            "hn_url": "https://news.ycombinator.com/item?id=50655280",
+            "top_comments": []
+          },
+          "published_at": "2026-11-26",
+          "relevance_hint": 0.64,
+          "snippet": "We built self-improving AI agents for customer service",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "We built self-improving AI agents for customer service",
+          "url": "https://aide.app/blog/self-improving-ai-agents",
+          "why_relevant": "HN story about We built self-improving AI agents for customer service"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "We built self-improving AI agents for customer service",
+      "url": "https://aide.app/blog/self-improving-ai-agents"
+    },
+    {
+      "candidate_id": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+      "cluster_id": "cluster-10",
+      "engagement": 27,
+      "explanation": "fallback-local-score",
+      "final_score": 35.45579710144927,
+      "freshness": 91,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 6.45,
+      "item_id": "50637725",
+      "local_relevance": 0.3,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50637725",
+            "native_rank": 9,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-11-19",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 9
+      },
+      "rerank_score": 29.0,
+      "rrf_score": 0.0036231884057971015,
+      "snippet": "Google mandates MCP for AI agents accessing Workspace and restricts direct API",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "flrngel",
+          "body": "Google mandates MCP for AI agents accessing Workspace and restricts direct API",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 3,
+            "points": 6
+          },
+          "engagement_score": 27,
+          "freshness": 91,
+          "item_id": "50637725",
+          "local_rank_score": 0.4495,
+          "local_relevance": 0.3,
+          "metadata": {
+            "comment_insights": [],
+            "hn_url": "https://news.ycombinator.com/item?id=50637725",
+            "top_comments": []
+          },
+          "published_at": "2026-11-25",
+          "relevance_hint": 0.72,
+          "snippet": "Google mandates MCP for AI agents accessing Workspace and restricts direct API",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "Google mandates MCP for AI agents accessing Workspace and restricts direct API",
+          "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+          "why_relevant": "HN story about Google mandates MCP for AI agents accessing Workspace and re"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Google mandates MCP for AI agents accessing Workspace and restricts direct API",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html"
+    },
+    {
+      "candidate_id": "https://superlogical.com/updates/public-testing-beginning",
+      "cluster_id": "cluster-11",
+      "engagement": 12,
+      "explanation": "fallback-local-score",
+      "final_score": 35.299117647058814,
+      "freshness": 74,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 7.35,
+      "item_id": "50610138",
+      "local_relevance": 0.39,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50610138",
+            "native_rank": 8,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-11-19",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 8
+      },
+      "rerank_score": 35.3,
+      "rrf_score": 0.003676470588235294,
+      "snippet": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "vismit2000",
+          "body": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0,
+            "points": 3
+          },
+          "engagement_score": 12,
+          "freshness": 74,
+          "item_id": "50610138",
+          "local_rank_score": 0.4505,
+          "local_relevance": 0.39,
+          "metadata": {
+            "comment_insights": [],
+            "hn_url": "https://news.ycombinator.com/item?id=50610138",
+            "top_comments": []
+          },
+          "published_at": "2026-11-23",
+          "relevance_hint": 0.96,
+          "snippet": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+          "url": "https://www.superlogical.com/updates/public-testing-beginning",
+          "why_relevant": "HN story about Rex: Hashimoto's New Terminal Emulator and Multiplexer for A"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+      "url": "https://www.superlogical.com/updates/public-testing-beginning"
+    },
+    {
+      "candidate_id": "https://claude.com/resources/articles/zero-trust-for-ai-agents",
+      "cluster_id": "cluster-12",
+      "engagement": 17,
+      "explanation": "fallback-local-score",
+      "final_score": 34.25805555555556,
+      "freshness": 65,
+      "fun_explanation": "heuristic-fallback",
+      "fun_score": 22.65,
+      "item_id": "50598527",
+      "local_relevance": 0.37,
+      "metadata": {
+        "provenance": [
+          {
+            "item_id": "50598527",
+            "native_rank": 12,
+            "source": "hackernews",
+            "subquery_label": "primary"
+          }
+        ],
+        "range_from": "2026-11-19",
+        "range_to": "2026-11-26",
+        "rerank_provenance": "fallback"
+      },
+      "native_ranks": {
+        "primary:hackernews": 12
+      },
+      "rerank_score": 33.9,
+      "rrf_score": 0.003472222222222222,
+      "snippet": "Zero Trust for AI Agents",
+      "source": "hackernews",
+      "source_items": [
+        {
+          "author": "7777777phil",
+          "body": "Zero Trust for AI Agents",
+          "container": "Hacker News",
+          "date_confidence": "high",
+          "engagement": {
+            "comments": 0,
+            "points": 6
+          },
+          "engagement_score": 17,
+          "freshness": 65,
+          "item_id": "50598527",
+          "local_rank_score": 0.42000000000000004,
+          "local_relevance": 0.37,
+          "metadata": {
+            "comment_insights": [],
+            "hn_url": "https://news.ycombinator.com/item?id=50598527",
+            "top_comments": []
+          },
+          "published_at": "2026-11-22",
+          "relevance_hint": 0.7,
+          "snippet": "Zero Trust for AI Agents",
+          "source": "hackernews",
+          "source_quality": 0.8,
+          "title": "Zero Trust for AI Agents",
+          "url": "https://claude.com/resources/articles/zero-trust-for-ai-agents",
+          "why_relevant": "HN story about Zero Trust for AI Agents"
+        }
+      ],
+      "source_quality": 0.8,
+      "sources": [
+        "hackernews"
+      ],
+      "subquery_labels": [
+        "primary"
+      ],
+      "title": "Zero Trust for AI Agents",
+      "url": "https://claude.com/resources/articles/zero-trust-for-ai-agents"
+    }
+  ],
+  "source_status": {
+    "github": {
+      "at": "2026-11-26T17:45:57.878183Z",
+      "attempted": true,
+      "detail": "GitHub unauthenticated request returned no data (anon rate limit or unprocessable query; set GITHUB_TOKEN or run gh auth login)",
+      "fix_hint": "doctor",
+      "items_returned": 0,
+      "source": "github",
+      "state": "rate-limited"
+    },
+    "hackernews": {
+      "at": "2026-11-26T17:45:56.226239Z",
+      "attempted": true,
+      "items_returned": 12,
+      "source": "hackernews",
+      "state": "ok"
+    },
+    "polymarket": {
+      "at": "2026-11-26T17:45:54.999803Z",
+      "attempted": true,
+      "items_returned": 0,
+      "source": "polymarket",
+      "state": "no-results"
+    },
+    "reddit": {
+      "at": "2026-11-26T17:45:57.830797Z",
+      "attempted": true,
+      "detail": "no path served; search skipped-cached; brave throttled; ddg throttled; startpage throttled",
+      "fix_hint": "doctor",
+      "items_returned": 0,
+      "source": "reddit",
+      "state": "unreachable"
+    }
+  },
+  "topic": "AI coding agents skills and tools",
+  "warnings": [
+    "Top evidence is highly concentrated in one source.",
+    "Some sources failed: github, reddit"
+  ]
+}

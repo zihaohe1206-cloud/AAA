@@ -1,0 +1,20 @@
+{
+  "bundle_id": "26b25ee7dbc636b3",
+  "judgments": [
+    {"id":"n1","name":"LLM agent vendor incentives","junk":false,"worthiness":30},
+    {"id":"n2","name":"GLM-5.4 coding model","junk":false,"worthiness":90},
+    {"id":"n3","name":"Sber GigaChat 4","junk":false,"worthiness":70},
+    {"id":"n4","name":"Google Cogentic research papers","junk":false,"worthiness":75},
+    {"id":"n5","name":"Hosted coding model trust","junk":false,"worthiness":25},
+    {"id":"n6","name":"Interview coaching prompt","junk":true,"worthiness":0},
+    {"id":"n7","name":"Tiiny Pocket local inference","junk":false,"worthiness":30},
+    {"id":"n8","name":"Claude and Codex preferences","junk":true,"worthiness":10},
+    {"id":"n9","name":"Coding model effort levels","junk":true,"worthiness":10},
+    {"id":"n10","name":"Small language model recommendations","junk":true,"worthiness":0},
+    {"id":"n11","name":"Grok Claude and Codex roles","junk":false,"worthiness":25},
+    {"id":"n12","name":"Prompt and skills manager idea","junk":true,"worthiness":0},
+    {"id":"n13","name":"Prompt engineering discussion","junk":true,"worthiness":0},
+    {"id":"n14","name":"Cloud model privacy speculation","junk":true,"worthiness":0},
+    {"id":"n15","name":"Support agent prompt adjustments","junk":false,"worthiness":15}
+  ]
+}

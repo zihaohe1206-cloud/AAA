@@ -1,0 +1,9 @@
+{
+  "bundle_id": "26b25ee7dbc636b3",
+  "angles": [
+    {"id":"n2","podcast":"What does a loop transformer change for a team using an agent on real code?","x_article":"Separate the GLM-5.4 architecture announcement from the evidence needed to reproduce coding results."},
+    {"id":"n4","podcast":"How much of the Cogentic workflow can an outside reader reconstruct from the six public papers?","x_article":"Google's Cogentic papers make the math inspectable; reproducing the agent workflow is a separate question."},
+    {"id":"n3","podcast":"How much does the difference between 4B and 41B active parameters matter on a developer's own machine?","x_article":"The smaller GigaChat 4 checkpoint is the practical starting point if its model card confirms a supported runtime."},
+    {"id":"n1","podcast":"What can an agent user actually observe about who controls its choices?","x_article":"A high-engagement essay about agent incentives and unrelated Show HN projects illustrate how a broad topic can drift."}
+  ]
+}

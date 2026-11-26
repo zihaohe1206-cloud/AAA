@@ -1,0 +1,33 @@
+Judged discovery resume: 4 topics cleared the floor (bundle_id 26b25ee7dbc636b3).
+Pending report: C:\Users\18316\Desktop\AAA\experiments\last30days\out\engine\discover-pending.json
+
+Angle inputs by nomination id:
+{
+  "n2": {
+    "name": "GLM-5.4 coding model",
+    "titles": "GLM-5.4: Toward generalized coding with our first loop transformer; GLM 5.4; GLM-5.4 is now available to all GLM Coding Plan users",
+    "top_comment": "\"This is a really strange announcement. There's no accompanying benchmarks, no model card, no demo video, no webpage. Just a brief announcement on X that it's now available on their coding plan.\" - tristanj",
+    "engagement": "1,697 native interactions across github and hackernews"
+  },
+  "n4": {
+    "name": "Google Cogentic research papers",
+    "titles": "Google releases Cogentic papers on integer factorization, discrete logs and more; Google workers tell their employer not to punish schools that don't want AI; OpenRouter users spent more $ on models from Google than OpenAI last week",
+    "top_comment": "\"There are rumors about, from credible people, that this is the tip of something bigger: https://x.com/aran_nayebi/status/2125596838120046846\" - fidotron",
+    "engagement": "1,402 native interactions across github and hackernews"
+  },
+  "n3": {
+    "name": "Sber GigaChat 4",
+    "titles": "Sber, Russia's largest bank, has released GigaChat 4, both 708B-A41B and 37B-A4B.",
+    "top_comment": "",
+    "engagement": "430 native interactions across reddit"
+  },
+  "n1": {
+    "name": "LLM agent vendor incentives",
+    "titles": "Show HN: I built a game where you are an LLM's subagent; Stop paying an LLM to re-plan the same agent task every day",
+    "top_comment": "\"I like the idea of this! I can't see the plot in yours (beyond Dan's home folder risks).\nPerhaps there's a version of this where it becomes clear from the files/ agent tasks that you're covering...\" - hiisukun",
+    "engagement": "458 native interactions across hackernews"
+  }
+}
+
+Write the angles file (leg 3): {"bundle_id": "26b25ee7dbc636b3", "angles": [{"id": "n1", "podcast": "<one-sentence hook>", "x_article": "<one-sentence hook>"}, ...]} - one row per topic id above.
+Then finalize with: --discover --finalize --angles <path>.

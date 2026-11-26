@@ -1,0 +1,79 @@
+🌐 last30days · AI coding agents skills and tools · Nov 19 to Nov 26, 2026 · v4.6.0
+
+# Trending discovery: AI coding agents skills and tools
+
+Window: 2026-11-19 to 2026-11-26
+Feeds: reddit, hackernews
+
+## 1. GLM-5.4 coding model
+
+**Momentum:** New this week · velocity 1,466.94 · confirmed across 2 sources
+
+8 evidence items on github and hackernews generated 1,697 native interactions. GLM-5.4: Toward generalized coding with our first loop transformer
+
+**Community voice:** "This is a really strange announcement. There's no accompanying benchmarks, no model card, no demo video, no webpage. Just a brief announcement on X that it's now available on their coding plan." - tristanj
+
+**Podcast angle:** What does a loop transformer change for a team using an agent on real code?
+
+**X article angle:** Separate the GLM-5.4 architecture announcement from the evidence needed to reproduce coding results.
+
+**Evidence:** GitHub: comments 7, reactions 4 · Hacker News: comments 410, points 1,276
+
+**Research next:** `/last30days "GLM-5.4 coding model"`
+
+## 2. Google Cogentic research papers
+
+**Momentum:** New this week · velocity 1,414.34 · confirmed across 2 sources
+
+7 evidence items on github and hackernews generated 1,402 native interactions. [https://github.com/google-research/google-research/tree/4a7bc8ab0bc770e71a259b7966c500496b99010a/cogentic\_research\_papers](https://github.com/google-research/google-research/tree/4a7bc8ab0bc770e71a259b7966c500496b9901
+
+**Community voice:** "There are rumors about, from credible people, that this is the tip of something bigger: https://x.com/aran_nayebi/status/2125596838120046846" - fidotron
+
+**Podcast angle:** How much of the Cogentic workflow can an outside reader reconstruct from the six public papers?
+
+**X article angle:** Google's Cogentic papers make the math inspectable; reproducing the agent workflow is a separate question.
+
+**Evidence:** GitHub: comments 2, reactions 1 · Hacker News: comments 602, points 797
+
+**Research next:** `/last30days "Google Cogentic research papers"`
+
+## 3. Sber GigaChat 4
+
+**Momentum:** New this week · velocity 645.00
+
+1 evidence item on reddit generated 430 native interactions. Sber (via its AI-Sage team) has released **GigaChat 4**, a new family of open-weight Mixture-of-Experts models. Sber says they are comparable to leading Chinese models.
+
+**The two models**
+
+||GigaChat4-708B-A41B|GigaChat
+
+**Podcast angle:** How much does the difference between 4B and 41B active parameters matter on a developer's own machine?
+
+**X article angle:** The smaller GigaChat 4 checkpoint is the practical starting point if its model card confirms a supported runtime.
+
+**Evidence:** Reddit: num comments 198
+
+**Research next:** `/last30days "Sber GigaChat 4"`
+
+## 4. LLM agent vendor incentives
+
+**Momentum:** New this week · velocity 309.57
+
+2 evidence items on hackernews generated 458 native interactions. LLM agents work for their parent companies, not for you
+
+**Community voice:** "I like the idea of this! I can't see the plot in yours (beyond Dan's home folder risks).
+Perhaps there's a version of this where it becomes clear from the files/ agent tasks that you're covering..." - hiisukun
+
+**Podcast angle:** What can an agent user actually observe about who controls its choices?
+
+**X article angle:** A high-engagement essay about agent incentives and unrelated Show HN projects illustrate how a broad topic can drift.
+
+**Evidence:** Hacker News: comments 91, points 367
+
+**Research next:** `/last30days "LLM agent vendor incentives"`
+
+### Coverage notes
+
+- Fewer than five topic clusters cleared the confidence floor this window.
+- Some discovery sources degraded: reddit.
+

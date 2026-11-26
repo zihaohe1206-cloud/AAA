@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Users\\18316\\Desktop\\AAA\\experiments\\last30days\\.venv\\Scripts\\python.exe",
+    "C:\\Users\\18316\\Desktop\\AAA\\experiments\\last30days\\src\\skills\\last30days\\scripts\\last30days.py",
+    "--no-browser-cookies",
+    "--save-dir=C:\\Users\\18316\\Desktop\\AAA\\experiments\\last30days\\out\\engine",
+    "--discover",
+    "--finalize",
+    "--angles",
+    "out/discover-angles.json",
+    "--emit=compact",
+    "--debug"
+  ],
+  "seconds": 1.114,
+  "exit": 0
+}

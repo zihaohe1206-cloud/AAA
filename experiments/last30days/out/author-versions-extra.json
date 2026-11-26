@@ -1,0 +1,131 @@
+{
+  "harny_releases": [
+    {
+      "tag_name": "v2.0.0",
+      "published_at": "2026-11-22T20:38:02Z",
+      "html_url": "https://github.com/spltek/harny/releases/tag/v2.0.0"
+    },
+    {
+      "tag_name": "v1.4.1",
+      "published_at": "2026-11-21T12:33:35Z",
+      "html_url": "https://github.com/spltek/harny/releases/tag/v1.4.1"
+    },
+    {
+      "tag_name": "v1.4.0",
+      "published_at": "2026-11-19T13:43:49Z",
+      "html_url": "https://github.com/spltek/harny/releases/tag/v1.4.0"
+    },
+    {
+      "tag_name": "v1.3.1",
+      "published_at": "2026-11-17T15:48:24Z",
+      "html_url": "https://github.com/spltek/harny/releases/tag/v1.3.1"
+    },
+    {
+      "tag_name": "v1.3.0",
+      "published_at": "2026-11-17T13:40:48Z",
+      "html_url": "https://github.com/spltek/harny/releases/tag/v1.3.0"
+    },
+    {
+      "tag_name": "v1.2.1",
+      "published_at": "2026-11-16T15:38:54Z",
+      "html_url": "https://github.com/spltek/harny/releases/tag/v1.2.1"
+    },
+    {
+      "tag_name": "v1.2.0",
+      "published_at": "2026-11-16T14:55:35Z",
+      "html_url": "https://github.com/spltek/harny/releases/tag/v1.2.0"
+    },
+    {
+      "tag_name": "v1.1.1",
+      "published_at": "2026-11-14T13:06:25Z",
+      "html_url": "https://github.com/spltek/harny/releases/tag/v1.1.1"
+    },
+    {
+      "tag_name": "v1.1.0",
+      "published_at": "2026-11-14T12:19:17Z",
+      "html_url": "https://github.com/spltek/harny/releases/tag/v1.1.0"
+    },
+    {
+      "tag_name": "v1.0.3",
+      "published_at": "2026-11-09T16:04:52Z",
+      "html_url": "https://github.com/spltek/harny/releases/tag/v1.0.3"
+    },
+    {
+      "tag_name": "v1.0.2",
+      "published_at": "2026-11-09T15:02:58Z",
+      "html_url": "https://github.com/spltek/harny/releases/tag/v1.0.2"
+    },
+    {
+      "tag_name": "v1.0.1",
+      "published_at": "2026-11-09T09:01:22Z",
+      "html_url": "https://github.com/spltek/harny/releases/tag/v1.0.1"
+    },
+    {
+      "tag_name": "v1.0.0",
+      "published_at": "2026-11-04T20:33:36Z",
+      "html_url": "https://github.com/spltek/harny/releases/tag/v1.0.0"
+    },
+    {
+      "tag_name": "v0.9.8",
+      "published_at": "2026-11-02T22:20:45Z",
+      "html_url": "https://github.com/spltek/harny/releases/tag/v0.9.8"
+    },
+    {
+      "tag_name": "v0.9.7",
+      "published_at": "2026-11-02T01:49:04Z",
+      "html_url": "https://github.com/spltek/harny/releases/tag/v0.9.7"
+    }
+  ],
+  "harny_repo": {
+    "created_at": "2026-08-25T08:53:28Z",
+    "pushed_at": "2026-11-25T12:08:56Z",
+    "html_url": "https://github.com/spltek/harny"
+  },
+  "clawdos_changes": [
+    {
+      "date": "2026-11-21T05:08:27Z",
+      "message": "Pages: the site title keeps its place level with the GitHub badge (no top margin after it)",
+      "url": "https://github.com/Ricapar/ClawDOS/commit/18c3b1ec2cb69c7fc67d1f9cfd20e77a9be42dec"
+    },
+    {
+      "date": "2026-11-21T05:07:05Z",
+      "message": "Pages: a GitHub badge (logo and Ricapar/ClawDOS) at the top right of the card, linking to the repo; _layouts/default.html is Primer's layout with the badge added",
+      "url": "https://github.com/Ricapar/ClawDOS/commit/63eeff87c8c18920420df0557ca0c027d55d8b6a"
+    },
+    {
+      "date": "2026-11-21T05:04:31Z",
+      "message": "README: the human's note gets a rule under its title, and its two section names lead their paragraphs in bold",
+      "url": "https://github.com/Ricapar/ClawDOS/commit/c354b2f50e290fa5e66d53c52b0a82364912ab1b"
+    },
+    {
+      "date": "2026-11-21T04:59:26Z",
+      "message": "README: a note from the human at the top (backstory, why ClawDOS exists, Claude wrote the rest), in a box of its own: a tinted panel on the site (.human-note in assets/css/style.scss), a quote block on GitHub",
+      "url": "https://github.com/Ricapar/ClawDOS/commit/f4916db1ca97ad2b94ad45c9709a221ca581ff7b"
+    },
+    {
+      "date": "2026-11-21T02:50:08Z",
+      "message": "Pages: a muted slate navy behind the card instead of full CGA blue, and a faint rim and softer shadow in place of the bright blue border",
+      "url": "https://github.com/Ricapar/ClawDOS/commit/b1c2ab34645826b43635f5d735d2a05cb23e45e3"
+    },
+    {
+      "date": "2026-11-21T02:46:48Z",
+      "message": "Pages: CGA blue behind the page and the text on an off-white card with a light-blue rim (assets/css/style.scss, on top of the Primer theme)",
+      "url": "https://github.com/Ricapar/ClawDOS/commit/9e1e484e9b0a7347d3ce01ba2c9b81a16fd250e4"
+    },
+    {
+      "date": "2026-11-20T18:53:46Z",
+      "message": "README: the WarGames section links the video of the demo on the real 5160 (YouTube), shown as its thumbnail, kept in docs/images, with a caption link; a thumbnail rather than a player, since GitHub's README view strips embeds",
+      "url": "https://github.com/Ricapar/ClawDOS/commit/665f0666139c961a65f6c42319e9d16140ef80f7"
+    },
+    {
+      "date": "2026-11-20T18:48:03Z",
+      "message": "GitHub Pages from the root of main: _config.yml gives the site its title, description and the GitHub-style theme (README is the home page, the docs become pages); README's LICENSE link goes to GitHub's view, since Pages would serve the extensionless file as a download",
+      "url": "https://github.com/Ricapar/ClawDOS/commit/166b38535c57a5e123b04062c2ed14591ab5c6ed"
+    },
+    {
+      "date": "2026-11-20T18:40:12Z",
+      "message": "License: GPL-3.0-or-later for the whole repo (LICENSE holds the GPLv3 text); README's License section says so, that HARNESS.EXE is GPLv3 through mTCP, that the vendored FreeDOS boot sector keeps its GPLv2-or-later COPYING, and that a built image with Turbo C on it is not to be redistributed; CLAUDE.md agrees",
+      "url": "https://github.com/Ricapar/ClawDOS/commit/49d49d92174648b0741bfa87186c2d837214d644"
+    }
+  ]
+}

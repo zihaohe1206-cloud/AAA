@@ -1,0 +1,542 @@
+{
+  "start": "2026-11-19T17:43:50.582699+00:00",
+  "end": "2026-11-26T17:43:50.582699+00:00",
+  "ledger_rows": 113,
+  "topic": [
+    {
+      "rank": 1,
+      "title": "Harvard researchers find AI coding agents shifted the bottleneck to code review",
+      "source": "hackernews",
+      "item_id": "50538303",
+      "url": "https://complexdiscovery.com/harvard-researchers-find-ai-coding-agents-shifted-the-bottleneck-to-code-review/",
+      "published_date": "2026-11-17",
+      "engagement": {
+        "comments": 472,
+        "points": 334
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50538303",
+      "ledger_matches": [],
+      "published_utc": "2026-11-17T21:16:12+00:00",
+      "in_exact_window": false
+    },
+    {
+      "rank": 2,
+      "title": "ClawDOS – An AI coding agent for DOS",
+      "source": "hackernews",
+      "item_id": "50586292",
+      "url": "http://ricapar.net/ClawDOS/",
+      "published_date": "2026-11-21",
+      "engagement": {
+        "comments": 53,
+        "points": 176
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50586292",
+      "ledger_matches": [],
+      "published_utc": "2026-11-21T05:38:01+00:00",
+      "in_exact_window": true
+    },
+    {
+      "rank": 3,
+      "title": "Skills for AI coding agents to create diagrams in Markdown",
+      "source": "hackernews",
+      "item_id": "50514667",
+      "url": "https://github.com/markdown-viewer/skills",
+      "published_date": "2026-11-16",
+      "engagement": {
+        "comments": 0,
+        "points": 4
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50514667",
+      "ledger_matches": [],
+      "published_utc": "2026-11-16T06:27:50+00:00",
+      "in_exact_window": false
+    },
+    {
+      "rank": 4,
+      "title": "Skills that stop AI coding agents from touching production",
+      "source": "hackernews",
+      "item_id": "50490160",
+      "url": "https://github.com/simbaTmotsi/simba-skills",
+      "published_date": "2026-11-13",
+      "engagement": {
+        "comments": 1,
+        "points": 3
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50490160",
+      "ledger_matches": [],
+      "published_utc": "2026-11-13T21:37:07+00:00",
+      "in_exact_window": false
+    },
+    {
+      "rank": 5,
+      "title": "My AI coding agents spend most of their time waiting",
+      "source": "hackernews",
+      "item_id": "50614258",
+      "url": "https://jurajb.dev/coding-agents-mostly-waiting/",
+      "published_date": "2026-11-23",
+      "engagement": {
+        "comments": 0,
+        "points": 4
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50614258",
+      "ledger_matches": [],
+      "published_utc": "2026-11-23T16:13:37+00:00",
+      "in_exact_window": true
+    },
+    {
+      "rank": 6,
+      "title": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
+      "source": "hackernews",
+      "item_id": "50611099",
+      "url": "https://kudelskisecurity.com/research/sandboxing-coding-agents",
+      "published_date": "2026-11-23",
+      "engagement": {
+        "comments": 2,
+        "points": 13
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50611099",
+      "ledger_matches": [],
+      "published_utc": "2026-11-23T13:11:15+00:00",
+      "in_exact_window": true
+    },
+    {
+      "rank": 7,
+      "title": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+      "source": "hackernews",
+      "item_id": "50610138",
+      "url": "https://www.superlogical.com/updates/public-testing-beginning",
+      "published_date": "2026-11-23",
+      "engagement": {
+        "comments": 0,
+        "points": 3
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50610138",
+      "ledger_matches": [],
+      "published_utc": "2026-11-23T11:07:46+00:00",
+      "in_exact_window": true
+    },
+    {
+      "rank": 8,
+      "title": "Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents",
+      "source": "hackernews",
+      "item_id": "50657069",
+      "url": "https://github.com/HarsH-1877/Dev-Mem",
+      "published_date": "2026-11-26",
+      "engagement": {
+        "comments": 0,
+        "points": 3
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50657069",
+      "ledger_matches": [
+        {
+          "date": "2026-11-27",
+          "key": "gh:harsh-1877/dev-mem",
+          "url": "https://github.com/HarsH-1877/Dev-Mem"
+        }
+      ],
+      "published_utc": "2026-11-26T16:51:34+00:00",
+      "in_exact_window": true
+    },
+    {
+      "rank": 9,
+      "title": "With AI Gateway, coding agents perform bulk tasks 8x faster and 20x cheaper",
+      "source": "hackernews",
+      "item_id": "50564625",
+      "url": "https://ploy.ai/blog/ploy-ai-gateway",
+      "published_date": "2026-11-19",
+      "engagement": {
+        "comments": 0,
+        "points": 7
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50564625",
+      "ledger_matches": [],
+      "published_utc": "2026-11-19T19:03:21+00:00",
+      "in_exact_window": true
+    },
+    {
+      "rank": 10,
+      "title": "GitSeed – Self-hosted control plane for AI coding agents",
+      "source": "hackernews",
+      "item_id": "50508614",
+      "url": "https://github.com/gitseed-dev/gitseed",
+      "published_date": "2026-11-15",
+      "engagement": {
+        "comments": 0,
+        "points": 3
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50508614",
+      "ledger_matches": [],
+      "published_utc": "2026-11-15T17:12:48+00:00",
+      "in_exact_window": false
+    },
+    {
+      "rank": 11,
+      "title": "Pleasedonotescape.com: A dataset of sandboxes for AI coding agents",
+      "source": "hackernews",
+      "item_id": "50397594",
+      "url": "https://pleasedonotescape.com/",
+      "published_date": "2026-11-06",
+      "engagement": {
+        "comments": 1,
+        "points": 3
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50397594",
+      "ledger_matches": [],
+      "published_utc": "2026-11-06T20:01:01+00:00",
+      "in_exact_window": false
+    },
+    {
+      "rank": 12,
+      "title": "Show HN: Harny – AI coding agent for VSCodium/VS Code tuned for small/local LLMs",
+      "source": "hackernews",
+      "item_id": "50625336",
+      "url": "https://harny.dev/",
+      "published_date": "2026-11-24",
+      "engagement": {
+        "comments": 0,
+        "points": 4
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50625336",
+      "ledger_matches": [],
+      "published_utc": "2026-11-24T08:26:49+00:00",
+      "in_exact_window": true
+    },
+    {
+      "rank": 13,
+      "title": "Properly disclose AI usage in the project",
+      "source": "github",
+      "item_id": "GH7",
+      "url": "https://github.com/ShareX/ShareX/issues/8986",
+      "published_date": "2026-11-07",
+      "engagement": {
+        "comments": 48,
+        "reactions": 53
+      },
+      "metadata_url": null,
+      "ledger_matches": [],
+      "in_exact_window": false
+    },
+    {
+      "rank": 14,
+      "title": "Sanitize ALVR from AI generated code (de-sloppification)",
+      "source": "github",
+      "item_id": "GH8",
+      "url": "https://github.com/alvr-org/ALVR/issues/3440",
+      "published_date": "2026-10-30",
+      "engagement": {
+        "comments": 39,
+        "reactions": 41
+      },
+      "metadata_url": null,
+      "ledger_matches": [],
+      "in_exact_window": false
+    }
+  ],
+  "topic-7d": [
+    {
+      "rank": 1,
+      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+      "source": "hackernews",
+      "item_id": "50653477",
+      "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
+      "published_date": "2026-11-26",
+      "engagement": {
+        "comments": 107,
+        "points": 93
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50653477",
+      "ledger_matches": [],
+      "published_utc": "2026-11-26T09:44:23+00:00",
+      "in_exact_window": true
+    },
+    {
+      "rank": 2,
+      "title": "ClawDOS – An AI coding agent for DOS",
+      "source": "hackernews",
+      "item_id": "50586292",
+      "url": "http://ricapar.net/ClawDOS/",
+      "published_date": "2026-11-21",
+      "engagement": {
+        "comments": 53,
+        "points": 176
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50586292",
+      "ledger_matches": [],
+      "published_utc": "2026-11-21T05:38:01+00:00",
+      "in_exact_window": true
+    },
+    {
+      "rank": 3,
+      "title": "Epic Games Turns to AI Coding for the Unreal Engine",
+      "source": "hackernews",
+      "item_id": "50573681",
+      "url": "https://spectrum.ieee.org/epic-games-unreal-engine-ai",
+      "published_date": "2026-11-20",
+      "engagement": {
+        "comments": 61,
+        "points": 58
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50573681",
+      "ledger_matches": [],
+      "published_utc": "2026-11-20T12:16:36+00:00",
+      "in_exact_window": true
+    },
+    {
+      "rank": 4,
+      "title": "Compiling web applications into verified operations for AI agents",
+      "source": "hackernews",
+      "item_id": "50632998",
+      "url": "https://protocolis.co/paper/",
+      "published_date": "2026-11-24",
+      "engagement": {
+        "comments": 14,
+        "points": 34
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50632998",
+      "ledger_matches": [],
+      "published_utc": "2026-11-24T19:12:02+00:00",
+      "in_exact_window": true
+    },
+    {
+      "rank": 5,
+      "title": "What broke in 27 days of running a team of AI agents on real work",
+      "source": "hackernews",
+      "item_id": "50654863",
+      "url": "https://ethanflow.com/writing/what-broke-ai-agent-team/",
+      "published_date": "2026-11-26",
+      "engagement": {
+        "comments": 3,
+        "points": 5
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50654863",
+      "ledger_matches": [],
+      "published_utc": "2026-11-26T13:01:32+00:00",
+      "in_exact_window": true
+    },
+    {
+      "rank": 6,
+      "title": "My AI coding agents spend most of their time waiting",
+      "source": "hackernews",
+      "item_id": "50614258",
+      "url": "https://jurajb.dev/coding-agents-mostly-waiting/",
+      "published_date": "2026-11-23",
+      "engagement": {
+        "comments": 0,
+        "points": 4
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50614258",
+      "ledger_matches": [],
+      "published_utc": "2026-11-23T16:13:37+00:00",
+      "in_exact_window": true
+    },
+    {
+      "rank": 7,
+      "title": "Sandboxing AI Coding Agents: Nono vs. Docker Sbx vs. Microsandbox vs. OpenShell",
+      "source": "hackernews",
+      "item_id": "50611099",
+      "url": "https://kudelskisecurity.com/research/sandboxing-coding-agents",
+      "published_date": "2026-11-23",
+      "engagement": {
+        "comments": 2,
+        "points": 13
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50611099",
+      "ledger_matches": [],
+      "published_utc": "2026-11-23T13:11:15+00:00",
+      "in_exact_window": true
+    },
+    {
+      "rank": 8,
+      "title": "Show HN: Dev-Mem – Local-first SQLite knowledge graph for AI coding agents",
+      "source": "hackernews",
+      "item_id": "50657069",
+      "url": "https://github.com/HarsH-1877/Dev-Mem",
+      "published_date": "2026-11-26",
+      "engagement": {
+        "comments": 0,
+        "points": 3
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50657069",
+      "ledger_matches": [
+        {
+          "date": "2026-11-27",
+          "key": "gh:harsh-1877/dev-mem",
+          "url": "https://github.com/HarsH-1877/Dev-Mem"
+        }
+      ],
+      "published_utc": "2026-11-26T16:51:34+00:00",
+      "in_exact_window": true
+    },
+    {
+      "rank": 9,
+      "title": "We built self-improving AI agents for customer service",
+      "source": "hackernews",
+      "item_id": "50655280",
+      "url": "https://aide.app/blog/self-improving-ai-agents",
+      "published_date": "2026-11-26",
+      "engagement": {
+        "comments": 1,
+        "points": 5
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50655280",
+      "ledger_matches": [],
+      "published_utc": "2026-11-26T13:48:33+00:00",
+      "in_exact_window": true
+    },
+    {
+      "rank": 10,
+      "title": "Google mandates MCP for AI agents accessing Workspace and restricts direct API",
+      "source": "hackernews",
+      "item_id": "50637725",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+      "published_date": "2026-11-25",
+      "engagement": {
+        "comments": 3,
+        "points": 6
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50637725",
+      "ledger_matches": [],
+      "published_utc": "2026-11-25T02:40:48+00:00",
+      "in_exact_window": true
+    },
+    {
+      "rank": 11,
+      "title": "Rex: Hashimoto's New Terminal Emulator and Multiplexer for AI Coding Agents",
+      "source": "hackernews",
+      "item_id": "50610138",
+      "url": "https://www.superlogical.com/updates/public-testing-beginning",
+      "published_date": "2026-11-23",
+      "engagement": {
+        "comments": 0,
+        "points": 3
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50610138",
+      "ledger_matches": [],
+      "published_utc": "2026-11-23T11:07:46+00:00",
+      "in_exact_window": true
+    },
+    {
+      "rank": 12,
+      "title": "Zero Trust for AI Agents",
+      "source": "hackernews",
+      "item_id": "50598527",
+      "url": "https://claude.com/resources/articles/zero-trust-for-ai-agents",
+      "published_date": "2026-11-22",
+      "engagement": {
+        "comments": 0,
+        "points": 6
+      },
+      "metadata_url": "https://news.ycombinator.com/item?id=50598527",
+      "ledger_matches": [],
+      "published_utc": "2026-11-22T11:12:52+00:00",
+      "in_exact_window": true
+    }
+  ],
+  "discovery_nominations": [
+    {
+      "id": "n1",
+      "title": "LLM agents work for their parent companies, not for you",
+      "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+      "published_date": "2026-11-24",
+      "ledger_matches": []
+    },
+    {
+      "id": "n2",
+      "title": "GLM-5.4: Toward generalized coding with our first loop transformer",
+      "url": "https://z.ai/blog/glm-5.4",
+      "published_date": "2026-11-23",
+      "ledger_matches": []
+    },
+    {
+      "id": "n3",
+      "title": "Sber, Russia's largest bank, has released GigaChat 4, both 708B-A41B and 37B-A4B.",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y5xdc3/sber_russias_largest_bank_has_released_gigachat_4/",
+      "published_date": "2026-11-26",
+      "ledger_matches": []
+    },
+    {
+      "id": "n4",
+      "title": "Google published 6 groundbreaking math papers written by Cogentic agent on Gemini 4, including the first subexponential method for prime factorization with no randomness and no assumptions",
+      "url": "https://www.reddit.com/r/singularity/comments/1y5n819/google_published_6_groundbreaking_math_papers/",
+      "published_date": "2026-11-26",
+      "ledger_matches": []
+    },
+    {
+      "id": "n5",
+      "title": "Using cloud LLM providers is equivalent to RCE on your system",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y5x0j9/using_cloud_llm_providers_is_equivalent_to_rce_on/",
+      "published_date": "2026-11-26",
+      "ledger_matches": []
+    },
+    {
+      "id": "n6",
+      "title": "A simple ChatGPT prompt to turn your work experience into stronger interview answers",
+      "url": "https://www.reddit.com/r/PromptEngineering/comments/1y58n39/a_simple_chatgpt_prompt_to_turn_your_work/",
+      "published_date": "2026-11-25",
+      "ledger_matches": []
+    },
+    {
+      "id": "n7",
+      "title": "Using my old 16gb mac mini + Tiiny pocket as a dedicated LLM backend",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y5q3q2/using_my_old_16gb_mac_mini_tiiny_pocket_as_a/",
+      "published_date": "2026-11-26",
+      "ledger_matches": []
+    },
+    {
+      "id": "n8",
+      "title": "Analysing the why coding agents from Claude got better and ChatGPT got worse",
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y5n34a/analysing_the_why_coding_agents_from_claude_got/",
+      "published_date": "2026-11-26",
+      "ledger_matches": []
+    },
+    {
+      "id": "n9",
+      "title": "Why is the gap between mid, high efforts to max so large with claude compared to Gemini and GPT?",
+      "url": "https://www.reddit.com/r/singularity/comments/1y5u9mj/why_is_the_gap_between_mid_high_efforts_to_max_so/",
+      "published_date": "2026-11-26",
+      "ledger_matches": []
+    },
+    {
+      "id": "n10",
+      "title": "What's the best reading / writing small model?",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y61gos/whats_the_best_reading_writing_small_model/",
+      "published_date": "2026-11-26",
+      "ledger_matches": []
+    },
+    {
+      "id": "n11",
+      "title": "Grok Bot vs Claude Code vs Codex for side projects, what's your split?",
+      "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y4g3o3/grok_bot_vs_claude_code_vs_codex_for_side/",
+      "published_date": "2026-11-24",
+      "ledger_matches": []
+    },
+    {
+      "id": "n12",
+      "title": "Roast My Idea: A Simple Prompt & Skills Manager for AI Beginners",
+      "url": "https://www.reddit.com/r/PromptEngineering/comments/1y4hho1/roast_my_idea_a_simple_prompt_skills_manager_for/",
+      "published_date": "2026-11-24",
+      "ledger_matches": []
+    },
+    {
+      "id": "n13",
+      "title": "Is \"prompt engineering\" already a dying skill?",
+      "url": "https://www.reddit.com/r/PromptEngineering/comments/1y49e2r/is_prompt_engineering_already_a_dying_skill/",
+      "published_date": "2026-11-24",
+      "ledger_matches": []
+    },
+    {
+      "id": "n14",
+      "title": "Do you think Cloud models will turnover Customer info to Rockstar / Take Two? (Importance of local Ai)",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1y61344/do_you_think_cloud_models_will_turnover_customer/",
+      "published_date": "2026-11-26",
+      "ledger_matches": []
+    },
+    {
+      "id": "n15",
+      "title": "small prompt changes that fixed more for me than rewriting the whole thing",
+      "url": "https://www.reddit.com/r/PromptEngineering/comments/1y5ytq5/small_prompt_changes_that_fixed_more_for_me_than/",
+      "published_date": "2026-11-26",
+      "ledger_matches": []
+    }
+  ]
+}

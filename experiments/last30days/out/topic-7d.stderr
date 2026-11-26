@@ -1,0 +1,73 @@
+/last30days · researching: AI coding agents skills and tools
+⏳ [95mProcessing[0m Crunching the data...
+[Planner] No --plan passed. If you are the reasoning model hosting this skill (Claude Code, Codex, Hermes, Gemini, or any agent runtime), YOU ARE the planner: generate a JSON query plan yourself and pass it via --plan. You do not need an API key or credentials; you ARE the LLM. The deterministic fallback below is the headless/cron path only. See LAW 7 in SKILL.md and Step 0.75 in references/research-runbook.md for the plan schema.
+[Planner] Plan: intent=concept, freshness=evergreen_ok, cluster_mode=none, subqueries=1, source=deterministic
+[Planner]   sq1 label=primary search="ai coding agents" sources=[reddit,hackernews,github,polymarket]
+[HN] Searching for 'ai coding agents' (raw: 'ai coding agents', since 2026-11-19, count=30)
+[DEBUG] GET https://hn.algolia.com/api/v1/search?query=ai+coding+agents&tags=story&numericFilters=created_at_i%3E1795046400%2Ccreated_at_i%3C1795737600&hitsPerPage=60&optionalWords=coding+agents
+[RedditKeyless] site search skipped (skipped-cached)
+[PM] Searching for 'AI coding agents skills and tools' with terms: ['AI coding agents skills and tools'] (limit=20)
+[DEBUG] GET https://gamma-api.polymarket.com/public-search?q=AI+coding+agents+skills+and+tools&sort=volume&events_status=active&keep_closed_markets=0&limit_per_type=20
+[DEBUG] GET https://search.brave.com/search?q=site%3Areddit.com+AI+coding+agents+skills+and+tools&source=web&tf=pw
+[GitHub] No GitHub token; using the unauthenticated REST tier (low rate limit)
+[GitHub] Searching for 'ai coding agents' (raw: 'ai coding agents', since 2026-11-19, count=10)
+[DEBUG] HTTP Error 429: Too Many Requests
+[DEBUG] Error body: <!doctype html> <html class="" lang="en-us"> <head> <meta charset="utf-8" /> <!-- The page's url-cloak sid nonce, for the head script below (empty off the SERP). --> <meta name="url-cloak-nonce" conte
+[DEBUG] Rate limited (429). Waiting 3.0s before retry 2/2
+[DEBUG] Response: 200 (105339 bytes)
+[HN] Filtered 18/60 low-engagement stories
+[HN] Found 30 stories
+[HN] Prefix filter removed 1/30 false-positive hits for 'ai coding agents'
+[HN] Enriching top 5 stories with comments
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50572348
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50586292
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50593481
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50653477
+[DEBUG] GET https://hn.algolia.com/api/v1/items/50573681
+[GitHub] Found 10 issues/PRs
+[GitHub] Dropped 10 of 10 results not about 'ai coding agents'
+[DEBUG] Response: 200 (26590 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50586292.json
+[DEBUG] Response: 200 (18694 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50593481.json
+[DEBUG] Response: 200 (37952 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50573681.json
+[DEBUG] Response: 200 (1570101 bytes)
+[PM] Found 12 unique events across 1 searches
+[PM] Filtered 12 events that do not name 'AI coding agents skills and tools'
+[DEBUG] Response: 200 (355 bytes)
+[DEBUG] Response: 200 (356 bytes)
+[DEBUG] Response: 200 (350 bytes)
+[DEBUG] Response: 200 (50686 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50653477.json
+[DEBUG] Response: 200 (211414 bytes)
+[DEBUG] GET https://hacker-news.firebaseio.com/v0/item/50572348.json
+[DEBUG] Response: 200 (633 bytes)
+[DEBUG] Response: 200 (717 bytes)
+[Hacker News] relevance prune dropped 1 of 29 items below the relevance/engagement floor
+[DEBUG] HTTP Error 429: Too Many Requests
+[DEBUG] Error body: <!doctype html> <html class="" lang="en-us"> <head> <meta charset="utf-8" /> <!-- The page's url-cloak sid nonce, for the head script below (empty off the SERP). --> <meta name="url-cloak-nonce" conte
+[DEBUG] get_text failed (HTTP 429: Too Many Requests): https://search.brave.com/search?q=site%3Areddit.com+AI+coding+agents+skills+and+tools&source=web&tf=pw
+[DEBUG] GET https://html.duckduckgo.com/html/?q=site%3Areddit.com+AI+coding+agents+skills+and+tools&df=w
+[DEBUG] Response: 202 (15160 bytes)
+[DEBUG] GET https://www.startpage.com/sp/search?query=site%3Areddit.com+AI+coding+agents+skills+and+tools&with_date=w
+[DEBUG] Response: 200 (22107 bytes)
+[RedditWeb] 0 threads from 1 web queries (brave throttled, ddg throttled, startpage throttled; 0 non-thread links skipped)
+[RedditKeyless] Tier 1 (site search) 0 posts; host 0; web floor 0; no listings
+[PM] Filtered 12 events that do not name 'AI coding agents skills and tools'
+[GitHub] No GitHub token; using the unauthenticated REST tier (low rate limit)
+[GitHub] Searching for 'ai coding agents' (raw: 'ai coding agents', since 2026-11-19, count=10)
+[GitHub] 403 rate limited or forbidden: https://api.github.com/search/issues?q=is%3Apublic+ai+coding+agents+created%3A2026-11-19..2026-11-26&sort=reactions&order=desc&per_page=10
+✓ Research complete (4.3s) - Reddit: 0 threads, HN: 12 stories, Polymarket: 0 markets, Github: 0 results
+
+💡 You can unlock native grounded web search with BRAVE_API_KEY or SERPER_API_KEY.
+[last30days] Follow-up cache ID: 371de188c6a345649cff07e3ea1e5337
+
+Research quality: 3/4 core sources.
+Missing: YouTube.
+
+Free fixes:
+  - YouTube: video transcripts with key moments - often the deepest explanations on any topic. Install yt-dlp: brew install yt-dlp (free)
+
+Bonus: TikTok and Instagram are available with a free ScrapeCreators key at scrapecreators.com (no affiliation).
+[last30days] Saved output to C:\Users\18316\Desktop\AAA\experiments\last30days\out\engine\ai-coding-agents-skills-and-tools-raw-2026-11-27.json

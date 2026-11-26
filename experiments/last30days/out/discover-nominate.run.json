@@ -1,0 +1,18 @@
+{
+  "command": [
+    "C:\\Users\\18316\\Desktop\\AAA\\experiments\\last30days\\.venv\\Scripts\\python.exe",
+    "C:\\Users\\18316\\Desktop\\AAA\\experiments\\last30days\\src\\skills\\last30days\\scripts\\last30days.py",
+    "--no-browser-cookies",
+    "--save-dir=C:\\Users\\18316\\Desktop\\AAA\\experiments\\last30days\\out\\engine",
+    "--discover",
+    "AI coding agents skills and tools",
+    "--nominate-only",
+    "--days",
+    "7",
+    "--search",
+    "reddit,hackernews,github,polymarket",
+    "--debug"
+  ],
+  "seconds": 17.148,
+  "exit": 0
+}

@@ -1,0 +1,11 @@
+﻿程序“pwsh.exe”无法运行: The file cannot be accessed by the system所在位置 行:2 字符: 163
++ ... top'; try { pwsh ./tools/discover.ps1 -Since $since -Until $until -In ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~。
+所在位置 行:2 字符: 163
++ ... top'; try { pwsh ./tools/discover.ps1 -Since $since -Until $until -In ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ResourceUnavailable: (:) [], ApplicationFailedException
+    + FullyQualifiedErrorId : NativeCommandFailed
+ 
+
+seconds=0.2134719

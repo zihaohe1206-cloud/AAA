@@ -1,0 +1,16 @@
+{
+  "command": [
+    "C:\\Users\\18316\\Desktop\\AAA\\experiments\\last30days\\.venv\\Scripts\\python.exe",
+    "C:\\Users\\18316\\Desktop\\AAA\\experiments\\last30days\\src\\skills\\last30days\\scripts\\last30days.py",
+    "--no-browser-cookies",
+    "--save-dir=C:\\Users\\18316\\Desktop\\AAA\\experiments\\last30days\\out\\engine",
+    "AI coding agents skills and tools",
+    "--emit=json",
+    "--json-profile=raw",
+    "--search",
+    "reddit,hackernews,github,polymarket",
+    "--debug"
+  ],
+  "seconds": 9.493,
+  "exit": 0
+}

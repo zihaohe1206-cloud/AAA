@@ -1,0 +1,183 @@
+{
+  "waiting": {
+    "url": "https://jurajb.dev/coding-agents-mostly-waiting/",
+    "status": 200,
+    "final_url": "https://jurajb.dev/coding-agents-mostly-waiting/",
+    "metadata": [
+      "<meta http-equiv=\"X-Clacks-Overhead\" content=\"GNU Terry Pratchett\" />\n  ",
+      "<meta charset=\"utf-8\">\n  ",
+      "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />",
+      "<title>My AI coding agents spend most of their time waiting | Juraj Blahunka",
+      "<meta name=\"title\" content=\"My AI coding agents spend most of their time waiting\" />\n",
+      "<meta name=\"description\" content=\"I timed every second of an overnight run where Claude Code agents built 11 features of Note to Self, my iOS app. The model was 26% of it. Here is where the rest went, what I changed, and a prompt to measure your own.\" />\n",
+      "<meta name=\"keywords\" content=\"\" />\n\n\n",
+      "<meta property=\"og:url\" content=\"https://jurajb.dev/coding-agents-mostly-waiting/\">\n\t",
+      "<meta property=\"og:site_name\" content=\"Juraj Blahunka\">\n\t",
+      "<meta property=\"og:title\" content=\"My AI coding agents spend most of their time waiting\">\n\t",
+      "<meta property=\"og:description\" content=\"I timed every second of an overnight run where Claude Code agents built 11 features of Note to Self, my iOS app. The model was 26% of it. Here is where the rest went, what I changed, and a prompt to measure your own.\">\n\t",
+      "<meta property=\"og:locale\" content=\"en_us\">\n\t",
+      "<meta property=\"og:type\" content=\"article\">\n\t\t",
+      "<meta property=\"article:section\" content=\"blog\">\n\t\t",
+      "<meta property=\"article:published_time\" content=\"2026-11-23T00:00:00+00:00\">\n\t\t",
+      "<meta property=\"article:modified_time\" content=\"2026-11-23T00:00:00+00:00\">\n\t\t",
+      "<meta property=\"og:image\" content=\"https://jurajb.dev/img/agent-spent-the-night-waiting.jpg\">\n\n\n\n\n\t",
+      "<meta name=\"twitter:card\" content=\"summary_large_image\">\n\t",
+      "<meta name=\"twitter:image\" content=\"https://jurajb.dev/img/agent-spent-the-night-waiting.jpg\">\n\t",
+      "<meta name=\"twitter:title\" content=\"My AI coding agents spend most of their time waiting\">\n\t",
+      "<meta name=\"twitter:description\" content=\"I timed every second of an overnight run where Claude Code agents built 11 features of Note to Self, my iOS app. The model was 26% of it. Here is where the rest went, what I changed, and a prompt to measure your own.\">\n\n\n\n\n\t",
+      "<meta itemprop=\"name\" content=\"My AI coding agents spend most of their time waiting\">\n\t",
+      "<meta itemprop=\"description\" content=\"I timed every second of an overnight run where Claude Code agents built 11 features of Note to Self, my iOS app. The model was 26% of it. Here is where the rest went, what I changed, and a prompt to measure your own.\">\n\t",
+      "<meta itemprop=\"datePublished\" content=\"2026-11-23T00:00:00+00:00\">\n\t",
+      "<meta itemprop=\"dateModified\" content=\"2026-11-23T00:00:00+00:00\">\n\t",
+      "<meta itemprop=\"wordCount\" content=\"1240\">\n\t",
+      "<meta itemprop=\"image\" content=\"https://jurajb.dev/img/agent-spent-the-night-waiting.jpg\">\n",
+      "<meta name=\"referrer\" content=\"no-referrer-when-downgrade\" />\n\n  ",
+      "<time datetime='2026-11-23'>\n      Nov 23, 2026\n    "
+    ],
+    "excerpt": "My AI coding agents spend most of their time waiting | Juraj Blahunka Juraj Blahunka My AI coding agents spend most of their time waiting Nov 23, 2026 6 min read I timed every second of an overnight run where my Claude Code agents built features for Note to Self , my iOS app for texting yourself notes. 11 features in 14.6 hours , one at a time. The model only worked 26% of the time. After a few changes: twice as many features in the next run. The setup One Claude Code session is the manager. It doesn&rsquo;t write code. For each feature it starts a fresh agent and takes it through the same steps: The agent writes a plan, and the manager approves it. It builds the feature, with UI tests and a screen recording of the simulator as proof. Two reviewers check the change at the same time: a fresh Claude Opus agent and GPT running in Codex. The agent fixes what they found and proves the feature again. The manager merges it and starts the next one. Nothing ran in parallel. One agent and one simulator, for 14.6 hours. How I measured it The analysis agent got every transcript from the night: the 11 feature agents, the 11 Opus reviews, the 11 Codex logs, the manager&rsquo;s own session and the git log. It split the night into phases from the manager&rsquo;s transcript (plan, build, review, fixes), and then put every second of each phase into one bucket: A tool call lasts from its tool_use timestamp to its tool_result , and a background command until its task notification. When calls overlap, the more expensive one wins: the full UI suite, then single UI test classes, unit tests, builds, simulator checks, everything else. A second inside a turn with no tool running is model time. A second after the agent ended its turn, waiting to be woken up, is idle. A shell command is classified by its description first and its command second. It expects about 10% of the time to land in the wrong bucket at the edges, mostly between UI tests and simulator checks. Their total barely moves. Where the time went All 11 features, minutes of wall clock UI test runs 292 min · 33% Simulator checks, video 287 min · 33% Model thinking, writing 227 min · 26% Waiting for code review 47 min · 5% Unit tests 13 min · 1% The manager 9 min · 1% Builds 8 min · 1% Two thirds of the night was the simulator. The model is fast. Proving the work is slow. The details were more interesting than the totals: Unit tests are almost free: 47 runs took 13 minutes in total. UI tests are not. The agents ran single test classes 191 times while iterating, which took 198 minutes, and the full suite 20 times, at 6 to 15 minutes a run. They recorded about 73 takes for 11 proof videos, mostly by driving the app by hand from scratch tests and trying again when a frame looked wrong. Waiting for review cost about 4 minutes per feature. Opus took 2 to 5 minutes, GPT about 1, and they ran at the same time. The fix rounds after review took 289 minutes, a third of the night, and most of that was more simulator work. One feature bundled 8 small platform items and took 241 minutes, 28% of the night on its own. Its fix round alone ran longer than three of the other features did from start to finish. Per feature, the fix rounds and the one oversized feature stand out: Minutes per feature, in the order they ran Plan Model Tests and builds Simulator checks, video Review wait Fix round UI test speed-up 79 Keyboard on launch 29 Share extension 67 Links and previews 63 Siri shortcut 38 Spotlight 64 New Note control 45 8 platform items 241 Paste pictures 69 Navigation 115 Recently Deleted 64&#43; Table Plan Model Tests and builds Simulator checks, video Review wait Fix round Total UI test speed-up 20 3.1 43.8 0 4 8.2 79 Keyboard on launch 1.2 3.5 12.5 1.4 4.4 6.3 29 Share extension 3.1 12.2 13.5 5 5.3 28.5 67 Links and previews 3.8 12.1 10.4 5.1 4.4 27.8 63 Siri shortcut 1.4 6.9 3.5 13.9 3.9 8.7 38 Spotlight 2.5 8.9 4.6 32.1 4.4 11.8 64 New Note control 1.4 6 6.3 8.7 4.2 19.8 45 8 platform items 1.2 40.2 36.6 75.5 6.1 82.6 241 Paste pictures 2 10.4 10 19.6 5.8 21.9 69 Navigation 2.9 8.9 30.7 7.9 4.6 60.5 115 Recently Deleted 2.9 12.9 5.3 25 4.4 13.3 64&#43; The last feature&rsquo;s fix round was still running when the analysis started, so its bar stops early. The reviews were worth it. They raised 127 findings, and about 36 of them were real bugs. What they cost is the proof that has to run again after every fix. I had already made the tests faster The first of the 11 features was the UI test suite itself. 45 tests became 12 user journeys, each launching the app once and starting from seeded data"
+  },
+  "protocolis": {
+    "url": "https://protocolis.co/paper/",
+    "status": 200,
+    "final_url": "https://protocolis.co/paper/",
+    "metadata": [
+      "<meta charset=\"utf-8\">",
+      "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">\n",
+      "<title>Solid-State Web Execution: Compiling Web Applications into Verified Operations for AI Agents | Protocolis",
+      "<meta name=\"description\" content=\"A deterministic compiler turns a web page, on first contact and with no model call, into typed operations that an AI agent invokes, each returning a verified result. Compared with widely used browser tools and agents, across three task lengths and three model sizes.\">\n",
+      "<meta property=\"og:type\" content=\"article\">",
+      "<meta property=\"og:site_name\" content=\"Protocolis\">",
+      "<meta property=\"og:url\" content=\"https://protocolis.co/paper/\">\n",
+      "<meta property=\"og:title\" content=\"Solid-State Web Execution: Compiling Web Applications into Verified Operations for AI Agents\">",
+      "<meta property=\"og:description\" content=\"A deterministic compiler turns a web page, on first contact and with no model call, into typed operations that an AI agent invokes, each returning a verified result. Compared with widely used browser tools and agents, across three task lengths and three model sizes.\">\n",
+      "<meta property=\"og:image\" content=\"https://protocolis.co/media/og-card-v2.jpg\">",
+      "<meta name=\"twitter:card\" content=\"summary_large_image\">\n",
+      "<meta name=\"citation_title\" content=\"Solid-State Web Execution: Compiling Web Applications into Verified Operations for AI Agents\">",
+      "<meta name=\"citation_author\" content=\"Boudakian, Vahagn\">",
+      "<meta name=\"citation_author_institution\" content=\"Protocolis\">\n",
+      "<meta name=\"citation_publication_date\" content=\"2026/11/22\">",
+      "<meta name=\"citation_pdf_url\" content=\"https://protocolis.co/paper/Solid-State_Web_Execution_Boudakian_2026.pdf?v=20261125a\">",
+      "<meta name=\"citation_abstract_html_url\" content=\"https://protocolis.co/paper/\">\n"
+    ],
+    "excerpt": "Solid-State Web Execution: Compiling Web Applications into Verified Operations for AI Agents | Protocolis rotocolis demonstration benchmarks engine comparisons arXiv paper platform Coming soon to arXiv Being posted to arXiv (cs.AI). Until it is announced there, this is the author&rsquo;s copy. Solid-State Web Execution: Compiling Web Applications into Verified Operations for AI Agents Read the paper Download PDF PDF &middot; 20 pages &middot; 1.6 MB Abstract Protocolis is a just-in-time compiler that derives callable operations from a website’s live interface on an agent’s first visit. Compilation requires no model call, site-specific adapter, or changes by the site owner. For example, on a hotel search page, the compiler identifies the price filter and gives the agent an operation for setting it. If the model chooses a $200 limit, the engine applies it and checks the page for evidence that the cap took effect. We call this solid-state web execution. To our knowledge, it is the first such compiler in operation. We tested it against the browser tools and agents in common use, as shipped, across three model sizes and three task lengths, with its memory and learning switched off. On long tasks that every system attempted, its default mode completed 76 percent (80 of 105); the best alternative in each comparison completed 46 percent. It was the most stable system tested: it never fell below 55 percent in any condition, while every alternative fell to 28 percent or lower. The cheapest alternative on the same model cost 1.9 to 26 times as much per completed task. On a small model it cost less than every alternative on a frontier model, in 30 of 30 pairings, and matched or exceeded its completion rate in 24. When it reported a long task finished, the judge disagreed less than half as often as with the alternatives (22 against 56 percent). Every result is a first visit, the least favourable setting for the design. We publish the tasks, the judging rules and the outcome of all 3,443 counted runs. Headline results On long tasks that every system attempted, its default mode completed 76 percent (80 of 105); the best alternative in each comparison completed 46 percent. It was the most stable system tested: it never fell below 55 percent in any condition, while every alternative fell to 28 percent or lower. The cheapest alternative on the same model cost 1.9 to 26 times as much per completed task. On a small model it cost less than every alternative on a frontier model, in 30 of 30 pairings, and matched or exceeded its completion rate in 24. Coming soon to arXiv Author&rsquo;s copy until it is announced there. Replication kit &middot; Offered for acquisition &middot; Get in touch Recompute every figure from the replication kit &middot; download (.zip) Patent-pending, in production with paying customers, offered for acquisition. Evaluation access on request: get in touch ."
+  },
+  "ethan": {
+    "url": "https://ethanflow.com/writing/what-broke-ai-agent-team/",
+    "status": 200,
+    "final_url": "https://ethanflow.com/writing/what-broke-ai-agent-team/",
+    "metadata": [
+      "<meta charset=\"utf-8\">",
+      "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+      "<title>What broke in 27 days of running a team of AI agents on real work — Ethan",
+      "<meta name=\"description\" content=\"A coordinator session and a fleet of worker agents have run my everyday work since October 31. Most of what broke wasn't the model: context, waiting, silent failures, one shared desktop and my own guardrails.\">",
+      "<meta property=\"og:type\" content=\"website\">",
+      "<meta property=\"og:site_name\" content=\"Ethan\">",
+      "<meta property=\"og:title\" content=\"What broke in 27 days of running a team of AI agents on real work — Ethan\">",
+      "<meta property=\"og:description\" content=\"A coordinator session and a fleet of worker agents have run my everyday work since October 31. Most of what broke wasn't the model: context, waiting, silent failures, one shared desktop and my own guardrails.\">",
+      "<meta property=\"og:url\" content=\"https://ethanflow.com/writing/what-broke-ai-agent-team/\">",
+      "<meta property=\"og:locale\" content=\"en_US\">",
+      "<meta property=\"og:image\" content=\"https://ethanflow.com/og/writing-en.jpg\">",
+      "<meta property=\"og:image:width\" content=\"1200\">",
+      "<meta property=\"og:image:height\" content=\"630\">",
+      "<meta name=\"twitter:card\" content=\"summary_large_image\">",
+      "<meta name=\"twitter:image\" content=\"https://ethanflow.com/og/writing-en.jpg\">",
+      "<meta name=\"color-scheme\" content=\"light\">"
+    ],
+    "excerpt": "What broke in 27 days of running a team of AI agents on real work — Ethan Skip to content Ethan . Work How I work About 中文 Email me Writing · 2026-11-26 What broke in 27 days of running a team of AI agents on real work I made a 95-second film of an ordinary day with my agents ( ethanflow.com/how-i-work ). Every scene in it was re-enacted on the live system, with names and conversations changed, and the film says so on screen. A film shows the parts that work. This post is about the parts that broke, which is where most of my time goes. The setup: since October 31, a coordinator session has run on my Mac every day, from morning into the evening. It is a Claude Code session with a written manual. It splits requests into briefs, hands them to worker sessions or short-lived sub-agents, checks what comes back, and reports to me in a group chat on my phone. The work is ordinary: reading and drafting email, shipping updates to my apps, keeping a few servers alive, research, and repairing its own tooling. There is one hard wall, payments. It fills everything in up to checkout and stops. The model is rented. Everything around it I built, and that is the part that breaks. The context window fills up, so the coordinator works in shifts A busy day of chat, reports and tool output fills the window by mid-afternoon. A hook warns at 70% and again at 85%. The coordinator then writes a handoff file (what’s pending, which workers are running, whether the listener is armed), opens a fresh session and tells it to read the file. In 27 days there have been 35 coordinator sessions. The rule that makes this survivable: state lives on disk, not in the conversation. Every wake-up is read disk, act, write back. What still broke: A coordinator I couldn’t see. If I haven’t opened one by 8:45, a scheduled job opens the day’s coordinator. A session started that way can’t turn on remote control for itself, because that takes an approval click and nobody is at the Mac. So the session on duty was invisible on my phone until a session I was talking to switched it on. Yesterday’s coordinator. One week, four mornings in a row, I said good morning to the previous day’s session out of habit. On November 11 that cost me a day of desktop work: the old session spent its first minutes suggesting I open a new one, the screen locked meanwhile, and nothing that needed a desktop app could run until I got home. Now whichever session hears “good morning” first turns on duty mode and keeps the screen awake, then asks for a fresh session. A small file names the session on duty; any other session that wakes up and finds a different id there stops and pings that one. Waiting costs money, and so does pretending to wait The coordinator never polls in a loop of its own. A small client I call the listener holds a long-poll against the chat server and exits when something arrives. The exit ends a background job, and that wakes the session. The first version also exited every 30 minutes when nothing had happened, so the coordinator could re-arm it. On November 14 that meant 24 empty wake-ups, each re-reading a large context to do nothing. It now exits every four hours, and anything scheduled gets its own timer: a background sleep that ends at the right time. On November 13 one worker accounted for about 77% of the roughly 1.3 billion context tokens read that day on the model it ran on. Its “wait for new posts” tool was returning immediately instead of blocking, so it looped: wait, nothing, wait, around 290,000 tokens a turn. Two days earlier another worker had reported that it “waited 30 minutes with no reply” and stopped. It had waited one minute. Same bug. If an agent tells you how long something took, check the clock. On day 7 the network dropped, the listener died with it, and nothing re-armed it: four hours in which nothing I wrote was seen. On day 10, twice, I wrote in the second a connection reset, and the listener reconnected without looking back (24 and 12 minutes late). Catch-up on reconnect and catch-up on start both shipped that afternoon. Even so, on day 13 a line I sent landed seven seconds before the coordinator re-armed the listener, after its last read, and sat for half an hour. Now it reads once more right before re-arming. A loud failure needs someone listening The most useful bug I’ve had came from someone else’s agent. The chat service my coordinator reports through is AndCo, which I built so that people and their own AIs can share groups, and other users’ agents run the same listener script. On November 2 we found that one user’s agent had been deaf f"
+  },
+  "cogentic": {
+    "url": "https://api.github.com/repos/google-research/google-research/contents/cogentic_research_papers?ref=4a7bc8ab0bc770e71a259b7966c500496b99010a",
+    "status": 200,
+    "final_url": "https://api.github.com/repos/google-research/google-research/contents/cogentic_research_papers?ref=4a7bc8ab0bc770e71a259b7966c500496b99010a",
+    "evidence": [
+      "README.md",
+      "bimatrix_nash_equilibrium",
+      "ce_convex_games",
+      "deterministic_factoring_l34",
+      "discrete_logarithm",
+      "edge_reconstruction",
+      "fictitious_play_convergence",
+      "integer_factorization",
+      "logrank_conjecture",
+      "subadditive_prophet_inequalities",
+      "vc_sample_compression"
+    ]
+  },
+  "clawdos": {
+    "url": "https://api.github.com/repos/Ricapar/ClawDOS",
+    "status": 200,
+    "final_url": "https://api.github.com/repos/Ricapar/ClawDOS",
+    "evidence": {
+      "full_name": "Ricapar/ClawDOS",
+      "created_at": "2026-10-30T01:51:42Z",
+      "pushed_at": "2026-11-21T05:08:29Z",
+      "html_url": "https://github.com/Ricapar/ClawDOS",
+      "description": "An AI chat and coding harness for DOS"
+    }
+  },
+  "devmem": {
+    "url": "https://api.github.com/repos/HarsH-1877/Dev-Mem",
+    "status": 200,
+    "final_url": "https://api.github.com/repos/HarsH-1877/Dev-Mem",
+    "evidence": {
+      "full_name": "HarsH-1877/Dev-Mem",
+      "created_at": "2026-09-16T18:55:24Z",
+      "pushed_at": "2026-10-18T12:27:40Z",
+      "html_url": "https://github.com/HarsH-1877/Dev-Mem",
+      "description": "Local-first persistent memory for AI coding agents (Claude Code, Cursor, OpenCode). Remembers decisions, stops repeated mistakes, and syncs via Git."
+    }
+  },
+  "harny": {
+    "url": "https://harny.dev/",
+    "status": 200,
+    "final_url": "https://harny.dev/",
+    "metadata": [
+      "<meta charset=\"utf-8\" />\n    ",
+      "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\" />\n    ",
+      "<title>Harny — VS Code AI coding agent, local LLM or cloud",
+      "<meta\n      name=\"description\"\n      content=\"AI coding agent for VS Code &amp; VSCodium: preview in Analyze, apply in Build, and point it at a local LLM (Ollama, LM Studio, llama.cpp) or any OpenAI-compatible API.\"\n    />\n    ",
+      "<meta name=\"theme-color\" content=\"#00050a\" />\n    ",
+      "<meta name=\"robots\" content=\"index, follow, max-image-preview:large, max-snippet:-1\" />\n    ",
+      "<meta name=\"author\" content=\"SPLTek\" />\n    ",
+      "<meta\n      name=\"keywords\"\n      content=\"VS Code AI coding agent, AI coding agent, local LLM coding agent, local LLM, Ollama, LM Studio, llama.cpp, Model Context Protocol, MCP, VSCodium, OpenAI compatible, BYOK, MIT\"\n    />\n    ",
+      "<meta property=\"og:title\" content=\"Harny — VS Code AI coding agent, local LLM or cloud\" />\n    ",
+      "<meta\n      property=\"og:description\"\n      content=\"Preview, then apply. A local LLM or any OpenAI-compatible cloud model. Real parallelism. Never locked out.\"\n    />\n    ",
+      "<meta property=\"og:type\" content=\"website\" />\n    ",
+      "<meta property=\"og:url\" content=\"https://harny.dev/\" />\n    ",
+      "<meta property=\"og:site_name\" content=\"Harny\" />\n    ",
+      "<meta property=\"og:locale\" content=\"en_US\" />\n    ",
+      "<meta\n      property=\"og:image\"\n      content=\"https://harny.dev/assets/img/harny_wall.jpg\"\n    />\n    ",
+      "<meta property=\"og:image:alt\" content=\"Harny — AI coding harness for VSCodium and VS Code\" />\n    ",
+      "<meta property=\"og:image:width\" content=\"1600\" />\n    ",
+      "<meta property=\"og:image:height\" content=\"643\" />\n    ",
+      "<meta name=\"twitter:card\" content=\"summary_large_image\" />\n    ",
+      "<meta name=\"twitter:title\" content=\"Harny — VS Code AI coding agent, local LLM or cloud\" />\n    ",
+      "<meta\n      name=\"twitter:description\"\n      content=\"Preview, then apply. A local LLM or any OpenAI-compatible cloud model. Real parallelism. Never locked out.\"\n    />\n    ",
+      "<meta name=\"twitter:image\" content=\"https://harny.dev/assets/img/harny_wall.jpg\" />\n    "
+    ],
+    "excerpt": "Harny — VS Code AI coding agent, local LLM or cloud Skip to content HARNY LLM AI HARNESS Demo Why Modes Parallel Context Tools Watch Guard MCP Skills Providers Install Get Harny SYS.HARNY_CORE // ONLINE DEVELOPED BY SPLTEK CORR_HARVESTER · ACTIVE --:--:-- LOCAL SPLTEK · LLM AI HARNESS HARNY AI CODING AGENT A full AI coding agent for VS Code and VSCodium that lives in your Activity Bar. It reads your project, edits files, runs commands, searches the web and keeps one persistent conversation per folder — with tool calling and live streaming. Bring your own model. Cloud, or a local LLM on your laptop through Ollama, LM Studio or llama.cpp. One protocol: the OpenAI Chat Completions API. Install from Open VSX VS Code Marketplace Source on GitHub Tools 13 Providers 8 Unit tests 3000+ License MIT HARNY ? + ⚙ ▸ Sessions ? + ⚙ Harny Dev × Retry-with-backoff in src/llm/http.ts , then run the suite. Build · deepseek-v4.1-flash · 6.9k in · 74 out · ⚡ 6.1k · elapsed 2.3s · first token 676ms ▸ Thinking… No retry on this path: a 429 or a 5xx goes straight back to the user. The loop has to stay on the client so the budget is ours, and it has to stop before the turn's deadline. ▾ Read src/llm/http.ts Input { \"path\" : \"src/llm/http.ts\" , \"offset\" : 42 , \"limit\" : 9 } Output async request (url: string , init: RequestInit ) { for ( let attempt = 0 ; ; attempt++) { const res = await fetch (url, init); if (res.ok || ! isRetryable (res.status)) return res; await sleep ( Math . min ( 2000 , 250 * 2 ** attempt)); } ▸ Shell npm test Test Files 133 passed ( 133 ) Tests 2988 passed ( 2988 ) Duration 20.39 s Build · 257.4k in · 775 out · ⚡ 257.3k · elapsed 9.8s Focus Collapse all Follow Insert prompt in QUEUE Ask Harny… (Enter to send, Esc to abort) Build ⌄ Parallel AI Model: deepseek-v4.1-flash · 1M · out 32k ⌄ ⚙ Tokens 259.3k / 616k/1M (42%) ⚡ 259.2k (100%) Compact Auto 80% ctx · keep 10% ⚙ DEMO / ONE SESSION The site you are reading, built by the agent. “Harny creates its own website” — the session that produced this page, recorded end to end. Play youtu.be/DKJm4pCaEIs · @splteklab OPENAI ◆ ANTHROPIC ◆ OPENROUTER ◆ OLLAMA ◆ LM STUDIO ◆ LLAMA.CPP ◆ MLX ◆ OPENCODE GO ◆ /v1/chat/completions ◆ 00 / WHAT HARNY IS An AI coding agent for the editor you already run. Harny is an AI coding agent for VS Code and VSCodium . It runs as an extension: a chat panel in the Activity Bar with a real agent loop behind it. It reads your project, writes and edits files, runs shell commands, greps, globs, reads diagnostics, searches the web and keeps one persistent conversation per folder. Tool calls and the model's answer stream into the transcript as they happen, so a run is something you watch rather than something you wait for. It is a local LLM coding agent as much as a cloud one. The model is a row in a settings dialog, not a subscription: point Harny at Ollama, LM Studio or a llama.cpp server on localhost and nothing leaves the machine — no key, no account, no per-token bill. Point it at OpenAI, Anthropic, OpenRouter or any host that speaks /v1/chat/completions and the same panel drives a frontier model. Keys live in Harny's own data folder, never in your repository. What the harness adds on top is the part an API does not give you: an Analyze mode where every write is a dry run, parallel sub-agents that declare the files they touch, a loop guard that steers a stuck model instead of only stopping it, and context compaction that keeps a long session — and its token bill — from compounding. Harny is free and MIT licensed. 01 / WHY HARNY Built like a tool, not a demo. Every design decision in Harny answers a failure mode of coding agents that write into your repo without asking. Here is what that buys you — and why a small local model can drive it as safely as a frontier one. Two stages: preview, then apply In Analyze , every file-modifying tool runs in dry-run — it returns the exact diff and writes nothing. You see what would change before anything is touched. Switch to Build when you are happy. safety diffs Bring your own model OpenAI, Anthropic, OpenRouter, or a model on your own machine with Ollama, LM Studio or llama.cpp. One dropdown, per session. Real parallelism Turn on Parallel and the agent becomes an orchestrator: it splits the task into independent sub-tasks and runs them as sub-agents — each with its own stream and its own stop button. You are never locked out Keep typing while it works. Enter queues, ⌘ / Ctrl + ↵ steers mid-flight. Esc stops everything. Long sessions keep working When the context fills, Harny compacts at turn boundaries , keeps "
+  },
+  "glm": {
+    "url": "https://z.ai/blog/glm-5.4",
+    "status": 200,
+    "final_url": "https://z.ai/blog/glm-5.4",
+    "metadata": [
+      "<meta charset=\"UTF-8\" />\n    ",
+      "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n\n    ",
+      "<meta name=\"twitter:card\" content=\"summary_large_image\">\n    ",
+      "<meta name=\"twitter:title\" content=\"Toward Generalized Coding with Our First Loop Transformer\">\n    ",
+      "<meta name=\"twitter:image\" content=\"https://z-ai-bj.oss-cn-beijing.aliyuncs.com/prompts-rich-media-resources/5.4-blog/20261123-173242.jpeg?w=1280&amp;h=720&amp;fit=fill\">\n    ",
+      "<meta name=\"twitter:image:secure_url\" content=\"https://z-ai-bj.oss-cn-beijing.aliyuncs.com/prompts-rich-media-resources/5.4-blog/20261123-173242.jpeg?w=1280&amp;h=720&amp;fit=fill\">\n    ",
+      "<meta name=\"twitter:image:width\" content=\"1376\">\n    ",
+      "<meta name=\"twitter:image:height\" content=\"768\">\n    ",
+      "<meta name=\"twitter:image:alt\" content=\"Toward Generalized Coding with Our First Loop Transformer\">\n\n    ",
+      "<meta property=\"og:title\" content=\"Toward Generalized Coding with Our First Loop Transformer\">\n    ",
+      "<meta property=\"og:image\" content=\"https://z-ai-bj.oss-cn-beijing.aliyuncs.com/prompts-rich-media-resources/5.4-blog/20261123-173242.jpeg?w=1280&amp;h=720&amp;fit=fill\">\n    ",
+      "<meta property=\"og:image:secure_url\" content=\"https://z-ai-bj.oss-cn-beijing.aliyuncs.com/prompts-rich-media-resources/5.4-blog/20261123-173242.jpeg?w=1280&amp;h=720&amp;fit=fill\">\n    ",
+      "<meta property=\"og:image:width\" content=\"1376\">\n    ",
+      "<meta property=\"og:image:height\" content=\"768\">\n    ",
+      "<meta property=\"og:image:alt\" content=\"Toward Generalized Coding with Our First Loop Transformer\">\n    "
+    ],
+    "excerpt": ""
+  }
+}
