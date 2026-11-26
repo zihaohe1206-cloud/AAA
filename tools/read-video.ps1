@@ -21,11 +21,30 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
+# Sandboxed or stale processes (Codex workspace-write, sessions started before winget) may lack the user PATH entries:
+# fall back to the user-scope WinGet package folders for this process only.
+$pkgs = Join-Path $env:LOCALAPPDATA 'Microsoft\WinGet\Packages'
+foreach ($c in 'yt-dlp', 'ffmpeg', 'ffprobe', 'uv') {
+    if (Get-Command $c -ErrorAction SilentlyContinue) { continue }
+    $exe = Get-ChildItem -LiteralPath $pkgs -Recurse -Filter "$c.exe" -ErrorAction SilentlyContinue | Select-Object -First 1
+    if ($exe) { $env:PATH = $exe.DirectoryName + [IO.Path]::PathSeparator + $env:PATH }
+}
 foreach ($c in 'yt-dlp', 'ffmpeg', 'ffprobe') { if (!(Get-Command $c -ErrorAction SilentlyContinue)) { throw "$c not on PATH; see DEPENDENCIES.md" } }
+# yt-dlp.exe (PyInstaller) unpacks into TEMP; the Codex sandbox cannot write the user TEMP, so use an ignored repo folder.
+try {
+    $probe = Join-Path ([IO.Path]::GetTempPath()) ("read-video-probe-" + [guid]::NewGuid().ToString('N'))
+    New-Item -ItemType Directory -Path $probe -ErrorAction Stop | Out-Null
+    Remove-Item -LiteralPath $probe -Force
+} catch {
+    $env:TEMP = $env:TMP = (New-Item -ItemType Directory -Force -Path (Join-Path $root '.tmp')).FullName
+}
 
-$infoJson = yt-dlp --dump-single-json --no-playlist --skip-download $Url 2>$null
+# Native calls run inside `& { $ErrorActionPreference = 'Continue'; ... }`: with Stop, Windows PowerShell 5.1 turns any
+# redirected stderr line (e.g. a yt-dlp WARNING) into a terminating NativeCommandError. Exit codes are checked instead.
+# Found 2026-11-27 when Codex (5.1 shell) smoke-tested this script.
+$infoJson = & { $ErrorActionPreference = 'Continue'; yt-dlp --dump-single-json --no-playlist --skip-download $Url 2>$null }
 if ($LASTEXITCODE -ne 0 -or !$infoJson) {
-    $err = (yt-dlp --simulate --no-playlist $Url 2>&1 | Select-String 'ERROR' | Select-Object -First 1)
+    $err = & { $ErrorActionPreference = 'Continue'; yt-dlp --simulate --no-playlist $Url 2>&1 | Select-String 'ERROR' | Select-Object -First 1 }
     throw "metadata failed: $err"
 }
 $info = $infoJson | ConvertFrom-Json
@@ -75,7 +94,7 @@ try {
             $l, $kind = $cand
             $flag = if ($kind -eq 'subs') { '--write-subs' } else { '--write-auto-subs' }
             $dir = Join-Path $work "sub-$kind-$l"; New-Item -ItemType Directory -Path $dir | Out-Null
-            yt-dlp --no-playlist --skip-download $flag --sub-langs $l --convert-subs srt -P $dir -o 'sub.%(ext)s' $page 2>$null | Out-Null
+            & { $ErrorActionPreference = 'Continue'; yt-dlp --no-playlist --skip-download $flag --sub-langs $l --convert-subs srt -P $dir -o 'sub.%(ext)s' $page 2>$null | Out-Null }
             $got = Get-ChildItem -LiteralPath $dir -Filter "sub.$l.srt" -ErrorAction SilentlyContinue
             if ($LASTEXITCODE -eq 0 -and $got -and $got.Length -gt 0) {
                 Move-Item -LiteralPath $got.FullName -Destination $srt -Force
@@ -86,7 +105,7 @@ try {
 
     if (!$method) {
         if (!(Get-Command uv -ErrorAction SilentlyContinue)) { throw 'uv not on PATH; see DEPENDENCIES.md' }
-        yt-dlp --no-playlist -f 'ba/b' -x --audio-format wav --postprocessor-args 'ffmpeg:-ar 16000 -ac 1' -P $work -o 'audio.%(ext)s' $page 2>&1 | Out-Null
+        & { $ErrorActionPreference = 'Continue'; yt-dlp --no-playlist -f 'ba/b' -x --audio-format wav --postprocessor-args 'ffmpeg:-ar 16000 -ac 1' -P $work -o 'audio.%(ext)s' $page 2>&1 | Out-Null }
         $wav = Join-Path $work 'audio.wav'
         if ($LASTEXITCODE -ne 0 -or !(Test-Path -LiteralPath $wav)) { throw "audio download failed for $page" }
         $venv = Join-Path $PSScriptRoot 'video'
@@ -99,7 +118,7 @@ try {
         $spoken = "$($info.language)".Split('-')[0]
         if ($Lang -and (!$spoken -or $spoken -eq $Lang.Split('-')[0])) { $pyArgs += @('--lang', $Lang) }
         if ($Prompt) { $pyArgs += @('--prompt', $Prompt) }
-        $log = & $py @pyArgs 2>&1
+        $log = & { $ErrorActionPreference = 'Continue'; & $py @pyArgs 2>&1 }
         if ($LASTEXITCODE -ne 0 -or !(Test-Path -LiteralPath $tmpSrt)) { throw "transcribe failed: $($log | Select-Object -Last 3)" }
         Move-Item -LiteralPath $tmpSrt -Destination $srt -Force
         $method = "whisper $(($log | Where-Object { "$_" -like 'model=*' }) -join ' ')"
@@ -121,7 +140,7 @@ try {
 
     if ($Frames -gt 0) {
         $fd = Join-Path $OutDir 'frames'; New-Item -ItemType Directory -Force -Path $fd | Out-Null
-        yt-dlp --no-playlist -f 'bv*[height<=480][ext=mp4]/b[height<=480]/wv*' -P $work -o 'video.%(ext)s' $page 2>&1 | Out-Null
+        & { $ErrorActionPreference = 'Continue'; yt-dlp --no-playlist -f 'bv*[height<=480][ext=mp4]/b[height<=480]/wv*' -P $work -o 'video.%(ext)s' $page 2>&1 | Out-Null }
         $vid = Get-ChildItem -LiteralPath $work -Filter 'video.*' | Select-Object -First 1
         if ($LASTEXITCODE -eq 0 -and $vid) {
             $dur = [double]$info.duration

@@ -4,10 +4,13 @@
 
 ## 待用户决定（agent 不自行处理）
 
-- **Codex 沙箱跑不了 WinGet 装的 yt-dlp/uv/FFmpeg。** 根因：解压移入的 exe 没继承 `CodexSandboxUsers` 的 RX。一行修法见[依赖登记](DEPENDENCIES.md)，属改文件权限。同意后执行，再让 Codex 冒烟 `read-video.ps1`。
-- **Lockward（技能与 MCP 锁文件）。** 下载运行其 v0.2.3 发布包被权限分类器拒绝（项目 4 天、1 星）；同窗盲评两位评委都给 2 分。同意后：校验 checksums，在试验目录对 `experiments/video-remotion/film/.claude/skills` 做 lock→改一行→verify。
 - **自由实验的权限规则文件。** [提案](experiments/permissions/PROPOSAL.md)；Claude 不能自改权限设置。
-- **下载即运行第三方代码由谁做。** 11 月 27 日 Claude 主会话两次因「运行刚下载的第三方程序/脚本」被自动模式分类器拒绝（Lockward 发布包、普查页面的 widget.js），而 Codex 在自己的沙箱里实操 Agent-Reach、HyperFrames、last30days 都顺利。把被拒的同一动作转给 Codex 等于绕过拦截，所以没做。可选：用户在权限规则里明确允许某类试跑，或规定这类原件实操默认派给 Codex 沙箱。
+
+11 月 27 日已结（用户让 agent 自定）：
+- Codex 沙箱的 WinGet 权限已重置。`read-video.ps1` 在沙箱里跑通字幕和 GPU 转写两条路径，顺带修了 5.1 下的 stderr 问题。
+- 推理档按任务选，见 METHOD。
+- 第三方代码分来历处理，见 METHOD。按此规则 Lockward 来历不明，不实跑，只读源码；有需要时请用户自己运行。
+- 权限提案只能由用户自己应用。
 ## 队列
 
 1. **每日先看新方向。** `./tools/discover.ps1 -Since <上面的截止> -Interest … -HNStories -Reddit -YouTube -OutDir runs/<日>`，再 `./tools/merge-leads.ps1 -Dir runs/<日>`，直接读 `merged.json` 前 12 条（账本未见过的在前，组内按 Score、时间；不要自己按 Score 重排）。用 `read-video.ps1` 读视频；派活提示词带防护前言（METHOD）。
