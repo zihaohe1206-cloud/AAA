@@ -1,0 +1,297 @@
+{
+  "视频": [
+    "video",
+    "youtube"
+  ],
+  "字幕": [
+    "subtitle",
+    "caption",
+    "transcript"
+  ],
+  "转写": [
+    "transcribe",
+    "whisper",
+    "speech"
+  ],
+  "语音": [
+    "speech",
+    "audio",
+    "voice"
+  ],
+  "音频": [
+    "audio",
+    "sound"
+  ],
+  "图片": [
+    "image",
+    "picture",
+    "png"
+  ],
+  "图像": [
+    "image",
+    "picture"
+  ],
+  "截图": [
+    "screenshot",
+    "capture"
+  ],
+  "图表": [
+    "chart",
+    "diagram",
+    "plot",
+    "graph"
+  ],
+  "画图": [
+    "draw",
+    "diagram",
+    "chart"
+  ],
+  "演示": [
+    "presentation",
+    "slide",
+    "powerpoint",
+    "pptx",
+    "deck"
+  ],
+  "幻灯片": [
+    "slide",
+    "presentation",
+    "powerpoint",
+    "deck"
+  ],
+  "表格": [
+    "spreadsheet",
+    "excel",
+    "xlsx",
+    "csv",
+    "table"
+  ],
+  "电子表格": [
+    "spreadsheet",
+    "excel",
+    "xlsx"
+  ],
+  "文档": [
+    "document",
+    "docx",
+    "word",
+    "doc"
+  ],
+  "网页": [
+    "web",
+    "page",
+    "html",
+    "browser"
+  ],
+  "浏览器": [
+    "browser",
+    "chrome",
+    "web"
+  ],
+  "搜索": [
+    "search",
+    "find",
+    "lookup",
+    "discover"
+  ],
+  "检索": [
+    "search",
+    "query",
+    "retrieve",
+    "find"
+  ],
+  "抓取": [
+    "scrape",
+    "crawl",
+    "fetch"
+  ],
+  "发布": [
+    "publish",
+    "release",
+    "deploy"
+  ],
+  "日报": [
+    "report",
+    "daily"
+  ],
+  "报告": [
+    "report"
+  ],
+  "验证": [
+    "verify",
+    "validate",
+    "check",
+    "test"
+  ],
+  "核对": [
+    "verify",
+    "check",
+    "compare"
+  ],
+  "检查": [
+    "check",
+    "verify",
+    "lint",
+    "audit"
+  ],
+  "测试": [
+    "test",
+    "smoke"
+  ],
+  "审查": [
+    "review",
+    "audit"
+  ],
+  "评审": [
+    "review",
+    "judge"
+  ],
+  "提交": [
+    "commit",
+    "git",
+    "pull request"
+  ],
+  "代码": [
+    "code"
+  ],
+  "重构": [
+    "refactor"
+  ],
+  "调试": [
+    "debug",
+    "troubleshoot"
+  ],
+  "排错": [
+    "debug",
+    "troubleshoot",
+    "error"
+  ],
+  "部署": [
+    "deploy"
+  ],
+  "配置": [
+    "config",
+    "configure",
+    "setting"
+  ],
+  "设置": [
+    "setting",
+    "config"
+  ],
+  "权限": [
+    "permission",
+    "allow"
+  ],
+  "技能": [
+    "skill"
+  ],
+  "插件": [
+    "plugin"
+  ],
+  "记忆": [
+    "memory"
+  ],
+  "定时": [
+    "schedule",
+    "cron",
+    "routine"
+  ],
+  "计划任务": [
+    "schedule",
+    "cron",
+    "routine"
+  ],
+  "邮件": [
+    "email",
+    "mail"
+  ],
+  "日历": [
+    "calendar"
+  ],
+  "设计": [
+    "design",
+    "ui",
+    "figma"
+  ],
+  "前端": [
+    "frontend",
+    "react",
+    "css",
+    "ui"
+  ],
+  "数据库": [
+    "database",
+    "sql"
+  ],
+  "安全": [
+    "security"
+  ],
+  "写作": [
+    "writing",
+    "write",
+    "draft"
+  ],
+  "翻译": [
+    "translate"
+  ],
+  "总结": [
+    "summary",
+    "summarize"
+  ],
+  "摘要": [
+    "summary",
+    "abstract"
+  ],
+  "数据": [
+    "data"
+  ],
+  "可视化": [
+    "visualization",
+    "chart",
+    "dataviz"
+  ],
+  "形式化": [
+    "formal",
+    "model check",
+    "proof"
+  ],
+  "文件": [
+    "file"
+  ],
+  "笔记": [
+    "notes",
+    "notebook"
+  ],
+  "额度": [
+    "quota",
+    "usage",
+    "limit"
+  ],
+  "用量": [
+    "usage",
+    "quota",
+    "token"
+  ],
+  "依赖": [
+    "dependency",
+    "install",
+    "package"
+  ],
+  "安装": [
+    "install",
+    "setup"
+  ],
+  "恢复": [
+    "restore",
+    "recover"
+  ],
+  "同步": [
+    "sync"
+  ],
+  "账本": [
+    "ledger"
+  ],
+  "来源": [
+    "source"
+  ]
+}
