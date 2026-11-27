@@ -1,0 +1,1 @@
+Hi, this is a quick demo of framecap. I point it at a 40 minute talk, it grabs a keyframe every ten seconds, and then the local model writes a line for each frame. On my laptop with a 4090 that took a few minutes. It does not do audio yet, that is on the roadmap.
