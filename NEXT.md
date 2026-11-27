@@ -28,7 +28,7 @@
 3. **pstack 其余技能。** 11 月 27 日实测了两类：形式化验证技能采用，写作技能不采用。`cursor/plugins` 的 pstack 里还有 `create-verification-skill`、`maintain-formal-verification-skill`、`statechart`、`tdd`、`blast-radius` 等，按“这个任务需要什么输入、要产出什么”挑与本项目相关的，交 Codex 沙箱照原件实跑。
 4. **同类标记、日报从 merged.json 取候选、回滚演练。** 分片与合并已完成并有断源重跑测试；AGENTS 每日第 3 步已改为从 merged.json 前 12 取材；回滚演练 11 月 27 日已做（[记录](experiments/restore-drill/RESULT.md)）：手写恢复会把 `\u` 转义写坏，已在 AGENTS 规定按字节恢复并用哈希核对，复跑通过。剩同类关系标记（与采用决定分开记）和联网搜索 4 题预筛。现有 09:00 Codex 调度在验收前保持不动。
 5. **交接测验定期复跑。** 11 月 27 日两次各用 8 道新题测无历史会话，第二次专测当天新增的规则，Codex、Claude 两次都是 16/16（[记录](experiments/handoff-quiz/RESULT.md)）。大改文档后复跑，题目换成当期新增的规则。11 月 25 日的旧（`c1322bc`）新 METHOD 对照仍只在 Codex 做过。
-6. **复查本地检索。** 11 月 27 日已让 `inventory.ps1` 同时检索项目脚本（`repo-tools`）。中文单独查询仍会漏英文描述的能力；若要解决，试给描述加中文关键词或查询时自动带英文同义词，用旧新对照验证。
+6. **复查本地检索。** 11 月 27 日已让 `inventory.ps1` 同时检索项目脚本（`repo-tools`）。中文检索 11 月 27 日已测（[记录](experiments/inventory-zh/RESULT.md)）：纯中文查询 0/12，agent 自写中英文词 9/12，加整词去词尾后 10/12，采用；固定对照表噪声太大，弃用。剩：`check-docs`、`merge-leads` 的描述缺常用检索词，可以在下次改这两个脚本时顺手补上。
 
 ## 已知缺口
 

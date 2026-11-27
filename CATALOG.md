@@ -5,7 +5,7 @@
 | 能力 | 当前决定 | 本地状态与理由 | 何时重审 |
 | --- | --- | --- | --- |
 | 发现公开技能 · find-skills | 保留个人现有版本 | 位于 `~/.codex/skills/find-skills`，入口内容与所查上游版本一致。本轮已沿其推荐的目录找到视频工具。 | 上游入口变化，或当前方法持续漏掉合适工具。 |
-| 搜寻本机已有能力 | 采用项目脚本 | `tools/inventory.ps1` 同时搜索名称和描述，支持多个同义词。11 月 25 日补扫 Claude 目录，多找回 14 个技能。不做自动翻译，中文任务仍要带英文词。 | 出现已知技能漏检、多语言查询不匹配或新增安装位置。 |
+| 搜寻本机已有能力 | 采用项目脚本 | `tools/inventory.ps1` 同时搜索名称和描述，支持多个同义词。11 月 25 日补扫 Claude 目录，多找回 14 个技能。不做自动翻译，中文任务仍要带英文词：11 月 27 日的盲测里纯中文查询 0/12，agent 自写中英文词 9/12；加整词去词尾后 10/12（[记录](experiments/inventory-zh/RESULT.md)）。查询里没有英文词时会提示。 | 出现已知技能漏检、多语言查询不匹配或新增安装位置。 |
 | 日报发布验证 · [verify-report-publication](.agents/skills/verify-report-publication/SKILL.md) | 采用项目技能 | 2026-11-27 由 Codex 照 pstack 的 create-formal-verification-skill（cursor/plugins @ b7b93c36）生成：枚举 25 种桌面和归档状态，真跑发布脚本副本，逐字节比对。5.1 和 7 都是 0 失败；三种独立破坏（去归档核对、去新期守卫、跳过归档复制）分别有 4、18、10 次失败。Codex 冒烟、Claude 冒烟（直接执行脚本）都通过。[实测记录](experiments/pstack-fv/RESULT.md) | 改 `tools/publish-report.ps1` 后没有重跑；或者装了 Java，可以换成真正的模型检查。 |
 | 验证与代码同步 · [maintain-formal-verification-skill](.agents/skills/maintain-formal-verification-skill/SKILL.md) | 采用项目技能（pstack 原件，固定 b7b93c36） | 2026-11-27 实测：代码改了而验证没跟着改时，把验证拉回一致并给出结论。重构场景判为漂移（写回被沙箱拒绝，如实报告受阻），悄悄改坏的场景判为缺陷并点名提交，真实仓库判为仍同步。Codex 冒烟、Claude 冒烟都通过。[实测记录](experiments/pstack-fv/RESULT.md) | 不再有项目验证技能，或上游有实质更新。 |
 | 读视频内容 · [read-video](tools/read-video.ps1) | 采用项目脚本 | 2026-11-27 实测：YouTube 有可用字幕直接取（5 秒；指定 `-Lang` 时只试该语言族、人工优先，不指定时依次试人工、`*-orig`、媒体语言），没有可用字幕就用本地 whisper large-v3-turbo 转写（830 秒中文 21 秒，术语常错），`-Frames` 抽帧能看到屏幕上的提示词。B 站媒体 HTTP 567、抖音要 cookie，均未绕过。Claude 冒烟通过；Codex 沙箱 11-27 修权限后在 5.1 下用 `powershell.exe -File` 冒烟通过，字幕和 CUDA 转写都走通。[实验记录](runs/2026-11-27.md) | 某平台持续失败、转写质量误导结论，或出现同等免登录且更全的方案。 |

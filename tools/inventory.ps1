@@ -1,9 +1,27 @@
 # Run from any directory. Return objects so agents can filter or export the snapshot.
 # ExpectedFor is inferred from location; confirm in the live session. Built-in skills are not on disk.
 [CmdletBinding()]
-param([string[]] $Query = @(''))
+param([string[]] $Query = @(''), [switch] $NoStem)
 
 $ErrorActionPreference = 'Stop'
+# 2026-11-27 held-out test (experiments/inventory-zh, 12 Chinese tasks): Chinese-only queries found 0/12 because most
+# descriptions are English; agent-written Chinese+English terms found 9/12; also searching each whole English term
+# without a common suffix ("transcription" -> "transcript") found 10/12 with about the same number of rows.
+# A fixed Chinese->English word map reached 12/12 only with five times the rows, so it was not kept.
+$terms = @($Query | Where-Object { $_ })
+if ($terms.Count -and !@($terms | Where-Object { $_ -match '[A-Za-z]' }).Count) {
+    Write-Warning 'No English term in -Query: most descriptions are English, so add English synonyms (e.g. -Query video,transcribe).'
+}
+if (!$NoStem -and $terms.Count) {
+    $expanded = [Collections.Generic.List[string]]::new()
+    foreach ($term in $Query) {
+        if (!$expanded.Contains($term)) { $expanded.Add($term) }
+        if ($term -notmatch '^[A-Za-z][A-Za-z -]+$') { continue }   # whole term only: splitting phrases added noise
+        $stem = $term -replace '(?i)(ations?|ions?|ings?|ers?|ed|es|s)$', ''
+        if ($stem.Length -ge 4 -and !$expanded.Contains($stem)) { $expanded.Add($stem) }
+    }
+    $Query = $expanded.ToArray()
+}
 $projectRoot = Split-Path $PSScriptRoot -Parent
 $codexRoot = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME '.codex' }
 $claudeRoot = if ($env:CLAUDE_CONFIG_DIR) { $env:CLAUDE_CONFIG_DIR } else { Join-Path $HOME '.claude' }

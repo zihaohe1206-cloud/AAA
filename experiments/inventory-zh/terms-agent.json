@@ -1,0 +1,14 @@
+[
+  {"id":1,"query":["形式化验证","模型检查","formal verification","model checking","formal model","TLA+"]},
+  {"id":2,"query":["文档校验","链接检查","documentation validation","link checker","broken links","repository consistency"]},
+  {"id":3,"query":["日报发布","归档测试","daily report","report publishing","archive","regression test"]},
+  {"id":4,"query":["视频转录","视频抽帧","transcription","frame extraction","keyframe","ffmpeg"]},
+  {"id":5,"query":["线索去重","来源追踪","lead deduplication","dedup","provenance","triage"]},
+  {"id":6,"query":["台账","重新评估","registry","release tracking","latest release","reassessment"]},
+  {"id":7,"query":["图像生成","透明背景","imagegen","image generation","transparent background","sticker"]},
+  {"id":8,"query":["文档合并","文字识别","PDF","merge PDF","OCR","searchable PDF"]},
+  {"id":9,"query":["修订模式","批注","track changes","redline","comments","docx"]},
+  {"id":10,"query":["系统设计","架构文档","system design","architecture document","design template","data flow"]},
+  {"id":11,"query":["销售漏斗","电子表格","sales pipeline","sales funnel","spreadsheet","opportunity tracker"]},
+  {"id":12,"query":["交互可视化","储蓄模拟","interactive chart","visualize","slider","savings projection"]}
+]
