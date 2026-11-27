@@ -1,0 +1,152 @@
+[
+  {
+    "id": "gh:samukbg/jarvis-live",
+    "title": "Show HN: Jarvis Live – open-source voice agent that runs on your own computer",
+    "url": "https://github.com/samukbg/Jarvis-Live",
+    "discussion": "https://news.ycombinator.com/item?id=50469227"
+  },
+  {
+    "id": "gh:nari-ab/agent-roast",
+    "title": "Show HN: Agent-roast – Catches coding agents that weaken tests to get CI green",
+    "url": "https://github.com/Nari-Ab/agent-roast/",
+    "discussion": "https://news.ycombinator.com/item?id=50468500"
+  },
+  {
+    "id": "gh:vanviegen/tps",
+    "title": "Show HN: TPS – My highly productive agent manager",
+    "url": "https://github.com/vanviegen/tps#tps",
+    "discussion": "https://news.ycombinator.com/item?id=50469196"
+  },
+  {
+    "id": "apron.chat",
+    "title": "Show HN: Apron Chat Protocol",
+    "url": "https://apron.chat/",
+    "discussion": "https://news.ycombinator.com/item?id=50470343"
+  },
+  {
+    "id": "bird.jacomakes.com",
+    "title": "Show HN: DBZ Creator's studio demolished today. I rebuilt it in 3D",
+    "url": "https://bird.jacomakes.com",
+    "discussion": "https://news.ycombinator.com/item?id=50469883"
+  },
+  {
+    "id": "gh:splashxmoon/friday",
+    "title": "Show HN: Friday, Claude Code, Codex and Cursor as one team (open source)",
+    "url": "https://github.com/splashxmoon/friday",
+    "discussion": "https://news.ycombinator.com/item?id=50458331"
+  },
+  {
+    "id": "addons.mozilla.org/en-US/firefox/addon/modcompare",
+    "title": "Show HN: A small Firefox add-on to compare 2 similar pages",
+    "url": "https://addons.mozilla.org/en-US/firefox/addon/modcompare/",
+    "discussion": "https://news.ycombinator.com/item?id=50470283"
+  },
+  {
+    "id": "gh:siloslabs/silo-cli",
+    "title": "Show HN: Silos, An open source (MIT) CLI sandbox orchestrator for local agents",
+    "url": "https://github.com/SilosLabs/silo-cli",
+    "discussion": "https://news.ycombinator.com/item?id=50467012"
+  },
+  {
+    "id": "gh:iamnotstatic/vibetime",
+    "title": "Show HN: Vibetime – see what you ship when coding with AI agents",
+    "url": "https://github.com/iamnotstatic/vibetime",
+    "discussion": "https://news.ycombinator.com/item?id=50466570"
+  },
+  {
+    "id": "rainmail.xyz",
+    "title": "Show HN: Rain Mail Multi Domain Temporary Email",
+    "url": "https://rainmail.xyz/",
+    "discussion": "https://news.ycombinator.com/item?id=50470731"
+  },
+  {
+    "id": "lessonfolk.com",
+    "title": "Show HN: LessonFolk – Learn AI from an AI tutor, through MCP (open source)",
+    "url": "https://lessonfolk.com/?utm_source=hackernews&utm_medium=community&utm_campaign=show-hn",
+    "discussion": "https://news.ycombinator.com/item?id=50470315"
+  },
+  {
+    "id": "gh:simpsoka/zigzag",
+    "title": "Show HN: My $300 embroidery machine needed a subscription, so I built my own app",
+    "url": "https://github.com/simpsoka/zigzag",
+    "discussion": "https://news.ycombinator.com/item?id=50470488"
+  },
+  {
+    "id": "gh:lettercamp/lettercamp",
+    "title": "Show HN: Lettercamp – open-source static blog framework",
+    "url": "https://github.com/lettercamp/lettercamp",
+    "discussion": "https://news.ycombinator.com/item?id=50459988"
+  },
+  {
+    "id": "gh:useswype/kotlin-pdfx",
+    "title": "Show HN: JVM Library to create styled PDFs with easy DSL",
+    "url": "https://github.com/useswype/kotlin-pdfx",
+    "discussion": "https://news.ycombinator.com/item?id=50470247"
+  },
+  {
+    "id": "gh:mattgauzza/quickmail",
+    "title": "Show HN: Qmail a local mail client with CLI tools for your agent",
+    "url": "https://github.com/mattgauzza/quickMail",
+    "discussion": "https://news.ycombinator.com/item?id=50466650"
+  },
+  {
+    "id": "gh:yakkomajuri/lynx",
+    "title": "Show HN: Lynx – open-source fully-customizable AI workspace",
+    "url": "https://github.com/yakkomajuri/lynx",
+    "discussion": "https://news.ycombinator.com/item?id=50461775"
+  },
+  {
+    "id": "gh:piercefreeman/trustme",
+    "title": "Show HN: Stop the app permission popups on macOS",
+    "url": "https://github.com/piercefreeman/trustme",
+    "discussion": "https://news.ycombinator.com/item?id=50470314"
+  },
+  {
+    "id": "reddit:1xujb7c",
+    "title": "Jensen Huang's mistake was being too pro LocalAI, which was a threat to companies like ClosedAI and Anthropic which are about to go IPO",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xujb7c/",
+    "discussion": "https://www.reddit.com/r/LocalLLaMA/comments/1xujb7c/"
+  },
+  {
+    "id": "gateway.near.ai",
+    "title": "Near AI Gateway: Easily Use Private AI from Claude, Codex and Open Code",
+    "url": "https://gateway.near.ai",
+    "discussion": "https://news.ycombinator.com/item?id=50470680"
+  },
+  {
+    "id": "gh:flurit/applygate",
+    "title": "Show HN: Applygate, stop coding agents from running Terraform destroy in prod",
+    "url": "https://github.com/Flurit/applygate",
+    "discussion": "https://news.ycombinator.com/item?id=50467355"
+  },
+  {
+    "id": "graphswithstraightlines.com",
+    "title": "Show HN: GraphsWithStraightLines.com",
+    "url": "https://graphswithstraightlines.com/",
+    "discussion": "https://news.ycombinator.com/item?id=50470513"
+  },
+  {
+    "id": "testedmcp.com",
+    "title": "Show HN: TestedMCP – 299 MCP servers we installed and handshake-tested",
+    "url": "https://testedmcp.com/",
+    "discussion": "https://news.ycombinator.com/item?id=50466914"
+  },
+  {
+    "id": "gh:turri-oss/turri",
+    "title": "Show HN: Turri – a coding agent with the power of regenerative software",
+    "url": "https://github.com/turri-oss/turri",
+    "discussion": "https://news.ycombinator.com/item?id=50468121"
+  },
+  {
+    "id": "mela-tycoon.darshanpania.me",
+    "title": "Show HN: Mela Tycoon",
+    "url": "https://mela-tycoon.darshanpania.me/",
+    "discussion": "https://news.ycombinator.com/item?id=50470640"
+  },
+  {
+    "id": "reddit:1xuhanm",
+    "title": "Are we not allowed to even ask basic biology questions?",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1xuhanm/",
+    "discussion": "https://www.reddit.com/r/ClaudeAI/comments/1xuhanm/"
+  }
+]

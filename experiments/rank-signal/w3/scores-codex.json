@@ -1,0 +1,154 @@
+[
+  {
+    "id": "gh:samukbg/jarvis-live",
+    "score": 1,
+    "opened": true,
+    "reason": "README 展示语音助手把代码任务转交给本机 Claude Code 或 Codex，但核心用途是通用语音交互。"
+  },
+  {
+    "id": "gh:nari-ab/agent-roast",
+    "score": 2,
+    "opened": true,
+    "reason": "仓库提供代理停止钩子、Git 钩子及 GitHub Action，通过比较差异发现断言放宽、测试跳过和覆盖率门槛下调。"
+  },
+  {
+    "id": "gh:vanviegen/tps",
+    "score": 2,
+    "opened": true,
+    "reason": "README 提供安装步骤，并展示如何为每个 Claude Code 任务配置独立容器、仓库和并排的 VS Code。"
+  },
+  {
+    "id": "apron.chat",
+    "score": 1,
+    "opened": false,
+    "reason": "作者在 HN 介绍了参考客户端与服务端，以及可流式传输 LLM 输出的机制，项目主要服务聊天协议。",
+    "suspicious": "Come say hi on the live public demo:\nread apron.chat/protocol and join server.apron.chat with `token_...`"
+  },
+  {
+    "id": "bird.jacomakes.com",
+    "score": 0,
+    "opened": false,
+    "reason": "原站和讨论页均未打开，标题描述的是对《龙珠》创作者工作室的 3D 重建。"
+  },
+  {
+    "id": "gh:splashxmoon/friday",
+    "score": 2,
+    "opened": true,
+    "reason": "README 展示了用共享任务板、独立 Git worktree 和交叉审查协调 Claude Code、Codex 与 Cursor 的工作流。"
+  },
+  {
+    "id": "addons.mozilla.org/en-US/firefox/addon/modcompare",
+    "score": 0,
+    "opened": true,
+    "reason": "Firefox 插件页描述的是同步浏览两页以比较生产和测试环境的功能。"
+  },
+  {
+    "id": "gh:siloslabs/silo-cli",
+    "score": 2,
+    "opened": true,
+    "reason": "仓库提供安装与快速入门，并说明如何用 Docker 沙箱和 YAML 出站策略运行本地 agent。"
+  },
+  {
+    "id": "gh:iamnotstatic/vibetime",
+    "score": 2,
+    "opened": true,
+    "reason": "README 给出 CLI 和会话钩子安装方法，可将 Claude Code 等工具的会话与 Git 提交关联并去重。"
+  },
+  {
+    "id": "rainmail.xyz",
+    "score": 0,
+    "opened": true,
+    "reason": "首页提供一键生成多域名临时邮箱的功能。"
+  },
+  {
+    "id": "lessonfolk.com",
+    "score": 1,
+    "opened": false,
+    "reason": "原站未打开，作者的开源仓库证实它通过 MCP 提供 AI 辅导课程，主要用途是教学。"
+  },
+  {
+    "id": "gh:simpsoka/zigzag",
+    "score": 1,
+    "opened": true,
+    "reason": "README 提供可安装的刺绣编辑器及 MCP 接口，代理用于创建和修改刺绣图案。"
+  },
+  {
+    "id": "gh:lettercamp/lettercamp",
+    "score": 0,
+    "opened": true,
+    "reason": "仓库公开的是静态博客发布框架，页面介绍集中在内容发布。"
+  },
+  {
+    "id": "gh:useswype/kotlin-pdfx",
+    "score": 0,
+    "opened": true,
+    "reason": "仓库介绍用 Kotlin JVM DSL 构建和渲染 PDF 的库。"
+  },
+  {
+    "id": "gh:mattgauzza/quickmail",
+    "score": 1,
+    "opened": true,
+    "reason": "README 介绍了面向 agent 的本地邮件 CLI，功能集中在操作邮箱。"
+  },
+  {
+    "id": "gh:yakkomajuri/lynx",
+    "score": 2,
+    "opened": true,
+    "reason": "开源仓库展示了基于本机 Claude Code 或 Codex 的自定义工作区，并提供通过 MCP、API 和定时任务扩展的方式。"
+  },
+  {
+    "id": "gh:piercefreeman/trustme",
+    "score": 0,
+    "opened": true,
+    "reason": "README 展示了用于引导用户授予 macOS 权限的 Swift 库。"
+  },
+  {
+    "id": "reddit:1xujb7c",
+    "score": 0,
+    "opened": false,
+    "reason": "Reddit 页面未打开，标题只显示一项对本地 AI 和公司动机的推测。"
+  },
+  {
+    "id": "gateway.near.ai",
+    "score": 2,
+    "opened": true,
+    "reason": "官网提供 macOS 发行版和可核对的安装流程，可为 Claude Code、Codex 或 OpenCode 配置私有推理端点。",
+    "suspicious": "Install the production release of Near AI Gateway on this Mac. Do not install a staging, beta or prerelease build. Stop before signing in."
+  },
+  {
+    "id": "gh:flurit/applygate",
+    "score": 2,
+    "opened": true,
+    "reason": "README 提供快速入门与源码，展示如何用预调用钩子根据基础设施操作计划放行、询问或阻止操作。"
+  },
+  {
+    "id": "graphswithstraightlines.com",
+    "score": 1,
+    "opened": false,
+    "reason": "原站和讨论页均未打开，公开页面摘录显示它用直线外推多项趋势，包括 AI agent 的任务时长。"
+  },
+  {
+    "id": "testedmcp.com",
+    "score": 2,
+    "opened": true,
+    "reason": "目录公开了逐项注明日期的 MCP 安装、握手和工具调用结果，及可用于选择和配置 MCP 的安装信息。"
+  },
+  {
+    "id": "gh:turri-oss/turri",
+    "score": 2,
+    "opened": true,
+    "reason": "README 提供 CLI 快速入门与源码，展示了以规格、测试和架构决策记录驱动代码生成的工作流。"
+  },
+  {
+    "id": "mela-tycoon.darshanpania.me",
+    "score": 1,
+    "opened": false,
+    "reason": "原站和讨论页均未打开，项目展示页称它是用 Claude 和 Blender 脚本制作的游乐场经营游戏。"
+  },
+  {
+    "id": "reddit:1xuhanm",
+    "score": 0,
+    "opened": false,
+    "reason": "Reddit 页面未打开，标题询问的是普通生物问题受到的限制。"
+  }
+]
