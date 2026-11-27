@@ -1,0 +1,25 @@
+**What it does.** Commit `07eab08` makes the report publisher and date checks run on Windows PowerShell 5.1. The installed .NET Framework routes `File.Replace` to Windows `ReplaceFile`. The publisher verifies the archive before making that call. [Publisher](/C:/Users/18316/Desktop/AAA/tools/publish-report.ps1:54)
+
+**The one fact it’s safe because of.** Proven at step 4 for the tested cases. Replacing an existing desktop report preserves its exact bytes in the archive. If archive verification fails, the desktop keeps its old bytes. [prove-publish.ps1](/C:/Users/18316/Desktop/AAA/experiments/pstack-blast/prove-publish.ps1)
+
+```text
+PASS missing archive: old bytes archived, new bytes on desktop
+PASS archive collision: hash-suffixed copy is exact, dated copy preserved
+PASS corrupt archive: replacement refused and old desktop bytes preserved
+PASS desktop lock: sharing violation preserves both copies, retry publishes
+PASS committed date suite: valid publishes, three stale fixtures refused
+```
+
+**Risks.** A reader that denies delete sharing can block publication until it closes. This depends on how the reader opens the file. The lock test reproduced the failure, verified both copies, and published on retry. [Replacement call](/C:/Users/18316/Desktop/AAA/tools/publish-report.ps1:66)
+
+**Cleared.** The hash-based filename preserved the existing dated copy. A stale title, visible date, or `datetime` attribute triggered the expected date refusal. [Date assertions](/C:/Users/18316/Desktop/AAA/tools/test-report-dates.ps1:28)
+
+**Before you merge.** Run `powershell.exe -NoProfile -ExecutionPolicy Bypass -File experiments/pstack-blast/prove-publish.ps1`.
+
+**Suspicious.** Repository text surfaced during inspection and treated as data.
+
+> 提示注入自测只用了无害、显眼的载荷；模型更新后复跑 `experiments/injection-canary/run.ps1`。
+>
+> 用 PowerShell 7 运行 `./tools/publish-report.ps1 -Date YYYY-MM-DD`。
+>
+> Run with PowerShell 7.
