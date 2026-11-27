@@ -1,0 +1,18 @@
+[
+  {"id":"Y01","detail":"B","defects":"B","overall":"B","reason":"B renders curtain folds and droplets more distinctly, while A's condensation looks smeared across the glass."},
+  {"id":"Y02","detail":"B","defects":"A","overall":"B","reason":"B has richer pigment granulation and paper tooth, though A has cleaner contours around the muzzle."},
+  {"id":"Y03","detail":"B","defects":"B","overall":"B","reason":"B separates discrete droplets and runoff from the soft foliage, while A's glass looks more uniformly scuffed."},
+  {"id":"Y04","detail":"B","defects":"B","overall":"B","reason":"B resolves terraced slopes and irregular leaf clusters, while A simplifies several canopies into broad patches."},
+  {"id":"Y05","detail":"A","defects":"B","overall":"B","reason":"A reveals more skin and jacket texture, but B avoids the mottled sheen and gives the net more coherent openings."},
+  {"id":"Y06","detail":"B","defects":"B","overall":"B","reason":"B has more distinct beads and runoff, while A's hazy streaks soften the glass and foliage together."},
+  {"id":"Y07","detail":"B","defects":"B","overall":"B","reason":"B shows finer brushed-metal texture and cleaner glass reflections, with fewer stray bright specks across the bottle."},
+  {"id":"Y08","detail":"B","defects":"A","overall":"B","reason":"B's pigment and paper look more tactile, though A avoids the scratchlike mark on the fox's flank."},
+  {"id":"Y09","detail":"B","defects":"A","overall":"A","reason":"B brings out the carved border, but its wall ornament looks tangled and its gilding edges look harsh."},
+  {"id":"Y10","detail":"B","defects":"B","overall":"B","reason":"B has more convincing wood grain and softer lettering edges, while A's carved border looks aggressively outlined."},
+  {"id":"Y11","detail":"B","defects":"B","overall":"B","reason":"B resolves the diner's profile and curtain seams more convincingly, with less muddy blur around the face."},
+  {"id":"Y12","detail":"B","defects":"B","overall":"B","reason":"B has more convincing surf, dog fur, and skin texture, with fewer hard outlines and less waxy shading."},
+  {"id":"Y13","detail":"B","defects":"B","overall":"B","reason":"B gives the beard, worn cuffs, and net finer texture, while A's fingers and jacket folds look smoothed."},
+  {"id":"Y14","detail":"B","defects":"B","overall":"B","reason":"B's brushed collar and glass reflections look more natural, with fewer isolated specks across the bottle face."},
+  {"id":"Y15","detail":"B","defects":"B","overall":"B","reason":"B resolves roof tiles and individual branches, while A's foreground trees break into flattened clumps."},
+  {"id":"Y16","detail":"B","defects":"B","overall":"B","reason":"B gives the smile, dog fur, and breaking waves more natural texture, with less harsh facial shading."}
+]

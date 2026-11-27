@@ -1,0 +1,98 @@
+{
+ "Y01": {
+  "A": "refine",
+  "B": "up",
+  "prompt": "P4",
+  "seed": 22
+ },
+ "Y02": {
+  "A": "up",
+  "B": "refine",
+  "prompt": "P6",
+  "seed": 11
+ },
+ "Y03": {
+  "A": "refine",
+  "B": "up",
+  "prompt": "P7",
+  "seed": 22
+ },
+ "Y04": {
+  "A": "up",
+  "B": "refine",
+  "prompt": "P2",
+  "seed": 22
+ },
+ "Y05": {
+  "A": "refine",
+  "B": "up",
+  "prompt": "P1",
+  "seed": 11
+ },
+ "Y06": {
+  "A": "refine",
+  "B": "up",
+  "prompt": "P7",
+  "seed": 11
+ },
+ "Y07": {
+  "A": "up",
+  "B": "refine",
+  "prompt": "P3",
+  "seed": 22
+ },
+ "Y08": {
+  "A": "up",
+  "B": "refine",
+  "prompt": "P6",
+  "seed": 22
+ },
+ "Y09": {
+  "A": "refine",
+  "B": "up",
+  "prompt": "P5",
+  "seed": 11
+ },
+ "Y10": {
+  "A": "up",
+  "B": "refine",
+  "prompt": "P5",
+  "seed": 22
+ },
+ "Y11": {
+  "A": "up",
+  "B": "refine",
+  "prompt": "P4",
+  "seed": 11
+ },
+ "Y12": {
+  "A": "up",
+  "B": "refine",
+  "prompt": "P8",
+  "seed": 11
+ },
+ "Y13": {
+  "A": "up",
+  "B": "refine",
+  "prompt": "P1",
+  "seed": 22
+ },
+ "Y14": {
+  "A": "up",
+  "B": "refine",
+  "prompt": "P3",
+  "seed": 11
+ },
+ "Y15": {
+  "A": "up",
+  "B": "refine",
+  "prompt": "P2",
+  "seed": 11
+ },
+ "Y16": {
+  "A": "up",
+  "B": "refine",
+  "prompt": "P8",
+  "seed": 22
+ }
+}

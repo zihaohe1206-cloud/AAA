@@ -1,0 +1,170 @@
+"""Headless ComfyUI driver for skill local-image-gen (start the server with serve.ps1 first).
+
+Builds API-format graphs (settings copied from ComfyUI's bundled templates, comfyui_workflow_templates_json
+0.1.131: image_z_image_turbo, image_flux2_klein_text_to_image, utility_z_image_turbo_2k_upscaler) and runs a job
+list against a running server. Stdlib only, so the portable python_embeded can run it with -I.
+
+  python -I gen.py jobs.json [--server http://127.0.0.1:8189] [--out out/]
+jobs.json: [{"name": "...", "kind": "zimage|klein|refine|upscale|textgen", ...params}]
+Appends one row per job to <out>/results.jsonl (name, kind, params, seconds, files, text).
+"""
+import argparse, json, os, sys, time, urllib.request, urllib.parse, uuid
+
+ZI = dict(unet="z_image_turbo_bf16.safetensors", te="qwen_3_4b.safetensors", vae="ae.safetensors")
+KL = dict(unet="flux-2-klein-4b.safetensors", te="qwen_3_4b.safetensors", vae="flux2-vae.safetensors")
+
+
+class G:
+    """Tiny graph builder: add(type, **inputs) -> node id; refs are [id, slot]."""
+    def __init__(self):
+        self.nodes = {}
+    def add(self, cls, **inputs):
+        nid = str(len(self.nodes) + 1)
+        self.nodes[nid] = {"class_type": cls, "inputs": inputs}
+        return nid
+
+
+def zimage(j, g=None):
+    g = G()
+    unet = g.add("UNETLoader", unet_name=j.get("unet", ZI["unet"]), weight_dtype="default")
+    clip = g.add("CLIPLoader", clip_name=ZI["te"], type="lumina2", device="default")
+    vae = g.add("VAELoader", vae_name=ZI["vae"])
+    model = g.add("ModelSamplingAuraFlow", model=[unet, 0], shift=j.get("shift", 3))
+    pos = g.add("CLIPTextEncode", clip=[clip, 0], text=j["prompt"])
+    neg = g.add("ConditioningZeroOut", conditioning=[pos, 0])
+    lat = g.add("EmptySD3LatentImage", width=j.get("w", 1024), height=j.get("h", 1024), batch_size=1)
+    ks = g.add("KSampler", model=[model, 0], positive=[pos, 0], negative=[neg, 0], latent_image=[lat, 0],
+               seed=j.get("seed", 0), steps=j.get("steps", 8), cfg=j.get("cfg", 1),
+               sampler_name=j.get("sampler", "res_multistep"), scheduler=j.get("scheduler", "simple"), denoise=1)
+    dec = g.add("VAEDecode", samples=[ks, 0], vae=[vae, 0])
+    g.add("SaveImage", images=[dec, 0], filename_prefix=j["name"])
+    return g
+
+
+def klein(j):
+    g = G()
+    unet = g.add("UNETLoader", unet_name=j.get("unet", KL["unet"]), weight_dtype="default")
+    clip = g.add("CLIPLoader", clip_name=KL["te"], type="flux2", device="default")
+    vae = g.add("VAELoader", vae_name=KL["vae"])
+    w, h = j.get("w", 1024), j.get("h", 1024)
+    pos = g.add("CLIPTextEncode", clip=[clip, 0], text=j["prompt"])
+    neg = g.add("ConditioningZeroOut", conditioning=[pos, 0])
+    guider = g.add("CFGGuider", model=[unet, 0], positive=[pos, 0], negative=[neg, 0], cfg=j.get("cfg", 1))
+    sampler = g.add("KSamplerSelect", sampler_name=j.get("sampler", "euler"))
+    sched = g.add("Flux2Scheduler", steps=j.get("steps", 4), width=w, height=h)
+    noise = g.add("RandomNoise", noise_seed=j.get("seed", 0))
+    lat = g.add("EmptyFlux2LatentImage", width=w, height=h, batch_size=1)
+    out = g.add("SamplerCustomAdvanced", noise=[noise, 0], guider=[guider, 0], sampler=[sampler, 0],
+                sigmas=[sched, 0], latent_image=[lat, 0])
+    dec = g.add("VAEDecode", samples=[out, 0], vae=[vae, 0])
+    g.add("SaveImage", images=[dec, 0], filename_prefix=j["name"])
+    return g
+
+
+def refine(j):
+    """Official Z-Image 2K upscaler: 1MP -> RealESRGAN x4 -> x0.5 -> img2img at low denoise."""
+    g = G()
+    img = g.add("LoadImage", image=j["image"])
+    unet = g.add("UNETLoader", unet_name=j.get("unet", ZI["unet"]), weight_dtype="default")
+    clip = g.add("CLIPLoader", clip_name=ZI["te"], type="lumina2", device="default")
+    vae = g.add("VAELoader", vae_name=ZI["vae"])
+    up = g.add("UpscaleModelLoader", model_name=j.get("upscaler", "RealESRGAN_x4plus.safetensors"))
+    s1 = g.add("ImageScaleToTotalPixels", image=[img, 0], upscale_method="lanczos", megapixels=1, resolution_steps=1)
+    s2 = g.add("ImageUpscaleWithModel", upscale_model=[up, 0], image=[s1, 0])
+    s3 = g.add("ImageScaleBy", image=[s2, 0], upscale_method="lanczos", scale_by=j.get("scale_by", 0.5))
+    enc = g.add("VAEEncode", pixels=[s3, 0], vae=[vae, 0])
+    model = g.add("ModelSamplingAuraFlow", model=[unet, 0], shift=3)
+    pos = g.add("CLIPTextEncode", clip=[clip, 0], text=j.get("prompt", ""))
+    neg = g.add("CLIPTextEncode", clip=[clip, 0], text="")
+    ks = g.add("KSampler", model=[model, 0], positive=[pos, 0], negative=[neg, 0], latent_image=[enc, 0],
+               seed=j.get("seed", 0), steps=j.get("steps", 5), cfg=1, sampler_name=j.get("sampler", "dpmpp_2m_sde"),
+               scheduler=j.get("scheduler", "beta"), denoise=j.get("denoise", 0.33))
+    dec = g.add("VAEDecode", samples=[ks, 0], vae=[vae, 0])
+    g.add("SaveImage", images=[dec, 0], filename_prefix=j["name"])
+    return g
+
+
+def upscale(j):
+    """Control for refine: the same ESRGAN x4 -> x0.5 path without the diffusion pass."""
+    g = G()
+    img = g.add("LoadImage", image=j["image"])
+    up = g.add("UpscaleModelLoader", model_name=j.get("upscaler", "RealESRGAN_x4plus.safetensors"))
+    s1 = g.add("ImageScaleToTotalPixels", image=[img, 0], upscale_method="lanczos", megapixels=1, resolution_steps=1)
+    s2 = g.add("ImageUpscaleWithModel", upscale_model=[up, 0], image=[s1, 0])
+    s3 = g.add("ImageScaleBy", image=[s2, 0], upscale_method="lanczos", scale_by=j.get("scale_by", 0.5))
+    g.add("SaveImage", images=[s3, 0], filename_prefix=j["name"])
+    return g
+
+
+def textgen(j):
+    """Use the Z-Image text encoder (Qwen3-4B) as a local LLM, e.g. a prompt upsampler."""
+    g = G()
+    clip = g.add("CLIPLoader", clip_name=j.get("te", ZI["te"]), type=j.get("te_type", "lumina2"), device="default")
+    sysp = g.add("PrimitiveStringMultiline", value=j.get("system", ""))
+    # DynamicCombo inputs are flattened as "<combo>.<child>" in API format
+    samp = {"sampling_mode": "on", "temperature": j.get("temperature", 0.7), "top_k": 64, "top_p": 0.95,
+            "min_p": 0.05, "repetition_penalty": 1.05, "presence_penalty": 0.0, "seed": j.get("seed", 0)}
+    flat = {("sampling_mode" if k == "sampling_mode" else "sampling_mode." + k): v for k, v in samp.items()}
+    tg = g.add("TextGenerate", clip=[clip, 0], prompt=j["prompt"], max_length=j.get("max_length", 512),
+               thinking=False, use_default_template=True, system_prompt=[sysp, 0], **flat)
+    g.add("PreviewAny", source=[tg, 0])
+    return g
+
+
+BUILD = dict(zimage=zimage, klein=klein, refine=refine, upscale=upscale, textgen=textgen)
+
+
+def call(server, path, data=None):
+    req = urllib.request.Request(server + path, data=json.dumps(data).encode() if data is not None else None,
+                                 headers={"Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        return json.loads(r.read())
+
+
+def run(server, job):
+    g = BUILD[job["kind"]](job)
+    cid = uuid.uuid4().hex
+    t0 = time.time()
+    try:
+        pid = call(server, "/prompt", {"prompt": g.nodes, "client_id": cid})["prompt_id"]
+    except urllib.error.HTTPError as e:
+        raise SystemExit(f"{job['name']}: {e.code} {e.read().decode()[:2000]}")
+    while True:
+        h = call(server, f"/history/{pid}")
+        if pid in h:
+            break
+        time.sleep(0.25)
+    dt = time.time() - t0
+    rec = h[pid]
+    st = rec.get("status", {})
+    if st.get("status_str") != "success":
+        msgs = [m for m in st.get("messages", []) if m[0] == "execution_error"]
+        raise SystemExit(f"{job['name']}: failed {json.dumps(msgs)[:2000]}")
+    files, text = [], None
+    for out in rec["outputs"].values():
+        for im in out.get("images", []):
+            files.append(os.path.join(im.get("subfolder", ""), im["filename"]))
+        if "text" in out:
+            text = out["text"][0] if isinstance(out["text"], list) else out["text"]
+    return dt, files, text
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("jobs")
+    ap.add_argument("--server", default="http://127.0.0.1:8189")
+    ap.add_argument("--out", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "out"))
+    a = ap.parse_args()
+    jobs = json.load(open(a.jobs, encoding="utf-8"))
+    os.makedirs(a.out, exist_ok=True)
+    with open(os.path.join(a.out, "results.jsonl"), "a", encoding="utf-8") as f:
+        for job in jobs:
+            dt, files, text = run(a.server, job)
+            row = dict(name=job["name"], kind=job["kind"], params=job, seconds=round(dt, 2), files=files, text=text,
+                       at=time.strftime("%Y-%m-%dT%H:%M:%S"))
+            f.write(json.dumps(row, ensure_ascii=False) + "\n"); f.flush()
+            print(f"{job['name']:<28} {dt:7.2f}s {files or (text or '')[:120]!r}", flush=True)
+
+
+if __name__ == "__main__":
+    main()

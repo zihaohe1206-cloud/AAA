@@ -1,0 +1,2 @@
+[{"name":"smoke_zi_fp4_a","kind":"zimage","unet":"z_image_turbo_nvfp4.safetensors","prompt":"a cat reading a newspaper in a cafe","seed":1},
+ {"name":"smoke_zi_fp4_b","kind":"zimage","unet":"z_image_turbo_nvfp4.safetensors","prompt":"a cat reading a newspaper in a cafe","seed":2}]

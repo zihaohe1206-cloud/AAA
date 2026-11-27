@@ -5,6 +5,7 @@
 ## 待用户决定（agent 不自行处理）
 
 - **自由实验的权限规则文件。** [提案](experiments/permissions/PROPOSAL.md)；Claude 不能自改权限设置。
+- **FLUX.3 Image Klein 需要用户授权。** 要在 Hugging Face 登录、接受 FLUX Kommunity 许可，并给本机配置令牌（不写进仓库）。之后 agent 用 [本地生图实验](experiments/image-gen/RESULT.md) 的同一套盲评复测（它自带 9B 提示词扩写器）。
 
 11 月 27 日已结（用户让 agent 自定）：
 - Codex 沙箱的 WinGet 权限已重置。`read-video.ps1` 在沙箱里跑通字幕和 GPU 转写两条路径，顺带修了 5.1 下的 stderr 问题。
@@ -19,6 +20,7 @@
   - pstack 形式化验证技能原件实操后，采用了它生成的日报发布检查，三种独立破坏都抓到（[记录](experiments/pstack-fv/RESULT.md)）；
   - 盲评标准先写死相关性，两位评委意见相反从 4 条降到 0（[记录](experiments/video-triage/RESULT.md)）；
   - agent 改写会悄悄改语气和加推论，发布前应逐句对照原文（[记录](experiments/pstack-writing/RESULT.md)）。
+  - 本地生图：让 agent 先把一句话扩写成 100–350 词的画面描述再出图，双盲胜原句 14:2 和 15:1；2K 精修也有效。已有技能 local-image-gen（[记录](experiments/image-gen/RESULT.md)）。
 - 发布前按 METHOD 做原文对照。改了 `tools/publish-report.ps1` 就先跑 `verify-report-publication` 技能。
 
 ## 队列

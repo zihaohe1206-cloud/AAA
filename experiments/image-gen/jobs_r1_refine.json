@@ -1,0 +1,210 @@
+[
+ {
+  "name": "r1_up_P1_s11",
+  "kind": "upscale",
+  "image": "r1_claude_fp4_P1_s11_00001_.png"
+ },
+ {
+  "name": "r1_refine_P1_s11",
+  "kind": "refine",
+  "image": "r1_claude_fp4_P1_s11_00001_.png",
+  "prompt": "Full-color outdoor photograph, a small stone harbor at dawn, low sun just above the sea horizon frame-right throwing warm orange side light and long shadows across wet concrete, camera at seated eye level about two meters away. In the foreground and center, an East Asian man in his seventies with deeply tanned brown skin, a short white beard and thin gray hair under a faded navy knit cap sits on an upturned blue plastic crate. He wears a patched olive canvas jacket over a gray wool sweater and rubber boots streaked with dried salt. He holds a green nylon fishing net across his knees with both hands, pulling a frayed section taut with his left hand while his right hand threads a wooden netting needle through a torn mesh; his knuckles are swollen and his fingernails are chipped. A coil of yellow rope and a dented aluminum kettle sit on the ground frame-left. Behind him, two wooden fishing boats with peeling white and red paint rest against the quay, their masts dark silhouettes against a pale peach sky with thin gray clouds. A few gulls are small dark shapes over the water in the upper right.",
+  "seed": 11,
+  "unet": "z_image_turbo_nvfp4.safetensors"
+ },
+ {
+  "name": "r1_up_P1_s22",
+  "kind": "upscale",
+  "image": "r1_claude_fp4_P1_s22_00001_.png"
+ },
+ {
+  "name": "r1_refine_P1_s22",
+  "kind": "refine",
+  "image": "r1_claude_fp4_P1_s22_00001_.png",
+  "prompt": "Full-color outdoor photograph, a small stone harbor at dawn, low sun just above the sea horizon frame-right throwing warm orange side light and long shadows across wet concrete, camera at seated eye level about two meters away. In the foreground and center, an East Asian man in his seventies with deeply tanned brown skin, a short white beard and thin gray hair under a faded navy knit cap sits on an upturned blue plastic crate. He wears a patched olive canvas jacket over a gray wool sweater and rubber boots streaked with dried salt. He holds a green nylon fishing net across his knees with both hands, pulling a frayed section taut with his left hand while his right hand threads a wooden netting needle through a torn mesh; his knuckles are swollen and his fingernails are chipped. A coil of yellow rope and a dented aluminum kettle sit on the ground frame-left. Behind him, two wooden fishing boats with peeling white and red paint rest against the quay, their masts dark silhouettes against a pale peach sky with thin gray clouds. A few gulls are small dark shapes over the water in the upper right.",
+  "seed": 22,
+  "unet": "z_image_turbo_nvfp4.safetensors"
+ },
+ {
+  "name": "r1_up_P2_s11",
+  "kind": "upscale",
+  "image": "r1_claude_fp4_P2_s11_00001_.png"
+ },
+ {
+  "name": "r1_refine_P2_s11",
+  "kind": "refine",
+  "image": "r1_claude_fp4_P2_s11_00001_.png",
+  "prompt": "Full-color outdoor photograph, early morning in a mountain valley in late autumn, soft diffuse light through low mist, camera on a ridge looking slightly down across the valley. In the foreground, the branches of a maple tree with bright red and orange leaves cross the upper left corner of the frame. In the midground, a village of about twenty small houses with dark gray tiled roofs and whitewashed walls climbs a terraced slope; thin columns of pale wood smoke rise from three chimneys, and a narrow stone path zigzags between the houses. Terraced fields below the village are harvested and golden brown, with stacked bundles of straw. Groves of yellow ginkgo and rust-colored larch trees surround the houses. Bands of white mist hang between the midground and the background, partly hiding the lower slopes. In the background, layered blue-gray mountain ridges fade into a pale overcast sky.",
+  "seed": 11,
+  "unet": "z_image_turbo_nvfp4.safetensors"
+ },
+ {
+  "name": "r1_up_P2_s22",
+  "kind": "upscale",
+  "image": "r1_claude_fp4_P2_s22_00001_.png"
+ },
+ {
+  "name": "r1_refine_P2_s22",
+  "kind": "refine",
+  "image": "r1_claude_fp4_P2_s22_00001_.png",
+  "prompt": "Full-color outdoor photograph, early morning in a mountain valley in late autumn, soft diffuse light through low mist, camera on a ridge looking slightly down across the valley. In the foreground, the branches of a maple tree with bright red and orange leaves cross the upper left corner of the frame. In the midground, a village of about twenty small houses with dark gray tiled roofs and whitewashed walls climbs a terraced slope; thin columns of pale wood smoke rise from three chimneys, and a narrow stone path zigzags between the houses. Terraced fields below the village are harvested and golden brown, with stacked bundles of straw. Groves of yellow ginkgo and rust-colored larch trees surround the houses. Bands of white mist hang between the midground and the background, partly hiding the lower slopes. In the background, layered blue-gray mountain ridges fade into a pale overcast sky.",
+  "seed": 22,
+  "unet": "z_image_turbo_nvfp4.safetensors"
+ },
+ {
+  "name": "r1_up_P3_s11",
+  "kind": "upscale",
+  "image": "r1_claude_fp4_P3_s11_00001_.png"
+ },
+ {
+  "name": "r1_refine_P3_s11",
+  "kind": "refine",
+  "image": "r1_claude_fp4_P3_s11_00001_.png",
+  "prompt": "Studio photograph, a single glass perfume bottle standing on a slab of wet black basalt, low-key lighting with one large softbox from the upper left and a thin rim light from behind, camera at bottle height with a slightly long lens. The bottle is in the center of the frame: a heavy rectangular clear glass body with beveled edges, filled two-thirds with pale amber liquid, topped with a brushed gold metal collar and a faceted black cap. Water droplets bead on the glass shoulders and run in two thin streaks down the front. The basalt surface is rough and porous, covered with a thin film of water that reflects the bottle as a dark, slightly broken mirror image, with small puddles catching specular highlights. A few scattered droplets in the foreground are sharp points of light. The background is a smooth gradient from charcoal gray behind the bottle to pure black at the edges of the frame.",
+  "seed": 11,
+  "unet": "z_image_turbo_nvfp4.safetensors"
+ },
+ {
+  "name": "r1_up_P3_s22",
+  "kind": "upscale",
+  "image": "r1_claude_fp4_P3_s22_00001_.png"
+ },
+ {
+  "name": "r1_refine_P3_s22",
+  "kind": "refine",
+  "image": "r1_claude_fp4_P3_s22_00001_.png",
+  "prompt": "Studio photograph, a single glass perfume bottle standing on a slab of wet black basalt, low-key lighting with one large softbox from the upper left and a thin rim light from behind, camera at bottle height with a slightly long lens. The bottle is in the center of the frame: a heavy rectangular clear glass body with beveled edges, filled two-thirds with pale amber liquid, topped with a brushed gold metal collar and a faceted black cap. Water droplets bead on the glass shoulders and run in two thin streaks down the front. The basalt surface is rough and porous, covered with a thin film of water that reflects the bottle as a dark, slightly broken mirror image, with small puddles catching specular highlights. A few scattered droplets in the foreground are sharp points of light. The background is a smooth gradient from charcoal gray behind the bottle to pure black at the edges of the frame.",
+  "seed": 22,
+  "unet": "z_image_turbo_nvfp4.safetensors"
+ },
+ {
+  "name": "r1_up_P4_s11",
+  "kind": "upscale",
+  "image": "r1_claude_fp4_P4_s11_00001_.png"
+ },
+ {
+  "name": "r1_refine_P4_s11",
+  "kind": "refine",
+  "image": "r1_claude_fp4_P4_s11_00001_.png",
+  "prompt": "Full-color outdoor photograph, a narrow city street at night after rain, camera at street level looking slightly up at a small shopfront. Above the shop entrance, a hand-bent glass neon sign reads \"OPEN LATE\" in two words on one line, in rounded pink-red tubing with a thin blue outline tube around the letters, mounted on a black metal backing plate with visible brackets and a short cable running to the wall. Below it, the noodle shop has a dark wooden frame, a half-height white cloth curtain hanging across the doorway, and a steamed-up front window through which warm yellow light and the shapes of two seated diners are visible as soft silhouettes. A red plastic stool and a stack of empty crates stand frame-left beside the door. The wet asphalt in the foreground reflects the pink neon and the yellow window light in long streaks. In the background, other shop signs are out-of-focus colored blocks of light.",
+  "seed": 11,
+  "unet": "z_image_turbo_nvfp4.safetensors"
+ },
+ {
+  "name": "r1_up_P4_s22",
+  "kind": "upscale",
+  "image": "r1_claude_fp4_P4_s22_00001_.png"
+ },
+ {
+  "name": "r1_refine_P4_s22",
+  "kind": "refine",
+  "image": "r1_claude_fp4_P4_s22_00001_.png",
+  "prompt": "Full-color outdoor photograph, a narrow city street at night after rain, camera at street level looking slightly up at a small shopfront. Above the shop entrance, a hand-bent glass neon sign reads \"OPEN LATE\" in two words on one line, in rounded pink-red tubing with a thin blue outline tube around the letters, mounted on a black metal backing plate with visible brackets and a short cable running to the wall. Below it, the noodle shop has a dark wooden frame, a half-height white cloth curtain hanging across the doorway, and a steamed-up front window through which warm yellow light and the shapes of two seated diners are visible as soft silhouettes. A red plastic stool and a stack of empty crates stand frame-left beside the door. The wet asphalt in the foreground reflects the pink neon and the yellow window light in long streaks. In the background, other shop signs are out-of-focus colored blocks of light.",
+  "seed": 22,
+  "unet": "z_image_turbo_nvfp4.safetensors"
+ },
+ {
+  "name": "r1_up_P5_s11",
+  "kind": "upscale",
+  "image": "r1_claude_fp4_P5_s11_00001_.png"
+ },
+ {
+  "name": "r1_refine_P5_s11",
+  "kind": "refine",
+  "image": "r1_claude_fp4_P5_s11_00001_.png",
+  "prompt": "Full-color outdoor photograph, a quiet old street in a southern Chinese town in the late afternoon, warm low sunlight from frame-left, camera at standing eye level facing a teahouse doorway. Hanging horizontally above the doorway is a dark walnut-brown wooden signboard with a carved raised border, bearing four large Chinese characters \"山海茶馆\" written left to right in bold black brush calligraphy, with gold leaf partly worn off the edges of the strokes. The board hangs from two short iron chains attached to a gray tiled eave. Below, the teahouse has a pair of open wooden lattice doors with faded red paint, and inside are the dim shapes of square wooden tables and bamboo chairs. A ceramic teapot and three small cups sit on a low table beside the door frame-right. The street is paved with worn gray flagstones. In the background, whitewashed walls and a hanging red lantern are soft shapes.",
+  "seed": 11,
+  "unet": "z_image_turbo_nvfp4.safetensors"
+ },
+ {
+  "name": "r1_up_P5_s22",
+  "kind": "upscale",
+  "image": "r1_claude_fp4_P5_s22_00001_.png"
+ },
+ {
+  "name": "r1_refine_P5_s22",
+  "kind": "refine",
+  "image": "r1_claude_fp4_P5_s22_00001_.png",
+  "prompt": "Full-color outdoor photograph, a quiet old street in a southern Chinese town in the late afternoon, warm low sunlight from frame-left, camera at standing eye level facing a teahouse doorway. Hanging horizontally above the doorway is a dark walnut-brown wooden signboard with a carved raised border, bearing four large Chinese characters \"山海茶馆\" written left to right in bold black brush calligraphy, with gold leaf partly worn off the edges of the strokes. The board hangs from two short iron chains attached to a gray tiled eave. Below, the teahouse has a pair of open wooden lattice doors with faded red paint, and inside are the dim shapes of square wooden tables and bamboo chairs. A ceramic teapot and three small cups sit on a low table beside the door frame-right. The street is paved with worn gray flagstones. In the background, whitewashed walls and a hanging red lantern are soft shapes.",
+  "seed": 22,
+  "unet": "z_image_turbo_nvfp4.safetensors"
+ },
+ {
+  "name": "r1_up_P6_s11",
+  "kind": "upscale",
+  "image": "r1_claude_fp4_P6_s11_00001_.png"
+ },
+ {
+  "name": "r1_refine_P6_s11",
+  "kind": "refine",
+  "image": "r1_claude_fp4_P6_s11_00001_.png",
+  "prompt": "Watercolor illustration on textured cold-press paper, loose wet-on-wet washes with visible paper grain, soft blooms and hard pigment edges where washes dried, limited palette of sap green, indigo, burnt orange and white. In the center of the frame, a slender red fox with three long flowing tails stands on a mossy stone, head turned back over its shoulder toward the viewer; its fur is painted in burnt orange with white on the chest and the tail tips, and faint pale blue wisps of light curl from the tail tips into the air. Its eyes are small amber dots with a thin dark outline. Tall bamboo stalks rise on both sides of the frame in vertical strokes of green and indigo, overlapping and fading lighter toward the back. Narrow bamboo leaves are quick single brushstrokes in the upper part. In the background, the forest dissolves into pale gray-green mist with untouched white paper showing through. A few small white spirit lights float in the midground.",
+  "seed": 11,
+  "unet": "z_image_turbo_nvfp4.safetensors"
+ },
+ {
+  "name": "r1_up_P6_s22",
+  "kind": "upscale",
+  "image": "r1_claude_fp4_P6_s22_00001_.png"
+ },
+ {
+  "name": "r1_refine_P6_s22",
+  "kind": "refine",
+  "image": "r1_claude_fp4_P6_s22_00001_.png",
+  "prompt": "Watercolor illustration on textured cold-press paper, loose wet-on-wet washes with visible paper grain, soft blooms and hard pigment edges where washes dried, limited palette of sap green, indigo, burnt orange and white. In the center of the frame, a slender red fox with three long flowing tails stands on a mossy stone, head turned back over its shoulder toward the viewer; its fur is painted in burnt orange with white on the chest and the tail tips, and faint pale blue wisps of light curl from the tail tips into the air. Its eyes are small amber dots with a thin dark outline. Tall bamboo stalks rise on both sides of the frame in vertical strokes of green and indigo, overlapping and fading lighter toward the back. Narrow bamboo leaves are quick single brushstrokes in the upper part. In the background, the forest dissolves into pale gray-green mist with untouched white paper showing through. A few small white spirit lights float in the midground.",
+  "seed": 22,
+  "unet": "z_image_turbo_nvfp4.safetensors"
+ },
+ {
+  "name": "r1_up_P7_s11",
+  "kind": "upscale",
+  "image": "r1_claude_fp4_P7_s11_00001_.png"
+ },
+ {
+  "name": "r1_refine_P7_s11",
+  "kind": "refine",
+  "image": "r1_claude_fp4_P7_s11_00001_.png",
+  "prompt": "Full-color indoor photograph, a small reading nook on a gray rainy afternoon, cool daylight from a large window mixed with warm light from a lamp, camera at standing height in the room facing the window. A wide built-in window seat fills the lower half of the frame, padded with a mustard-yellow cushion, a rumpled cream knit blanket and three pillows in rust, sage and navy. The large multi-pane window behind it is streaked with raindrops; through it, wet green trees and a gray sky are blurred shapes. On the left, a tall wooden bookshelf packed with books in mixed colors runs from floor to ceiling, a few books lying sideways on top of the rows. On the right, a brass reading lamp with a pleated linen shade casts a warm pool of light onto an open hardback book lying face-down on the cushion beside a white mug of tea. A small potted pothos plant trails over the windowsill. The wooden floor in the foreground has a faded patterned rug.",
+  "seed": 11,
+  "unet": "z_image_turbo_nvfp4.safetensors"
+ },
+ {
+  "name": "r1_up_P7_s22",
+  "kind": "upscale",
+  "image": "r1_claude_fp4_P7_s22_00001_.png"
+ },
+ {
+  "name": "r1_refine_P7_s22",
+  "kind": "refine",
+  "image": "r1_claude_fp4_P7_s22_00001_.png",
+  "prompt": "Full-color indoor photograph, a small reading nook on a gray rainy afternoon, cool daylight from a large window mixed with warm light from a lamp, camera at standing height in the room facing the window. A wide built-in window seat fills the lower half of the frame, padded with a mustard-yellow cushion, a rumpled cream knit blanket and three pillows in rust, sage and navy. The large multi-pane window behind it is streaked with raindrops; through it, wet green trees and a gray sky are blurred shapes. On the left, a tall wooden bookshelf packed with books in mixed colors runs from floor to ceiling, a few books lying sideways on top of the rows. On the right, a brass reading lamp with a pleated linen shade casts a warm pool of light onto an open hardback book lying face-down on the cushion beside a white mug of tea. A small potted pothos plant trails over the windowsill. The wooden floor in the foreground has a faded patterned rug.",
+  "seed": 22,
+  "unet": "z_image_turbo_nvfp4.safetensors"
+ },
+ {
+  "name": "r1_up_P8_s11",
+  "kind": "upscale",
+  "image": "r1_claude_fp4_P8_s11_00001_.png"
+ },
+ {
+  "name": "r1_refine_P8_s11",
+  "kind": "refine",
+  "image": "r1_claude_fp4_P8_s11_00001_.png",
+  "prompt": "Full-color outdoor photograph, a wide sandy beach on a bright windy afternoon, high sun with scattered white clouds, camera at adult chest height with a wide view. On the left, a South Asian girl about ten years old with brown skin and a long black braid, in a yellow T-shirt and rolled-up jeans, runs holding the string of a red diamond kite high in the sky in the upper left. In the center, a Black boy about eight years old with dark skin and short curly hair, in a blue striped shirt and red shorts, holds a spool with both hands and leans back as his green and white box kite climbs in the upper center. On the right, a white girl about six years old with fair skin and blond hair blowing across her face, in a pink raincoat and bare feet, holds up a small orange fish-shaped kite. Behind the three children in the midground, a golden retriever runs toward them with its ears flapping and sand flying from its paws. Kite strings run as thin lines from each child's hands to their kite. In the background, gray-green waves break into white foam, and dune grass bends in the wind on the far right.",
+  "seed": 11,
+  "unet": "z_image_turbo_nvfp4.safetensors"
+ },
+ {
+  "name": "r1_up_P8_s22",
+  "kind": "upscale",
+  "image": "r1_claude_fp4_P8_s22_00001_.png"
+ },
+ {
+  "name": "r1_refine_P8_s22",
+  "kind": "refine",
+  "image": "r1_claude_fp4_P8_s22_00001_.png",
+  "prompt": "Full-color outdoor photograph, a wide sandy beach on a bright windy afternoon, high sun with scattered white clouds, camera at adult chest height with a wide view. On the left, a South Asian girl about ten years old with brown skin and a long black braid, in a yellow T-shirt and rolled-up jeans, runs holding the string of a red diamond kite high in the sky in the upper left. In the center, a Black boy about eight years old with dark skin and short curly hair, in a blue striped shirt and red shorts, holds a spool with both hands and leans back as his green and white box kite climbs in the upper center. On the right, a white girl about six years old with fair skin and blond hair blowing across her face, in a pink raincoat and bare feet, holds up a small orange fish-shaped kite. Behind the three children in the midground, a golden retriever runs toward them with its ears flapping and sand flying from its paws. Kite strings run as thin lines from each child's hands to their kite. In the background, gray-green waves break into white foam, and dune grass bends in the wind on the far right.",
+  "seed": 22,
+  "unet": "z_image_turbo_nvfp4.safetensors"
+ }
+]

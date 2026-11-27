@@ -1,0 +1,18 @@
+[
+{"id": "Y01", "detail": "B", "defects": "A", "overall": "B", "reason": "B crisper fabric and door details; A smoother; B adds small white speck artifacts on awning"},
+{"id": "Y02", "detail": "B", "defects": "tie", "overall": "B", "reason": "B shows paper grain and finer fur strokes; A smoother, more digital"},
+{"id": "Y03", "detail": "B", "defects": "tie", "overall": "B", "reason": "B sharper raindrops and foliage; A soft and hazy"},
+{"id": "Y04", "detail": "B", "defects": "tie", "overall": "B", "reason": "B reveals terraces and tree texture; A painted, smeared hillside"},
+{"id": "Y05", "detail": "A", "defects": "B", "overall": "A", "reason": "A richer skin and fabric texture though gritty; B cleaner but waxier"},
+{"id": "Y06", "detail": "B", "defects": "tie", "overall": "B", "reason": "B crisp droplets on glass; A softer, less defined"},
+{"id": "Y07", "detail": "A", "defects": "A", "overall": "A", "reason": "A crisper droplets; B softer with odd blob artifact on shoulder"},
+{"id": "Y08", "detail": "B", "defects": "tie", "overall": "B", "reason": "B visible paper grain and fur strokes; A smoother"},
+{"id": "Y09", "detail": "A", "defects": "A", "overall": "A", "reason": "A natural wood grain; B melted wall ornament and smeared specks"},
+{"id": "Y10", "detail": "tie", "defects": "tie", "overall": "tie", "reason": "Very similar wood grain and carving; no clear difference"},
+{"id": "Y11", "detail": "B", "defects": "B", "overall": "B", "reason": "B sharper fabric and coherent faces; A soft, smudged faces"},
+{"id": "Y12", "detail": "B", "defects": "B", "overall": "B", "reason": "B better face and sand texture; A distorted profile, stray sky strings"},
+{"id": "Y13", "detail": "B", "defects": "tie", "overall": "B", "reason": "B more jacket, skin and net texture; A smoother"},
+{"id": "Y14", "detail": "A", "defects": "tie", "overall": "A", "reason": "A crisper droplets and glass edges; B softer"},
+{"id": "Y15", "detail": "B", "defects": "B", "overall": "B", "reason": "A invents hollow white window boxes; B coherent houses and foliage"},
+{"id": "Y16", "detail": "B", "defects": "B", "overall": "B", "reason": "B natural face and sand grain; A distorted face, smoother"}
+]
