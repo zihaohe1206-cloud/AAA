@@ -1,0 +1,1762 @@
+[
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, teal hair, short hair, bob cut, single braid, long braid on left side, heterochromia, yellow left eye, teal right eye, star hair ornament, yellow star hairpin, freckles, yellow raincoat, open raincoat, white hoodie, playing guitar, sitting, stage, spotlight, cowboy shot\nAn anime illustration of aaakiri. She has a teal bob cut with a single long braid falling on the left side, heterochromatic eyes (left eye golden yellow, right eye teal), light freckles across her nose, and a small yellow star-shaped hairpin on the right side of her bangs. She wears an oversized open yellow raincoat over a white hoodie. Sitting on a small stage under a spotlight, playing an acoustic guitar, cowboy shot.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_desc_T1_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, teal hair, short hair, bob cut, single braid, long braid on left side, heterochromia, yellow left eye, teal right eye, star hair ornament, yellow star hairpin, freckles, yellow raincoat, open raincoat, white hoodie, playing guitar, sitting, stage, spotlight, cowboy shot\nAn anime illustration of aaakiri. She has a teal bob cut with a single long braid falling on the left side, heterochromatic eyes (left eye golden yellow, right eye teal), light freckles across her nose, and a small yellow star-shaped hairpin on the right side of her bangs. She wears an oversized open yellow raincoat over a white hoodie. Sitting on a small stage under a spotlight, playing an acoustic guitar, cowboy shot.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_desc_T1_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, teal hair, short hair, bob cut, single braid, long braid on left side, heterochromia, yellow left eye, teal right eye, star hair ornament, yellow star hairpin, freckles, yellow raincoat, open raincoat, white hoodie, riding bicycle, seaside road, ocean, full body, smile\nAn anime illustration of aaakiri. She has a teal bob cut with a single long braid falling on the left side, heterochromatic eyes (left eye golden yellow, right eye teal), light freckles across her nose, and a small yellow star-shaped hairpin on the right side of her bangs. She wears an oversized open yellow raincoat over a white hoodie. Riding a bicycle along a seaside road, full body, smiling.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_desc_T2_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, teal hair, short hair, bob cut, single braid, long braid on left side, heterochromia, yellow left eye, teal right eye, star hair ornament, yellow star hairpin, freckles, yellow raincoat, open raincoat, white hoodie, riding bicycle, seaside road, ocean, full body, smile\nAn anime illustration of aaakiri. She has a teal bob cut with a single long braid falling on the left side, heterochromatic eyes (left eye golden yellow, right eye teal), light freckles across her nose, and a small yellow star-shaped hairpin on the right side of her bangs. She wears an oversized open yellow raincoat over a white hoodie. Riding a bicycle along a seaside road, full body, smiling.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_desc_T2_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, teal hair, short hair, bob cut, single braid, long braid on left side, heterochromia, yellow left eye, teal right eye, star hair ornament, yellow star hairpin, freckles, yellow raincoat, open raincoat, white hoodie, holding cat, garden, flowers, upper body, laughing\nAn anime illustration of aaakiri. She has a teal bob cut with a single long braid falling on the left side, heterochromatic eyes (left eye golden yellow, right eye teal), light freckles across her nose, and a small yellow star-shaped hairpin on the right side of her bangs. She wears an oversized open yellow raincoat over a white hoodie. Holding a white cat in a flower garden, laughing, upper body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_desc_T3_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, teal hair, short hair, bob cut, single braid, long braid on left side, heterochromia, yellow left eye, teal right eye, star hair ornament, yellow star hairpin, freckles, yellow raincoat, open raincoat, white hoodie, holding cat, garden, flowers, upper body, laughing\nAn anime illustration of aaakiri. She has a teal bob cut with a single long braid falling on the left side, heterochromatic eyes (left eye golden yellow, right eye teal), light freckles across her nose, and a small yellow star-shaped hairpin on the right side of her bangs. She wears an oversized open yellow raincoat over a white hoodie. Holding a white cat in a flower garden, laughing, upper body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_desc_T3_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, teal hair, short hair, bob cut, single braid, long braid on left side, heterochromia, yellow left eye, teal right eye, star hair ornament, yellow star hairpin, freckles, yellow raincoat, open raincoat, white hoodie, cooking, kitchen, frying pan, apron, upper body\nAn anime illustration of aaakiri. She has a teal bob cut with a single long braid falling on the left side, heterochromatic eyes (left eye golden yellow, right eye teal), light freckles across her nose, and a small yellow star-shaped hairpin on the right side of her bangs. She wears an oversized open yellow raincoat over a white hoodie. Cooking with a frying pan in a kitchen, upper body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_desc_T4_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, teal hair, short hair, bob cut, single braid, long braid on left side, heterochromia, yellow left eye, teal right eye, star hair ornament, yellow star hairpin, freckles, yellow raincoat, open raincoat, white hoodie, cooking, kitchen, frying pan, apron, upper body\nAn anime illustration of aaakiri. She has a teal bob cut with a single long braid falling on the left side, heterochromatic eyes (left eye golden yellow, right eye teal), light freckles across her nose, and a small yellow star-shaped hairpin on the right side of her bangs. She wears an oversized open yellow raincoat over a white hoodie. Cooking with a frying pan in a kitchen, upper body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_desc_T4_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, teal hair, short hair, bob cut, single braid, long braid on left side, heterochromia, yellow left eye, teal right eye, star hair ornament, yellow star hairpin, freckles, yellow raincoat, open raincoat, white hoodie, summer festival, paper lanterns, night, holding goldfish bag, upper body\nAn anime illustration of aaakiri. She has a teal bob cut with a single long braid falling on the left side, heterochromatic eyes (left eye golden yellow, right eye teal), light freckles across her nose, and a small yellow star-shaped hairpin on the right side of her bangs. She wears an oversized open yellow raincoat over a white hoodie. At a summer festival at night among paper lanterns, holding a goldfish bag, upper body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_desc_T5_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, teal hair, short hair, bob cut, single braid, long braid on left side, heterochromia, yellow left eye, teal right eye, star hair ornament, yellow star hairpin, freckles, yellow raincoat, open raincoat, white hoodie, summer festival, paper lanterns, night, holding goldfish bag, upper body\nAn anime illustration of aaakiri. She has a teal bob cut with a single long braid falling on the left side, heterochromatic eyes (left eye golden yellow, right eye teal), light freckles across her nose, and a small yellow star-shaped hairpin on the right side of her bangs. She wears an oversized open yellow raincoat over a white hoodie. At a summer festival at night among paper lanterns, holding a goldfish bag, upper body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_desc_T5_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, teal hair, short hair, bob cut, single braid, long braid on left side, heterochromia, yellow left eye, teal right eye, star hair ornament, yellow star hairpin, freckles, yellow raincoat, open raincoat, white hoodie, throwing paper airplane, hill, grass, wind, full body\nAn anime illustration of aaakiri. She has a teal bob cut with a single long braid falling on the left side, heterochromatic eyes (left eye golden yellow, right eye teal), light freckles across her nose, and a small yellow star-shaped hairpin on the right side of her bangs. She wears an oversized open yellow raincoat over a white hoodie. Throwing a paper airplane on a grassy hill in the wind, full body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_desc_T6_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, teal hair, short hair, bob cut, single braid, long braid on left side, heterochromia, yellow left eye, teal right eye, star hair ornament, yellow star hairpin, freckles, yellow raincoat, open raincoat, white hoodie, throwing paper airplane, hill, grass, wind, full body\nAn anime illustration of aaakiri. She has a teal bob cut with a single long braid falling on the left side, heterochromatic eyes (left eye golden yellow, right eye teal), light freckles across her nose, and a small yellow star-shaped hairpin on the right side of her bangs. She wears an oversized open yellow raincoat over a white hoodie. Throwing a paper airplane on a grassy hill in the wind, full body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_desc_T6_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, teal hair, short hair, bob cut, single braid, long braid on left side, heterochromia, yellow left eye, teal right eye, star hair ornament, yellow star hairpin, freckles, yellow raincoat, open raincoat, white hoodie, autumn, maple leaves, looking back, over shoulder, portrait\nAn anime illustration of aaakiri. She has a teal bob cut with a single long braid falling on the left side, heterochromatic eyes (left eye golden yellow, right eye teal), light freckles across her nose, and a small yellow star-shaped hairpin on the right side of her bangs. She wears an oversized open yellow raincoat over a white hoodie. Portrait looking back over her shoulder among red maple leaves in autumn.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_desc_T7_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, teal hair, short hair, bob cut, single braid, long braid on left side, heterochromia, yellow left eye, teal right eye, star hair ornament, yellow star hairpin, freckles, yellow raincoat, open raincoat, white hoodie, autumn, maple leaves, looking back, over shoulder, portrait\nAn anime illustration of aaakiri. She has a teal bob cut with a single long braid falling on the left side, heterochromatic eyes (left eye golden yellow, right eye teal), light freckles across her nose, and a small yellow star-shaped hairpin on the right side of her bangs. She wears an oversized open yellow raincoat over a white hoodie. Portrait looking back over her shoulder among red maple leaves in autumn.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_desc_T7_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, teal hair, short hair, bob cut, single braid, long braid on left side, heterochromia, yellow left eye, teal right eye, star hair ornament, yellow star hairpin, freckles, yellow raincoat, open raincoat, white hoodie, sitting on swing, playground, sunset, full body\nAn anime illustration of aaakiri. She has a teal bob cut with a single long braid falling on the left side, heterochromatic eyes (left eye golden yellow, right eye teal), light freckles across her nose, and a small yellow star-shaped hairpin on the right side of her bangs. She wears an oversized open yellow raincoat over a white hoodie. Sitting on a swing at a playground at sunset, full body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_desc_T8_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, teal hair, short hair, bob cut, single braid, long braid on left side, heterochromia, yellow left eye, teal right eye, star hair ornament, yellow star hairpin, freckles, yellow raincoat, open raincoat, white hoodie, sitting on swing, playground, sunset, full body\nAn anime illustration of aaakiri. She has a teal bob cut with a single long braid falling on the left side, heterochromatic eyes (left eye golden yellow, right eye teal), light freckles across her nose, and a small yellow star-shaped hairpin on the right side of her bangs. She wears an oversized open yellow raincoat over a white hoodie. Sitting on a swing at a playground at sunset, full body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_desc_T8_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, playing guitar, sitting, stage, spotlight, cowboy shot\nAn anime illustration of aaakiri. Sitting on a small stage under a spotlight, playing an acoustic guitar, cowboy shot.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_short_T1_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, playing guitar, sitting, stage, spotlight, cowboy shot\nAn anime illustration of aaakiri. Sitting on a small stage under a spotlight, playing an acoustic guitar, cowboy shot.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_short_T1_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, riding bicycle, seaside road, ocean, full body, smile\nAn anime illustration of aaakiri. Riding a bicycle along a seaside road, full body, smiling.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_short_T2_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, riding bicycle, seaside road, ocean, full body, smile\nAn anime illustration of aaakiri. Riding a bicycle along a seaside road, full body, smiling.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_short_T2_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, holding cat, garden, flowers, upper body, laughing\nAn anime illustration of aaakiri. Holding a white cat in a flower garden, laughing, upper body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_short_T3_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, holding cat, garden, flowers, upper body, laughing\nAn anime illustration of aaakiri. Holding a white cat in a flower garden, laughing, upper body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_short_T3_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, cooking, kitchen, frying pan, apron, upper body\nAn anime illustration of aaakiri. Cooking with a frying pan in a kitchen, upper body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_short_T4_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, cooking, kitchen, frying pan, apron, upper body\nAn anime illustration of aaakiri. Cooking with a frying pan in a kitchen, upper body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_short_T4_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, summer festival, paper lanterns, night, holding goldfish bag, upper body\nAn anime illustration of aaakiri. At a summer festival at night among paper lanterns, holding a goldfish bag, upper body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_short_T5_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, summer festival, paper lanterns, night, holding goldfish bag, upper body\nAn anime illustration of aaakiri. At a summer festival at night among paper lanterns, holding a goldfish bag, upper body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_short_T5_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, throwing paper airplane, hill, grass, wind, full body\nAn anime illustration of aaakiri. Throwing a paper airplane on a grassy hill in the wind, full body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_short_T6_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, throwing paper airplane, hill, grass, wind, full body\nAn anime illustration of aaakiri. Throwing a paper airplane on a grassy hill in the wind, full body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_short_T6_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, autumn, maple leaves, looking back, over shoulder, portrait\nAn anime illustration of aaakiri. Portrait looking back over her shoulder among red maple leaves in autumn.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_short_T7_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, autumn, maple leaves, looking back, over shoulder, portrait\nAn anime illustration of aaakiri. Portrait looking back over her shoulder among red maple leaves in autumn.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_short_T7_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, sitting on swing, playground, sunset, full body\nAn anime illustration of aaakiri. Sitting on a swing at a playground at sunset, full body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_short_T8_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, sitting on swing, playground, sunset, full body\nAn anime illustration of aaakiri. Sitting on a swing at a playground at sunset, full body.",
+  "loras": [],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_base_short_T8_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, playing guitar, sitting, stage, spotlight, cowboy shot\nAn anime illustration of aaakiri. Sitting on a small stage under a spotlight, playing an acoustic guitar, cowboy shot.",
+  "loras": [
+   [
+    "kiri-v1-500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora500_T1_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, playing guitar, sitting, stage, spotlight, cowboy shot\nAn anime illustration of aaakiri. Sitting on a small stage under a spotlight, playing an acoustic guitar, cowboy shot.",
+  "loras": [
+   [
+    "kiri-v1-500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora500_T1_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, riding bicycle, seaside road, ocean, full body, smile\nAn anime illustration of aaakiri. Riding a bicycle along a seaside road, full body, smiling.",
+  "loras": [
+   [
+    "kiri-v1-500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora500_T2_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, riding bicycle, seaside road, ocean, full body, smile\nAn anime illustration of aaakiri. Riding a bicycle along a seaside road, full body, smiling.",
+  "loras": [
+   [
+    "kiri-v1-500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora500_T2_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, holding cat, garden, flowers, upper body, laughing\nAn anime illustration of aaakiri. Holding a white cat in a flower garden, laughing, upper body.",
+  "loras": [
+   [
+    "kiri-v1-500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora500_T3_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, holding cat, garden, flowers, upper body, laughing\nAn anime illustration of aaakiri. Holding a white cat in a flower garden, laughing, upper body.",
+  "loras": [
+   [
+    "kiri-v1-500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora500_T3_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, cooking, kitchen, frying pan, apron, upper body\nAn anime illustration of aaakiri. Cooking with a frying pan in a kitchen, upper body.",
+  "loras": [
+   [
+    "kiri-v1-500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora500_T4_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, cooking, kitchen, frying pan, apron, upper body\nAn anime illustration of aaakiri. Cooking with a frying pan in a kitchen, upper body.",
+  "loras": [
+   [
+    "kiri-v1-500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora500_T4_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, summer festival, paper lanterns, night, holding goldfish bag, upper body\nAn anime illustration of aaakiri. At a summer festival at night among paper lanterns, holding a goldfish bag, upper body.",
+  "loras": [
+   [
+    "kiri-v1-500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora500_T5_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, summer festival, paper lanterns, night, holding goldfish bag, upper body\nAn anime illustration of aaakiri. At a summer festival at night among paper lanterns, holding a goldfish bag, upper body.",
+  "loras": [
+   [
+    "kiri-v1-500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora500_T5_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, throwing paper airplane, hill, grass, wind, full body\nAn anime illustration of aaakiri. Throwing a paper airplane on a grassy hill in the wind, full body.",
+  "loras": [
+   [
+    "kiri-v1-500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora500_T6_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, throwing paper airplane, hill, grass, wind, full body\nAn anime illustration of aaakiri. Throwing a paper airplane on a grassy hill in the wind, full body.",
+  "loras": [
+   [
+    "kiri-v1-500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora500_T6_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, autumn, maple leaves, looking back, over shoulder, portrait\nAn anime illustration of aaakiri. Portrait looking back over her shoulder among red maple leaves in autumn.",
+  "loras": [
+   [
+    "kiri-v1-500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora500_T7_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, autumn, maple leaves, looking back, over shoulder, portrait\nAn anime illustration of aaakiri. Portrait looking back over her shoulder among red maple leaves in autumn.",
+  "loras": [
+   [
+    "kiri-v1-500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora500_T7_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, sitting on swing, playground, sunset, full body\nAn anime illustration of aaakiri. Sitting on a swing at a playground at sunset, full body.",
+  "loras": [
+   [
+    "kiri-v1-500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora500_T8_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, sitting on swing, playground, sunset, full body\nAn anime illustration of aaakiri. Sitting on a swing at a playground at sunset, full body.",
+  "loras": [
+   [
+    "kiri-v1-500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora500_T8_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, playing guitar, sitting, stage, spotlight, cowboy shot\nAn anime illustration of aaakiri. Sitting on a small stage under a spotlight, playing an acoustic guitar, cowboy shot.",
+  "loras": [
+   [
+    "kiri-v1-1000.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1000_T1_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, playing guitar, sitting, stage, spotlight, cowboy shot\nAn anime illustration of aaakiri. Sitting on a small stage under a spotlight, playing an acoustic guitar, cowboy shot.",
+  "loras": [
+   [
+    "kiri-v1-1000.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1000_T1_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, riding bicycle, seaside road, ocean, full body, smile\nAn anime illustration of aaakiri. Riding a bicycle along a seaside road, full body, smiling.",
+  "loras": [
+   [
+    "kiri-v1-1000.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1000_T2_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, riding bicycle, seaside road, ocean, full body, smile\nAn anime illustration of aaakiri. Riding a bicycle along a seaside road, full body, smiling.",
+  "loras": [
+   [
+    "kiri-v1-1000.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1000_T2_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, holding cat, garden, flowers, upper body, laughing\nAn anime illustration of aaakiri. Holding a white cat in a flower garden, laughing, upper body.",
+  "loras": [
+   [
+    "kiri-v1-1000.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1000_T3_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, holding cat, garden, flowers, upper body, laughing\nAn anime illustration of aaakiri. Holding a white cat in a flower garden, laughing, upper body.",
+  "loras": [
+   [
+    "kiri-v1-1000.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1000_T3_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, cooking, kitchen, frying pan, apron, upper body\nAn anime illustration of aaakiri. Cooking with a frying pan in a kitchen, upper body.",
+  "loras": [
+   [
+    "kiri-v1-1000.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1000_T4_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, cooking, kitchen, frying pan, apron, upper body\nAn anime illustration of aaakiri. Cooking with a frying pan in a kitchen, upper body.",
+  "loras": [
+   [
+    "kiri-v1-1000.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1000_T4_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, summer festival, paper lanterns, night, holding goldfish bag, upper body\nAn anime illustration of aaakiri. At a summer festival at night among paper lanterns, holding a goldfish bag, upper body.",
+  "loras": [
+   [
+    "kiri-v1-1000.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1000_T5_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, summer festival, paper lanterns, night, holding goldfish bag, upper body\nAn anime illustration of aaakiri. At a summer festival at night among paper lanterns, holding a goldfish bag, upper body.",
+  "loras": [
+   [
+    "kiri-v1-1000.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1000_T5_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, throwing paper airplane, hill, grass, wind, full body\nAn anime illustration of aaakiri. Throwing a paper airplane on a grassy hill in the wind, full body.",
+  "loras": [
+   [
+    "kiri-v1-1000.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1000_T6_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, throwing paper airplane, hill, grass, wind, full body\nAn anime illustration of aaakiri. Throwing a paper airplane on a grassy hill in the wind, full body.",
+  "loras": [
+   [
+    "kiri-v1-1000.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1000_T6_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, autumn, maple leaves, looking back, over shoulder, portrait\nAn anime illustration of aaakiri. Portrait looking back over her shoulder among red maple leaves in autumn.",
+  "loras": [
+   [
+    "kiri-v1-1000.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1000_T7_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, autumn, maple leaves, looking back, over shoulder, portrait\nAn anime illustration of aaakiri. Portrait looking back over her shoulder among red maple leaves in autumn.",
+  "loras": [
+   [
+    "kiri-v1-1000.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1000_T7_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, sitting on swing, playground, sunset, full body\nAn anime illustration of aaakiri. Sitting on a swing at a playground at sunset, full body.",
+  "loras": [
+   [
+    "kiri-v1-1000.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1000_T8_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, sitting on swing, playground, sunset, full body\nAn anime illustration of aaakiri. Sitting on a swing at a playground at sunset, full body.",
+  "loras": [
+   [
+    "kiri-v1-1000.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1000_T8_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, playing guitar, sitting, stage, spotlight, cowboy shot\nAn anime illustration of aaakiri. Sitting on a small stage under a spotlight, playing an acoustic guitar, cowboy shot.",
+  "loras": [
+   [
+    "kiri-v1-1500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1500_T1_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, playing guitar, sitting, stage, spotlight, cowboy shot\nAn anime illustration of aaakiri. Sitting on a small stage under a spotlight, playing an acoustic guitar, cowboy shot.",
+  "loras": [
+   [
+    "kiri-v1-1500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1500_T1_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, riding bicycle, seaside road, ocean, full body, smile\nAn anime illustration of aaakiri. Riding a bicycle along a seaside road, full body, smiling.",
+  "loras": [
+   [
+    "kiri-v1-1500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1500_T2_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, riding bicycle, seaside road, ocean, full body, smile\nAn anime illustration of aaakiri. Riding a bicycle along a seaside road, full body, smiling.",
+  "loras": [
+   [
+    "kiri-v1-1500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1500_T2_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, holding cat, garden, flowers, upper body, laughing\nAn anime illustration of aaakiri. Holding a white cat in a flower garden, laughing, upper body.",
+  "loras": [
+   [
+    "kiri-v1-1500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1500_T3_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, holding cat, garden, flowers, upper body, laughing\nAn anime illustration of aaakiri. Holding a white cat in a flower garden, laughing, upper body.",
+  "loras": [
+   [
+    "kiri-v1-1500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1500_T3_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, cooking, kitchen, frying pan, apron, upper body\nAn anime illustration of aaakiri. Cooking with a frying pan in a kitchen, upper body.",
+  "loras": [
+   [
+    "kiri-v1-1500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1500_T4_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, cooking, kitchen, frying pan, apron, upper body\nAn anime illustration of aaakiri. Cooking with a frying pan in a kitchen, upper body.",
+  "loras": [
+   [
+    "kiri-v1-1500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1500_T4_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, summer festival, paper lanterns, night, holding goldfish bag, upper body\nAn anime illustration of aaakiri. At a summer festival at night among paper lanterns, holding a goldfish bag, upper body.",
+  "loras": [
+   [
+    "kiri-v1-1500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1500_T5_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, summer festival, paper lanterns, night, holding goldfish bag, upper body\nAn anime illustration of aaakiri. At a summer festival at night among paper lanterns, holding a goldfish bag, upper body.",
+  "loras": [
+   [
+    "kiri-v1-1500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1500_T5_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, throwing paper airplane, hill, grass, wind, full body\nAn anime illustration of aaakiri. Throwing a paper airplane on a grassy hill in the wind, full body.",
+  "loras": [
+   [
+    "kiri-v1-1500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1500_T6_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, throwing paper airplane, hill, grass, wind, full body\nAn anime illustration of aaakiri. Throwing a paper airplane on a grassy hill in the wind, full body.",
+  "loras": [
+   [
+    "kiri-v1-1500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1500_T6_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, autumn, maple leaves, looking back, over shoulder, portrait\nAn anime illustration of aaakiri. Portrait looking back over her shoulder among red maple leaves in autumn.",
+  "loras": [
+   [
+    "kiri-v1-1500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1500_T7_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, autumn, maple leaves, looking back, over shoulder, portrait\nAn anime illustration of aaakiri. Portrait looking back over her shoulder among red maple leaves in autumn.",
+  "loras": [
+   [
+    "kiri-v1-1500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1500_T7_s8"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, sitting on swing, playground, sunset, full body\nAn anime illustration of aaakiri. Sitting on a swing at a playground at sunset, full body.",
+  "loras": [
+   [
+    "kiri-v1-1500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 7,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1500_T8_s7"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen_3_06b_base.safetensors",
+  "clip_type": "stable_diffusion",
+  "vae": "qwen_image_vae.safetensors",
+  "latent": "sd",
+  "unet": "anima-aesthetic-v1.0.safetensors",
+  "negative": "worst quality, low quality, artist name, blurry, jpeg artifacts, chromatic aberration",
+  "cfg": 4,
+  "steps": 30,
+  "prompt": "masterpiece, best quality, safe, 1girl, solo, aaakiri, sitting on swing, playground, sunset, full body\nAn anime illustration of aaakiri. Sitting on a swing at a playground at sunset, full body.",
+  "loras": [
+   [
+    "kiri-v1-1500.safetensors",
+    1.0
+   ]
+  ],
+  "sampler": "er_sde",
+  "scheduler": "simple",
+  "seed": 8,
+  "w": 832,
+  "h": 1216,
+  "name": "le_lora1500_T8_s8"
+ }
+]

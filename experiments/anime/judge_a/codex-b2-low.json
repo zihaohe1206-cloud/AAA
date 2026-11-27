@@ -1,0 +1,66 @@
+[
+  {
+    "id": "G09",
+    "fidelity": [5, 4, 2, 1, 3, 6],
+    "anatomy": [4, 5, 1, 3, 6, 2],
+    "aesthetics": [5, 1, 3, 2, 4, 6],
+    "overall": [5, 4, 1, 3, 2, 6],
+    "reason": "5 gets the correct hands, costume, and concert framing. 6 reverses the gesture and replaces the white-and-pink dress with a darker design."
+  },
+  {
+    "id": "G10",
+    "fidelity": [5, 6, 4, 3, 1, 2],
+    "anatomy": [6, 5, 2, 1, 4, 3],
+    "aesthetics": [2, 5, 3, 4, 1, 6],
+    "overall": [5, 6, 4, 1, 2, 3],
+    "reason": "5 nails the handedness and cowboy framing. 3 reverses the gesture and has a less convincing raised hand."
+  },
+  {
+    "id": "G11",
+    "fidelity": [6, 1, 4, 5, 3, 2],
+    "anatomy": [6, 5, 4, 1, 3, 2],
+    "aesthetics": [5, 6, 1, 3, 4, 2],
+    "overall": [6, 1, 5, 4, 3, 2],
+    "reason": "6 puts the waving green-haired fairy on his left shoulder, though oversized. 2 hides his face and adds figures."
+  },
+  {
+    "id": "G12",
+    "fidelity": [2, 1, 3, 5, 4, 6],
+    "anatomy": [3, 2, 4, 1, 5, 6],
+    "aesthetics": [2, 1, 5, 3, 4, 6],
+    "overall": [2, 1, 3, 5, 4, 6],
+    "reason": "2 clearly shows the blade emerging in heavy rain. 6 softens the detail and leaves the hands and sheath relationship unclear."
+  },
+  {
+    "id": "G13",
+    "fidelity": [6, 2, 3, 5, 1, 4],
+    "anatomy": [5, 6, 2, 1, 3, 4],
+    "aesthetics": [6, 3, 5, 2, 1, 4],
+    "overall": [6, 2, 5, 3, 1, 4],
+    "reason": "6 makes the milk stream and heart easy to read. 4 sends a dark stream past the handheld cup toward a second cup."
+  },
+  {
+    "id": "G14",
+    "fidelity": [4, 1, 3, 6, 5, 2],
+    "anatomy": [5, 1, 3, 2, 4, 6],
+    "aesthetics": [5, 1, 4, 3, 2, 6],
+    "overall": [4, 1, 3, 5, 6, 2],
+    "reason": "4 captures the blue glow, lowered hood, and candlelit stacks. All six support the book by hand, and 2 also raises the hood."
+  },
+  {
+    "id": "G15",
+    "fidelity": [3, 5, 4, 6, 2, 1],
+    "anatomy": [3, 6, 4, 5, 2, 1],
+    "aesthetics": [4, 5, 3, 1, 6, 2],
+    "overall": [3, 5, 4, 6, 2, 1],
+    "reason": "3 pairs a clear full-body pose with a sideways scarf and readable skyline. 1 obscures the face and introduces an unclear pale streamer."
+  },
+  {
+    "id": "G16",
+    "fidelity": [4, 5, 1, 6, 2, 3],
+    "anatomy": [6, 4, 1, 5, 2, 3],
+    "aesthetics": [4, 3, 5, 6, 1, 2],
+    "overall": [4, 5, 1, 6, 2, 3],
+    "reason": "4 combines the shy expression, windblown hair, and two-handed pink envelope. 3 uses a white envelope and a one-handed pose."
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {"id":"K01","teal":true,"bob":true,"braid":false,"hetero":true,"hairpin":true,"freckles":false,"raincoat":false,"same":true,"quality":5,"note":"Missing the long side braid and yellow raincoat."},
+  {"id":"K05","teal":false,"bob":false,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"Long brown hair replaces the teal bob and side braid."},
+  {"id":"K09","teal":true,"bob":true,"braid":false,"hetero":true,"hairpin":true,"freckles":false,"raincoat":false,"same":true,"quality":5,"note":"A short tied section replaces the long side braid."},
+  {"id":"K13","teal":true,"bob":true,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":true,"quality":5,"note":"No long side braid or star clip is visible."},
+  {"id":"K17","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":false,"freckles":true,"raincoat":false,"same":true,"quality":5,"note":"A leaf replaces the star clip, and the coat is tan."},
+  {"id":"K21","teal":false,"bob":false,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"Rear view shows long brown hair with no braid."},
+  {"id":"K25","teal":false,"bob":true,"braid":true,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"The distant figure has dark brown hair and an olive jacket."},
+  {"id":"K29","teal":true,"bob":true,"braid":true,"hetero":false,"hairpin":false,"freckles":true,"raincoat":false,"same":true,"quality":5,"note":"Two flower clips replace the star, and the eyes are closed."},
+  {"id":"K33","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":false,"freckles":true,"raincoat":false,"same":true,"quality":5,"note":"The star clip is missing, and an apron replaces the raincoat."},
+  {"id":"K37","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":true,"same":true,"quality":5,"note":"The braid starts at the temple and ends near the shoulder."},
+  {"id":"K41","teal":false,"bob":true,"braid":false,"hetero":true,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":5,"note":"The bob reads as brown in the sunset lighting, with no visible braid."},
+  {"id":"K45","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":true,"same":true,"quality":5,"note":"The star clip is solid yellow instead of outlined."},
+  {"id":"K49","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":true,"same":true,"quality":4,"note":"The braid trails behind her shoulder, and the star clip is solid yellow."},
+  {"id":"K53","teal":true,"bob":true,"braid":true,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":true,"quality":4,"note":"A scissors-shaped clip replaces the star."},
+  {"id":"K57","teal":true,"bob":true,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":5,"note":"The teal bob remains, with no visible braid, star clip, or eye colors."},
+  {"id":"K61","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":true,"same":true,"quality":5,"note":"The gold and teal eyes are swapped."},
+  {"id":"K65","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":false,"raincoat":false,"same":true,"quality":5,"note":"The white hoodie is visible without the yellow raincoat."},
+  {"id":"K69","teal":false,"bob":false,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"The distant figure has reddish hair and no discernible braid."},
+  {"id":"K73","teal":false,"bob":true,"braid":true,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"The bob and braid are mauve, and the face is turned away."},
+  {"id":"K77","teal":false,"bob":true,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":5,"note":"Brown hair, matching amber eyes, and no side braid."}
+]

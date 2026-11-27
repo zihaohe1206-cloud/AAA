@@ -1,0 +1,402 @@
+{
+ "K01": {
+  "arm": "lora500",
+  "test": 2,
+  "seed": 8
+ },
+ "K02": {
+  "arm": "lora500",
+  "test": 4,
+  "seed": 7
+ },
+ "K03": {
+  "arm": "lora1500",
+  "test": 3,
+  "seed": 7
+ },
+ "K04": {
+  "arm": "base_short",
+  "test": 1,
+  "seed": 7
+ },
+ "K05": {
+  "arm": "base_short",
+  "test": 3,
+  "seed": 7
+ },
+ "K06": {
+  "arm": "base_desc",
+  "test": 5,
+  "seed": 8
+ },
+ "K07": {
+  "arm": "base_short",
+  "test": 7,
+  "seed": 7
+ },
+ "K08": {
+  "arm": "lora500",
+  "test": 1,
+  "seed": 8
+ },
+ "K09": {
+  "arm": "lora500",
+  "test": 4,
+  "seed": 8
+ },
+ "K10": {
+  "arm": "base_desc",
+  "test": 6,
+  "seed": 8
+ },
+ "K11": {
+  "arm": "base_short",
+  "test": 7,
+  "seed": 8
+ },
+ "K12": {
+  "arm": "lora1500",
+  "test": 4,
+  "seed": 8
+ },
+ "K13": {
+  "arm": "lora500",
+  "test": 3,
+  "seed": 7
+ },
+ "K14": {
+  "arm": "base_desc",
+  "test": 1,
+  "seed": 8
+ },
+ "K15": {
+  "arm": "lora1000",
+  "test": 2,
+  "seed": 8
+ },
+ "K16": {
+  "arm": "lora1000",
+  "test": 8,
+  "seed": 8
+ },
+ "K17": {
+  "arm": "lora1000",
+  "test": 7,
+  "seed": 8
+ },
+ "K18": {
+  "arm": "base_short",
+  "test": 4,
+  "seed": 7
+ },
+ "K19": {
+  "arm": "lora1500",
+  "test": 2,
+  "seed": 7
+ },
+ "K20": {
+  "arm": "lora1000",
+  "test": 3,
+  "seed": 7
+ },
+ "K21": {
+  "arm": "base_short",
+  "test": 8,
+  "seed": 8
+ },
+ "K22": {
+  "arm": "base_short",
+  "test": 8,
+  "seed": 7
+ },
+ "K23": {
+  "arm": "base_short",
+  "test": 2,
+  "seed": 8
+ },
+ "K24": {
+  "arm": "lora1000",
+  "test": 5,
+  "seed": 7
+ },
+ "K25": {
+  "arm": "lora1500",
+  "test": 6,
+  "seed": 7
+ },
+ "K26": {
+  "arm": "lora500",
+  "test": 5,
+  "seed": 7
+ },
+ "K27": {
+  "arm": "lora1000",
+  "test": 6,
+  "seed": 7
+ },
+ "K28": {
+  "arm": "lora1500",
+  "test": 7,
+  "seed": 7
+ },
+ "K29": {
+  "arm": "lora1000",
+  "test": 3,
+  "seed": 8
+ },
+ "K30": {
+  "arm": "lora1000",
+  "test": 7,
+  "seed": 7
+ },
+ "K31": {
+  "arm": "base_short",
+  "test": 6,
+  "seed": 8
+ },
+ "K32": {
+  "arm": "lora1000",
+  "test": 2,
+  "seed": 7
+ },
+ "K33": {
+  "arm": "lora1500",
+  "test": 4,
+  "seed": 7
+ },
+ "K34": {
+  "arm": "lora500",
+  "test": 7,
+  "seed": 8
+ },
+ "K35": {
+  "arm": "lora1500",
+  "test": 5,
+  "seed": 8
+ },
+ "K36": {
+  "arm": "base_desc",
+  "test": 7,
+  "seed": 7
+ },
+ "K37": {
+  "arm": "base_desc",
+  "test": 2,
+  "seed": 7
+ },
+ "K38": {
+  "arm": "lora1500",
+  "test": 1,
+  "seed": 8
+ },
+ "K39": {
+  "arm": "lora500",
+  "test": 5,
+  "seed": 8
+ },
+ "K40": {
+  "arm": "base_short",
+  "test": 5,
+  "seed": 8
+ },
+ "K41": {
+  "arm": "lora500",
+  "test": 8,
+  "seed": 7
+ },
+ "K42": {
+  "arm": "lora1500",
+  "test": 6,
+  "seed": 8
+ },
+ "K43": {
+  "arm": "lora1500",
+  "test": 2,
+  "seed": 8
+ },
+ "K44": {
+  "arm": "base_short",
+  "test": 6,
+  "seed": 7
+ },
+ "K45": {
+  "arm": "base_desc",
+  "test": 8,
+  "seed": 7
+ },
+ "K46": {
+  "arm": "lora1500",
+  "test": 5,
+  "seed": 7
+ },
+ "K47": {
+  "arm": "base_desc",
+  "test": 7,
+  "seed": 8
+ },
+ "K48": {
+  "arm": "base_short",
+  "test": 2,
+  "seed": 7
+ },
+ "K49": {
+  "arm": "base_desc",
+  "test": 4,
+  "seed": 7
+ },
+ "K50": {
+  "arm": "lora1500",
+  "test": 7,
+  "seed": 8
+ },
+ "K51": {
+  "arm": "base_short",
+  "test": 5,
+  "seed": 7
+ },
+ "K52": {
+  "arm": "lora500",
+  "test": 7,
+  "seed": 7
+ },
+ "K53": {
+  "arm": "lora1000",
+  "test": 1,
+  "seed": 8
+ },
+ "K54": {
+  "arm": "base_desc",
+  "test": 3,
+  "seed": 7
+ },
+ "K55": {
+  "arm": "lora500",
+  "test": 3,
+  "seed": 8
+ },
+ "K56": {
+  "arm": "lora1000",
+  "test": 4,
+  "seed": 8
+ },
+ "K57": {
+  "arm": "lora500",
+  "test": 1,
+  "seed": 7
+ },
+ "K58": {
+  "arm": "base_desc",
+  "test": 5,
+  "seed": 7
+ },
+ "K59": {
+  "arm": "base_desc",
+  "test": 4,
+  "seed": 8
+ },
+ "K60": {
+  "arm": "base_desc",
+  "test": 2,
+  "seed": 8
+ },
+ "K61": {
+  "arm": "base_desc",
+  "test": 8,
+  "seed": 8
+ },
+ "K62": {
+  "arm": "lora1000",
+  "test": 8,
+  "seed": 7
+ },
+ "K63": {
+  "arm": "lora1500",
+  "test": 3,
+  "seed": 8
+ },
+ "K64": {
+  "arm": "lora1000",
+  "test": 4,
+  "seed": 7
+ },
+ "K65": {
+  "arm": "lora1000",
+  "test": 5,
+  "seed": 8
+ },
+ "K66": {
+  "arm": "base_short",
+  "test": 3,
+  "seed": 8
+ },
+ "K67": {
+  "arm": "lora1000",
+  "test": 1,
+  "seed": 7
+ },
+ "K68": {
+  "arm": "base_desc",
+  "test": 3,
+  "seed": 8
+ },
+ "K69": {
+  "arm": "lora500",
+  "test": 6,
+  "seed": 7
+ },
+ "K70": {
+  "arm": "base_desc",
+  "test": 6,
+  "seed": 7
+ },
+ "K71": {
+  "arm": "lora1500",
+  "test": 8,
+  "seed": 8
+ },
+ "K72": {
+  "arm": "lora1500",
+  "test": 1,
+  "seed": 7
+ },
+ "K73": {
+  "arm": "lora500",
+  "test": 6,
+  "seed": 8
+ },
+ "K74": {
+  "arm": "base_desc",
+  "test": 1,
+  "seed": 7
+ },
+ "K75": {
+  "arm": "base_short",
+  "test": 4,
+  "seed": 8
+ },
+ "K76": {
+  "arm": "base_short",
+  "test": 1,
+  "seed": 8
+ },
+ "K77": {
+  "arm": "lora500",
+  "test": 2,
+  "seed": 7
+ },
+ "K78": {
+  "arm": "lora500",
+  "test": 8,
+  "seed": 8
+ },
+ "K79": {
+  "arm": "lora1500",
+  "test": 8,
+  "seed": 7
+ },
+ "K80": {
+  "arm": "lora1000",
+  "test": 6,
+  "seed": 8
+ }
+}

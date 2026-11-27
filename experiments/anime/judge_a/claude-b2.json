@@ -1,0 +1,10 @@
+[
+{"id": "G09", "fidelity": [5,4,2,1,3,6], "anatomy": [5,3,4,1,2,6], "aesthetics": [5,1,3,2,4,6], "overall": [5,4,2,1,3,6], "reason": "5 and 4 hold the mic in her right hand with left arm raised; 1,3,6 swap hands; 6 dress mostly pink."},
+{"id": "G10", "fidelity": [5,6,4,3,1,2], "anatomy": [5,6,1,2,4,3], "aesthetics": [5,2,1,3,4,6], "overall": [5,6,2,1,4,3], "reason": "Only 5 and 6 have mic in right hand; 6 is full body not cowboy shot; others swap hands."},
+{"id": "G11", "fidelity": [6,1,4,5,3,2], "anatomy": [6,1,5,4,3,2], "aesthetics": [6,1,5,4,3,2], "overall": [6,1,5,4,3,2], "reason": "6 alone puts waving fairy on his left shoulder; 2 hides knight in helmet with extra fairy and extra knight."},
+{"id": "G12", "fidelity": [2,5,1,4,6,3], "anatomy": [5,2,1,4,3,6], "aesthetics": [2,5,1,4,3,6], "overall": [2,5,1,4,3,6], "reason": "2 and 5 clearly draw with both hands in rain and muted palette; 3 blue palette, 6 awkward downward grip."},
+{"id": "G13", "fidelity": [2,6,5,3,4,1], "anatomy": [2,5,6,3,1,4], "aesthetics": [2,3,6,5,1,4], "overall": [2,6,5,3,1,4], "reason": "2 pours heart latte art cleanly with tail and machine; 1 stirs a bowl, 4 pours coffee from height oddly."},
+{"id": "G14", "fidelity": [4,6,1,3,5,2], "anatomy": [4,5,2,6,3,1], "aesthetics": [5,2,6,4,1,3], "overall": [4,6,5,1,3,2], "reason": "None float the book; 4 and 6 have hood down and blue glow; 2 and 5 wear hood up."},
+{"id": "G15", "fidelity": [3,2,6,5,4,1], "anatomy": [2,3,6,4,5,1], "aesthetics": [3,5,2,4,6,1], "overall": [3,2,6,5,4,1], "reason": "3 and 2 match white shirt, sideways scarf, skyline; 1 wears grey sweater with scarf over face and weak skyline."},
+{"id": "G16", "fidelity": [4,6,5,1,2,3], "anatomy": [4,5,6,1,2,3], "aesthetics": [4,5,1,2,6,3], "overall": [4,5,6,1,2,3], "reason": "4 holds envelope at chest with both hands and shy blush; 3 uses one hand at mouth with odd hair."}
+]

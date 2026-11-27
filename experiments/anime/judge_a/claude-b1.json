@@ -1,0 +1,10 @@
+[
+{"id": "G01", "fidelity": [2,4,1,6,5,3], "anatomy": [3,5,6,2,1,4], "aesthetics": [5,3,6,2,1,4], "overall": [2,6,4,1,5,3], "reason": "Only 2 shows a floating glowing book; 3 and 5 are polished but have the hood up, contradicting the request."},
+{"id": "G02", "fidelity": [6,1,3,4,2,5], "anatomy": [3,4,1,2,6,5], "aesthetics": [1,3,4,6,2,5], "overall": [1,6,3,4,2,5], "reason": "1 and 6 show a clear female samurai drawing with red eyes; 2 and 5 read as male, 4 has brown eyes."},
+{"id": "G03", "fidelity": [5,3,2,4,6,1], "anatomy": [5,2,3,6,4,1], "aesthetics": [2,3,5,6,4,1], "overall": [3,5,2,6,4,1], "reason": "3/5/2 show smiling blonde knight with small waving green fairy; 1 has helmeted faceless knight and blonde fairy on head."},
+{"id": "G04", "fidelity": [2,5,3,4,1,6], "anatomy": [2,3,4,5,1,6], "aesthetics": [2,3,4,1,6,5], "overall": [2,3,5,4,1,6], "reason": "2 holds pink envelope at chest under tree with wind and blush; 6 has two-tone hair, white envelope low, no tree."},
+{"id": "G05", "fidelity": [1,3,4,6,2,5], "anatomy": [4,1,2,3,6,5], "aesthetics": [1,4,2,3,5,6], "overall": [1,4,3,2,6,5], "reason": "1 nails purple/cyan hair, glowing eyes, neon hoodie, frontal gaze; 5 is side profile, 6 flat rendering, 2 hair not purple."},
+{"id": "G06", "fidelity": [4,1,6,3,2,5], "anatomy": [4,6,1,2,3,5], "aesthetics": [2,1,4,3,6,5], "overall": [4,1,6,2,3,5], "reason": "4/1/6 match white shirt, red scarf, pockets, skyline; 5 wears blue jacket in profile with odd smoke, 2 shirt not white."},
+{"id": "G07", "fidelity": [3,5,1,4,6,2], "anatomy": [5,1,3,4,6,2], "aesthetics": [1,3,5,4,6,2], "overall": [3,5,1,4,6,2], "reason": "3/5 pour heart latte in brown apron; 1 has green apron; 2 not pouring, yellow-tinged hair; 6 uses spoon."},
+{"id": "G08", "fidelity": [5,6,3,2,1,4], "anatomy": [3,5,6,1,2,4], "aesthetics": [5,6,3,1,4,2], "overall": [5,6,3,1,2,4], "reason": "5/6 have purple-cyan hair, glowing eyes, neon hoodie facing viewer; 4 is cropped half-face, 1 hair dark not purple."}
+]

@@ -1,0 +1,194 @@
+{
+ "G01": {
+  "brief": "A1",
+  "seed": 22,
+  "order": [
+   "anima_turbo",
+   "noob",
+   "zimage",
+   "anima_aes",
+   "netayume",
+   "newbie"
+  ]
+ },
+ "G02": {
+  "brief": "A4",
+  "seed": 22,
+  "order": [
+   "noob",
+   "anima_aes",
+   "netayume",
+   "zimage",
+   "anima_turbo",
+   "newbie"
+  ]
+ },
+ "G03": {
+  "brief": "A6",
+  "seed": 11,
+  "order": [
+   "noob",
+   "anima_aes",
+   "netayume",
+   "newbie",
+   "zimage",
+   "anima_turbo"
+  ]
+ },
+ "G04": {
+  "brief": "A7",
+  "seed": 11,
+  "order": [
+   "newbie",
+   "netayume",
+   "anima_turbo",
+   "anima_aes",
+   "zimage",
+   "noob"
+  ]
+ },
+ "G05": {
+  "brief": "A8",
+  "seed": 22,
+  "order": [
+   "anima_aes",
+   "anima_turbo",
+   "netayume",
+   "zimage",
+   "noob",
+   "newbie"
+  ]
+ },
+ "G06": {
+  "brief": "A2",
+  "seed": 22,
+  "order": [
+   "zimage",
+   "anima_turbo",
+   "anima_aes",
+   "newbie",
+   "noob",
+   "netayume"
+  ]
+ },
+ "G07": {
+  "brief": "A5",
+  "seed": 11,
+  "order": [
+   "anima_aes",
+   "noob",
+   "anima_turbo",
+   "netayume",
+   "zimage",
+   "newbie"
+  ]
+ },
+ "G08": {
+  "brief": "A8",
+  "seed": 11,
+  "order": [
+   "anima_turbo",
+   "newbie",
+   "zimage",
+   "noob",
+   "netayume",
+   "anima_aes"
+  ]
+ },
+ "G09": {
+  "brief": "A3",
+  "seed": 11,
+  "order": [
+   "anima_turbo",
+   "newbie",
+   "anima_aes",
+   "zimage",
+   "netayume",
+   "noob"
+  ]
+ },
+ "G10": {
+  "brief": "A3",
+  "seed": 22,
+  "order": [
+   "anima_aes",
+   "anima_turbo",
+   "noob",
+   "newbie",
+   "netayume",
+   "zimage"
+  ]
+ },
+ "G11": {
+  "brief": "A6",
+  "seed": 22,
+  "order": [
+   "newbie",
+   "noob",
+   "anima_aes",
+   "zimage",
+   "anima_turbo",
+   "netayume"
+  ]
+ },
+ "G12": {
+  "brief": "A4",
+  "seed": 11,
+  "order": [
+   "anima_aes",
+   "anima_turbo",
+   "noob",
+   "zimage",
+   "netayume",
+   "newbie"
+  ]
+ },
+ "G13": {
+  "brief": "A5",
+  "seed": 22,
+  "order": [
+   "newbie",
+   "anima_aes",
+   "netayume",
+   "noob",
+   "zimage",
+   "anima_turbo"
+  ]
+ },
+ "G14": {
+  "brief": "A1",
+  "seed": 11,
+  "order": [
+   "noob",
+   "zimage",
+   "anima_turbo",
+   "anima_aes",
+   "netayume",
+   "newbie"
+  ]
+ },
+ "G15": {
+  "brief": "A2",
+  "seed": 11,
+  "order": [
+   "noob",
+   "netayume",
+   "zimage",
+   "anima_aes",
+   "anima_turbo",
+   "newbie"
+  ]
+ },
+ "G16": {
+  "brief": "A7",
+  "seed": 22,
+  "order": [
+   "anima_turbo",
+   "newbie",
+   "noob",
+   "netayume",
+   "anima_aes",
+   "zimage"
+  ]
+ }
+}

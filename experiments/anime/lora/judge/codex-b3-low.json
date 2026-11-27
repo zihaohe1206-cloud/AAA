@@ -1,0 +1,22 @@
+[
+  {"id":"K03","teal":true,"bob":true,"braid":true,"hetero":false,"hairpin":true,"freckles":true,"raincoat":false,"same":true,"quality":5,"note":"Eyes closed and yellow raincoat missing"},
+  {"id":"K07","teal":false,"bob":true,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":5,"note":"Brown bob and matching brown eyes"},
+  {"id":"K11","teal":false,"bob":false,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":5,"note":"Dark ponytail and matching amber eyes"},
+  {"id":"K15","teal":true,"bob":true,"braid":false,"hetero":true,"hairpin":true,"freckles":false,"raincoat":false,"same":true,"quality":5,"note":"Side braid and yellow raincoat missing"},
+  {"id":"K19","teal":false,"bob":true,"braid":false,"hetero":false,"hairpin":true,"freckles":false,"raincoat":false,"same":false,"quality":5,"note":"Brown hair, two gold eyes, and no braid"},
+  {"id":"K23","teal":false,"bob":false,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"Brown shoulder-length hair, brown eyes, and pink shirt"},
+  {"id":"K27","teal":false,"bob":false,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"Distant red-haired figure seen from behind"},
+  {"id":"K31","teal":false,"bob":true,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"Mauve bob and sailor uniform in a rear view"},
+  {"id":"K35","teal":true,"bob":true,"braid":true,"hetero":false,"hairpin":true,"freckles":true,"raincoat":false,"same":true,"quality":5,"note":"Both eyes are teal"},
+  {"id":"K39","teal":true,"bob":true,"braid":true,"hetero":false,"hairpin":true,"freckles":false,"raincoat":false,"same":true,"quality":5,"note":"Both eyes are teal"},
+  {"id":"K43","teal":false,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":false,"raincoat":false,"same":true,"quality":5,"note":"Auburn hair replaces teal"},
+  {"id":"K47","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":true,"same":true,"quality":5,"note":"Gold and teal eyes are swapped"},
+  {"id":"K51","teal":false,"bob":false,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":5,"note":"Long straight dark hair and sleeveless top"},
+  {"id":"K55","teal":true,"bob":true,"braid":true,"hetero":false,"hairpin":false,"freckles":true,"raincoat":false,"same":true,"quality":5,"note":"Flower clips replace the star, and eyes are closed"},
+  {"id":"K59","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":true,"same":true,"quality":5,"note":"Gold and teal eyes are swapped"},
+  {"id":"K63","teal":true,"bob":true,"braid":true,"hetero":false,"hairpin":true,"freckles":true,"raincoat":false,"same":true,"quality":5,"note":"Eyes closed and two star clips instead of one"},
+  {"id":"K67","teal":true,"bob":true,"braid":true,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":true,"quality":5,"note":"Eyes closed, with the braid on the opposite side"},
+  {"id":"K71","teal":false,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":false,"raincoat":false,"same":true,"quality":5,"note":"Hair reads nearly black and the coat is pink"},
+  {"id":"K75","teal":false,"bob":false,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":5,"note":"Dark blue ponytail and matching blue-gray eyes"},
+  {"id":"K79","teal":false,"bob":true,"braid":false,"hetero":false,"hairpin":true,"freckles":false,"raincoat":false,"same":false,"quality":5,"note":"Brown bob, two gold eyes, and no braid"}
+]

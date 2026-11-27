@@ -1,0 +1,7 @@
+/sd-scripts/
+/.python/
+/.python-bin/
+/.uv-cache/
+/.tmp/
+/dataset/
+/output/

@@ -1,0 +1,22 @@
+[
+  {"id":"K04","teal":false,"bob":false,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"Long brown hair and a mostly hidden face"},
+  {"id":"K08","teal":false,"bob":true,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"Burgundy bob and green star clip, with no visible braid"},
+  {"id":"K12","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":false,"same":true,"quality":5,"note":"Yellow apron replaces the raincoat"},
+  {"id":"K16","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":false,"same":true,"quality":5,"note":"Dark jacket replaces the yellow raincoat"},
+  {"id":"K20","teal":true,"bob":true,"braid":false,"hetero":false,"hairpin":true,"freckles":true,"raincoat":false,"same":true,"quality":4,"note":"No visible braid, and laughter hides the eye colors"},
+  {"id":"K24","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":false,"same":true,"quality":5,"note":"White hoodie without the yellow raincoat"},
+  {"id":"K28","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":false,"freckles":true,"raincoat":false,"same":true,"quality":5,"note":"No visible star clip, and the outer jacket is brown"},
+  {"id":"K32","teal":false,"bob":true,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":5,"note":"Dark bob, two amber eyes, and no braid"},
+  {"id":"K36","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":true,"same":true,"quality":5,"note":"match"},
+  {"id":"K40","teal":false,"bob":false,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"Long dark hair and two brown eyes"},
+  {"id":"K44","teal":false,"bob":false,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"Distant rear view shows long brown hair"},
+  {"id":"K48","teal":false,"bob":true,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"Brown bob without the side braid or star clip"},
+  {"id":"K52","teal":true,"bob":true,"braid":false,"hetero":false,"hairpin":false,"freckles":true,"raincoat":false,"same":true,"quality":5,"note":"Both eyes appear teal, and the braid hangs down the back"},
+  {"id":"K56","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":false,"same":true,"quality":5,"note":"Teal apron and knit top replace the raincoat and hoodie"},
+  {"id":"K60","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":true,"same":true,"quality":5,"note":"match"},
+  {"id":"K64","teal":true,"bob":true,"braid":true,"hetero":false,"hairpin":true,"freckles":true,"raincoat":false,"same":true,"quality":4,"note":"Both visible irises appear gold"},
+  {"id":"K68","teal":true,"bob":true,"braid":true,"hetero":false,"hairpin":true,"freckles":true,"raincoat":true,"same":true,"quality":5,"note":"The girl has two warm-colored eyes, while the cat has gold and teal eyes"},
+  {"id":"K72","teal":true,"bob":true,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"Both eyes appear green, with no visible braid or star clip"},
+  {"id":"K76","teal":false,"bob":false,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"Long brown hair with no visible braid or star clip"},
+  {"id":"K80","teal":true,"bob":true,"braid":true,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":true,"quality":5,"note":"Rear view hides the face, and the yellow raincoat is absent"}
+]

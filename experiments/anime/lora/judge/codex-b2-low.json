@@ -1,0 +1,22 @@
+[
+  {"id":"K02","teal":true,"bob":true,"braid":false,"hetero":false,"hairpin":true,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"Both eyes appear teal, and the braid is missing."},
+  {"id":"K06","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":true,"same":true,"quality":5,"note":"Gold and teal eyes are swapped."},
+  {"id":"K10","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":true,"same":true,"quality":4,"note":"The star hairpin is solid yellow."},
+  {"id":"K14","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":true,"same":true,"quality":4,"note":"The star hairpin is solid yellow."},
+  {"id":"K18","teal":false,"bob":false,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"Shoulder-length brown hair and matching brown eyes."},
+  {"id":"K22","teal":false,"bob":true,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"Brown bob with no visible braid."},
+  {"id":"K26","teal":true,"bob":true,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":5,"note":"Matching eyes, no braid, and a rectangular clip."},
+  {"id":"K30","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":false,"freckles":true,"raincoat":false,"same":true,"quality":5,"note":"The coat is teal, and the clip is rectangular."},
+  {"id":"K34","teal":true,"bob":true,"braid":true,"hetero":false,"hairpin":true,"freckles":false,"raincoat":false,"same":true,"quality":5,"note":"Both eyes are teal."},
+  {"id":"K38","teal":true,"bob":true,"braid":true,"hetero":false,"hairpin":true,"freckles":false,"raincoat":false,"same":true,"quality":5,"note":"Both eyes appear teal, and the yellow raincoat is missing."},
+  {"id":"K42","teal":false,"bob":false,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"Windblown purple hair replaces the teal bob."},
+  {"id":"K46","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":false,"same":true,"quality":5,"note":"Blue overalls replace the yellow raincoat."},
+  {"id":"K50","teal":true,"bob":true,"braid":true,"hetero":false,"hairpin":false,"freckles":true,"raincoat":false,"same":true,"quality":5,"note":"Both eyes are teal, and a maple leaf replaces the star."},
+  {"id":"K54","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":true,"same":true,"quality":5,"note":"The star hairpin is solid yellow, with an extra pink clip."},
+  {"id":"K58","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":true,"same":true,"quality":5,"note":"The star hairpin is solid yellow."},
+  {"id":"K62","teal":false,"bob":true,"braid":false,"hetero":true,"hairpin":true,"freckles":false,"raincoat":false,"same":true,"quality":5,"note":"The bob reads nearly black, and the braid is missing."},
+  {"id":"K66","teal":true,"bob":true,"braid":false,"hetero":false,"hairpin":false,"freckles":false,"raincoat":false,"same":false,"quality":4,"note":"Closed eyes, no braid, and no star clip."},
+  {"id":"K70","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":true,"same":true,"quality":5,"note":"The star hairpin is solid yellow."},
+  {"id":"K74","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":true,"raincoat":true,"same":true,"quality":5,"note":"The star hairpin is solid yellow."},
+  {"id":"K78","teal":true,"bob":true,"braid":true,"hetero":true,"hairpin":true,"freckles":false,"raincoat":false,"same":true,"quality":5,"note":"A pink coat replaces the yellow raincoat."}
+]

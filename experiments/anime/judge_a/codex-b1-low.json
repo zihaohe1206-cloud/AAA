@@ -1,0 +1,66 @@
+[
+  {
+    "id": "G01",
+    "fidelity": [2, 4, 6, 1, 5, 3],
+    "anatomy": [5, 3, 1, 4, 6, 2],
+    "aesthetics": [5, 1, 3, 2, 4, 6],
+    "overall": [2, 4, 5, 1, 6, 3],
+    "reason": "2 best captures the floating spellbook and lowered gaze. 3 has the hood up and visibly holds the book."
+  },
+  {
+    "id": "G02",
+    "fidelity": [5, 2, 3, 6, 4, 1],
+    "anatomy": [2, 3, 5, 4, 6, 1],
+    "aesthetics": [3, 5, 2, 4, 1, 6],
+    "overall": [5, 2, 3, 4, 6, 1],
+    "reason": "5 sells the draw with soaked fabric and muted bamboo. 1's apparent second hilt and vivid blue lighting weaken the scene."
+  },
+  {
+    "id": "G03",
+    "fidelity": [6, 3, 4, 2, 5, 1],
+    "anatomy": [3, 5, 1, 4, 6, 2],
+    "aesthetics": [6, 1, 2, 3, 5, 4],
+    "overall": [6, 3, 4, 2, 5, 1],
+    "reason": "6 pairs a waving green-haired fairy with a smiling knight in dappled light. 1 hides the knight's face and puts a blonde fairy atop his helmet."
+  },
+  {
+    "id": "G04",
+    "fidelity": [2, 3, 4, 5, 1, 6],
+    "anatomy": [2, 5, 1, 3, 4, 6],
+    "aesthetics": [2, 3, 1, 4, 6, 5],
+    "overall": [2, 3, 4, 5, 1, 6],
+    "reason": "2 gets the shy smile, windblown hair, and chest-high pink envelope. 6 lowers a white envelope to her waist."
+  },
+  {
+    "id": "G05",
+    "fidelity": [2, 1, 3, 4, 5, 6],
+    "anatomy": [4, 2, 3, 5, 1, 6],
+    "aesthetics": [2, 5, 3, 4, 1, 6],
+    "overall": [2, 3, 1, 4, 5, 6],
+    "reason": "2 nails the direct stare and detailed cyan irises. 6 reduces the screens to glowing blocks and gives the eyes little detail."
+  },
+  {
+    "id": "G06",
+    "fidelity": [4, 1, 6, 2, 3, 5],
+    "anatomy": [1, 2, 3, 4, 6, 5],
+    "aesthetics": [2, 3, 6, 5, 4, 1],
+    "overall": [4, 1, 6, 2, 3, 5],
+    "reason": "4 clearly shows the full outfit and sideways scarf against the sunset. 5 substitutes a blue jacket and adds a distracting plume."
+  },
+  {
+    "id": "G07",
+    "fidelity": [3, 5, 1, 4, 6, 2],
+    "anatomy": [5, 3, 6, 1, 2, 4],
+    "aesthetics": [3, 1, 5, 2, 4, 6],
+    "overall": [3, 5, 1, 6, 4, 2],
+    "reason": "3 makes the milk stream and heart pattern immediately readable. 2 shows an espresso machine dispensing into a cup with an existing pattern."
+  },
+  {
+    "id": "G08",
+    "fidelity": [5, 6, 1, 3, 2, 4],
+    "anatomy": [3, 5, 1, 6, 4, 2],
+    "aesthetics": [1, 5, 6, 3, 4, 2],
+    "overall": [5, 1, 6, 3, 2, 4],
+    "reason": "5 balances a direct gaze, detailed irises, and cyan-magenta screen light. 4's extreme crop leaves just one eye visible."
+  }
+]
