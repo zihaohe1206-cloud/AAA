@@ -51,7 +51,7 @@
 
 ## 进行中 / 断点（悉尼 11 月 27 日约 19:10，用户要用电脑，暂停）
 
-- **第二轮 Anima 调参**：8 组，每组只改一处，与 ra2 基线对比（`make_tune.py`）：unipc、unipcs、cfg3、hires（1.5 倍、去噪 0.35、Euler a）、hires25、boost（官方 highres-aesthetic-boost LoRA）、nlonly、tagsonly。共 128 张，跑完这一轮后停。盲评没有做：下次先运行 `python -I make_bpairs.py unipc unipcs cfg3 hires hires25 boost nlonly tagsonly`，再用 `judge_b/JUDGE.md` 派 Codex 评审（可复制 `judge_a/codex.ps1`，把 `grids/` 改成 `pairs/`）。
+- **第二轮 Anima 调参**：8 组，每组只改一处，与 ra2 基线对比（`make_tune.py`）：unipc、unipcs、cfg3、hires（1.5 倍、去噪 0.35、Euler a）、hires25、boost（官方 highres-aesthetic-boost LoRA）、nlonly、tagsonly。共 128 张，已全部出完，没有失败（hires 组每张约 47 秒）。PNG 在 `out/comfy/`，没有提交，耗时记在 `out/results.jsonl`。盲评没有做：下次先运行 `python -I make_bpairs.py unipc unipcs cfg3 hires hires25 boost nlonly tagsonly`，再用 `judge_b/JUDGE.md` 派 Codex 评审（可复制 `judge_a/codex.ps1`，把 `grids/` 改成 `pairs/`）。
 - **LoRA 第二版没有开训**：配置 `lora/anima-lora-lr1e4.toml`，只把学习率改成 1e-4。命令：`pwsh -File lora/train.ps1 -DatasetDir kiri -OutputName kiri-v2 -Steps 1500 -TrainConfig anima-lora-lr1e4.toml`（约 50 分钟，训练前先调用 ComfyUI 的 `/free` 卸载显存）。训完把检查点复制成 `tools/image/base/models/loras/kiri-v2-<步数>.safetensors`，然后运行 `python -I lora/make_eval.py le2 base_desc lorav2_500 lorav2_1000 lorav2_1500`，再用 `make_kjudge.py` 和 `judge/tally.py` 评审。
 - **待试**：SeedVR2 3B 模型已下载，驱动已有 `seedvr2` 类型，与 hires fix、ESRGAN 的放大对比没有做；NetaYume 的 CFG 扫描（4、5.5、7）没有做；多角色提示词写法对照没有做。
 - **复现**：模型用 `bash experiments/anime/download.sh` 下载，约 45 GB，放在 `tools/image/base/models`。启动服务时设 `$env:AAA_IMAGE_OUT=experiments/anime/out/comfy`，再运行 `tools/image/serve.ps1`。
