@@ -33,7 +33,7 @@
 2. **排序复测。** 两个窗口都已盲评：11-19 至 11-26 胜 last30days（18 对 10），11-12 至 11-19 Score 排序 17/16 对按时间 2/4（[记录](experiments/rank-signal/RESULT.md)）。Reddit 加权已测，结论是不加（[记录](experiments/reddit-weight/RESULT.md)）：两种 Reddit 前 12 在严标准下只得 3–8 分，混合来源 Score 前 12 得 13–17 分。严标准复评 50 条后结论不变，两位评委意见相反 0 条。第三个窗口（11-05 至 11-12，严标准）：现行 Score 得 21/17 分，去掉主题项得 11/9 分，按时间排序得 7/4 分。排序复测可以结案，以后只在改动 Score 时复跑。主题项中文误杀已查：今天 V2EX 漏了 token 额度、AntiGravity 两条，已补词并改用字母边界（"AI编程"这类紧贴汉字的写法原先匹配不到），两次盲评的前 12 不变。
 3. **pstack 其余技能。** 11 月 27 日实测了两类：形式化验证技能采用，写作技能不采用。`cursor/plugins` 的 pstack 里还有 `create-verification-skill`、`maintain-formal-verification-skill`、`statechart`、`tdd`、`blast-radius` 等，按“这个任务需要什么输入、要产出什么”挑与本项目相关的，交 Codex 沙箱照原件实跑。
 4. **同类标记、日报从 merged.json 取候选、回滚演练。** 分片与合并已完成并有断源重跑测试；AGENTS 每日第 3 步已改为从 merged.json 前 12 取材；回滚演练 11 月 27 日已做（[记录](experiments/restore-drill/RESULT.md)）：手写恢复会把 `\u` 转义写坏，已在 AGENTS 规定按字节恢复并用哈希核对，复跑通过。剩同类关系标记（与采用决定分开记）和联网搜索 4 题预筛。现有 09:00 Codex 调度在验收前保持不动。
-5. **交接测验定期复跑。** 11 月 27 日两次各用 8 道新题测无历史会话，第二次专测当天新增的规则，Codex、Claude 两次都是 16/16（[记录](experiments/handoff-quiz/RESULT.md)）。大改文档后复跑，题目换成当期新增的规则。11 月 25 日的旧（`c1322bc`）新 METHOD 对照仍只在 Codex 做过。
+5. **交接测验定期复跑。** 11 月 27 日两次各用 8 道新题测无历史会话，Codex、Claude 两次都是 16/16；11 月 29 日第三套专测当天新增规则，Codex、agy 都是 16/16（[记录](experiments/handoff-quiz/RESULT.md)）。大改文档后复跑，题目换成当期新增的规则。11 月 25 日的旧（`c1322bc`）新 METHOD 对照仍只在 Codex 做过。
 6. **复查本地检索。** 11 月 27 日已让 `inventory.ps1` 同时检索项目脚本（`repo-tools`）。中文检索 11 月 27 日已测（[记录](experiments/inventory-zh/RESULT.md)）：纯中文查询 0/12，agent 自写中英文词 9/12，加整词去词尾后 10/12，采用；固定对照表噪声太大，弃用。剩：`check-docs`、`merge-leads` 的描述缺常用检索词，可以在下次改这两个脚本时顺手补上。
 
 ## 已知缺口
