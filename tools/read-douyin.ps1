@@ -43,8 +43,9 @@ $env:AGENT_BROWSER_CONFIG = $cfg
 if ($OutDir) { New-Item -ItemType Directory -Force $OutDir | Out-Null }
 
 foreach ($u in $Url) {
-    $uri = [Uri] $u
-    if ($uri.Scheme -ne 'https' -or $uri.Host -notmatch '(^|\.)douyin\.com$') { Write-Warning "skip non-douyin url: $u"; continue }
+    # A malformed link (e.g. a truncated share text) is skipped with a warning instead of ending the batch (2026-11-29, pstack tdd).
+    $uri = $null
+    if (![Uri]::TryCreate($u, [UriKind]::Absolute, [ref] $uri) -or $uri.Scheme -ne 'https' -or $uri.Host -notmatch '(^|\.)douyin\.com$') { Write-Warning "skip non-douyin url: $u"; continue }
     # A direct link names its post; accept only a page that shows that post (a bounce may land on another one).
     $wantId = if ($uri.AbsolutePath -match '^/(note|video)/(\d+)') { $Matches[2] } else { '' }
     $session = 'dy' + [guid]::NewGuid().ToString('N').Substring(0, 12)

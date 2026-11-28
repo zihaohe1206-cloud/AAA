@@ -1,0 +1,3 @@
+FAIL valid post | opened=2 | Expected the saved post as the only result
+FAIL foreign URL followed by valid post | opened=2 | Expected the saved post as the only result
+FAIL malformed URL followed by valid post | opened=0 | System.Management.Automation.PSInvalidCastException

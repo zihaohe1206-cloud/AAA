@@ -1,0 +1,390 @@
+# Exercise the collector with fixed replies and this PowerShell's real HTTP parameter binder.
+[CmdletBinding()]
+param([string] $Collector)
+
+$ErrorActionPreference = 'Stop'
+if (!$Collector) { $Collector = Join-Path $PSScriptRoot 'discover.ps1' }
+$Collector = (Resolve-Path -LiteralPath $Collector).Path
+$since = [DateTimeOffset]'2026-01-01T23:59:58Z'
+$until = $since.AddSeconds(4)
+$epoch = $since.ToUnixTimeSeconds()
+$offsets = 4, 2, 2, 2, 0, -1
+$names = 'end', 'z', 'a', 'm', 'start', 'early'
+$hn = @()
+$hf = @{}
+$v2 = @()
+for ($i = 0; $i -lt $names.Count; $i++) {
+    $name = $names[$i]
+    $time = $since.AddSeconds($offsets[$i])
+    $hn += @{ created_at_i = $epoch + $offsets[$i]; title = "hn-$name"; objectID = $name; url = "https://example.org/hn/$name" }
+    $day = $time.UtcDateTime.ToString('yyyy-MM-dd')
+    $hf[$day] += @(@{ paper = @{ id = $name; title = "hf-$name"; submittedOnDailyAt = $time.ToString('o'); githubRepo = "https://example.org/hf/$name" } })
+    $v2 += @{ created = $epoch + $offsets[$i]; title = "v2-$name"; url = "https://example.org/v2/$name" }
+}
+
+function Get-FixtureReply([uri] $Address, [string] $CommandName) {
+    if ($unavailable -contains $Address.Host) { throw "Fixture feed unavailable: $($Address.Host)" }
+    if ($Address.Host -eq 'github.com') {
+        if ($CommandName -ne 'Invoke-WebRequest' -or $Address.AbsolutePath -ne '/trending' -or
+            $Address.Query -notmatch '^\?since=(daily|weekly|monthly)$') { throw "Unexpected Trending request: $Address" }
+        $period = $Matches[1]
+        $trendingRequests.Add($period)
+        if (!$trendingHtml.ContainsKey($period)) { throw "Fixture Trending $period unavailable" }
+        $bytes = [Text.Encoding]::UTF8.GetBytes($trendingHtml[$period])
+        return [pscustomobject]@{
+            RawContentStream = [IO.MemoryStream]::new($bytes)
+            Content = [Text.Encoding]::GetEncoding(28591).GetString($bytes)
+        }
+    }
+    if ($Address.Host -eq 'www.skills.sh') {
+        if ($CommandName -ne 'Invoke-WebRequest' -or $Address.AbsolutePath -ne '/trending') { throw "Unexpected skills.sh request: $Address" }
+        $bytes = [Text.Encoding]::UTF8.GetBytes($skillsTrendingHtml)
+        return [pscustomobject]@{
+            RawContentStream = [IO.MemoryStream]::new($bytes)
+            Content = [Text.Encoding]::GetEncoding(28591).GetString($bytes)
+        }
+    }
+    $payload = switch ($Address.Host) {
+        'hn.algolia.com' {
+            if ($Address.AbsolutePath -eq '/api/v1/search') {
+                if ($Address.Query -notmatch '[?&]page=(\d+)') { throw 'Missing HN page' }
+                $page = [int] $Matches[1]
+                $hnRequestedPages.Add($page)
+                if ($page -eq $hnFailedPage) { throw "Fixture HN page $page unavailable" }
+                @{ hits = @($hnStoryPages[$page]); nbPages = $hnPageCount }
+            } else {
+                @{ hits = $hn }
+            }
+        }
+        'huggingface.co' {
+            if ($Address.Query -notmatch '[?&]date=(\d{4}-\d{2}-\d{2})') { throw 'Missing HF date' }
+            $hf[$Matches[1]]
+        }
+        'www.v2ex.com' { $v2 }
+        default { throw "Unexpected fixture URI: $Address" }
+    }
+    $json = ConvertTo-Json -InputObject $payload -Depth 5 -Compress
+    $bytes = [Text.Encoding]::UTF8.GetBytes($json)
+    $encoding = if ($PSVersionTable.PSVersion.Major -eq 5) { [Text.Encoding]::GetEncoding(28591) } else { [Text.Encoding]::UTF8 }
+    $content = $encoding.GetString($bytes)
+    if ($CommandName -eq 'Invoke-WebRequest') {
+        return [pscustomobject]@{
+            RawContentStream = [IO.MemoryStream]::new($bytes)
+            Headers = @{ 'Content-Type' = 'application/json' }
+            Content = $content
+        }
+    }
+    ConvertFrom-Json -InputObject $content
+}
+foreach ($commandName in 'Invoke-RestMethod', 'Invoke-WebRequest') {
+    $http = Get-Command "Microsoft.PowerShell.Utility\$commandName"
+    $metadata = [System.Management.Automation.CommandMetadata]::new($http)
+    $binding = [System.Management.Automation.ProxyCommand]::GetCmdletBindingAttribute($metadata)
+    $parameters = [System.Management.Automation.ProxyCommand]::GetParamBlock($metadata)
+    $fixture = [scriptblock]::Create("$binding`nparam($parameters)`nGet-FixtureReply `$Uri '$commandName'")
+    Set-Item "Function:$commandName" $fixture
+}
+
+function Run-Collector([int] $Limit = 10, [string[]] $unavailable = @()) {
+    & $Collector -Since $since -Until $until -Limit $Limit -WarningAction SilentlyContinue
+}
+function Check($Label, [scriptblock] $Test) {
+    try {
+        if (!(& $Test)) { throw 'Unexpected result' }
+        "PASS $Label"
+    } catch {
+        $script:failures++
+        "FAIL $Label -- $($_.Exception.Message)"
+    }
+}
+$failures = 0
+$hosts = 'hn.algolia.com', 'huggingface.co', 'www.v2ex.com'
+$sources = 'Show HN', 'HF Daily Papers', 'V2EX'
+$prefixes = 'hn', 'hf', 'v2'
+$links = 'https://news.ycombinator.com/item?id=', 'https://huggingface.co/papers/', 'https://example.org/v2/'
+Check 'All sources emit the expected fields and include only [Since, Until)' {
+    $rows = @(Run-Collector)
+    if ($rows.Count -ne 12) { throw "Expected 12 rows, got $($rows.Count)" }
+    for ($i = 0; $i -lt $sources.Count; $i++) {
+        foreach ($suffix in 'z', 'a', 'm', 'start') {
+            $title = "$($prefixes[$i])-$suffix"
+            $match = @($rows | Where-Object { $_.Source -eq $sources[$i] -and $_.Title -ceq $title })
+            if ($match.Count -ne 1) { throw "Missing or duplicate $title" }
+            $row = $match[0]
+            $expectedTime = if ($suffix -eq 'start') { '2026-01-01T23:59:58Z' } else { '2026-01-02T00:00:00Z' }
+            $project = if ($i -lt 2) { "https://example.org/$($prefixes[$i])/$suffix" }
+            if ('Project' -notin $row.PSObject.Properties.Name -or $row.Project -cne $project -or
+                $row.Url -cne ($links[$i] + $suffix) -or $row.TimeUtc -cne $expectedTime) { throw "Bad fields on $title" }
+        }
+    }
+    $true
+}
+Check 'Limit is per source and newest HF ties keep submission order' {
+    $rows = @(Run-Collector -Limit 2)
+    foreach ($source in $sources) {
+        $group = @($rows | Where-Object Source -eq $source)
+        if ($group.Count -ne 2 -or @($group | Where-Object TimeUtc -ne '2026-01-02T00:00:00Z').Count) { throw "Bad limit or sort for $source" }
+        if ($source -eq 'HF Daily Papers' -and ($group.Title -join ',') -cne 'hf-z,hf-a') { throw 'Changed HF tie order' }
+    }
+    $rows.Count -eq 6
+}
+Check 'Each individual failed feed preserves both other feeds' {
+    for ($i = 0; $i -lt $hosts.Count; $i++) {
+        $rows = @(Run-Collector -unavailable $hosts[$i])
+        foreach ($source in $sources) {
+            $expected = if ($source -eq $sources[$i]) { 0 } else { 4 }
+            if (@($rows | Where-Object Source -eq $source).Count -ne $expected) { throw "Wrong count for $source with $($hosts[$i]) down" }
+        }
+    }
+    $true
+}
+Check 'All feeds failing raises a terminating error' {
+    try { $null = Run-Collector -unavailable $hosts } catch { return $_.Exception.Message -match 'All feeds failed' }
+    $false
+}
+Check 'Both empty and reversed windows raise a range error' {
+    foreach ($end in $since, $since.AddSeconds(-1)) {
+        try { $null = & $Collector -Since $since -Until $end -WarningAction SilentlyContinue }
+        catch { if ($_.Exception.Message -match 'Since must be earlier than Until') { continue }; throw }
+        return $false
+    }
+    $true
+}
+Check 'UTF-8 JSON without a charset preserves a Chinese title' {
+    $title = -join ([char[]](0x4E2D, 0x6587, 0x6807, 0x9898))
+    $v2[1].title = $title
+    $row = @(Run-Collector | Where-Object Url -eq 'https://example.org/v2/z')
+    $row.Count -eq 1 -and $row[0].Title -ceq $title
+}
+Check 'Interest takes two thirds of slots, keeps an unfiltered share, and leaves order by time' {
+    $rows = @(& $Collector -Since $since -Until $until -Limit 3 -Interest 'm,start' -WarningAction SilentlyContinue)
+    foreach ($source in $sources) {   # by link: the previous check renamed one title
+        $got = @($rows | Where-Object Source -eq $source | ForEach-Object { ($_.Url -split '[=/]')[-1] }) -join ','
+        if ($got -cne 'z,m,start') { throw "Got $got" }
+    }
+    $none = @(& $Collector -Since $since -Until $until -Limit 3 -Interest 'nothing' -WarningAction SilentlyContinue)
+    $part = @(& $Collector -Since $since -Until $until -Limit 3 -Interest 'tart' -WarningAction SilentlyContinue)
+    $none.Count -eq 9 -and 'hn-start' -notin $part.Title
+}
+Check 'Shards: a source failing on rerun keeps its last shard, and the merge has no duplicates' {
+    $v2[1].title = 'v2-z'   # undo the Chinese-title check
+    $dir = Join-Path ([IO.Path]::GetTempPath()) ("discover-shards-" + [guid]::NewGuid().ToString('N'))
+    $ledger = Join-Path $dir 'ledger.jsonl'
+    try {
+        $null = & $Collector -Since $since -Until $until -Limit 10 -OutDir $dir -WarningAction SilentlyContinue
+        $names = @(Get-ChildItem -LiteralPath $dir -Filter 'discover-*.json' | ForEach-Object Name | Sort-Object)
+        if (($names -join ',') -cne 'discover-hf-daily-papers.json,discover-show-hn.json,discover-v2ex.json') { throw "Shards: $($names -join ',')" }
+        $before = Get-Content -LiteralPath (Join-Path $dir 'discover-v2ex.json') -Raw
+        # Mark one HN lead as already known through its GitHub-style project key.
+        Set-Content -LiteralPath $ledger -Value '{"key":"example.org/hn/z","status":"read"}' -Encoding utf8
+        $unavailable = @('www.v2ex.com')
+        $null = & $Collector -Since $since -Until $until -Limit 10 -OutDir $dir -WarningAction SilentlyContinue
+        $unavailable = @()
+        if ((Get-Content -LiteralPath (Join-Path $dir 'discover-v2ex.json') -Raw) -cne $before) { throw 'Failed source overwrote its shard' }
+        if (@(Get-ChildItem -LiteralPath $dir -Filter '*.partial').Count) { throw 'Left a partial file' }
+        $merged = @(& (Join-Path $PSScriptRoot 'merge-leads.ps1') -Dir $dir -Ledger $ledger)
+        $keys = @($merged | ForEach-Object Key)
+        if ($keys.Count -ne 12 -or @($keys | Select-Object -Unique).Count -ne 12) { throw "Merged $($keys.Count) rows, $(@($keys | Select-Object -Unique).Count) unique" }
+        $hnz = @($merged | Where-Object Key -eq 'example.org/hn/z')
+        if ($hnz.Count -ne 1 -or !$hnz[0].Known -or $merged[-1].Key -ne 'example.org/hn/z') { throw 'Known lead not flagged or not ranked last' }
+        if (@($merged | Where-Object { $_.TimeUtc -isnot [string] -or $_.TimeUtc -notmatch 'Z$' }).Count) { throw 'TimeUtc lost its ISO string form' }
+        Test-Path -LiteralPath (Join-Path $dir 'merged.json')
+    } finally { Remove-Item -LiteralPath $dir -Recurse -Force -ErrorAction SilentlyContinue }
+}
+Check 'A multi-day window with a large -Limit does not trip the parameter range' {
+    # 2026-11-27 regression: scaling -Limit by days in place threw for -Limit 100 over 7 days.
+    $rows = @(& $Collector -Since $since.AddDays(-7) -Until $until -Limit 100 -WarningAction SilentlyContinue)
+    # HN and V2EX give 5 each; the HF fixture answers null for empty days, which 5.1 cannot parse (real API: []).
+    if ($rows.Count -lt 10) { throw "got $($rows.Count): $(($rows | Group-Object Source | ForEach-Object { "$($_.Name)=$($_.Count)" }) -join ' ')" }
+    $true
+}
+Check 'Scripts that must run on Windows PowerShell 5.1 stay ASCII' {
+    # 5.1 reads BOM-less UTF-8 as ANSI; 2026-11-27 Chinese regex terms in merge-leads.ps1 broke parsing there.
+    foreach ($name in 'discover.ps1', 'merge-leads.ps1', 'test-discover.ps1', 'lead-key.ps1', 'knowledge.ps1', 'codex-quota.ps1', 'quota.ps1', 'dispatch.ps1', 'check-docs.ps1', 'start.ps1', 'watch-releases.ps1', 'read-douyin.ps1') {
+        $bytes = [IO.File]::ReadAllBytes((Join-Path $PSScriptRoot $name))
+        if (@($bytes | Where-Object { $_ -gt 127 }).Count) { throw "$name has non-ASCII bytes" }
+    }
+    $true
+}
+Check 'A second run into the same folder adds to the shards instead of replacing them' {
+    $dir = Join-Path ([IO.Path]::GetTempPath()) ("discover-append-" + [guid]::NewGuid().ToString('N'))
+    try {
+        $null = & $Collector -Since $since -Until $since.AddSeconds(2) -Limit 10 -OutDir $dir -WarningAction SilentlyContinue
+        $first = @((Get-Content -LiteralPath (Join-Path $dir 'discover-show-hn.json') -Raw | ConvertFrom-Json).leads).Count
+        $null = & $Collector -Since $since.AddSeconds(2) -Until $until -Limit 10 -OutDir $dir -WarningAction SilentlyContinue
+        $doc = Get-Content -LiteralPath (Join-Path $dir 'discover-show-hn.json') -Raw | ConvertFrom-Json
+        $urls = @($doc.leads | ForEach-Object Url)
+        if ($first -lt 1 -or $urls.Count -le $first -or @($urls | Select-Object -Unique).Count -ne $urls.Count) { throw "first $first, after $($urls.Count)" }
+        [DateTimeOffset]::Parse([string]$doc.since) -eq $since -and [DateTimeOffset]::Parse([string]$doc.until) -eq $until
+    } finally { Remove-Item -LiteralPath $dir -Recurse -Force -ErrorAction SilentlyContinue }
+}
+Check 'Ordinary HN pages stop at nbPages or the budget and survive a failed page' {
+    $hnStoryPages = @{}
+    foreach ($page in 0..5) {
+        $hnStoryPages[$page] = @{ created_at_i = $epoch; title = "story-$page"; objectID = "story-$page"; points = 3 }
+    }
+    $hnRequestedPages = [Collections.Generic.List[int]]::new()
+    $hnPageCount = 3
+    $argsForHn = @{ Since = $since; Until = $until; HNStories = $true; HNQuery = 'fixture'; WarningAction = 'SilentlyContinue' }
+    $rows = @(& $Collector @argsForHn | Where-Object Source -eq 'HN')
+    if (($hnRequestedPages -join ',') -cne '0,1,2' -or $rows.Count -ne 3) { throw 'Expected all three pages' }
+
+    $hnRequestedPages.Clear()
+    $hnPageCount = 6
+    $rows = @(& $Collector @argsForHn -WarningVariable hnWarnings | Where-Object Source -eq 'HN')
+    if (($hnRequestedPages -join ',') -cne '0,1,2,3,4' -or $rows.Count -ne 5 -or
+        -not ($hnWarnings -match "query 'fixture' coverage is incomplete")) { throw 'Expected the default five-page budget and a warning' }
+
+    $hnRequestedPages.Clear()
+    $hnPageCount = 4
+    $hnFailedPage = 1
+    $rows = @(& $Collector @argsForHn -HNPageBudget 3 -WarningVariable hnWarnings | Where-Object Source -eq 'HN')
+    if (($hnRequestedPages -join ',') -cne '0,1,2' -or ($rows.Title -join ',') -cne 'story-0 [3],story-2 [3]' -or
+        -not ($hnWarnings -match "query 'fixture' page 1 failed") -or
+        -not ($hnWarnings -match 'page budget 3 of 4')) { throw 'Expected the successful pages and warnings for the failure and custom budget' }
+    $true
+}
+Check 'HF links HN paper and repo sightings under the project key and either ledger alias' {
+    $hn = @()
+    $v2 = @()
+    $repo = 'https://github.com/fixture/paper-code'
+    $paper = 'https://arxiv.org/abs/2601.01234v2'
+    $hf = @{
+        '2026-01-01' = @(@{ paper = @{} })
+        '2026-01-02' = @(@{ paper = @{ id = '2601.01234'; title = 'HF paper'; submittedOnDailyAt = $since.AddSeconds(2).ToString('o'); githubRepo = $repo } })
+    }
+    $hnRequestedPages = [Collections.Generic.List[int]]::new()
+    $hnPageCount = 1
+    $hnStoryPages = @{
+        0 = @(
+            @{ created_at_i = $epoch + 3; title = 'HN paper'; objectID = 'hn-paper'; points = 4; url = $paper }
+            @{ created_at_i = $epoch + 1; title = 'HN repo'; objectID = 'hn-repo'; points = 3; url = $repo }
+        )
+    }
+    $dir = Join-Path ([IO.Path]::GetTempPath()) ("discover-aliases-" + [guid]::NewGuid().ToString('N'))
+    $ledger = Join-Path $dir 'ledger.jsonl'
+    try {
+        $null = & $Collector -Since $since -Until $until -HNStories -HNQuery 'fixture' -OutDir $dir -WarningAction SilentlyContinue
+        foreach ($key in 'paper:2601.01234', 'gh:fixture/paper-code', 'news.ycombinator.com/item?id=hn-paper') {
+            Set-Content -LiteralPath $ledger -Value ('{"key":"' + $key + '"}') -Encoding utf8
+            $rows = @(& (Join-Path $PSScriptRoot 'merge-leads.ps1') -Dir $dir -Ledger $ledger)
+            if ($rows.Count -ne 1) { throw "Expected one merged row, got $($rows.Count)" }
+            $row = $rows[0]
+            if ($row.Key -cne 'gh:fixture/paper-code' -or $row.Project -cne $repo -or $row.Title -cne 'HN paper [4]' -or
+                $row.Sources.Count -ne 2 -or 'HF Daily Papers' -notin $row.Sources -or 'HN' -notin $row.Sources -or
+                $row.Known -ne ($key -notlike 'news.ycombinator.com/*')) {
+                throw "Incorrect merged row for ledger key ${key}: $($row | ConvertTo-Json -Compress)"
+            }
+            if ($key -eq 'paper:2601.01234') {
+                # On the next merge, both HN rows already exist when the HF row connects their keys.
+                Rename-Item -LiteralPath (Join-Path $dir 'discover-hf-daily-papers.json') -NewName 'discover-z-hf.json'
+            }
+        }
+        $true
+    } finally { Remove-Item -LiteralPath $dir -Recurse -Force -ErrorAction SilentlyContinue }
+}
+Check 'GitHub Trending parses UTF-8, deduplicates periods by gained stars, and stays in the window' {
+    $accent = [char]0xE9
+    $trendingRequests = [Collections.Generic.List[string]]::new()
+    $trendingHtml = @{
+        daily = '<article class="Box-row"><h2><a href="/Owner/repo">Owner / repo</a></h2><p>Daily description</p><span>20 stars today</span></article>'
+        weekly = '<article class="Box-row"><h2><a href="/owner/REPO">owner / REPO</a></h2><span>100 stars this week</span></article>'
+        monthly = @"
+<article class="Box-row">
+  <h2 class="h3"><a href="/other/no-description">other / no-description</a></h2>
+  <a href="/other/no-description/stargazers">9,000</a><span>900 stars this month</span>
+</article>
+<article class="Box-row">
+  <h2 class="h3"><a href="/Owner/repo">Owner / repo</a></h2>
+  <p>Caf${accent} &amp; <b>tools</b></p><span>1,234 stars this month</span>
+</article>
+"@
+    }
+    $trendingArgs = @{ Since = $since.AddMilliseconds(150); Until = $since.AddMilliseconds(250); GitHubTrending = $true; WarningAction = 'SilentlyContinue' }
+    $rows = @(& $Collector @trendingArgs | Where-Object Source -eq 'GitHub Trending')
+    if (($trendingRequests -join ',') -cne 'daily,weekly,monthly' -or $rows.Count -ne 2) { throw 'Expected all three periods and two repositories' }
+    if ($rows[0].Title -cne "Owner/repo: Caf${accent} & tools [+1234 stars this month]" -or
+        $rows[1].Title -cne 'other/no-description [+900 stars this month]' -or
+        $rows[0].Url -cne 'https://github.com/Owner/repo' -or $rows[0].Project -cne $rows[0].Url) {
+        throw 'Trending fields or gained-star order are incorrect'
+    }
+    foreach ($row in $rows) {
+        $time = [DateTimeOffset]::Parse($row.TimeUtc)
+        if ($time -lt $trendingArgs.Since -or $time -ge $trendingArgs.Until) { throw "Trending timestamp outside window: $time" }
+    }
+    $trendingHtml.Remove('weekly')
+    $rows = @(& $Collector @trendingArgs -GitHubTrendingSince 'weekly,monthly' -Limit 1 -WarningVariable trendingWarnings | Where-Object Source -eq 'GitHub Trending')
+    $rows.Count -eq 1 -and $rows[0].Url -ceq 'https://github.com/Owner/repo' -and
+        [bool]($trendingWarnings -match 'GitHub Trending weekly failed')
+}
+Check 'GitHub Trending ranks and deduplicates by stars per day across periods' {
+    # 2026-11-29 review: deduping by raw stars while ranking by stars/day let a repo hot today lose to its monthly row.
+    $trendingRequests = [Collections.Generic.List[string]]::new()
+    $trendingHtml = @{
+        daily = '<article class="Box-row"><h2><a href="/hot/one">hot / one</a></h2><span>200 stars today</span></article>' +
+            '<article class="Box-row"><h2><a href="/tiny/one">tiny / one</a></h2><span>1 star today</span></article>'
+        weekly = '<article class="Box-row"><h2><a href="/mid/week">mid / week</a></h2><span>350 stars this week</span></article>'
+        monthly = '<article class="Box-row"><h2><a href="/hot/one">hot / one</a></h2><span>1,200 stars this month</span></article>' +
+            '<article class="Box-row"><h2><a href="/big/month">big / month</a></h2><span>1,800 stars this month</span></article>'
+    }
+    $trendingArgs = @{ Since = $since.AddMilliseconds(150); Until = $since.AddMilliseconds(250); GitHubTrending = $true; Limit = 10; WarningAction = 'SilentlyContinue' }
+    $rows = @(& $Collector @trendingArgs | Where-Object Source -eq 'GitHub Trending')
+    # per day: hot/one 200 (daily kept over 40 monthly), big/month 60, mid/week 50, tiny/one 1
+    $want = 'hot/one [+200 stars today]', 'big/month [+1800 stars this month]', 'mid/week [+350 stars this week]', 'tiny/one [+1 stars today]'
+    if (($rows.Title -join '|') -cne ($want -join '|')) { throw "Unexpected order: $($rows.Title -join ' | ')" }
+    $rows = @(& $Collector @trendingArgs -GitHubTrendingSince '' -WarningVariable emptyWarnings | Where-Object Source -eq 'GitHub Trending')
+    $rows.Count -eq 0 -and [bool]($emptyWarnings -match 'GitHubTrendingSince is empty')
+}
+Check 'skills.sh Trending parses initialSkills, deduplicates by source, keeps order, and stays in the window' {
+    $skillsPayload = @(
+        @{ source = 'heygen-com/hyperframes'; skillId = 'hyperframes'; name = 'hyperframes'; installs = 5000 }
+        @{ source = 'heygen-com/hyperframes'; skillId = 'hyperframes-cli'; name = 'hyperframes-cli'; installs = 3000 }
+        @{ source = 'docs.example.com'; skillId = 'web-skill'; name = 'web-skill [beta]'; installs = 2500 }
+        @{ source = 'heygen-com/hyperframes'; skillId = 'hyperframes-render'; name = 'hyperframes-render'; installs = 1200 }
+        @{ source = 'vercel-labs/skills'; skillId = 'find-skills'; name = 'find-skills'; installs = 900 }
+    )
+    $escaped = ((ConvertTo-Json -InputObject $skillsPayload -Compress) -replace '\\', '\\' -replace '"', '\"')
+    $skillsTrendingHtml = '<html><body><script>self.__next_f.push([1,"0:{\"initialSkills\":' + $escaped + '}"])</script></body></html>'
+    $skillsArgs = @{ Since = $since.AddMilliseconds(150); Until = $since.AddMilliseconds(250); SkillsTrending = $true; Limit = 10; WarningAction = 'SilentlyContinue' }
+    $rows = @(& $Collector @skillsArgs -WarningVariable sw | Where-Object Source -eq 'skills.sh Trending')
+    if ($rows.Count -ne 3) { throw "Expected 3 deduplicated skills, got $($rows.Count) (warnings: $($sw -join '; '))" }
+    $wantTitles = @(
+        'hyperframes (heygen-com/hyperframes) [5000 installs 24h, +2 more]'
+        'web-skill (docs.example.com) [2500 installs 24h]'
+        'find-skills (vercel-labs/skills) [900 installs 24h]'
+    )
+    if (($rows.Title -join '|') -cne ($wantTitles -join '|')) { throw "Unexpected titles: $($rows.Title -join ' | ')" }
+    if ($rows[0].Url -cne 'https://www.skills.sh/heygen-com/hyperframes/hyperframes' -or
+        $rows[1].Url -cne 'https://www.skills.sh/docs.example.com/web-skill' -or
+        $rows[2].Url -cne 'https://www.skills.sh/vercel-labs/skills/find-skills') {
+        throw 'Unexpected skills.sh URLs'
+    }
+    if ($rows[0].Project -cne 'https://github.com/heygen-com/hyperframes' -or
+        $rows[1].Project -or
+        $rows[2].Project -cne 'https://github.com/vercel-labs/skills') {
+        throw 'Unexpected Project values'
+    }
+    foreach ($row in $rows) {
+        $time = [DateTimeOffset]::Parse($row.TimeUtc)
+        if ($time -lt $skillsArgs.Since -or $time -ge $skillsArgs.Until) { throw "skills.sh timestamp outside window: $time" }
+    }
+    $skillsTrendingHtml = '<html><body>no payload here</body></html>'
+    $badRows = @(& $Collector @skillsArgs -WarningVariable skillsWarnings | Where-Object Source -eq 'skills.sh Trending')
+    $badRows.Count -eq 0 -and [bool]($skillsWarnings -match 'skills\.sh Trending unavailable')
+}
+Check 'skills.sh Trending survives escaped quotes, backslashes, brackets and unicode in names, and rejects rows without ids' {
+    # 2026-11-29 review: the fixture above never exercised escapes; a mis-ended scan would drop the rows after the tricky one.
+    $cjk = [string][char]0x4E2D
+    $skillsPayload = @(
+        @{ source = 'a/tricky'; skillId = 'tricky'; name = ('] he said "hi" \ [x] ' + $cjk); installs = 50 }
+        @{ source = 'b/after'; skillId = 'after'; name = 'after'; installs = 40 }
+    )
+    $escaped = ((ConvertTo-Json -InputObject $skillsPayload -Compress) -replace '\\', '\\' -replace '"', '\"')
+    $skillsTrendingHtml = '<html><body><script>self.__next_f.push([1,"0:{\"initialSkills\":' + $escaped + ',\"other\":\"]\"}"])</script></body></html>'
+    $skillsArgs = @{ Since = $since.AddMilliseconds(150); Until = $since.AddMilliseconds(250); SkillsTrending = $true; Limit = 10; WarningAction = 'SilentlyContinue' }
+    $rows = @(& $Collector @skillsArgs -WarningVariable sw | Where-Object Source -eq 'skills.sh Trending')
+    if (($rows.Title -join '|') -cne 'tricky (a/tricky) [50 installs 24h]|after (b/after) [40 installs 24h]') { throw "Escapes broke the scan: $($rows.Title -join ' | ') $($sw -join '; ')" }
+    $skillsTrendingHtml = '<html><body><script>self.__next_f.push([1,"0:{\"initialSkills\":[{\"id\":\"x\"}]}"])</script></body></html>'
+    $none = @(& $Collector @skillsArgs -WarningVariable noIdWarnings | Where-Object Source -eq 'skills.sh Trending')
+    $none.Count -eq 0 -and [bool]($noIdWarnings -match 'no rows with source and skillId')
+}if ($failures) { throw "$failures of 17 checks failed" }

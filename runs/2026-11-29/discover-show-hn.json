@@ -2,19 +2,8 @@
   "source": "Show HN",
   "since": "2026-11-28T06:22:53.0000000+00:00",
   "until": "2026-11-28T18:04:51.9703250+00:00",
-  "fetchedUtc": "2026-11-28T18:04:52.8063437+00:00",
-  "interest": [
-    "agent",
-    "skill",
-    "claude",
-    "codex",
-    "mcp",
-    "gemini",
-    "antigravity",
-    "research",
-    "review",
-    "video"
-  ],
+  "fetchedUtc": "2026-11-28T18:35:52.1470786+00:00",
+  "interest": [],
   "leads": [
     {
       "Source": "Show HN",
@@ -50,6 +39,55 @@
       "Title": "Show HN: PizzaPad – a pizza dough calculator that adapts to your own bakes",
       "Url": "https://news.ycombinator.com/item?id=50679501",
       "Project": "https://pizzapad.web.app/?lang=en"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T16:49:21Z",
+      "Title": "Show HN: Character Jam – Chats Between Characters",
+      "Url": "https://news.ycombinator.com/item?id=50679478",
+      "Project": "https://characterjam.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T16:35:16Z",
+      "Title": "Show HN: Congress Watch – Congress stock trades and copy-trade backtests vs. SPY",
+      "Url": "https://news.ycombinator.com/item?id=50679293",
+      "Project": "https://congress-watch.akimworks.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T16:33:51Z",
+      "Title": "Show HN: Armature – take real machines apart, every statement source-checked",
+      "Url": "https://news.ycombinator.com/item?id=50679272",
+      "Project": "https://armature-machines.vercel.app"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T16:13:36Z",
+      "Title": "Show HN: Putting a more precise label on vibes",
+      "Url": "https://news.ycombinator.com/item?id=50679067",
+      "Project": "https://github.com/dvelton/feel-wheel"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T16:02:11Z",
+      "Title": "Show HN: Ramgod – Run MoE LLMs bigger than RAM on an 8GB Mac, 3-5x llama.cpp",
+      "Url": "https://news.ycombinator.com/item?id=50678956",
+      "Project": "https://github.com/Ri4dH/ramgod"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T16:00:01Z",
+      "Title": "Show HN: Understanding FAT16 – an interactive filesystem explainer",
+      "Url": "https://news.ycombinator.com/item?id=50678938",
+      "Project": "https://fat16.asciitweezers.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T15:30:26Z",
+      "Title": "Show HN: Guess a London bus route or a World River from its shape on the map",
+      "Url": "https://news.ycombinator.com/item?id=50678645",
+      "Project": "https://guess.streetchallenge.uk/"
     },
     {
       "Source": "Show HN",

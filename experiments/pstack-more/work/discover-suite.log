@@ -1,0 +1,17 @@
+PASS All sources emit the expected fields and include only [Since, Until)
+PASS Limit is per source and newest HF ties keep submission order
+PASS Each individual failed feed preserves both other feeds
+PASS All feeds failing raises a terminating error
+PASS Both empty and reversed windows raise a range error
+PASS UTF-8 JSON without a charset preserves a Chinese title
+PASS Interest takes two thirds of slots, keeps an unfiltered share, and leaves order by time
+PASS Shards: a source failing on rerun keeps its last shard, and the merge has no duplicates
+PASS A multi-day window with a large -Limit does not trip the parameter range
+PASS Scripts that must run on Windows PowerShell 5.1 stay ASCII
+PASS A second run into the same folder adds to the shards instead of replacing them
+PASS Ordinary HN pages stop at nbPages or the budget and survive a failed page
+PASS HF links HN paper and repo sightings under the project key and either ledger alias
+PASS GitHub Trending parses UTF-8, deduplicates periods by gained stars, and stays in the window
+PASS GitHub Trending ranks and deduplicates by stars per day across periods
+PASS skills.sh Trending parses initialSkills, deduplicates by source, keeps order, and stays in the window
+PASS skills.sh Trending survives escaped quotes, backslashes, brackets and unicode in names, and rejects rows without ids

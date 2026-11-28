@@ -1,0 +1,93 @@
+{
+  "source": "Trendshift",
+  "since": "2026-11-28T06:22:53.0000000+00:00",
+  "until": "2026-11-28T18:04:51.0000000+00:00",
+  "fetchedUtc": "2026-11-28T18:35:53.6188642+00:00",
+  "interest": [],
+  "leads": [
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "trustno1-coder/VIctory-NVIDIA: VIctory (Xbox Series compatibility layer) made to draw everything on NVIDIA cards: no skipped draws on capped descriptor heaps, Series S interface plane, half-scale Series S at about 20-22 fps on an RTX 5070. Fork of VIctory-7900XTX. No game files. [Trendshift #1]",
+      "Url": "https://trendshift.io/repositories/380324",
+      "Project": "https://github.com/trustno1-coder/VIctory-NVIDIA"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "pithings/unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second. [Trendshift #2]",
+      "Url": "https://trendshift.io/repositories/360041",
+      "Project": "https://github.com/pithings/unkernel"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "Reukix/Reloc: iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA) [Trendshift #3]",
+      "Url": "https://trendshift.io/repositories/379705",
+      "Project": "https://github.com/Reukix/Reloc"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "clipy-recorder/clipy: The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it. [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/381120",
+      "Project": "https://github.com/clipy-recorder/clipy"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "DeadInternetStudios/100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code [Trendshift #5]",
+      "Url": "https://trendshift.io/repositories/378317",
+      "Project": "https://github.com/DeadInternetStudios/100x-engineer-skill"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "lefttosolve2/open-math-agents: Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me) [Trendshift #6]",
+      "Url": "https://trendshift.io/repositories/382499",
+      "Project": "https://github.com/lefttosolve2/open-math-agents"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "twobirdsfly/Hentai-Park: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls [Trendshift #7]",
+      "Url": "https://trendshift.io/repositories/358739",
+      "Project": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "anomalyco/opencode-rune: OpenCode (Rune) desktop client and embeddable Rune session crates [Trendshift #8]",
+      "Url": "https://trendshift.io/repositories/382447",
+      "Project": "https://github.com/anomalyco/opencode-rune"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos [Trendshift #9]",
+      "Url": "https://trendshift.io/repositories/353510",
+      "Project": "https://github.com/google-gemini/demolab"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "NVIDIA/auto-ontology: Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows. [Trendshift #10]",
+      "Url": "https://trendshift.io/repositories/315432",
+      "Project": "https://github.com/NVIDIA/auto-ontology"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "togg53192-cmd/jailbreaks: LIST OF ALL MY JAILBREAKS [Trendshift #11]",
+      "Url": "https://trendshift.io/repositories/207462",
+      "Project": "https://github.com/togg53192-cmd/jailbreaks"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "gary23w/f-ck_data_brokers [Trendshift #12]",
+      "Url": "https://trendshift.io/repositories/380888",
+      "Project": "https://github.com/gary23w/f-ck_data_brokers"
+    }
+  ]
+}

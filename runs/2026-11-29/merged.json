@@ -1,5 +1,5 @@
 {
-  "mergedUtc": "2026-11-28T18:05:49.3393259+00:00",
+  "mergedUtc": "2026-11-28T18:35:53.8102784+00:00",
   "shards": [
     {
       "shard": "discover-github-trending.json",
@@ -10,7 +10,7 @@
     {
       "shard": "discover-hf-daily-papers.json",
       "source": "HF Daily Papers",
-      "fetchedUtc": "2026-11-28T18:04:53.0902577+00:00",
+      "fetchedUtc": "2026-11-28T18:35:52.4080629+00:00",
       "leads": 0
     },
     {
@@ -28,8 +28,8 @@
     {
       "shard": "discover-show-hn.json",
       "source": "Show HN",
-      "fetchedUtc": "2026-11-28T18:04:52.8063437+00:00",
-      "leads": 12
+      "fetchedUtc": "2026-11-28T18:35:52.1470786+00:00",
+      "leads": 19
     },
     {
       "shard": "discover-skills-sh-trending.json",
@@ -38,9 +38,15 @@
       "leads": 12
     },
     {
+      "shard": "discover-trendshift.json",
+      "source": "Trendshift",
+      "fetchedUtc": "2026-11-28T18:35:53.6188642+00:00",
+      "leads": 12
+    },
+    {
       "shard": "discover-v2ex.json",
       "source": "V2EX",
-      "fetchedUtc": "2026-11-28T18:04:53.3263412+00:00",
+      "fetchedUtc": "2026-11-28T18:35:52.4581144+00:00",
       "leads": 9
     },
     {
@@ -71,7 +77,8 @@
       "Url": "https://news.ycombinator.com/item?id=50678956",
       "Project": "https://github.com/Ri4dH/ramgod",
       "Sources": [
-        "HN"
+        "HN",
+        "Show HN"
       ],
       "Score": 5
     },
@@ -124,24 +131,24 @@
       "Score": 4
     },
     {
-      "Key": "gh:qu-skills/superpowers",
-      "Known": false,
-      "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "ai-avatar-video (qu-skills/superpowers) [8871 installs 24h, +19 more]",
-      "Url": "https://www.skills.sh/qu-skills/superpowers/ai-avatar-video",
-      "Project": "https://github.com/qu-skills/superpowers",
-      "Sources": [
-        "skills.sh Trending"
-      ],
-      "Score": 4
-    },
-    {
       "Key": "gh:designed-by-ai/skills",
       "Known": false,
       "TimeUtc": "2026-11-28T18:04:51Z",
       "Title": "design-mobile-apps (designed-by-ai/skills) [19139 installs 24h]",
       "Url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
       "Project": "https://github.com/designed-by-ai/skills",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:gencraft-labs/skills",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "ai-image-generation (gencraft-labs/skills) [14634 installs 24h, +4 more]",
+      "Url": "https://www.skills.sh/gencraft-labs/skills/ai-image-generation",
+      "Project": "https://github.com/gencraft-labs/skills",
       "Sources": [
         "skills.sh Trending"
       ],
@@ -160,12 +167,36 @@
       "Score": 4
     },
     {
-      "Key": "gh:remotion-dev/skills",
+      "Key": "gh:qu-skills/superpowers",
       "Known": false,
       "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "remotion-best-practices (remotion-dev/skills) [8432 installs 24h, +13 more]",
-      "Url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
-      "Project": "https://github.com/remotion-dev/skills",
+      "Title": "ai-avatar-video (qu-skills/superpowers) [8871 installs 24h, +19 more]",
+      "Url": "https://www.skills.sh/qu-skills/superpowers/ai-avatar-video",
+      "Project": "https://github.com/qu-skills/superpowers",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:uxpilot-ai/user-interview-skill",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "user-interview-guide (uxpilot-ai/user-interview-skill) [5864 installs 24h]",
+      "Url": "https://www.skills.sh/uxpilot-ai/user-interview-skill/user-interview-guide",
+      "Project": "https://github.com/uxpilot-ai/user-interview-skill",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:101-skills/superpowers",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "ai-video-generation (101-skills/superpowers) [4713 installs 24h, +9 more]",
+      "Url": "https://www.skills.sh/101-skills/superpowers/ai-video-generation",
+      "Project": "https://github.com/101-skills/superpowers",
       "Sources": [
         "skills.sh Trending"
       ],
@@ -196,38 +227,74 @@
       "Score": 4
     },
     {
-      "Key": "gh:uxpilot-ai/user-interview-skill",
+      "Key": "gh:remotion-dev/skills",
       "Known": false,
       "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "user-interview-guide (uxpilot-ai/user-interview-skill) [5864 installs 24h]",
-      "Url": "https://www.skills.sh/uxpilot-ai/user-interview-skill/user-interview-guide",
-      "Project": "https://github.com/uxpilot-ai/user-interview-skill",
+      "Title": "remotion-best-practices (remotion-dev/skills) [8432 installs 24h, +13 more]",
+      "Url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+      "Project": "https://github.com/remotion-dev/skills",
       "Sources": [
         "skills.sh Trending"
       ],
       "Score": 4
     },
     {
-      "Key": "gh:101-skills/superpowers",
+      "Key": "gh:clipy-recorder/clipy",
       "Known": false,
-      "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "ai-video-generation (101-skills/superpowers) [4713 installs 24h, +9 more]",
-      "Url": "https://www.skills.sh/101-skills/superpowers/ai-video-generation",
-      "Project": "https://github.com/101-skills/superpowers",
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "clipy-recorder/clipy: The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it. [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/381120",
+      "Project": "https://github.com/clipy-recorder/clipy",
       "Sources": [
-        "skills.sh Trending"
+        "Trendshift"
       ],
       "Score": 4
     },
     {
-      "Key": "gh:gencraft-labs/skills",
+      "Key": "gh:deadinternetstudios/100x-engineer-skill",
       "Known": false,
-      "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "ai-image-generation (gencraft-labs/skills) [14634 installs 24h, +4 more]",
-      "Url": "https://www.skills.sh/gencraft-labs/skills/ai-image-generation",
-      "Project": "https://github.com/gencraft-labs/skills",
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "DeadInternetStudios/100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code [Trendshift #5]",
+      "Url": "https://trendshift.io/repositories/378317",
+      "Project": "https://github.com/DeadInternetStudios/100x-engineer-skill",
       "Sources": [
-        "skills.sh Trending"
+        "Trendshift"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:lefttosolve2/open-math-agents",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "lefttosolve2/open-math-agents: Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me) [Trendshift #6]",
+      "Url": "https://trendshift.io/repositories/382499",
+      "Project": "https://github.com/lefttosolve2/open-math-agents",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:google-gemini/demolab",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos [Trendshift #9]",
+      "Url": "https://trendshift.io/repositories/353510",
+      "Project": "https://github.com/google-gemini/demolab",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Score": 4
+    },
+    {
+      "Key": "gh:nvidia/auto-ontology",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "NVIDIA/auto-ontology: Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows. [Trendshift #10]",
+      "Url": "https://trendshift.io/repositories/315432",
+      "Project": "https://github.com/NVIDIA/auto-ontology",
+      "Sources": [
+        "Trendshift"
       ],
       "Score": 4
     },
@@ -438,6 +505,18 @@
       "Score": 2
     },
     {
+      "Key": "gh:togg53192-cmd/jailbreaks",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "togg53192-cmd/jailbreaks: LIST OF ALL MY JAILBREAKS [Trendshift #11]",
+      "Url": "https://trendshift.io/repositories/207462",
+      "Project": "https://github.com/togg53192-cmd/jailbreaks",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Score": 1
+    },
+    {
       "Key": "gh:eoleedi/cowl",
       "Known": false,
       "TimeUtc": "2026-11-28T17:58:26Z",
@@ -470,6 +549,18 @@
       "Project": null,
       "Sources": [
         "Reddit"
+      ],
+      "Score": 1
+    },
+    {
+      "Key": "gh:dvelton/feel-wheel",
+      "Known": false,
+      "TimeUtc": "2026-11-28T16:13:36Z",
+      "Title": "Show HN: Putting a more precise label on vibes",
+      "Url": "https://news.ycombinator.com/item?id=50679067",
+      "Project": "https://github.com/dvelton/feel-wheel",
+      "Sources": [
+        "Show HN"
       ],
       "Score": 1
     },
@@ -570,6 +661,78 @@
       "Score": 0
     },
     {
+      "Key": "gh:reukix/reloc",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "Reukix/Reloc: iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA) [Trendshift #3]",
+      "Url": "https://trendshift.io/repositories/379705",
+      "Project": "https://github.com/Reukix/Reloc",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:pithings/unkernel",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "pithings/unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second. [Trendshift #2]",
+      "Url": "https://trendshift.io/repositories/360041",
+      "Project": "https://github.com/pithings/unkernel",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:twobirdsfly/hentai-park",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "twobirdsfly/Hentai-Park: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls [Trendshift #7]",
+      "Url": "https://trendshift.io/repositories/358739",
+      "Project": "https://github.com/twobirdsfly/Hentai-Park",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:anomalyco/opencode-rune",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "anomalyco/opencode-rune: OpenCode (Rune) desktop client and embeddable Rune session crates [Trendshift #8]",
+      "Url": "https://trendshift.io/repositories/382447",
+      "Project": "https://github.com/anomalyco/opencode-rune",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:trustno1-coder/victory-nvidia",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "trustno1-coder/VIctory-NVIDIA: VIctory (Xbox Series compatibility layer) made to draw everything on NVIDIA cards: no skipped draws on capped descriptor heaps, Series S interface plane, half-scale Series S at about 20-22 fps on an RTX 5070. Fork of VIctory-7900XTX. No game files. [Trendshift #1]",
+      "Url": "https://trendshift.io/repositories/380324",
+      "Project": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:gary23w/f-ck_data_brokers",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "gary23w/f-ck_data_brokers [Trendshift #12]",
+      "Url": "https://trendshift.io/repositories/380888",
+      "Project": "https://github.com/gary23w/f-ck_data_brokers",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Score": 0
+    },
+    {
       "Key": "youtube:pQsPvq-UEGk",
       "Known": false,
       "TimeUtc": "2026-11-28T17:50:28Z",
@@ -624,6 +787,66 @@
       "Title": "Show HN: PizzaPad – a pizza dough calculator that adapts to your own bakes",
       "Url": "https://news.ycombinator.com/item?id=50679501",
       "Project": "https://pizzapad.web.app/?lang=en",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "characterjam.com",
+      "Known": false,
+      "TimeUtc": "2026-11-28T16:49:21Z",
+      "Title": "Show HN: Character Jam – Chats Between Characters",
+      "Url": "https://news.ycombinator.com/item?id=50679478",
+      "Project": "https://characterjam.com/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "congress-watch.akimworks.com",
+      "Known": false,
+      "TimeUtc": "2026-11-28T16:35:16Z",
+      "Title": "Show HN: Congress Watch – Congress stock trades and copy-trade backtests vs. SPY",
+      "Url": "https://news.ycombinator.com/item?id=50679293",
+      "Project": "https://congress-watch.akimworks.com/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "armature-machines.vercel.app",
+      "Known": false,
+      "TimeUtc": "2026-11-28T16:33:51Z",
+      "Title": "Show HN: Armature – take real machines apart, every statement source-checked",
+      "Url": "https://news.ycombinator.com/item?id=50679272",
+      "Project": "https://armature-machines.vercel.app",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "fat16.asciitweezers.com",
+      "Known": false,
+      "TimeUtc": "2026-11-28T16:00:01Z",
+      "Title": "Show HN: Understanding FAT16 – an interactive filesystem explainer",
+      "Url": "https://news.ycombinator.com/item?id=50678938",
+      "Project": "https://fat16.asciitweezers.com/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "guess.streetchallenge.uk",
+      "Known": false,
+      "TimeUtc": "2026-11-28T15:30:26Z",
+      "Title": "Show HN: Guess a London bus route or a World River from its shape on the map",
+      "Url": "https://news.ycombinator.com/item?id=50678645",
+      "Project": "https://guess.streetchallenge.uk/",
       "Sources": [
         "Show HN"
       ],

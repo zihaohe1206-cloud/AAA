@@ -36,3 +36,17 @@
 - Codex 沙箱里的 5.1 直连 GitHub 失败（「基础连接已经关闭」），联网验收只在主导环境跑过。
 
 撤回：`git revert` 本次提交。
+
+## 补充：用 11 月的存档回放「每天采样」（同日）
+
+Wayback Machine 有 11 月每天一份的 GitHub 日榜存档（28 份）和 8 份周榜，取到 35/36 份（11-21 日榜取不到），用同样的解析回放：
+
+| | 召回 |
+| --- | ---: |
+| 11 月每天采一次日榜 + 周榜（存档回放） | 10/19 |
+| 再并上 11-29 当天的月榜 | 11/19 |
+| 再加 skills.sh 趋势榜覆盖的 3 个纯技能（find-skills ← vercel-labs/skills；design-mobile-apps，榜上来源是镜像 designed-by-ai/skills 而非 sleekdotdesign；reddit-automation ← flowkit-labs/skills） | 14/19 |
+
+首次上榜日期：t3code、OpenMausBot、claude-mem、mattpocock/skills 11-01 日榜；hallmark 11-01 周榜；hyperframes 11-03 周榜；agent-browser 11-06；security-audit-skill 11-07；anthropics/skills 11-08；plannotator 11-14。也就是说，这些项目在抖音帖子发出前一到四周就上过榜，每天采样会更早看到。
+
+第三条帖子的 5 个（ANR、openfilm、VoiceStudio、nectarlink、rea）在 11 月任何一份日榜、周榜存档里都没出现（存档每天一份，可能漏掉当天短暂上榜的）。那位作者的「飙升榜」另有来源，GitHub 趋势页覆盖不到，留作开放问题：rea 的 README 挂了 Trendshift 徽章，下次可以查 Trendshift 的单仓库历史排名。

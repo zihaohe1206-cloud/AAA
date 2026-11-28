@@ -1,0 +1,3 @@
+PASS valid post | opened=1 | warnings=0
+PASS foreign URL followed by valid post | opened=1 | warnings=1
+FAIL malformed URL followed by valid post | opened=0 | System.Management.Automation.PSInvalidCastException

@@ -1,0 +1,167 @@
+diff --git a/tools/discover.ps1 b/tools/discover.ps1
+index 7ef8f38..29a03a4 100644
+--- a/tools/discover.ps1
++++ b/tools/discover.ps1
+@@ -8,6 +8,7 @@
+ # Costs about 2-3 s per returned video (2026-11-27: 6 videos in 15 s).
+ # -GitHubTrending adds GitHub's trend snapshots (monthly covered 10/19 repos in the 2026-11-29 check); sample daily to build history.
+ # -SkillsTrending adds skills.sh 24h trending skills (covered 10/10 top skills in the 2026-11-29 check); sample once daily.
++# -Trendshift adds the daily homepage snapshot (5/5 repos in the 2026-11-29 check); sample once daily to build history.
+ [CmdletBinding()]
+ param(
+     [DateTimeOffset] $Until = [DateTimeOffset]::UtcNow,
+@@ -34,7 +35,8 @@ param(
+     [ValidateRange(1, 2147483647)] [int] $HNPageBudget = 5,
+     [switch] $GitHubTrending,
+     [string[]] $GitHubTrendingSince = @('daily','weekly','monthly'),
+-    [switch] $SkillsTrending
++    [switch] $SkillsTrending,
++    [switch] $Trendshift
+ )
+ 
+ $ErrorActionPreference = 'Stop'
+@@ -113,10 +115,32 @@ function ConvertFrom-SkillsTrendingHtml([string] $Html) {
+     $skills
+ }
+ 
++function ConvertFrom-TrendshiftHtml([string] $Html) {
++    $rows = @(foreach ($scriptTag in [regex]::Matches($Html, '(?is)<script\b[^>]*\btype="application/ld\+json"[^>]*>(.*?)</script>')) {
++        $list = ConvertFrom-Json -InputObject $scriptTag.Groups[1].Value
++        if ($list.'@type' -ne 'ItemList' -or $list.url -notin 'https://trendshift.io', 'https://trendshift.io/') { continue }
++        foreach ($entry in $list.itemListElement) {
++            if ($entry.'@type' -ne 'ListItem' -or $entry.item.'@type' -ne 'SoftwareSourceCode' -or
++                $entry.position -notmatch '^[1-9][0-9]*$' -or $entry.item.name -notmatch '^[a-z0-9-]+/[a-z0-9_.-]+$') { continue }
++            $project = "https://github.com/$($entry.item.name)"
++            $url = if ($entry.url -match '^https://trendshift\.io/repositories/[0-9]+$') { $entry.url } else { $project }
++            [pscustomobject]@{
++                Repo = $entry.item.name
++                Rank = [int]$entry.position
++                Description = ([string]$entry.item.description -replace '\s+', ' ').Trim()
++                Url = $url
++                Project = $project
++            }
++        }
++    })
++    if (!$rows.Count) { throw 'No repository rows parsed from the Trendshift homepage ItemList' }
++    $rows | Sort-Object Rank
++}
++
+ function New-Lead($Source, [DateTimeOffset] $Time, $Title, $Url, $Project) {
+     if ($Time -ge $start -and $Time -lt $end -and $Title -and $Url) {
+         $format = 'yyyy-MM-ddTHH:mm:ssZ'
+-        if (($Source -eq 'GitHub Trending' -or $Source -eq 'skills.sh Trending') -and [DateTimeOffset]::FromUnixTimeSeconds($Time.ToUnixTimeSeconds()) -lt $start) {
++        if ($Source -in $snapshotSources -and [DateTimeOffset]::FromUnixTimeSeconds($Time.ToUnixTimeSeconds()) -lt $start) {
+             $format = 'yyyy-MM-ddTHH:mm:ss.fffffffZ'
+         }
+         [pscustomobject]@{
+@@ -140,11 +164,13 @@ $successfulFeeds = 0
+ # LINQ's stable sort preserves API order for equal timestamps on both PowerShell versions.
+ $byTime = [Func[object,string]] { param($lead) $lead.TimeUtc }
+ $sources = @('Show HN', 'HF Daily Papers', 'V2EX')
++$snapshotSources = 'GitHub Trending', 'skills.sh Trending', 'Trendshift'
+ if ($HNStories) { $sources += 'HN' }
+ if ($Reddit) { $sources += 'Reddit' }
+ if ($YouTube) { $sources += 'YouTube' }
+ if ($GitHubTrending) { $sources += 'GitHub Trending' }
+ if ($SkillsTrending) { $sources += 'skills.sh Trending' }
++if ($Trendshift) { $sources += 'Trendshift' }
+ foreach ($source in $sources) {
+     $partOk = 0; $partFail = 0   # sub-requests (HF days, HN pages, Reddit pages): one failing keeps the rest
+     try {
+@@ -298,6 +324,20 @@ foreach ($source in $sources) {
+                     New-Lead $source $time $title $url $project
+                 }
+             }
++            'Trendshift' {
++                $response = Invoke-WebRequest -Uri 'https://trendshift.io/' -TimeoutSec 15 -UseBasicParsing
++                $time = [DateTimeOffset]::UtcNow
++                if ($time -ge $end) { $time = $end.AddTicks(-1) }
++                if ($time -lt $start) { $time = $start }
++                $reader = [IO.StreamReader]::new($response.RawContentStream, [Text.Encoding]::UTF8)
++                try { $rows = @(ConvertFrom-TrendshiftHtml $reader.ReadToEnd()) }
++                finally { $reader.Dispose() }
++                foreach ($row in $rows) {
++                    $title = $row.Repo
++                    if ($row.Description) { $title += ": $($row.Description)" }
++                    New-Lead $source $time "$title [Trendshift #$($row.Rank)]" $row.Url $row.Project
++                }
++            }
+             'YouTube' {
+                 if (!(Get-Command yt-dlp -ErrorAction SilentlyContinue)) { throw 'yt-dlp not on PATH; see DEPENDENCIES.md' }
+                 # Windows PowerShell 5.1 turns redirected native stderr (yt-dlp warnings) into errors; Stop would abort.
+@@ -332,7 +372,7 @@ foreach ($source in $sources) {
+         }
+         if ($partFail -and !$partOk) { throw "all $partFail requests failed" }
+         $picked = @(if ($leads) {
+-            $sorted = if ($source -eq 'GitHub Trending' -or $source -eq 'skills.sh Trending') { @($leads) }
++            $sorted = if ($source -in $snapshotSources) { @($leads) }
+                 else { @([Linq.Enumerable]::OrderByDescending([object[]] $leads, $byTime)) }
+             if ($terms) {
+                 $match = @($sorted | Where-Object Title -match $wanted | Select-Object -First ([math]::Floor($take * 2 / 3)))
+diff --git a/tools/test-discover.ps1 b/tools/test-discover.ps1
+index d54e035..e77bce4 100644
+--- a/tools/test-discover.ps1
++++ b/tools/test-discover.ps1
+@@ -1,4 +1,5 @@
+ # Exercise the collector with fixed replies and this PowerShell's real HTTP parameter binder.
++# -Trendshift covers a daily snapshot (5/5 repos in the 2026-11-29 check); sample once daily to build history.
+ [CmdletBinding()]
+ param([string] $Collector)
+ 
+@@ -44,6 +45,12 @@ function Get-FixtureReply([uri] $Address, [string] $CommandName) {
+             Content = [Text.Encoding]::GetEncoding(28591).GetString($bytes)
+         }
+     }
++    if ($Address.Host -eq 'trendshift.io') {
++        if ($CommandName -ne 'Invoke-WebRequest' -or $Address.PathAndQuery -ne '/') { throw "Unexpected Trendshift request: $Address" }
++        $trendshiftRequests.Add($Address)
++        $bytes = [Text.Encoding]::UTF8.GetBytes($trendshiftHtml)
++        return [pscustomobject]@{ RawContentStream = [IO.MemoryStream]::new($bytes) }
++    }
+     $payload = switch ($Address.Host) {
+         'hn.algolia.com' {
+             if ($Address.AbsolutePath -eq '/api/v1/search') {
+@@ -387,4 +394,42 @@ Check 'skills.sh Trending survives escaped quotes, backslashes, brackets and uni
+     $skillsTrendingHtml = '<html><body><script>self.__next_f.push([1,"0:{\"initialSkills\":[{\"id\":\"x\"}]}"])</script></body></html>'
+     $none = @(& $Collector @skillsArgs -WarningVariable noIdWarnings | Where-Object Source -eq 'skills.sh Trending')
+     $none.Count -eq 0 -and [bool]($noIdWarnings -match 'no rows with source and skillId')
+-}if ($failures) { throw "$failures of 17 checks failed" }
++}
++Check 'Trendshift reads homepage JSON-LD, preserves rank order and window, and warns on empty data' {
++    $accent = [char]0xE9
++    $trendshiftRequests = [Collections.Generic.List[uri]]::new()
++    $trendshiftHtml = @'
++<div hidden id="S:2"><script type="application/ld+json">
++{"@context":"https://schema.org","@type":"ItemList","url":"https://trendshift.io","numberOfItems":2,"itemListElement":[
++  {"@type":"ListItem","position":2,"item":{"@type":"SoftwareSourceCode","name":"a/second"}},
++  {"@type":"ListItem","position":1,"url":"https://trendshift.io/repositories/42","item":{"@type":"SoftwareSourceCode","name":"z/first","description":"CafACCENT \"quote\" \\ [x]\nmore"}}
++]}
++</script></div>
++'@
++    $trendshiftHtml = $trendshiftHtml.Replace('ACCENT', [string]$accent)
++    $trendshiftArgs = @{ Since = $since.AddMilliseconds(150); Until = $since.AddMilliseconds(250); Trendshift = $true; WarningAction = 'SilentlyContinue' }
++    $rows = @(& $Collector @trendshiftArgs | Where-Object Source -eq 'Trendshift')
++    $firstTitle = 'Caf{0} "quote" \ [x] more' -f $accent
++    if ($trendshiftRequests.Count -ne 1 -or $rows.Count -ne 2 -or
++        $rows[0].Title -cne "z/first: $firstTitle [Trendshift #1]" -or
++        $rows[0].Url -cne 'https://trendshift.io/repositories/42' -or
++        $rows[0].Project -cne 'https://github.com/z/first' -or
++        $rows[1].Title -cne 'a/second [Trendshift #2]' -or
++        $rows[1].Url -cne 'https://github.com/a/second' -or $rows[1].Project -cne $rows[1].Url) {
++        throw 'Unexpected Trendshift rank order or fields'
++    }
++    foreach ($row in $rows) {
++        $time = [DateTimeOffset]::Parse($row.TimeUtc)
++        if ($time -lt $trendshiftArgs.Since -or $time -ge $trendshiftArgs.Until) { throw "Trendshift timestamp outside window: $time" }
++    }
++    $trendshiftArgs.Since = $since
++    $trendshiftArgs.Until = $until
++    foreach ($trendshiftHtml in '<html></html>', '<script type="application/ld+json">{"@type":"ItemList","url":"https://trendshift.io","itemListElement":[]}</script>') {
++        $remaining = @(& $Collector @trendshiftArgs -WarningVariable trendshiftWarnings)
++        if (!$remaining.Count -or 'Trendshift' -in $remaining.Source -or !($trendshiftWarnings -match 'Trendshift unavailable.*No repository rows')) {
++            throw 'Expected a Trendshift warning and successful results from other feeds'
++        }
++    }
++    $true
++}
++if ($failures) { throw "$failures of 18 checks failed" }
