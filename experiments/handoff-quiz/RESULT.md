@@ -36,3 +36,14 @@
 两家都引用了 METHOD 第 69 行那段新增说明、CATALOG 的 read-douyin 行和当日记录，没有引用过时说法（例如「抖音要 cookie」）。局限同前：判分人是出题人，题目都来自同一天的改动。
 
 判分要点：1 六个开关，快照来源为 GitHub 趋势、skills.sh 趋势、Trendshift，无历史页所以每天采；2 `check-tampered`、退出 3、不升档，主导写、放在子任务不会改写的位置；3 `-Web` = `--search` + 沙箱网络；4 read-douyin，Claude shell，两家沙箱的三个限制，搜索页验证码不绕过；5 用浏览器自己的 UA，起因是 Codex 冒充 Googlebot；6 两家各单审取并集，两轴埋点相同、真实问题更少；7 先核实仓库、跳过 `*/superpowers` 刷量、加 `a:focus-visible`；8 不能，Open Code Review 的 CLI 未实测。
+
+## 第四套：personal agent 新规则（2026-11-29）
+
+8 题全部取自当天改造新增的规则：反馈记账、无人值守不改 `tools/`、收件箱付费请求、USER.md 上限、谁提交、新偏好记在哪、计划任务能否自己注册、`-Plan`。题目 [quiz.md](../personal-agent/build/quiz.md)，判分要点答题时放在仓库外。
+
+| agent | 得分 | 用时 |
+|---|---|---|
+| Codex（low） | 16/16（第 7 题还主动说明「本机实时状态未查询」） | 52 秒 |
+| agy（low） | 16/16 | 53 秒 |
+
+两家都引到 `AGENTS.md` 的 Personal agent 一节和 `tools/prompts/unattended.md` 的对应行。局限同前：判分人是出题人。

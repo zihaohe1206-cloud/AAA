@@ -154,3 +154,12 @@ haiku 在空目录和本项目各答一句 OK：输入 39,672 对 46,482 token�
 - 夜间 Dreaming 式自动改规则：反馈先只影响排序；攒到足够条目再看要不要自动改 `-Interest`。
 - Pi 作为第四底座：没有不付费的模型额度，搁置。
 - 已有的 Codex 应用 09:00 heartbeat（`~/.codex/automations/agent`）没动：两者会重复时，心跳看到当天日报已存在就不写。
+
+### 交接测验
+
+改造后的文档能否让无历史的 agent 接手：8 道当天新规则题，Codex、agy 都是 16/16（[handoff-quiz 第四套](../handoff-quiz/RESULT.md)）。
+
+### 断点
+
+- **等用户**：同意后运行 `./tools/schedule.ps1 -Install` 注册心跳（撤销 `-Uninstall`）。注册前心跳只能手动跑。
+- 注册后首周看 `.agent/heartbeat.jsonl`（NEXT 队列首项）。
