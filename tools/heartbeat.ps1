@@ -216,9 +216,10 @@ function Add-Breakpoint([hashtable] $Job) {
     $line = "`n## heartbeat breakpoint ($($local.ToString('HH:mm')) Sydney)`n`n- job ``$($Job.id)`` ($($Job.kind)), agent $($Job.agent), agent runs $($Job.attempts)/$MaxAttempts, failed ticks $($Job.failures)/$MaxFailures`n- error: $($Job.error)`n- unfinished steps: $left`n- state: ``.agent/state/$date.json``; the next tick resumes here$(if (Test-Blocked $Job) { ' only after a human clears attempts/failures in that file' })`n"
     [IO.File]::AppendAllText($runLog, $line, $utf8)
 }
-function Save-Commit([hashtable] $Job, [string] $Message) {
+function Save-Commit([hashtable] $Job, [string] $Message, [string[]] $Own = @()) {
     # Only what changed during the job: paths already dirty when it started belong to someone else (kept as they are).
-    $before = @($Job.before)
+    # -Own paths go in even if they were dirty before: inbox.md is dirty whenever the user has just added a line.
+    $before = @($Job.before | Where-Object { $Own -notcontains $_ })
     $paths = @(Get-Dirty | Where-Object { $_ -and ($before -notcontains $_) -and $_ -notlike '.agent/*' } | Sort-Object -Unique)
     if (!$paths) { Write-Log 'commit-empty' @{ job = $Job.id }; return }
     # A path that no longer exists (old side of a rename, a deletion) makes `git add` abort the whole call.
@@ -301,7 +302,7 @@ try {
             Invoke-Woken $job $p ''
         }
         Invoke-Step $job 'mark' { Set-InboxMark $job 'x' "$date $($job.agent): $($job.result)" }
-        Invoke-Step $job 'commit' { Save-Commit $job "inbox: $($job.task)" }
+        Invoke-Step $job 'commit' { Save-Commit $job "inbox: $($job.task)" @('inbox.md') }
         Invoke-Step $job 'notify' { Send-Toast '待办已处理' "$($job.task) -> $($job.result)" (Join-Path $Root "runs/$date.md") }
     }
     $job.complete = $true

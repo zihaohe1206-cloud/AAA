@@ -66,6 +66,7 @@ $early = '2026-11-29T19:00:00Z'     # 06:00 Sydney on 2026-11-30, before the rep
 $r = New-Repo
 try {
     Set-Content "$r/unrelated.txt" 'user edit in progress'   # concurrent change: must not be committed
+    Add-Content "$r/inbox.md" '- [ ] third task'               # the user just added a line: inbox.md is dirty before the job
     $code = Tick $r $early
     $s = State $r '2026-11-30'
     $job = $s.jobs.Values | Where-Object kind -eq 'inbox'
@@ -82,7 +83,10 @@ try {
     Check 'second tick takes the second inbox item' ((Get-Content -Raw "$r/inbox.md") -match '- \[x\] second task')
     $code3 = Tick $r $early
     $log = Get-Content "$r/.agent/heartbeat.jsonl" | ConvertFrom-Json
-    Check 'third tick is idle and wakes nobody' ($code3 -eq 0 -and $log[-1].event -eq 'idle' -and @(Get-Content "$r/.agent/dispatch-calls.txt").Count -eq 2)
+    Check 'third tick takes the line the user added; inbox.md is committed with the marks' (((git -C $r show HEAD:inbox.md) -join "`n") -match '- \[x\] third task')
+    $code4 = Tick $r $early
+    $log = Get-Content "$r/.agent/heartbeat.jsonl" | ConvertFrom-Json
+    Check 'fourth tick is idle and wakes nobody' ($code4 -eq 0 -and $log[-1].event -eq 'idle' -and @(Get-Content "$r/.agent/dispatch-calls.txt").Count -eq 3)
 } finally { Remove-Item -LiteralPath $r -Recurse -Force -ErrorAction SilentlyContinue }
 
 # 2. Daily report after the report hour: write, ledger, publish, commit; merged.json present so no sampling.
