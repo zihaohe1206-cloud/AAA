@@ -1,0 +1,3 @@
+{"agent":"agy","kind":"code","attempt":1,"effort":"low","seconds":18.0,"pass":false,"status":"fail"}
+{"agent":"agy","kind":"code","attempt":2,"effort":"medium","seconds":43.0,"pass":false,"status":"fail"}
+{"agent":"agy","kind":"code","attempt":1,"effort":"low","seconds":20.0,"pass":false,"status":"fail"}

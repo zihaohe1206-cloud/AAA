@@ -1,0 +1,18 @@
+﻿node "C:/Users/18316/Desktop/AAA/experiments/douyin-hotlist/vendor/Nutlope__hallmark/skills/hallmark/scripts/sloplint.mjs" in/2026-11-26.html
+exit=1 elapsed_ms=77
+
+in\2026-11-26.html
+  FAIL 20 :1 no Hallmark stamp on the first non-empty line of any CSS | fix: The stamp comment is line 1 of the CSS; only @charset may precede it
+  FAIL 26a :1 no :focus-visible styling anywhere | fix: A focus ring at 3:1 or better, instant
+  FAIL 34 :1 no overflow-x: clip on html and body | fix: overflow-x: clip on both html and body
+  FAIL 48 :11 colour literal #275b53 outside tokens (border-bottom on header) | fix: Lift the value into the token block
+  FAIL 48 :15 colour literal #4d625f outside tokens (color on time, footer)
+  FAIL 48 :16 colour literal #357569 outside tokens (border-left on blockquote)
+  FAIL 48 :16 colour literal #e5eeea outside tokens (background on blockquote)
+  FAIL 48 :17 colour literal #185b50 outside tokens (color on a)
+  FAIL 48 :18 colour literal #bac7c0 outside tokens (border-top on footer)
+  REFLEX 26b :1 no :active styling anywhere | fix: All eight states; guard: not a form control, no aria-disabled anywhere
+  WARN 3 :16 side stripe border-left: 3px solid #357569 on blockquote | fix: Hairline all round, none, or an accent square
+  WARN F3 :12 no text-wrap: balance on any display head (2 head rule(s), e.g. h1) | fix: Add text-wrap: balance to h1/h2-level heads
+  WARN F23 :1 the document lacks a meta description | fix: Name the language, title the page in its own words, and describe it in one sentence for link previews
+sloplint: 9 FAIL, 1 REFLEX, 3 WARN across 1 file(s).

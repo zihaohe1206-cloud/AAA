@@ -1,0 +1,8 @@
+{
+  "name": "aaa-read-douyin",
+  "private": true,
+  "description": "Pinned headless browser CLI for tools/read-douyin.ps1. Restore with: npm ci --prefix tools/douyin",
+  "dependencies": {
+    "agent-browser": "0.45.0"
+  }
+}

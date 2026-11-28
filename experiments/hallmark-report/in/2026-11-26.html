@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="aaa-daily-report" content="2026-11-26">
+  <title>AI 技术日报 · 2026 年 11 月 26 日</title>
+  <style>
+    :root { color-scheme: light; font: 17px/1.8 "Microsoft YaHei", system-ui, sans-serif; color: #172e32; background: #f4f5f0; }
+    body { max-width: 44rem; margin: auto; padding: clamp(20px, 5vw, 72px) 24px; }
+    header { border-bottom: 2px solid #275b53; padding-bottom: 1rem; }
+    h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.2; margin: .25em 0; }
+    h2 { font-size: 1.25rem; margin: 1.6em 0 .45em; }
+    p { margin: .55em 0; }
+    time, footer { color: #4d625f; font-size: .86rem; }
+    blockquote { margin: 1rem 0; border-left: 3px solid #357569; padding: .7rem 1rem; background: #e5eeea; }
+    a { color: #185b50; text-underline-offset: .16em; }
+    footer { border-top: 1px solid #bac7c0; margin-top: 2rem; padding-top: .7rem; }
+  </style>
+</head>
+<body>
+  <header><time datetime="2026-11-26">2026 年 11 月 26 日 · 悉尼</time><h1>AI 技术日报</h1></header>
+  <main>
+    <h2>让 AI 做视频时，把验收时间点写进提示词</h2>
+    <p>如果你要片头在第 2 秒切到产品画面，可以直接这样交代：</p>
+    <blockquote>先做一版 5 秒低清预览。从导出的文件里截取 1.9 秒和 2.1 秒两张图，标上时间并排给我看。前一张应是片头，后一张应是产品画面。切点正确后，再渲染高清版。</blockquote>
+    <p>今天我们做了两个 5 秒的双色 GIF。它们开头都是深蓝，结尾都是金色，一个在第 2 秒切换，另一个故意晚 1 秒。重新解码后，时长、首尾画面都分不出好坏；取要求切点两侧的画面，错误就出现了。</p>
+    <table style="border-spacing:0.6em;text-align:left"><caption style="text-align:left">从导出文件读取的画面颜色</caption>
+      <thead><tr><th scope="col">样片</th><th scope="col">1.9 秒</th><th scope="col">2.1 秒</th><th scope="col">结果</th></tr></thead>
+      <tbody><tr><th scope="row">按时切换</th><td>深蓝</td><td>金色</td><td>通过</td></tr>
+      <tr><th scope="row">晚切 1 秒</th><td>深蓝</td><td>深蓝</td><td>发现延迟</td></tr></tbody></table>
+    <p>这对抽帧只能确认这段时间内的画面变化。要验收字幕，就选字幕应该出现的那几帧；要核对口播同步，还要听对应片段。这个思路来自 11 月 25 日发表的 VibeVideoAgent 论文，表中结果来自本机的简化实验。作者的工具尚未在这里运行。<a href="https://huggingface.co/papers/2611.34237">论文</a> · <a href="https://github.com/Kling-Keye/VibeVideoAgent">作者实现</a></p>
+    <h2>让 AI 替你追新时，留几个自由探索的名额</h2>
+    <p>本站今天还比较了两种阅读顺序：同样读 48 个标题，按最新时间选，初评有 0 个值得深入；每 12 条里最多给当前兴趣 8 个名额、其余按时间补齐，初评有 7 个值得深入，打开原作后留下 4 个。只有一位评审，样本也小。以后让 AI 替你搜资料，可以先试这个配额，并让它说明哪些线索读完原文还值得保留。</p>
+  </main>
+  <footer>本轮增量观察截至悉尼时间 20:31。Show HN、Hugging Face Daily Papers、V2EX 共抽取 34 条；兴趣配额的 48 对 48 是另一次历史窗口对照。</footer>
+</body>
+</html>

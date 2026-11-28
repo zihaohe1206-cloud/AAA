@@ -1,0 +1,2 @@
+{"agent":"codex","kind":"code","attempt":1,"effort":"low","seconds":237.0,"pass":false,"status":"fail"}
+{"agent":"codex","kind":"code","attempt":2,"effort":"medium","seconds":434.0,"pass":true,"status":"pass"}

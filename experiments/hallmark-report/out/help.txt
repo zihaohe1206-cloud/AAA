@@ -1,0 +1,6 @@
+﻿node "C:/Users/18316/Desktop/AAA/experiments/douyin-hotlist/vendor/Nutlope__hallmark/skills/hallmark/scripts/sloplint.mjs" --help
+exit=0 elapsed_ms=54
+
+usage: node sloplint.mjs <file-or-dir ...> [--genre editorial|modern-minimal|atmospheric|playful] [--scope page|component|app] [--stage hero|page] [--json] [--render] [--url http://localhost:3000] [--tier floor] [--before | --kept]
+--before records what the target says and does (.hallmark/before.json, screenshots in .hallmark/before); --kept checks a redesign against that record
+reads .html and .css, plus .jsx .tsx .vue .svelte .astro (Tailwind class strings, cn/clsx/cva calls); skips node_modules, dist, build, coverage and dot folders
