@@ -67,6 +67,23 @@
 
 **不做**：接聊天软件的 gateway、代管邮件/日历/Slack。这会碰到代发消息、继承登录态权限这些必须逐项问用户的边界，也超出用户 11-27 定的"两种指令"立意；要扩到这里需要用户先改立意。
 
+## 补充：Pi、OpenDot、OpenAI Dots（同日第二轮）
+
+| 项目 | 是什么 | 对本项目有用的点 | 来源 |
+|---|---|---|---|
+| **Pi**（earendil-works/pi，MIT，原作者 Mario Zechner，2026-04 并入 Earendil） | 极简终端 agent harness，不是 personal agent 本身。核心工具少，故意不做子 agent、plan mode、权限系统（推荐容器隔离）；MCP 以内置扩展提供 | 读 `AGENTS.md` 和 `.agents/skills`（Agent Skills 规范），本项目文件可直接被它加载；会话是可分叉的 JSONL 树；有 RPC（stdin/stdout JSONL）和 Node SDK 可嵌入；TypeScript 扩展能拦 `tool_call`、改每次请求的上下文、接管压缩。Linger 和 LessWrong 作者都拿它当底座 | [README](https://raw.githubusercontent.com/earendil-works/pi/HEAD/README.md)、[coding-agent README](https://unpkg.com/@earendil-works/pi-coding-agent/README.md) 及 extensions/skills/sdk/rpc/providers 文档 |
+| **OpenDot**（ndunl075/opendot，Apache-2.0，v0.1.0 开发者预览，3 星） | 仿 ChatGPT Dots 的自托管 personal agent：Python 守护进程 + 本地 SQLite + 系统钥匙串；默认用 ChatGPT Plus/Pro 订阅登录 | 主要在 Windows 上测；任务逐步落盘，崩溃后从断点续跑不重复已完成动作；每次工具调用过规则（直接做 / 仅在明确要求时做 / 先问 / 交还），删外部数据、花钱、改密码永不代做；"模型不能批准自己的提议"；按任务和按天的额度预算。和本项目的边界、停手线、断点几乎同构 | [README](https://github.com/ndunl075/opendot)、[v0.1.0 release](https://github.com/ndunl075/opendot/releases/tag/v0.1.0) |
+| **Open Dot**（composio-community/open-dot，738 星，未写许可证） | 另一个同名克隆：Mac 专用 Electron 应用，OpenAI API key + Composio 接 1,500 个应用 | 定时任务"只在应用开着时运行，Mac 睡着就跳过"——本项目做定时运行会遇到同一问题。本机是 Windows，不能直接用 | [README](https://github.com/composio-community/open-dot) |
+| **OpenAI Dots**（2026-09-29 DevDay，Pro/Business Premium） | 每个 Dot 一台云端虚拟机，常驻、能同时做几件事、从反馈学习；经 ChatGPT、Slack、Teams 交互；接用户自己电脑默认关闭；用户不在场时有只读模式 | 行业方向是"agent 有自己的电脑、用户不在时收权"。本项目 agent 跑在用户电脑上，无人值守时应同样收权 | 二手报道：[SiliconANGLE](https://siliconangle.com/2026/09/29/openai-launches-dots-always-on-ai-agents-in-chatgpt-with-their-own-cloud-computers/)、[9to5Google](https://9to5google.com/2026/09/29/openai-dots-agent/)、[Al Jazeera](https://www.aljazeera.com/economy/2026/9/30/openai-launches-dots-personal-ai-assistant-built-to-handle-everything)；OpenAI 原文未读 |
+
+没核实：Pi 当前版本号、能否用 Claude/ChatGPT 订阅登录（文档只写通用 OAuth，订阅能否用于第三方 harness 还取决于各家条款）、OpenDot README 说"没有安装包"而 release 附了 Windows 安装包的矛盾。
+
+### 对规划的影响
+
+- 第 2 步（定时写日报）加一条，仿 Dots 只读模式和 OpenDot 规则：**无人值守时只做检索、写本项目文件和本地提交，不推送、不发消息、不装依赖；遇到需要授权的步骤就写断点跳过**。错过的定时任务在下次开机时补跑或记录跳过，不能静默丢失（Open Dot 的坑）。
+- 断点从"手写在当日记录"往 OpenDot 的逐步落盘靠：每步完成就写进当日记录的步骤表，重跑按表续做。这条可并入第 2 步。
+- 新增候选第 5 步，优先级最低：**把 Pi 当第四个运行底座试一次**。它本来就读 `AGENTS.md` 和 `.agents/skills`，RPC 模式适合接进 `dispatch.ps1`。前提是有可用的模型额度（本地模型或允许第三方 harness 的 API），且不增加付费；没有就搁置。暂不用 Pi 自建 personal agent 层，理由同上：先用最简单的方案。
+
 ## 断点
 
 调研完成，规划待用户选定后开工。下一入口：规划第 1 步。
