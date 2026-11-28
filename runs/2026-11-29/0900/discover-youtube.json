@@ -1,0 +1,25 @@
+{
+  "source": "YouTube",
+  "since": "2026-11-28T18:04:51.9703250+00:00",
+  "until": "2026-11-28T21:56:42.1540000+00:00",
+  "fetchedUtc": "2026-11-28T21:59:30.0393044+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-28T21:00:23Z",
+      "Title": "How AI Coding Agents Really Work (Claude Code, Codex) (AleksanderTalksDev)",
+      "Url": "https://www.youtube.com/watch?v=fhf_qcXWXSg",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-28T19:36:06Z",
+      "Title": "What Is an MCP Server? Model Context Protocol Explained for Beginners (with Real Examples) (ClayDesk E-Learning)",
+      "Url": "https://www.youtube.com/watch?v=qGzZSqQGlSw",
+      "Project": null
+    }
+  ]
+}

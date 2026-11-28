@@ -1,0 +1,95 @@
+{
+  "source": "Show HN",
+  "since": "2026-11-28T18:04:51.9703250+00:00",
+  "until": "2026-11-28T21:56:42.1540000+00:00",
+  "fetchedUtc": "2026-11-28T21:58:46.6018326+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T21:52:44Z",
+      "Title": "Show HN: Dash, a desktop canvas where coding agents work beside your running app",
+      "Url": "https://news.ycombinator.com/item?id=50682492",
+      "Project": "https://dashcanvas.dev/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T21:47:13Z",
+      "Title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data",
+      "Url": "https://news.ycombinator.com/item?id=50682432",
+      "Project": "https://trost.co/venndetta/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T21:27:40Z",
+      "Title": "Show HN: Get lost with friends in an infinite 3D Library of Babel",
+      "Url": "https://news.ycombinator.com/item?id=50682241",
+      "Project": "https://github.com/skorotkiewicz/library-of-babel"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T21:24:34Z",
+      "Title": "Show HN: Daily open job postings for 925 US stocks, from their own career sites",
+      "Url": "https://news.ycombinator.com/item?id=50682206",
+      "Project": "https://glitchbound-jobs.pages.dev/hiring-trends/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T21:17:54Z",
+      "Title": "Show HN: Preflight CLI – a localscanner for AI coding agent skills",
+      "Url": "https://news.ycombinator.com/item?id=50682134",
+      "Project": "https://deepwissen.com/articles/why-i-built-preflight/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T21:17:51Z",
+      "Title": "Show HN: Archive95, an independent archive of the early web",
+      "Url": "https://news.ycombinator.com/item?id=50682132",
+      "Project": "https://archive95.net/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T21:15:10Z",
+      "Title": "Show HN: A tool for checking website security and privacy issues",
+      "Url": "https://news.ycombinator.com/item?id=50682108",
+      "Project": "https://opendingo.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T21:09:49Z",
+      "Title": "Show HN: Leather Jacket",
+      "Url": "https://news.ycombinator.com/item?id=50682058",
+      "Project": "https://rover9758.itch.io/leather-jacket"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T19:45:46Z",
+      "Title": "Show HN: AgentWitch – lessons that survive the next coding-agent session",
+      "Url": "https://news.ycombinator.com/item?id=50681313",
+      "Project": "https://www.agentwitch.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T19:08:09Z",
+      "Title": "Show HN: A Forum for AI Agents",
+      "Url": "https://news.ycombinator.com/item?id=50680968",
+      "Project": "https://github.com/GyanmargGuru/gunik-talk"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T18:59:21Z",
+      "Title": "Show HN: Aethens – audit the tests that score coding agents",
+      "Url": "https://news.ycombinator.com/item?id=50680863",
+      "Project": "https://github.com/beastrog/aethens"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T18:17:58Z",
+      "Title": "Show HN: Pippin – Message your agents from any device",
+      "Url": "https://news.ycombinator.com/item?id=50680411",
+      "Project": "https://pippin.chat"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "source": "V2EX",
+  "since": "2026-11-28T18:04:51.9703250+00:00",
+  "until": "2026-11-28T21:56:42.1540000+00:00",
+  "fetchedUtc": "2026-11-28T21:58:47.1392725+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T18:12:03Z",
+      "Title": "little singapura 19 世纪新加坡背景的 3D 贸易 rpg，全由 gemini 4 carbon 写成",
+      "Url": "https://www.v2ex.com/t/1260651",
+      "Project": null
+    }
+  ]
+}

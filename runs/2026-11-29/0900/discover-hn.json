@@ -1,0 +1,60 @@
+{
+  "source": "HN",
+  "since": "2026-11-28T18:04:51.9703250+00:00",
+  "until": "2026-11-28T21:56:42.1540000+00:00",
+  "fetchedUtc": "2026-11-28T21:58:50.2274301+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T21:47:13Z",
+      "Title": "Show HN: Venndetta, daily Venn diagram puzzles about real-world data [5]",
+      "Url": "https://news.ycombinator.com/item?id=50682432",
+      "Project": "https://trost.co/venndetta/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T19:55:00Z",
+      "Title": "Show HN: I spent $715 on Fable 5.2 tokens to make this painting from code [25]",
+      "Url": "https://news.ycombinator.com/item?id=50681407",
+      "Project": "https://elliotbonneville.com/a-715-painting/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T19:54:21Z",
+      "Title": "Canada as a strategy-game hex map [4]",
+      "Url": "https://news.ycombinator.com/item?id=50681400",
+      "Project": "https://canadahex.ca/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T19:52:40Z",
+      "Title": "AI Agents for Business Are Creating a Gap Few Companies See Coming [3]",
+      "Url": "https://news.ycombinator.com/item?id=50681379",
+      "Project": "https://griffinproduct.co/writing/ai-agents-for-business-are-creating-a-gap"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T19:03:21Z",
+      "Title": "Ask HN: Why haven't LLMs made any CS breakthroughs? [3]",
+      "Url": "https://news.ycombinator.com/item?id=50680919",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T19:03:11Z",
+      "Title": "Switzerland Confirms First AI-Agent Cyberattacks on Local Organisations [5]",
+      "Url": "https://news.ycombinator.com/item?id=50680917",
+      "Project": "https://securityaffairs.com/204004/hacking/switzerland-confirms-first-ai-agent-cyberattacks-on-local-organisations.html"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T18:11:35Z",
+      "Title": "AI agents are coming for big business [3]",
+      "Url": "https://news.ycombinator.com/item?id=50680342",
+      "Project": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2"
+    }
+  ]
+}

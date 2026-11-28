@@ -1,0 +1,95 @@
+{
+  "source": "Reddit",
+  "since": "2026-11-28T18:04:51.9703250+00:00",
+  "until": "2026-11-28T21:56:42.1540000+00:00",
+  "fetchedUtc": "2026-11-28T21:58:59.7906262+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T21:30:32Z",
+      "Title": "I really didn't want to like T3Code, but I do [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y7x4ig/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T19:51:24Z",
+      "Title": "I benchmarked my VS Code coding agent against running Claude Sonnet on every step. Same tasks, 15x cheaper, same pass rate [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y7uuim/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T19:36:11Z",
+      "Title": "Help validating my project [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y7uhmx/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T19:18:12Z",
+      "Title": "I checked what the top 20 MCP servers actually do on startup (Figma, context7, Chrome DevTools, Serena, Playwright, etc.) [r/ClaudeAI 5]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y7u2nn/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T19:11:03Z",
+      "Title": "How has claude changed your life? [r/ClaudeAI 4]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y7twn4/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T19:00:26Z",
+      "Title": "Qwen 3.8 Flash Next vLLM troughput on 2x fully unlocked CMP 170HX (80GB, 120+SM) +recipe [r/LocalLLaMA 24]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y7tne3/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T18:56:17Z",
+      "Title": "herdr vs workmux [r/ClaudeCode 4]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y7tjxt/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T18:37:17Z",
+      "Title": "Best local model for creative writing? [r/LocalLLaMA 15]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y7t3w4/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T18:36:22Z",
+      "Title": "Hint: turn off the advisor [r/ClaudeCode 15]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y7t344/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T18:35:08Z",
+      "Title": "Hint: turn off the advisor. [r/ClaudeAI 3]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y7t23s/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T18:28:29Z",
+      "Title": "plz dont claude [r/ClaudeCode 5]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y7swea/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T18:06:30Z",
+      "Title": "the ultimate UNO reverse! [r/LocalLLaMA 438]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y7sdss/",
+      "Project": null
+    }
+  ]
+}
