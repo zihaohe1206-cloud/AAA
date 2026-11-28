@@ -1,0 +1,2 @@
+{"agent":"agy","kind":"judge","attempt":1,"effort":"medium","seconds":156.0,"pass":null,"status":"done","quota":{"week_pp":0.251,"h5_pp":1.0039}}
+{"agent":"codex","kind":"code","attempt":1,"effort":"low","seconds":97.0,"pass":true,"status":"pass"}

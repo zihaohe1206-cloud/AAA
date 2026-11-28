@@ -86,4 +86,62 @@
 
 ## 断点
 
-调研完成，规划待用户选定后开工。下一入口：规划第 1 步。
+（已过时）调研完成，规划待用户选定后开工。用户同日下午说「改造为 personal agent，一次进行到底」，见下一节。
+
+## 改造（2026-11-29 第三轮，用户说「一次进行到底」）
+
+### 补查「怎么做」
+
+agy（medium，156 秒，耗 5 小时额度 1.0 个百分点）按 7 个问题查原始文档，全文在 [build/research-agy.md](build/research-agy.md)。改变了设计的几条：
+
+| 发现 | 来源类型 | 设计上的结果 |
+|---|---|---|
+| Codex 应用的 automations 在应用关闭或睡眠时不跑，也不补跑（#24327 仍是功能请求） | issue | 不靠 Codex 应用定时，改用 Windows 任务计划程序 |
+| 任务计划程序 `StartWhenAvailable` 会在错过后补跑；「不管是否登录都运行」在 session 0，CLI 登录态会失效 | 微软文档 + 论坛 | 只在登录时运行，开补跑，不唤醒电脑 |
+| `claude -p --permission-mode dontAsk` 对没预先允许的工具直接拒绝，不卡在弹窗 | 官方文档；本机 2.1.332 `--help` 核实有 `dontAsk` | dispatch 加 `-Unattended` |
+| PowerShell 7 加载不了 WinRT；BurntToast 已归档；ntfy 公共服务内容经第三方 | 社区实测 + 仓库 + 官方 | 通知走 5.1 原生 toast，不接推送服务 |
+| Hermes cron 预检脚本输出 `wakeAgent:false` 就不叫醒模型；OpenClaw 无事回 `NO_REPLY` | 官方文档 | 心跳先跑纯脚本判断，有事才派活 |
+
+没核实：Claude 桌面应用定时任务「补跑最近一次」的细节（未实测）。
+
+### 做了什么
+
+| 部件 | 文件 | 谁做 | 验收 |
+|---|---|---|---|
+| 用户档案 | `USER.md`（724 字符，上限 1500） | Claude | check-docs 超限检查 + 变异测试 |
+| 反馈回流 | `tools/feedback.ps1`、`feedback-state.ps1`、`merge-leads.ps1 -Feedback` | Codex（low，97 秒，一次过） | Claude 先写的 `test-feedback.ps1` 7 项，5.1/7 都过 |
+| 本地通知 | `tools/notify.ps1` | agy（low，133 秒，一次过，耗 0.9 个百分点） | Claude 先写的 `test-notify.ps1` 5 项，5.1/7 都过；真弹一次退出 0 |
+| 心跳调度 | `tools/heartbeat.ps1`、`tools/prompts/*.md`、`inbox.md` | Claude | `test-heartbeat.ps1` 21 项（审查后，见下）：收件箱、日报全流程、发布失败后续跑不再叫醒 agent、失败封顶、`RESULT: NOTHING` 算失败、只提交本次改动的路径 |
+| 计划任务 | `tools/schedule.ps1` | Claude | `-Install -DryRun` 在 5.1/7 输出一致；**未注册**，等用户同意 |
+| 无人值守模式 | `tools/dispatch.ps1 -Unattended` | Claude | 心跳测试核对传参 |
+| 启动预算 | check-docs 加 AGENTS.md ≤8000、USER.md ≤1500 字符 | Claude | 见下 |
+
+验收测试一律由主导先写、再派活，dispatch 对测试文件做哈希防篡改。过程中两处是主导的错：第一次派 Codex 时让它改一个在验收命令里的文件（会被判篡改，停掉重派）；`test-feedback` 的旧时间设在目录上而不是文件上，两次写入同一毫秒时排序不稳（Codex 交付时恰好通过，主导复跑时失败），改测试后连跑 4 次都过。
+
+### 独立审查（agy，medium）
+
+agy 只读审查心跳，报 8 条（[build/review-agy.md](build/review-agy.md)），主导逐条核对，7 条修复并加测试，1 条只能写明：
+
+| # | 问题 | 处理 |
+|---|---|---|
+| 1 | 被叫醒的 agent 若被网页注入改了 `tools/*.ps1` 或 `.git/hooks`，心跳随后在沙箱外执行它们 | 叫醒前后对 `tools/`、`.agents/`、`.git/hooks`、`.git/config` 做 SHA-256，变了就停任务、封顶、不再执行任何脚本也不提交；git 一律 `core.hooksPath=NUL`；提示词明说不许改这些目录。测试：假 agent 改 `knowledge.ps1`，发布和提交都没发生 |
+| 2 | agent 能读本机任意文件再经联网工具带出（codex 沙箱读权限是全盘；claude 允许 Read+WebFetch） | **残余风险**，没有改法：日报本身要联网。缓解靠防护前言（金丝雀 0/18 照做）和 `dontAsk` 不给 shell |
+| 3 | `git status` 默认把中文路径转成八进制，漏提交；重命名旧路径不提交 | 改 `-z` + `core.quotepath=false`；不存在的路径 `rm --cached`。测试：带空格的中文文件名和重命名两侧都进了提交，工作区干净 |
+| 4 | 封顶的收件箱条目第二天换了状态文件又被重跑 | 封顶时把那行改成 `- [!]`，以后不再取 |
+| 5 | 采样中途失败，重试会从当天半截分片接窗口，丢掉一整天 | 找上次窗口时跳过当天目录 |
+| 6 | codex 输出会回显提示词，模板里的 `RESULT: NOTHING <原因>` 会被误认 | 先解 JSON 取正文，按整行匹配，跳过带 `<占位>` 的行 |
+| 7 | 三家都没额度时算失败，三次后全天罢工；静默时段按开始时刻判断 | 没额度不计失败、不弹通知；通知按当下时间判静默 |
+| 8 | 锁文件损坏会永久卡住，PID 复用会误判 | 读不了的锁当作过期；只认 `pwsh` 进程 |
+
+审查后 `test-heartbeat.ps1` 从 16 项扩到 21 项，全过。
+
+### 启动开销实测
+
+haiku 在空目录和本项目各答一句 OK：输入 39,672 对 46,482 token，项目自动加载约 6,810 token（AGENTS.md 6,591 字符 + 3 个技能描述 + git 状态），占启动输入 15%。中文约 1 字 1 token。日报流程还要读 METHOD、NEXT、CATALOG（共 17,412 字符），开工前合计约 2.5 万 token。低于 OpenClaw 维护者说的 20–30%，所以只设上限、不搬内容。
+
+### 没做的
+
+- 聊天软件 gateway、代管邮件日历：仍不做，理由同上。手机端入口用 Claude 应用的远程会话往 `inbox.md` 加一行。
+- 夜间 Dreaming 式自动改规则：反馈先只影响排序；攒到足够条目再看要不要自动改 `-Interest`。
+- Pi 作为第四底座：没有不付费的模型额度，搁置。
+- 已有的 Codex 应用 09:00 heartbeat（`~/.codex/automations/agent`）没动：两者会重复时，心跳看到当天日报已存在就不写。

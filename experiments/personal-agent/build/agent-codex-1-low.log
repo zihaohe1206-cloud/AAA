@@ -1,0 +1,806 @@
+OpenAI Codex v0.167.0-alpha.4.1
+--------
+workdir: C:\Users\18316\Desktop\AAA
+model: gpt-6.2-sol
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR]
+reasoning effort: low
+reasoning summaries: none
+session id: 01a223cd-ee42-7340-9ed7-80bdab31d322
+--------
+user
+# 任务：实现用户反馈回流（tools/feedback.ps1 + merge-leads.ps1 的 Feedback 项）
+
+工作目录是仓库根 C:\Users\18316\Desktop\AAA。先读 AGENTS.md「写脚本和命令的两个坑」，再读 tools/merge-leads.ps1、tools/lead-key.ps1 和验收测试 tools/test-feedback.ps1。
+
+**验收测试 tools/test-feedback.ps1 是主导写好的规格，不要修改它。** 你的实现要让它在 Windows PowerShell 5.1 下全部通过：`powershell -NoProfile -ExecutionPolicy Bypass -File tools/test-feedback.ps1`（你的沙箱起不了 pwsh，主导会在 pwsh 7 下另跑）。也要让现有的 `powershell -NoProfile -ExecutionPolicy Bypass -File tools/test-discover.ps1` 继续通过。
+
+## 要做的
+
+1. 新建 `tools/feedback.ps1`（只写 ASCII；中文用 `\uXXXX` 或码点拼）。头部注释写用法：
+   - `-Url <链接> -Verdict useful|unwanted [-Source <来源名[]>] [-Note <文字>] [-Path <jsonl>] [-Runs <目录>] [-Date yyyy-MM-dd]`：向 `-Path`（默认仓库根 `feedback.jsonl`）追加一行 UTF-8 无 BOM JSON：`{date,key,url,verdict,sources,note}`。key 用 lead-key.ps1 的 `Get-LeadKey`。`-Date` 默认悉尼当天（`AUS Eastern Standard Time`）。不给 `-Source` 时，到 `-Runs`（默认仓库 `runs/`）下按修改时间从新到旧找 `*/merged.json`，取第一个含同 key 的行的 `Sources`；找不到就是空数组。
+   - `-Summary [-Path]`：每个来源一行对象 `source, useful, unwanted, adj`。同一 key 只算最后一条（用户改主意以最后为准），一行有几个来源就给每个来源各记一次。`adj = clamp(useful - unwanted, -3, 3)`。
+2. 改 `tools/merge-leads.ps1`：加参数 `-Feedback`（默认仓库根 `feedback.jsonl`，空字符串关闭，文件不存在等于没有反馈）。每行加 `Feedback` 属性：该行所有 Sources 的来源 adj 之和，再 clamp 到 -3..3；若该行任一身份 key 的最后一条反馈是 unwanted，`Feedback = -10`。`Score += Feedback`，排序规则不变（新在前、Score、时间）。`Feedback` 也写进 merged.json。在头部注释说明这一项和依据（2026-11-29 personal agent 改造：用户对日报条目的显式反馈回流到排序，仿 Linger Dreaming 但只用显式反馈）。
+3. 不要改 `tools/test-discover.ps1`（它在验收命令里，被改会判为篡改）；它的 ASCII 名单由主导补。
+
+## 不要做
+
+- 不改 test-feedback.ps1，不改其他脚本的行为。
+- 不提交 git（主导验收后提交）。不装任何依赖，不联网。
+
+完成后在当前目录写 `experiments/personal-agent/build/feedback-codex.md`：改了哪些文件、5.1 下两个测试的输出末行、你认为的局限。
+
+
+codex
+我先读脚本约定和验收规格，再实现反馈写入和排序加权，最后用 Windows PowerShell 5.1 跑两套测试。
+exec
+"C:\\Users\\18316\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command "rg -A 6 '## 写脚本和命令' AGENTS.md; git status --short; Get-Content tools/merge-leads.ps1,tools/lead-key.ps1,tools/test-feedback.ps1" in C:\Users\18316\Desktop\AAA
+ succeeded in 320ms:
+rg : 无法将“rg”项识别为 cmdlet、函数、脚本文件或可运行程序的名称。请检查名称的拼写，如果包括路径，请确保路径正确，然后再试一次。
+所在位置 行:2 字符: 1
++ rg -A 6 '## 写脚本和命令' AGENTS.md; git status --short; Get-Content tools/ ...
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+ M tools/check-docs.ps1
+ M tools/test-check-docs.ps1
+?? USER.md
+?? experiments/personal-agent/build/
+?? tools/test-feedback.ps1
+# Merge per-source shards (discover-*.json from discover.ps1 -OutDir) into one ranked list.
+#   ./tools/merge-leads.ps1 -Dir runs/2026-11-27            # writes merged.json there and returns rows
+# One row per upstream (shared Project or Url keys); the newest sighting wins, all sources are kept.
+# Known = any identity key is in ledger.jsonl. Order: new before known, then Score (below), then newest.
+# Score favours author-original links and first-hand titles. 2026-11-27 blind test on 250 HN stories, 12-item budget,
+# two judges who opened the pages: Score 15/15 points vs newest 10/11 vs HN points 9/8
+# (experiments/rank-signal). Runs on PowerShell 5.1 and 7.
+[CmdletBinding()]
+param(
+    [Parameter(Mandatory)] [string] $Dir,
+    [string] $Ledger = '',
+    # Titles matching this get +2, others -2 (empty string turns it off). Added after the head-to-head showed
+    # off-topic Show HN repos (budget apps, games) filling the top 12.
+    [string] $Topic = '(?i)(?<![a-z0-9])(ai|llms?|gpt|chatgpt|openai|anthropic|deepseek|agents?|agentic|claude|codex|copilot|cursor|windsurf|antigravity|kiro|mcp|skills?|prompts?|rag|tokens?|inference|models?|gemini|qwen|llama|whisper|ollama|vibe[- ]?cod\w*|coding assistant)(?![a-z0-9])|\u6A21\u578B|\u667A\u80FD\u4F53|\u63D0\u793A\u8BCD|\u7F16\u7A0B'   # Chinese terms escaped: 5.1 reads BOM-less files as ANSI
+)
+$ErrorActionPreference = 'Stop'
+. (Join-Path $PSScriptRoot 'lead-key.ps1')
+if (!$Ledger) { $Ledger = Join-Path (Split-Path $PSScriptRoot -Parent) 'ledger.jsonl' }
+# [IO.File] resolves relative paths against the process directory, not the PowerShell location: make both absolute.
+$Dir = (Resolve-Path -LiteralPath $Dir).Path
+if (Test-Path -LiteralPath $Ledger) { $Ledger = (Resolve-Path -LiteralPath $Ledger).Path }
+# -DateKind arrived in PowerShell 7.5; 7 turns ISO strings into local DateTime by default, 5.1 does not.
+$dateKind = (Get-Command ConvertFrom-Json).Parameters.ContainsKey('DateKind')
+function Read-Json([string] $Text) { if ($dateKind) { $Text | ConvertFrom-Json -DateKind String } else { $Text | ConvertFrom-Json } }
+
+$news = '(^|\.)((techcrunch|theverge|bloomberg|reuters|wsj|nytimes|ft|cnbc|businessinsider|zdnet|theregister|arstechnica|wired|forbes|axios|venturebeat|siliconangle|infoq|404media|engadget|fortune|economist|bbc|theguardian|youtube|twitter|linkedin)\.[a-z]{2,}(\.[a-z]{2,})?|spectrum\.ieee\.org|x\.com)$'
+$code = '(^|\.)(github\.com|gitlab\.com|codeberg\.org|huggingface\.co|arxiv\.org|sr\.ht)$'   # whole-label match: linux.com is not x.com
+$discussion = '(^|\.)(news\.ycombinator\.com|v2ex\.com|reddit\.com|redd\.it)$'
+function Get-IdentityKey([string] $Link) {
+    if (!$Link) { return }
+    try {
+        if (([uri] $Link).Host -notmatch $discussion) { Get-LeadKey $Link }
+    } catch { }   # An invalid link cannot supply an identity.
+}
+
+function Get-OriginalScore([string] $Title, [string] $Link) {
+    $h = 0
+    $hostName = ''
+    if ($Link) { try { $hostName = ([uri] $Link).Host -replace '^www\.' } catch { } }
+    if (!$hostName -or $hostName -match $discussion) { $h -= 1 }   # discussion page only
+    elseif ($hostName -match $news) { $h -= 2 }
+    elseif ($hostName -match $code) { $h += 2 }
+    elseif ($hostName.Split('.').Count -le 3) { $h += 1 }                                 # small own site / blog
+    if ($Title -match '(?i)^show hn') { $h += 1 }
+    if ($Title -match '(?i)\b(i|we|my|our)\b|what broke|lessons|learned|how i|postmortem|benchmark|measured|tested|\bvs\.?\b|compar|experiment|study|open[- ]source|released?\b|v\d+\.\d') { $h += 1 }
+    # Whole words only: 'voiceover' contains 'ceo' (2026-11-27 false penalty).
+    if ($Title -match '(?i)(?<![a-z])(announc\w*|introduc\w*|launch\w*|funding|raises|acquir\w*|lawsuit|ceo|stocks?)(?![a-z])') { $h -= 1 }
+    if ($Topic) { if ($Title -match $Topic) { $h += 2 } else { $h -= 2 } }
+    $h
+}
+
+$known = [Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)   # keys are case-sensitive (YouTube ids)
+if (Test-Path -LiteralPath $Ledger) {
+    foreach ($line in [IO.File]::ReadAllLines($Ledger)) {
+        if (!$line.Trim()) { continue }
+        $r = $line | ConvertFrom-Json
+        if ($r.key) { [void] $known.Add([string] $r.key) }
+        if ($r.url) { try { [void] $known.Add((Get-LeadKey ([string] $r.url))) } catch { } }
+    }
+}
+
+$shards = @(Get-ChildItem -LiteralPath $Dir -Filter 'discover-*.json' | Sort-Object Name)
+if (!$shards) { throw "No discover-*.json shards in $Dir" }
+$byKey = [Collections.Generic.Dictionary[string,object]]::new([StringComparer]::Ordinal)
+$sightings = [Collections.Generic.List[object]]::new()
+$meta = foreach ($s in $shards) {
+    $text = [IO.File]::ReadAllText($s.FullName, [Text.Encoding]::UTF8)
+    $doc = Read-Json $text
+    foreach ($lead in @($doc.leads)) {
+        if (!$lead) { continue }
+        $projectKey = Get-IdentityKey $lead.Project
+        $urlKey = Get-IdentityKey $lead.Url
+        $keys = @($projectKey, $urlKey | Where-Object { $_ })
+        if (!$keys.Count) { $keys = @(Get-LeadKey $lead.Url) }   # Keep discussion-only leads under their own key.
+
+        $group = $null
+        foreach ($key in $keys) {
+            if (!$byKey.ContainsKey($key)) { continue }
+            $match = $byKey[$key]
+            if (!$group) {
+                $group = $match
+            } elseif (![object]::ReferenceEquals($group, $match)) {
+                # A lead can connect a paper group and a repo group that were already seen separately.
+                foreach ($alias in $match.Keys) {
+                    $byKey[$alias] = $group
+                    $group.Keys.Add($alias)
+                }
+            }
+        }
+        if (!$group) {
+            $group = [pscustomobject]@{ Keys = [Collections.Generic.List[string]]::new(); Row = $null; ProjectRank = 0; ProjectTime = $null }
+        }
+        foreach ($key in $keys) {
+            if ($byKey.ContainsKey($key)) { continue }
+            $byKey.Add($key, $group)
+            $group.Keys.Add($key)
+        }
+        # An explicit Project-to-Url relationship takes precedence over a discussion's outbound link.
+        $projectRank = if ($projectKey) { 1 + [int]($urlKey -and $urlKey -cne $projectKey) } else { 0 }
+        $sightings.Add([pscustomobject]@{ Lead = $lead; Key = $keys[0]; ProjectRank = $projectRank })
+    }
+    [pscustomobject]@{ shard = $s.Name; source = $doc.source; fetchedUtc = $doc.fetchedUtc; leads = @($doc.leads).Count }
+}
+$merged = foreach ($sighting in $sightings) {
+    $lead = $sighting.Lead
+    $group = $byKey[$sighting.Key]
+    $time = $lead.TimeUtc
+    if ($time -is [datetime]) { $time = $time.ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ') }
+    $row = $group.Row
+    $isNew = !$row
+    if ($isNew) {
+        $row = [pscustomobject]@{
+            Key = $sighting.Key; Known = [bool]($group.Keys | Where-Object { $known.Contains($_) } | Select-Object -First 1)
+            TimeUtc = $time; Title = $lead.Title; Url = $lead.Url; Project = $null; Sources = @($lead.Source)
+        }
+        $group.Row = $row
+    } else {
+        if ($lead.Source -notin $row.Sources) { $row.Sources += $lead.Source }
+        if ($time -gt $row.TimeUtc) {
+            $row.TimeUtc = $time
+            $row.Title = $lead.Title
+            $row.Url = $lead.Url
+        }
+    }
+    if ($sighting.ProjectRank -gt $group.ProjectRank -or
+        ($sighting.ProjectRank -gt 0 -and $sighting.ProjectRank -eq $group.ProjectRank -and $time -gt $group.ProjectTime)) {
+        $group.ProjectRank = $sighting.ProjectRank
+        $group.ProjectTime = $time
+        $row.Project = $lead.Project
+        $row.Key = $sighting.Key
+    }
+    if ($isNew) { $row }
+}
+# Rows seen only on the skills.sh install chart drop 4: on 2026-11-29 all 7 such rows in the unseen top 12 were cloud-API
+# promos or */superpowers mirrors (scored 0 by Codex/agy triage) and pushed first-hand posts down. Seen elsewhere too: no penalty.
+$installOnly = 'skills.sh Trending'
+foreach ($row in $merged) {
+    $score = Get-OriginalScore $row.Title $(if ($row.Project) { $row.Project } else { $row.Url })
+    if (@($row.Sources | Where-Object { $_ -ne $installOnly }).Count -eq 0) { $score -= 4 }
+    $row | Add-Member -NotePropertyName Score -NotePropertyValue $score -Force
+}
+$rows = @($merged | Sort-Object @{ Expression = 'Known'; Ascending = $true }, @{ Expression = 'Score'; Descending = $true }, @{ Expression = 'TimeUtc'; Descending = $true })
+$out = [ordered]@{ mergedUtc = [DateTimeOffset]::UtcNow.ToString('o'); shards = @($meta); leads = $rows }
+$path = Join-Path $Dir 'merged.json'
+[IO.File]::WriteAllText("$path.partial", (ConvertTo-Json -InputObject $out -Depth 5), [Text.UTF8Encoding]::new($false))
+Move-Item -LiteralPath "$path.partial" -Destination $path -Force
+$rows
+# Shared by knowledge.ps1 and merge-leads.ps1 (dot-source). Keep ASCII: runs on Windows PowerShell 5.1 too.
+# One key per upstream: arXiv/HF papers by id, GitHub by owner/repo, Reddit posts by id, YouTube by video id,
+# other links by host+path+sorted query (tracking parameters dropped by exact name).
+function Get-LeadKey([string] $Url) {
+    $u = [uri] $Url
+    if (!$u.IsAbsoluteUri -or $u.Scheme -notin 'http', 'https') { throw "Need an http(s) url: $Url" }
+    $hostName = ($u.Host -replace '^www\.').ToLowerInvariant()
+    $path = $u.AbsolutePath
+    # Match on the parsed host and path only, so a redirect parameter cannot impersonate a paper or repo.
+    if ($hostName -in 'arxiv.org', 'huggingface.co' -and $path -match '^/(?:abs|pdf|html|papers)/(\d{4}\.\d{4,5})') { return "paper:$($Matches[1])" }
+    if ($hostName -eq 'github.com' -and $path -match '^/([^/]+)/([^/]+)') { return "gh:$($Matches[1])/$($Matches[2] -replace '\.git$')".ToLowerInvariant() }
+    if ($hostName -match '(^|\.)reddit\.com$' -and $path -match '^/r/[^/]+/comments/([a-z0-9]+)') { return "reddit:$($Matches[1])".ToLowerInvariant() }
+    if ($hostName -match '(^|\.)youtube\.com$' -and $u.Query -match '[?&]v=([\w-]{11})') { return "youtube:$($Matches[1])" }   # ids are case-sensitive
+    if ($hostName -eq 'youtu.be' -and $path -match '^/([\w-]{11})') { return "youtube:$($Matches[1])" }
+    $query = @($u.Query.TrimStart('?') -split '&' | Where-Object { $_ -and $_ -notmatch '^(utm_[a-z]+|ref|ref_src|share|spm|fbclid|gclid|si)=' } | Sort-Object) -join '&'
+    $hostName + $path.TrimEnd('/') + $(if ($query) { "?$query" })
+}
+# Acceptance test for tools/feedback.ps1 and the feedback term in tools/merge-leads.ps1. Keep ASCII (5.1 and 7).
+#   pwsh -NoProfile -File tools/test-feedback.ps1 ; powershell -NoProfile -ExecutionPolicy Bypass -File tools/test-feedback.ps1
+# Written by the lead before the implementation (2026-11-29 personal-agent build); do not weaken it to pass.
+$ErrorActionPreference = 'Stop'
+$tools = $PSScriptRoot
+$fb = Join-Path $tools 'feedback.ps1'
+$merge = Join-Path $tools 'merge-leads.ps1'
+$script:failures = 0
+$script:total = 0
+function Check([string] $Name, [scriptblock] $Body) {
+    $script:total++
+    try { $ok = [bool](& $Body) } catch { $ok = $false; "  error: $($_.Exception.Message)" }
+    if ($ok) { "PASS $Name" } else { $script:failures++; "FAIL $Name" }
+}
+$utf8 = [Text.UTF8Encoding]::new($false)
+function New-Dir { $d = Join-Path ([IO.Path]::GetTempPath()) ('fb-' + [guid]::NewGuid().ToString('N')); New-Item -ItemType Directory $d | Out-Null; $d }
+function Read-Rows($Path) { @([IO.File]::ReadAllLines($Path, $utf8) | Where-Object { $_.Trim() } | ForEach-Object { $_ | ConvertFrom-Json }) }
+function Write-Shard($Dir, $Name, $Leads) {
+    $t = '2026-11-28T10:00:00Z'
+    [IO.File]::WriteAllText((Join-Path $Dir "discover-$Name.json"), (ConvertTo-Json -Depth 5 -InputObject ([ordered]@{ source = $Name; since = $t; until = $t; leads = @($Leads) })), $utf8)
+}
+function Lead($Source, $Title, $Url) { [pscustomobject]@{ Source = $Source; TimeUtc = '2026-11-28T10:00:00Z'; Title = $Title; Url = $Url; Project = $null } }
+# Chinese note built from code points so this file stays ASCII.
+$zh = -join ([char[]] @(0x6709, 0x7528))
+
+Check 'feedback.ps1 appends one UTF-8 JSON row with key, verdict, sources and note' {
+    $d = New-Dir
+    try {
+        $p = Join-Path $d 'feedback.jsonl'
+        & $fb -Url 'https://github.com/Owner/Repo?utm_source=x' -Verdict useful -Source 'HN', 'Reddit' -Note $zh -Path $p -Date '2026-11-29' | Out-Null
+        & $fb -Url 'https://example.org/post/1' -Verdict unwanted -Source 'V2EX' -Path $p -Date '2026-11-29' | Out-Null
+        $rows = Read-Rows $p
+        $bytes = [IO.File]::ReadAllBytes($p)
+        $rows.Count -eq 2 -and $rows[0].key -eq 'gh:owner/repo' -and $rows[0].verdict -eq 'useful' -and
+        (@($rows[0].sources) -join ',') -eq 'HN,Reddit' -and $rows[0].note -eq $zh -and $rows[0].date -eq '2026-11-29' -and
+        $rows[1].verdict -eq 'unwanted' -and $bytes[0] -ne 0xEF
+    } finally { Remove-Item -LiteralPath $d -Recurse -Force }
+}
+
+Check 'feedback.ps1 rejects a verdict outside useful/unwanted' {
+    $d = New-Dir
+    try {
+        $threw = $false
+        try { & $fb -Url 'https://example.org/a' -Verdict maybe -Path (Join-Path $d 'f.jsonl') 2>$null | Out-Null } catch { $threw = $true }
+        $threw -and !(Test-Path (Join-Path $d 'f.jsonl'))
+    } finally { Remove-Item -LiteralPath $d -Recurse -Force }
+}
+
+Check 'feedback.ps1 without -Source copies Sources from the newest merged.json under -Runs' {
+    $d = New-Dir
+    try {
+        $old = Join-Path $d 'runs/2026-11-27'; $new = Join-Path $d 'runs/2026-11-28'
+        New-Item -ItemType Directory $old, $new | Out-Null
+        $mk = { param($dir, $sources) [IO.File]::WriteAllText((Join-Path $dir 'merged.json'), (ConvertTo-Json -Depth 5 -InputObject ([ordered]@{ leads = @([ordered]@{ Key = 'gh:a/b'; Url = 'https://github.com/a/b'; Sources = $sources }) })), $utf8) }
+        & $mk $old @('HN')
+        & $mk $new @('GitHub Trending', 'Trendshift')
+        (Get-Item $old).LastWriteTime = (Get-Date).AddDays(-2)
+        $p = Join-Path $d 'feedback.jsonl'
+        & $fb -Url 'https://github.com/a/b/' -Verdict useful -Path $p -Runs (Join-Path $d 'runs') | Out-Null
+        & $fb -Url 'https://example.org/never-seen' -Verdict useful -Path $p -Runs (Join-Path $d 'runs') | Out-Null
+        $rows = Read-Rows $p
+        (@($rows[0].sources) -join ',') -eq 'GitHub Trending,Trendshift' -and @($rows[1].sources).Count -eq 0
+    } finally { Remove-Item -LiteralPath $d -Recurse -Force }
+}
+
+Check 'feedback.ps1 -Summary tallies per source, last verdict per key wins, adj clamped to -3..3' {
+    $d = New-Dir
+    try {
+        $p = Join-Path $d 'feedback.jsonl'
+        foreach ($i in 1..5) { & $fb -Url "https://example.org/r$i" -Verdict unwanted -Source 'Reddit' -Path $p | Out-Null }
+        & $fb -Url 'https://example.org/h1' -Verdict useful -Source 'HN' -Path $p | Out-Null
+        & $fb -Url 'https://example.org/h2' -Verdict unwanted -Source 'HN' -Path $p | Out-Null
+        & $fb -Url 'https://example.org/h2' -Verdict useful -Source 'HN' -Path $p | Out-Null   # changed mind: now useful
+        $s = @(& $fb -Summary -Path $p)
+        $r = $s | Where-Object source -eq 'Reddit'; $h = $s | Where-Object source -eq 'HN'
+        $r.unwanted -eq 5 -and $r.useful -eq 0 -and $r.adj -eq -3 -and $h.useful -eq 2 -and $h.unwanted -eq 0 -and $h.adj -eq 2
+    } finally { Remove-Item -LiteralPath $d -Recurse -Force }
+}
+
+Check 'merge-leads adds a Feedback term from per-source verdicts and sinks an unwanted upstream' {
+    $d = New-Dir
+    try {
+        Write-Shard $d 'hn' @((Lead 'HN' 'HN post about agents' 'https://example.org/hn-a'))
+        Write-Shard $d 'reddit' @((Lead 'Reddit' 'Reddit post about agents' 'https://example.org/rd-a'))
+        Write-Shard $d 'v2ex' @((Lead 'V2EX' 'V2EX post about agents' 'https://example.org/v2-a'), (Lead 'V2EX' 'V2EX post about agents too' 'https://example.org/v2-b'))
+        $ledger = Join-Path $d 'ledger.jsonl'; [IO.File]::WriteAllText($ledger, '', $utf8)
+        $base = @(& $merge -Dir $d -Ledger $ledger -Feedback '')
+        $p = Join-Path $d 'feedback.jsonl'
+        foreach ($i in 1..2) { & $fb -Url "https://example.org/old-hn$i" -Verdict unwanted -Source 'HN' -Path $p | Out-Null }
+        foreach ($i in 1..2) { & $fb -Url "https://example.org/old-rd$i" -Verdict useful -Source 'Reddit' -Path $p | Out-Null }
+        & $fb -Url 'https://example.org/v2-a' -Verdict unwanted -Source 'V2EX' -Path $p | Out-Null
+        $rows = @(& $merge -Dir $d -Ledger $ledger -Feedback $p)
+        $by = @{}; foreach ($r in $rows) { $by[$r.Url] = $r }
+        $baseBy = @{}; foreach ($r in $base) { $baseBy[$r.Url] = $r }
+        $order = @($rows | ForEach-Object Url)
+        $saved = (Get-Content -Raw (Join-Path $d 'merged.json') | ConvertFrom-Json).leads
+        $by['https://example.org/rd-a'].Feedback -eq 2 -and $by['https://example.org/hn-a'].Feedback -eq -2 -and
+        $by['https://example.org/rd-a'].Score -eq ($baseBy['https://example.org/rd-a'].Score + 2) -and
+        $by['https://example.org/hn-a'].Score -eq ($baseBy['https://example.org/hn-a'].Score - 2) -and
+        $by['https://example.org/v2-a'].Feedback -le -10 -and $order[-1] -eq 'https://example.org/v2-a' -and
+        $by['https://example.org/v2-b'].Feedback -eq -1 -and
+        [array]::IndexOf($order, 'https://example.org/rd-a') -lt [array]::IndexOf($order, 'https://example.org/hn-a') -and
+        @($saved | Where-Object { $null -ne $_.Feedback }).Count -eq 4
+    } finally { Remove-Item -LiteralPath $d -Recurse -Force }
+}
+
+Check 'merge-leads with no feedback file keeps the old order and Feedback 0' {
+    $d = New-Dir
+    try {
+        Write-Shard $d 'hn' @((Lead 'HN' 'Show HN: agent one' 'https://example.org/1'), (Lead 'HN' 'some news' 'https://example.org/2'))
+        $ledger = Join-Path $d 'ledger.jsonl'; [IO.File]::WriteAllText($ledger, '', $utf8)
+        $a = @(& $merge -Dir $d -Ledger $ledger -Feedback '')
+        $b = @(& $merge -Dir $d -Ledger $ledger -Feedback (Join-Path $d 'missing.jsonl'))
+        (@($a | ForEach-Object Url) -join ',') -eq (@($b | ForEach-Object Url) -join ',') -and
+        @($b | Where-Object { $_.Feedback -ne 0 }).Count -eq 0
+    } finally { Remove-Item -LiteralPath $d -Recurse -Force }
+}
+
+Check 'feedback.ps1 and this test are ASCII' {
+    @('feedback.ps1', 'test-feedback.ps1' | Where-Object { @([IO.File]::ReadAllBytes((Join-Path $tools $_)) | Where-Object { $_ -gt 127 }).Count }).Count -eq 0
+}
+
+if ($script:failures) { throw "$script:failures of $script:total checks failed" }
+"all $script:total checks passed"
+
+exec
+"C:\\Users\\18316\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command "Select-String -Path AGENTS.md -Encoding UTF8 -Pattern '## 写脚本和命令' -Context 0,6; Get-ChildItem experiments/personal-agent/build | Select-Object Name" in C:\Users\18316\Desktop\AAA
+ succeeded in 101ms:
+
+> AGENTS.md:41:## 写脚本和命令的两个坑
+  AGENTS.md:42:
+  AGENTS.md:43:两条都是实际踩过的，三家 agent 都适用（2026-11-28 从 Claude 私有记忆搬入，私有记忆不随仓库走、别家也看不到）。
+  AGENTS.md:44:
+  AGENTS.md:45:- **要在 Windows PowerShell 5.1 跑的脚本只写 ASCII。** 5.1 把不带 BOM 的 UTF-8 当本地编码读，任何非 ASCII 字节（如正则里的中文词）都会让整个脚本解析
+失败。头部注释写了 keep ASCII 的都属此类，`tools/test-discover.ps1` 的 ASCII 检查逐个列出了这些脚本（新增此类脚本时加进那份名单）。中文写成 `\uXXXX` 转义。Claude 的 Edit 
+工具会把写进去的 `\u` 转义悄悄变回汉字，所以改这些文件时，用 PowerShell 脚本以 `[char]92` 拼出反斜杠再写入；提交前在 `pwsh` 和 `powershell` 下各跑一次测试并读完输出。2026-11-27
+ merge-leads.ps1 就因中文词在 5.1 下失败过。
+  AGENTS.md:46:- **中文弯引号会结束 PowerShell 字符串。** PowerShell（5.1 和 7）把 “ ” ‘ ’ 当普通引号，双引号字符串里一出现就提前结束，整条命令解析失败、什么都不执行，后台任务只报
+ exit 1。2026-11-27 写运行记录和评委提示词时踩了三次。从 PowerShell 写中文到文件或提示词时，用单引号 here-string（`@'` … `'@`，结尾 `'@` 必须顶格）或文件写入工具，在 PowerS
+hell 里拼的文字优先用「」。
+  AGENTS.md:47:
+
+Name : agent-agy-1-medium.log
+
+
+Name : dispatch.jsonl
+
+
+Name : research-agy.md
+
+
+Name : research-how.md
+
+
+Name : task-feedback.md
+
+
+
+
+apply patch
+patch: completed
+C:\Users\18316\Desktop\AAA\tools\feedback-state.ps1
+C:\Users\18316\Desktop\AAA\tools\feedback.ps1
+C:\Users\18316\Desktop\AAA\tools\merge-leads.ps1
+diff --git a/tools/feedback-state.ps1 b/tools/feedback-state.ps1
+new file mode 100644
+index 0000000000000000000000000000000000000000..7ad42d85a4b6ac69178d5bbc6e027e49b211ca84
+--- /dev/null
++++ b/tools/feedback-state.ps1
+@@ -0,0 +1,25 @@
++# Shared feedback aggregation for feedback.ps1 and merge-leads.ps1. Keep ASCII.
++function Read-FeedbackState([string] $Path) {
++    $byKey = [Collections.Generic.Dictionary[string,object]]::new([StringComparer]::Ordinal)
++    $bySource = @{}
++    if ($Path -and (Test-Path -LiteralPath $Path -PathType Leaf)) {
++        $filePath = (Resolve-Path -LiteralPath $Path).Path
++        foreach ($line in [IO.File]::ReadLines($filePath, [Text.Encoding]::UTF8)) {
++            if (!$line.Trim()) { continue }
++            $record = $line | ConvertFrom-Json
++            $byKey[[string] $record.key] = $record
++        }
++    }
++    foreach ($record in $byKey.Values) {
++        foreach ($source in ($record.sources | Where-Object { $_ } | Sort-Object -Unique)) {
++            if (!$bySource.ContainsKey($source)) {
++                $bySource[$source] = [pscustomobject]@{ source = $source; useful = 0; unwanted = 0; adj = 0 }
++            }
++            $bySource[$source].($record.verdict)++
++        }
++    }
++    foreach ($summary in $bySource.Values) {
++        $summary.adj = [math]::Max(-3, [math]::Min(3, $summary.useful - $summary.unwanted))
++    }
++    @{ Keys = $byKey; Sources = $bySource }
++}
+diff --git a/tools/feedback.ps1 b/tools/feedback.ps1
+new file mode 100644
+index 0000000000000000000000000000000000000000..35092ca23519e70825ceda6ae89dba817ec1dfca
+--- /dev/null
++++ b/tools/feedback.ps1
+@@ -0,0 +1,55 @@
++# Append explicit user feedback or summarize it by source. Keep ASCII (PowerShell 5.1 and 7).
++#   ./tools/feedback.ps1 -Url <link> -Verdict useful|unwanted [-Source <names[]>] [-Note <text>] [-Path <jsonl>] [-Runs <dir>] [-Date yyyy-MM-dd]
++#   ./tools/feedback.ps1 -Summary [-Path <jsonl>]
++[CmdletBinding(DefaultParameterSetName = 'Append')]
++param(
++    [Parameter(Mandatory, ParameterSetName = 'Append')] [string] $Url,
++    [Parameter(Mandatory, ParameterSetName = 'Append')] [ValidateSet('useful', 'unwanted')] [string] $Verdict,
++    [Parameter(ParameterSetName = 'Append')] [AllowEmptyCollection()] [string[]] $Source,
++    [Parameter(ParameterSetName = 'Append')] [string] $Note = '',
++    [Parameter(ParameterSetName = 'Append')] [string] $Runs = (Join-Path $PSScriptRoot '../runs'),
++    [Parameter(ParameterSetName = 'Append')] [string] $Date,
++    [Parameter(Mandatory, ParameterSetName = 'Summary')] [switch] $Summary,
++    [string] $Path = (Join-Path $PSScriptRoot '../feedback.jsonl')
++)
++$ErrorActionPreference = 'Stop'
++. (Join-Path $PSScriptRoot 'feedback-state.ps1')
++
++if ($Summary) {
++    (Read-FeedbackState $Path).Sources.Values | Sort-Object source
++    return
++}
++
++. (Join-Path $PSScriptRoot 'lead-key.ps1')
++$key = Get-LeadKey $Url
++$culture = [Globalization.CultureInfo]::InvariantCulture
++if (!$PSBoundParameters.ContainsKey('Date')) {
++    $zone = [TimeZoneInfo]::FindSystemTimeZoneById('AUS Eastern Standard Time')
++    $Date = [TimeZoneInfo]::ConvertTimeFromUtc([datetime]::UtcNow, $zone).ToString('yyyy-MM-dd', $culture)
++}
++[void] [datetime]::ParseExact($Date, 'yyyy-MM-dd', $culture)
++
++if (!$PSBoundParameters.ContainsKey('Source')) {
++    $Source = @()
++    if (Test-Path -LiteralPath $Runs -PathType Container) {
++        $files = Get-ChildItem -LiteralPath $Runs -Directory | ForEach-Object {
++            Get-Item -LiteralPath (Join-Path $_.FullName 'merged.json') -ErrorAction SilentlyContinue
++        }
++        foreach ($file in ($files | Sort-Object LastWriteTimeUtc -Descending)) {
++            $merged = [IO.File]::ReadAllText($file.FullName, [Text.Encoding]::UTF8) | ConvertFrom-Json
++            $lead = $merged.leads | Where-Object { $_.Key -ceq $key } | Select-Object -First 1
++            if ($lead) {
++                $Source = @($lead.Sources | Where-Object { $_ })
++                break
++            }
++        }
++    }
++}
++
++$record = [ordered]@{
++    date = $Date; key = $key; url = $Url; verdict = $Verdict.ToLowerInvariant()
++    sources = @($Source | Where-Object { $_ } | Select-Object -Unique); note = $Note
++}
++$filePath = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Path)
++$json = ConvertTo-Json -InputObject $record -Compress
++[IO.File]::AppendAllText($filePath, $json + [Environment]::NewLine, [Text.UTF8Encoding]::new($false))
+diff --git a/tools/merge-leads.ps1 b/tools/merge-leads.ps1
+index 82a5e02a7522c226e89821be919ceacdd97dba01..4799292a0479e3c0a3c31ae8bfa0de936efd8be1
+--- a/tools/merge-leads.ps1
++++ b/tools/merge-leads.ps1
+@@ -5,16 +5,21 @@
+ # Score favours author-original links and first-hand titles. 2026-11-27 blind test on 250 HN stories, 12-item budget,
+ # two judges who opened the pages: Score 15/15 points vs newest 10/11 vs HN points 9/8
+ # (experiments/rank-signal). Runs on PowerShell 5.1 and 7.
++# Feedback adds source adjustments (sum capped at +/-3), or -10 for an unwanted identity.
++# 2026-11-29 personal agent: inspired by Linger Dreaming, using only explicit report feedback to steer ranking.
++# Pass -Feedback '' to disable it.
+ [CmdletBinding()]
+ param(
+     [Parameter(Mandatory)] [string] $Dir,
+     [string] $Ledger = '',
++    [string] $Feedback = (Join-Path $PSScriptRoot '../feedback.jsonl'),
+     # Titles matching this get +2, others -2 (empty string turns it off). Added after the head-to-head showed
+     # off-topic Show HN repos (budget apps, games) filling the top 12.
+     [string] $Topic = '(?i)(?<![a-z0-9])(ai|llms?|gpt|chatgpt|openai|anthropic|deepseek|agents?|agentic|claude|codex|copilot|cursor|windsurf|antigravity|kiro|mcp|skills?|prompts?|rag|tokens?|inference|models?|gemini|qwen|llama|whisper|ollama|vibe[- ]?cod\w*|coding assistant)(?![a-z0-9])|\u6A21\u578B|\u667A\u80FD\u4F53|\u63D0\u793A\u8BCD|\u7F16\u7A0B'   # Chinese terms escaped: 5.1 reads BOM-less files as ANSI
+ )
+ $ErrorActionPreference = 'Stop'
+ . (Join-Path $PSScriptRoot 'lead-key.ps1')
++. (Join-Path $PSScriptRoot 'feedback-state.ps1')
+ if (!$Ledger) { $Ledger = Join-Path (Split-Path $PSScriptRoot -Parent) 'ledger.jsonl' }
+ # [IO.File] resolves relative paths against the process directory, not the PowerShell location: make both absolute.
+ $Dir = (Resolve-Path -LiteralPath $Dir).Path
+@@ -134,9 +139,25 @@
+ # Rows seen only on the skills.sh install chart drop 4: on 2026-11-29 all 7 such rows in the unseen top 12 were cloud-API
+ # promos or */superpowers mirrors (scored 0 by Codex/agy triage) and pushed first-hand posts down. Seen elsewhere too: no penalty.
+ $installOnly = 'skills.sh Trending'
++$feedbackState = Read-FeedbackState $Feedback
+ foreach ($row in $merged) {
+     $score = Get-OriginalScore $row.Title $(if ($row.Project) { $row.Project } else { $row.Url })
+     if (@($row.Sources | Where-Object { $_ -ne $installOnly }).Count -eq 0) { $score -= 4 }
++    $adjustment = 0
++    foreach ($source in $row.Sources) {
++        if ($source -and $feedbackState.Sources.ContainsKey($source)) {
++            $adjustment += $feedbackState.Sources[$source].adj
++        }
++    }
++    $adjustment = [math]::Max(-3, [math]::Min(3, $adjustment))
++    foreach ($key in $byKey[$row.Key].Keys) {
++        if ($feedbackState.Keys.ContainsKey($key) -and $feedbackState.Keys[$key].verdict -eq 'unwanted') {
++            $adjustment = -10
++            break
++        }
++    }
++    $score += $adjustment
++    $row | Add-Member -NotePropertyName Feedback -NotePropertyValue $adjustment
+     $row | Add-Member -NotePropertyName Score -NotePropertyValue $score -Force
+ }
+ $rows = @($merged | Sort-Object @{ Expression = 'Known'; Ascending = $true }, @{ Expression = 'Score'; Descending = $true }, @{ Expression = 'TimeUtc'; Descending = $true })
+
+exec
+"C:\\Users\\18316\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command 'powershell -NoProfile -ExecutionPolicy Bypass -File tools/test-feedback.ps1' in C:\Users\18316\Desktop\AAA
+exec
+"C:\\Users\\18316\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command 'powershell -NoProfile -ExecutionPolicy Bypass -File tools/test-discover.ps1' in C:\Users\18316\Desktop\AAA
+ succeeded in 1109ms:
+PASS feedback.ps1 appends one UTF-8 JSON row with key, verdict, sources and note
+PASS feedback.ps1 rejects a verdict outside useful/unwanted
+PASS feedback.ps1 without -Source copies Sources from the newest merged.json under -Runs
+PASS feedback.ps1 -Summary tallies per source, last verdict per key wins, adj clamped to -3..3
+PASS merge-leads adds a Feedback term from per-source verdicts and sinks an unwanted upstream
+PASS merge-leads with no feedback file keeps the old order and Feedback 0
+PASS feedback.ps1 and this test are ASCII
+all 7 checks passed
+
+ succeeded in 1912ms:
+PASS All sources emit the expected fields and include only [Since, Until)
+PASS Limit is per source and newest HF ties keep submission order
+PASS Each individual failed feed preserves both other feeds
+PASS All feeds failing raises a terminating error
+PASS Both empty and reversed windows raise a range error
+PASS UTF-8 JSON without a charset preserves a Chinese title
+PASS Interest takes two thirds of slots, keeps an unfiltered share, and leaves order by time
+PASS Shards: a source failing on rerun keeps its last shard, and the merge has no duplicates
+PASS A multi-day window with a large -Limit does not trip the parameter range
+PASS Scripts that must run on Windows PowerShell 5.1 stay ASCII
+PASS A second run into the same folder adds to the shards instead of replacing them
+PASS Ordinary HN pages stop at nbPages or the budget and survive a failed page
+PASS HF links HN paper and repo sightings under the project key and either ledger alias
+PASS GitHub Trending parses UTF-8, deduplicates periods by gained stars, and stays in the window
+PASS GitHub Trending ranks and deduplicates by stars per day across periods
+PASS skills.sh Trending parses initialSkills, deduplicates by source, keeps order, and stays in the window
+PASS skills.sh Trending survives escaped quotes, backslashes, brackets and unicode in names, and rejects rows without ids
+PASS Trendshift reads homepage JSON-LD, preserves rank order and window, and warns on empty data
+PASS merge-leads ranks rows seen only on skills.sh below others, but not when another source also saw the repo
+
+exec
+"C:\\Users\\18316\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command '$file = '"'tools/merge-leads.ps1'
+"'$lines = [IO.File]::ReadAllLines((Resolve-Path $file).Path)
+$feedbackParam = $lines | Where-Object { $_ -like '"'*[[]string] "'$Feedback =*'"' }
+if (@("'$feedbackParam).Count -ne 1) { throw '"'Feedback parameter not found' }
+"'$updated = foreach ($line in $lines) {
+    if ($line -eq $feedbackParam) { continue }
+    if ($line.StartsWith('"'    [string] "'$Topic ='"')) {
+        "'$line.Replace("'"'   # Chinese terms\", \"',   # Chinese terms\")
+        "'$feedbackParam.TrimEnd('"',')
+    } else { "'$line }
+}
+[IO.File]::WriteAllLines((Resolve-Path $file).Path, [string[]]$updated, [Text.UTF8Encoding]::new($false))
+git diff --stat -- tools/merge-leads.ps1
+git diff --check -- tools/merge-leads.ps1
+$PSVersionTable.PSVersion.ToString()
+foreach ($name in '"'feedback.ps1','feedback-state.ps1','merge-leads.ps1') {
+    if ([IO.File]::ReadAllBytes((Resolve-Path \"tools/"'$name").Path) | Where-Object { $_ -gt 127 }) { throw "Non-ASCII: $name" }
+}' in C:\Users\18316\Desktop\AAA
+ succeeded in 185ms:
+ tools/merge-leads.ps1 | 23 ++++++++++++++++++++++-
+ 1 file changed, 22 insertions(+), 1 deletion(-)
+5.1.26100.9818
+
+exec
+"C:\\Users\\18316\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command 'powershell -NoProfile -ExecutionPolicy Bypass -File tools/test-feedback.ps1' in C:\Users\18316\Desktop\AAA
+exec
+"C:\\Users\\18316\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command 'powershell -NoProfile -ExecutionPolicy Bypass -File tools/test-discover.ps1' in C:\Users\18316\Desktop\AAA
+ succeeded in 710ms:
+PASS feedback.ps1 appends one UTF-8 JSON row with key, verdict, sources and note
+PASS feedback.ps1 rejects a verdict outside useful/unwanted
+PASS feedback.ps1 without -Source copies Sources from the newest merged.json under -Runs
+PASS feedback.ps1 -Summary tallies per source, last verdict per key wins, adj clamped to -3..3
+PASS merge-leads adds a Feedback term from per-source verdicts and sinks an unwanted upstream
+PASS merge-leads with no feedback file keeps the old order and Feedback 0
+PASS feedback.ps1 and this test are ASCII
+all 7 checks passed
+
+ succeeded in 1455ms:
+PASS All sources emit the expected fields and include only [Since, Until)
+PASS Limit is per source and newest HF ties keep submission order
+PASS Each individual failed feed preserves both other feeds
+PASS All feeds failing raises a terminating error
+PASS Both empty and reversed windows raise a range error
+PASS UTF-8 JSON without a charset preserves a Chinese title
+PASS Interest takes two thirds of slots, keeps an unfiltered share, and leaves order by time
+PASS Shards: a source failing on rerun keeps its last shard, and the merge has no duplicates
+PASS A multi-day window with a large -Limit does not trip the parameter range
+PASS Scripts that must run on Windows PowerShell 5.1 stay ASCII
+PASS A second run into the same folder adds to the shards instead of replacing them
+PASS Ordinary HN pages stop at nbPages or the budget and survive a failed page
+PASS HF links HN paper and repo sightings under the project key and either ledger alias
+PASS GitHub Trending parses UTF-8, deduplicates periods by gained stars, and stays in the window
+PASS GitHub Trending ranks and deduplicates by stars per day across periods
+PASS skills.sh Trending parses initialSkills, deduplicates by source, keeps order, and stays in the window
+PASS skills.sh Trending survives escaped quotes, backslashes, brackets and unicode in names, and rejects rows without ids
+PASS Trendshift reads homepage JSON-LD, preserves rank order and window, and warns on empty data
+PASS merge-leads ranks rows seen only on skills.sh below others, but not when another source also saw the repo
+
+apply patch
+patch: completed
+C:\Users\18316\Desktop\AAA\experiments\personal-agent\build\feedback-codex.md
+diff --git a/experiments/personal-agent/build/feedback-codex.md b/experiments/personal-agent/build/feedback-codex.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..45c58cd25bb23d79cfe59c30a1e0980455ab975e
+--- /dev/null
++++ b/experiments/personal-agent/build/feedback-codex.md
+@@ -0,0 +1,20 @@
++# 用户反馈回流实现
++
++- `tools/feedback.ps1` 追加 UTF-8 无 BOM 的反馈 JSONL，按最近修改的 `merged.json` 补来源，并提供按来源汇总。
++- `tools/feedback-state.ps1` 供录入工具和排序共用汇总逻辑。同一 key 以文件里的最后一条为准，来源净票限幅到 -3 至 3。
++- `tools/merge-leads.ps1` 将来源权重计入 `Score`，并将 `Feedback` 写入合并结果。任一合并身份的最新反馈为 `unwanted` 时使用 -10。保留原有排序优先级和位置参数顺序。
++
++## Windows PowerShell 5.1 验收
++
++两条命令均退出 0。三个实现脚本均通过 ASCII 字节检查。
++
++- `powershell -NoProfile -ExecutionPolicy Bypass -File tools/test-feedback.ps1` 末行
++  `all 7 checks passed`
++- `powershell -NoProfile -ExecutionPolicy Bypass -File tools/test-discover.ps1` 末行
++  `PASS merge-leads ranks rows seen only on skills.sh below others, but not when another source also saw the repo`
++
++## 局限
++
++- 自动补来源依赖归档行的 `Key`。用合并行的其他身份链接反馈时，若归档中没有该链接对应的 `Key`，可显式传入 `-Source`。
++- 反馈按文件追加顺序覆盖。读取遇到损坏的 JSON 会报错，需要先修复该行。并发写入遇到文件占用时需要重试。
++- PowerShell 7 验收由主导另跑。
+diff --git a/tools/feedback-state.ps1 b/tools/feedback-state.ps1
+new file mode 100644
+index 0000000000000000000000000000000000000000..7ad42d85a4b6ac69178d5bbc6e027e49b211ca84
+--- /dev/null
++++ b/tools/feedback-state.ps1
+@@ -0,0 +1,25 @@
++# Shared feedback aggregation for feedback.ps1 and merge-leads.ps1. Keep ASCII.
++function Read-FeedbackState([string] $Path) {
++    $byKey = [Collections.Generic.Dictionary[string,object]]::new([StringComparer]::Ordinal)
++    $bySource = @{}
++    if ($Path -and (Test-Path -LiteralPath $Path -PathType Leaf)) {
++        $filePath = (Resolve-Path -LiteralPath $Path).Path
++        foreach ($line in [IO.File]::ReadLines($filePath, [Text.Encoding]::UTF8)) {
++            if (!$line.Trim()) { continue }
++            $record = $line | ConvertFrom-Json
++            $byKey[[string] $record.key] = $record
++        }
++    }
++    foreach ($record in $byKey.Values) {
++        foreach ($source in ($record.sources | Where-Object { $_ } | Sort-Object -Unique)) {
++            if (!$bySource.ContainsKey($source)) {
++                $bySource[$source] = [pscustomobject]@{ source = $source; useful = 0; unwanted = 0; adj = 0 }
++            }
++            $bySource[$source].($record.verdict)++
++        }
++    }
++    foreach ($summary in $bySource.Values) {
++        $summary.adj = [math]::Max(-3, [math]::Min(3, $summary.useful - $summary.unwanted))
++    }
++    @{ Keys = $byKey; Sources = $bySource }
++}
+diff --git a/tools/feedback.ps1 b/tools/feedback.ps1
+new file mode 100644
+index 0000000000000000000000000000000000000000..35092ca23519e70825ceda6ae89dba817ec1dfca
+--- /dev/null
++++ b/tools/feedback.ps1
+@@ -0,0 +1,55 @@
++# Append explicit user feedback or summarize it by source. Keep ASCII (PowerShell 5.1 and 7).
++#   ./tools/feedback.ps1 -Url <link> -Verdict useful|unwanted [-Source <names[]>] [-Note <text>] [-Path <jsonl>] [-Runs <dir>] [-Date yyyy-MM-dd]
++#   ./tools/feedback.ps1 -Summary [-Path <jsonl>]
++[CmdletBinding(DefaultParameterSetName = 'Append')]
++param(
++    [Parameter(Mandatory, ParameterSetName = 'Append')] [string] $Url,
++    [Parameter(Mandatory, ParameterSetName = 'Append')] [ValidateSet('useful', 'unwanted')] [string] $Verdict,
++    [Parameter(ParameterSetName = 'Append')] [AllowEmptyCollection()] [string[]] $Source,
++    [Parameter(ParameterSetName = 'Append')] [string] $Note = '',
++    [Parameter(ParameterSetName = 'Append')] [string] $Runs = (Join-Path $PSScriptRoot '../runs'),
++    [Parameter(ParameterSetName = 'Append')] [string] $Date,
++    [Parameter(Mandatory, ParameterSetName = 'Summary')] [switch] $Summary,
++    [string] $Path = (Join-Path $PSScriptRoot '../feedback.jsonl')
++)
++$ErrorActionPreference = 'Stop'
++. (Join-Path $PSScriptRoot 'feedback-state.ps1')
++
++if ($Summary) {
++    (Read-FeedbackState $Path).Sources.Values | Sort-Object source
++    return
++}
++
++. (Join-Path $PSScriptRoot 'lead-key.ps1')
++$key = Get-LeadKey $Url
++$culture = [Globalization.CultureInfo]::InvariantCulture
++if (!$PSBoundParameters.ContainsKey('Date')) {
++    $zone = [TimeZoneInfo]::FindSystemTimeZoneById('AUS Eastern Standard Time')
++    $Date = [TimeZoneInfo]::ConvertTimeFromUtc([datetime]::UtcNow, $zone).ToString('yyyy-MM-dd', $culture)
++}
++[void] [datetime]::ParseExact($Date, 'yyyy-MM-dd', $culture)
++
++if (!$PSBoundParameters.ContainsKey('Source')) {
++    $Source = @()
++    if (Test-Path -LiteralPath $Runs -PathType Container) {
++        $files = Get-ChildItem -LiteralPath $Runs -Directory | ForEach-Object {
++            Get-Item -LiteralPath (Join-Path $_.FullName 'merged.json') -ErrorAction SilentlyContinue
++        }
++        foreach ($file in ($files | Sort-Object LastWriteTimeUtc -Descending)) {
++            $merged = [IO.File]::ReadAllText($file.FullName, [Text.Encoding]::UTF8) | ConvertFrom-Json
++            $lead = $merged.leads | Where-Object { $_.Key -ceq $key } | Select-Object -First 1
++            if ($lead) {
++                $Source = @($lead.Sources | Where-Object { $_ })
++                break
++            }
++        }
++    }
++}
++
++$record = [ordered]@{
++    date = $Date; key = $key; url = $Url; verdict = $Verdict.ToLowerInvariant()
++    sources = @($Source | Where-Object { $_ } | Select-Object -Unique); note = $Note
++}
++$filePath = $ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($Path)
++$json = ConvertTo-Json -InputObject $record -Compress
++[IO.File]::AppendAllText($filePath, $json + [Environment]::NewLine, [Text.UTF8Encoding]::new($false))
+diff --git a/tools/merge-leads.ps1 b/tools/merge-leads.ps1
+index 82a5e02a7522c226e89821be919ceacdd97dba01..4799292a0479e3c0a3c31ae8bfa0de936efd8be1
+--- a/tools/merge-leads.ps1
++++ b/tools/merge-leads.ps1
+@@ -5,16 +5,21 @@
+ # Score favours author-original links and first-hand titles. 2026-11-27 blind test on 250 HN stories, 12-item budget,
+ # two judges who opened the pages: Score 15/15 points vs newest 10/11 vs HN points 9/8
+ # (experiments/rank-signal). Runs on PowerShell 5.1 and 7.
++# Feedback adds source adjustments (sum capped at +/-3), or -10 for an unwanted identity.
++# 2026-11-29 personal agent: inspired by Linger Dreaming, using only explicit report feedback to steer ranking.
++# Pass -Feedback '' to disable it.
+ [CmdletBinding()]
+ param(
+     [Parameter(Mandatory)] [string] $Dir,
+     [string] $Ledger = '',
++    [string] $Feedback = (Join-Path $PSScriptRoot '../feedback.jsonl'),
+     # Titles matching this get +2, others -2 (empty string turns it off). Added after the head-to-head showed
+     # off-topic Show HN repos (budget apps, games) filling the top 12.
+     [string] $Topic = '(?i)(?<![a-z0-9])(ai|llms?|gpt|chatgpt|openai|anthropic|deepseek|agents?|agentic|claude|codex|copilot|cursor|windsurf|antigravity|kiro|mcp|skills?|prompts?|rag|tokens?|inference|models?|gemini|qwen|llama|whisper|ollama|vibe[- ]?cod\w*|coding assistant)(?![a-z0-9])|\u6A21\u578B|\u667A\u80FD\u4F53|\u63D0\u793A\u8BCD|\u7F16\u7A0B'   # Chinese terms escaped: 5.1 reads BOM-less files as ANSI
+ )
+ $ErrorActionPreference = 'Stop'
+ . (Join-Path $PSScriptRoot 'lead-key.ps1')
++. (Join-Path $PSScriptRoot 'feedback-state.ps1')
+ if (!$Ledger) { $Ledger = Join-Path (Split-Path $PSScriptRoot -Parent) 'ledger.jsonl' }
+ # [IO.File] resolves relative paths against the process directory, not the PowerShell location: make both absolute.
+ $Dir = (Resolve-Path -LiteralPath $Dir).Path
+@@ -134,9 +139,25 @@
+ # Rows seen only on the skills.sh install chart drop 4: on 2026-11-29 all 7 such rows in the unseen top 12 were cloud-API
+ # promos or */superpowers mirrors (scored 0 by Codex/agy triage) and pushed first-hand posts down. Seen elsewhere too: no penalty.
+ $installOnly = 'skills.sh Trending'
++$feedbackState = Read-FeedbackState $Feedback
+ foreach ($row in $merged) {
+     $score = Get-OriginalScore $row.Title $(if ($row.Project) { $row.Project } else { $row.Url })
+     if (@($row.Sources | Where-Object { $_ -ne $installOnly }).Count -eq 0) { $score -= 4 }
++    $adjustment = 0
++    foreach ($source in $row.Sources) {
++        if ($source -and $feedbackState.Sources.ContainsKey($source)) {
++            $adjustment += $feedbackState.Sources[$source].adj
++        }
++    }
++    $adjustment = [math]::Max(-3, [math]::Min(3, $adjustment))
++    foreach ($key in $byKey[$row.Key].Keys) {
++        if ($feedbackState.Keys.ContainsKey($key) -and $feedbackState.Keys[$key].verdict -eq 'unwanted') {
++            $adjustment = -10
++            break
++        }
++    }
++    $score += $adjustment
++    $row | Add-Member -NotePropertyName Feedback -NotePropertyValue $adjustment
+     $row | Add-Member -NotePropertyName Score -NotePropertyValue $score -Force
+ }
+ $rows = @($merged | Sort-Object @{ Expression = 'Known'; Ascending = $true }, @{ Expression = 'Score'; Descending = $true }, @{ Expression = 'TimeUtc'; Descending = $true })
+
+codex
+已实现用户反馈回流。`feedback.ps1` 支持追加反馈和按来源汇总，`merge-leads.ps1` 将 `Feedback` 写入 `merged.json` 并计入 `Score`。两者共用新增的 `feedback-state.ps1`，以文件中每个 key 的最后一条反馈为准。原有排序优先级保持不变。
+
+Windows PowerShell 5.1 下，`test-feedback.ps1` 的 7 项检查全部通过，`test-discover.ps1` 也通过。两份测试文件均未修改，未提交 Git。PowerShell 7 待主导验收。
+
+自动补来源依赖归档中的 `Key`。如果反馈用的是同一合并条目的另一个身份链接，可以显式传入 `-Source`。测试输出末行和其他局限已记入 [feedback-codex.md](C:/Users/18316/Desktop/AAA/experiments/personal-agent/build/feedback-codex.md)。
+已实现用户反馈回流。`feedback.ps1` 支持追加反馈和按来源汇总，`merge-leads.ps1` 将 `Feedback` 写入 `merged.json` 并计入 `Score`。两者共用新增的 `feedback-state.ps1`，以文件中每个 key 的最后一条反馈为准。原有排序优先级保持不变。
+
+Windows PowerShell 5.1 下，`test-feedback.ps1` 的 7 项检查全部通过，`test-discover.ps1` 也通过。两份测试文件均未修改，未提交 Git。PowerShell 7 待主导验收。
+
+自动补来源依赖归档中的 `Key`。如果反馈用的是同一合并条目的另一个身份链接，可以显式传入 `-Source`。测试输出末行和其他局限已记入 [feedback-codex.md](C:/Users/18316/Desktop/AAA/experiments/personal-agent/build/feedback-codex.md)。
+tokens used
+25,285
+
