@@ -26,7 +26,7 @@
 ## 队列
 
 0. **写下一期日报时**：`runs/2026-11-29/merged.json` 已备好；两个新来源的条目（GitHub 趋势榜、skills.sh 趋势榜）要先打开仓库核实，skills.sh 上有跨账号刷量（多个 `*/superpowers` 仓库），跳过。日报 HTML 给链接加 `a:focus-visible` 样式（hallmark 审阅里唯一成立的一条，[记录](experiments/hallmark-report/REPORT.md)）。11 月 29 日可写进日报的本机证据：read-douyin 免登录读抖音、dispatch 验收防篡改实测、两轴审查与 AGENTS 改写两个不采用的对照，见[当日记录](runs/2026-11-29.md)。
-0. **复评 skills.sh 来源（攒满 3 天分片后）。** 11 月 29 日同源上限盲评两组同分，但 skills.sh 条目平均分最低（[记录](experiments/source-cap/RESULT.md)）。用同样方法复评，若仍最低就降权或只留账本没见过的仓库。
+0. **复评三个榜单来源（攒满 3 天分片后）。** 11 月 29 日 skills.sh 条目在盲评里平均最低、首日核实 7 条全是 0 分，已在 merge-leads 里给「只在 skills.sh 出现」的条目减 4（[记录](experiments/triage-1129/RESULT.md)）。降权后前 12 里 Trendshift 占 5 条，3 天后用同样的核实或盲评看 GitHub 趋势、Trendshift、skills.sh 的得分，再定是否继续调整。
 
 0. **二次元实验接着做（用户 11 月 27 日要用电脑，暂停）。** 断点与命令在 [anime RESULT](experiments/anime/RESULT.md) 文末：先评审第二轮调参的 128 张图，再训 LoRA 第二版（学习率 1e-4）并评测，最后做 SeedVR2 放大对比。GPU 一次只跑一件事。
 1. **每日先看新方向。** `./tools/discover.ps1 -Since <上面的截止> -Interest … -HNStories -Reddit -YouTube -GitHubTrending -SkillsTrending -Trendshift -OutDir runs/<日>`，再 `./tools/merge-leads.ps1 -Dir runs/<日>`，直接读 `merged.json` 前 12 条（账本未见过的在前，组内按 Score、时间；不要自己按 Score 重排）。用 `read-video.ps1` 读视频；派活提示词带防护前言（METHOD）。

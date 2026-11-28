@@ -1,5 +1,5 @@
 {
-  "mergedUtc": "2026-11-28T18:35:53.8102784+00:00",
+  "mergedUtc": "2026-11-28T18:48:22.5189513+00:00",
   "shards": [
     {
       "shard": "discover-github-trending.json",
@@ -107,98 +107,14 @@
       "Score": 5
     },
     {
-      "Key": "gh:beltsh/superpowers",
+      "Key": "gh:elementalsouls/claude-bughunter",
       "Known": false,
       "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "ai-video-generation (beltsh/superpowers) [28520 installs 24h, +19 more]",
-      "Url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
-      "Project": "https://github.com/beltsh/superpowers",
-      "Sources": [
-        "skills.sh Trending"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:uxpilot-ai/frontend-design-skill",
-      "Known": false,
-      "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "ui-design (uxpilot-ai/frontend-design-skill) [23617 installs 24h]",
-      "Url": "https://www.skills.sh/uxpilot-ai/frontend-design-skill/ui-design",
-      "Project": "https://github.com/uxpilot-ai/frontend-design-skill",
-      "Sources": [
-        "skills.sh Trending"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:designed-by-ai/skills",
-      "Known": false,
-      "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "design-mobile-apps (designed-by-ai/skills) [19139 installs 24h]",
-      "Url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
-      "Project": "https://github.com/designed-by-ai/skills",
-      "Sources": [
-        "skills.sh Trending"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:gencraft-labs/skills",
-      "Known": false,
-      "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "ai-image-generation (gencraft-labs/skills) [14634 installs 24h, +4 more]",
-      "Url": "https://www.skills.sh/gencraft-labs/skills/ai-image-generation",
-      "Project": "https://github.com/gencraft-labs/skills",
-      "Sources": [
-        "skills.sh Trending"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:firecrawl/firecrawl",
-      "Known": false,
-      "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "firecrawl/firecrawl: Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. [+717 stars today]",
-      "Url": "https://github.com/firecrawl/firecrawl",
-      "Project": "https://github.com/firecrawl/firecrawl",
+      "Title": "elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. [+1372 stars today]",
+      "Url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "Project": "https://github.com/elementalsouls/Claude-BugHunter",
       "Sources": [
         "GitHub Trending"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:qu-skills/superpowers",
-      "Known": false,
-      "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "ai-avatar-video (qu-skills/superpowers) [8871 installs 24h, +19 more]",
-      "Url": "https://www.skills.sh/qu-skills/superpowers/ai-avatar-video",
-      "Project": "https://github.com/qu-skills/superpowers",
-      "Sources": [
-        "skills.sh Trending"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:uxpilot-ai/user-interview-skill",
-      "Known": false,
-      "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "user-interview-guide (uxpilot-ai/user-interview-skill) [5864 installs 24h]",
-      "Url": "https://www.skills.sh/uxpilot-ai/user-interview-skill/user-interview-guide",
-      "Project": "https://github.com/uxpilot-ai/user-interview-skill",
-      "Sources": [
-        "skills.sh Trending"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:101-skills/superpowers",
-      "Known": false,
-      "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "ai-video-generation (101-skills/superpowers) [4713 installs 24h, +9 more]",
-      "Url": "https://www.skills.sh/101-skills/superpowers/ai-video-generation",
-      "Project": "https://github.com/101-skills/superpowers",
-      "Sources": [
-        "skills.sh Trending"
       ],
       "Score": 4
     },
@@ -215,36 +131,24 @@
       "Score": 4
     },
     {
-      "Key": "gh:elementalsouls/claude-bughunter",
+      "Key": "gh:firecrawl/firecrawl",
       "Known": false,
       "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. [+1372 stars today]",
-      "Url": "https://github.com/elementalsouls/Claude-BugHunter",
-      "Project": "https://github.com/elementalsouls/Claude-BugHunter",
+      "Title": "firecrawl/firecrawl: Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. [+717 stars today]",
+      "Url": "https://github.com/firecrawl/firecrawl",
+      "Project": "https://github.com/firecrawl/firecrawl",
       "Sources": [
         "GitHub Trending"
       ],
       "Score": 4
     },
     {
-      "Key": "gh:remotion-dev/skills",
-      "Known": false,
-      "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "remotion-best-practices (remotion-dev/skills) [8432 installs 24h, +13 more]",
-      "Url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
-      "Project": "https://github.com/remotion-dev/skills",
-      "Sources": [
-        "skills.sh Trending"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:clipy-recorder/clipy",
+      "Key": "gh:lefttosolve2/open-math-agents",
       "Known": false,
       "TimeUtc": "2026-11-28T18:04:50Z",
-      "Title": "clipy-recorder/clipy: The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it. [Trendshift #4]",
-      "Url": "https://trendshift.io/repositories/381120",
-      "Project": "https://github.com/clipy-recorder/clipy",
+      "Title": "lefttosolve2/open-math-agents: Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me) [Trendshift #6]",
+      "Url": "https://trendshift.io/repositories/382499",
+      "Project": "https://github.com/lefttosolve2/open-math-agents",
       "Sources": [
         "Trendshift"
       ],
@@ -263,12 +167,12 @@
       "Score": 4
     },
     {
-      "Key": "gh:lefttosolve2/open-math-agents",
+      "Key": "gh:clipy-recorder/clipy",
       "Known": false,
       "TimeUtc": "2026-11-28T18:04:50Z",
-      "Title": "lefttosolve2/open-math-agents: Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me) [Trendshift #6]",
-      "Url": "https://trendshift.io/repositories/382499",
-      "Project": "https://github.com/lefttosolve2/open-math-agents",
+      "Title": "clipy-recorder/clipy: The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it. [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/381120",
+      "Project": "https://github.com/clipy-recorder/clipy",
       "Sources": [
         "Trendshift"
       ],
@@ -637,14 +541,98 @@
       "Score": 1
     },
     {
-      "Key": "gh:sherlock-project/sherlock",
+      "Key": "gh:101-skills/superpowers",
       "Known": false,
       "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "sherlock-project/sherlock: Hunt down social media accounts by username across social networks [+23807 stars this month]",
-      "Url": "https://github.com/sherlock-project/sherlock",
-      "Project": "https://github.com/sherlock-project/sherlock",
+      "Title": "ai-video-generation (101-skills/superpowers) [4713 installs 24h, +9 more]",
+      "Url": "https://www.skills.sh/101-skills/superpowers/ai-video-generation",
+      "Project": "https://github.com/101-skills/superpowers",
       "Sources": [
-        "GitHub Trending"
+        "skills.sh Trending"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:uxpilot-ai/user-interview-skill",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "user-interview-guide (uxpilot-ai/user-interview-skill) [5864 installs 24h]",
+      "Url": "https://www.skills.sh/uxpilot-ai/user-interview-skill/user-interview-guide",
+      "Project": "https://github.com/uxpilot-ai/user-interview-skill",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:remotion-dev/skills",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "remotion-best-practices (remotion-dev/skills) [8432 installs 24h, +13 more]",
+      "Url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+      "Project": "https://github.com/remotion-dev/skills",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:qu-skills/superpowers",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "ai-avatar-video (qu-skills/superpowers) [8871 installs 24h, +19 more]",
+      "Url": "https://www.skills.sh/qu-skills/superpowers/ai-avatar-video",
+      "Project": "https://github.com/qu-skills/superpowers",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:gencraft-labs/skills",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "ai-image-generation (gencraft-labs/skills) [14634 installs 24h, +4 more]",
+      "Url": "https://www.skills.sh/gencraft-labs/skills/ai-image-generation",
+      "Project": "https://github.com/gencraft-labs/skills",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:uxpilot-ai/frontend-design-skill",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "ui-design (uxpilot-ai/frontend-design-skill) [23617 installs 24h]",
+      "Url": "https://www.skills.sh/uxpilot-ai/frontend-design-skill/ui-design",
+      "Project": "https://github.com/uxpilot-ai/frontend-design-skill",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:beltsh/superpowers",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "ai-video-generation (beltsh/superpowers) [28520 installs 24h, +19 more]",
+      "Url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+      "Project": "https://github.com/beltsh/superpowers",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:designed-by-ai/skills",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "design-mobile-apps (designed-by-ai/skills) [19139 installs 24h]",
+      "Url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+      "Project": "https://github.com/designed-by-ai/skills",
+      "Sources": [
+        "skills.sh Trending"
       ],
       "Score": 0
     },
@@ -661,24 +649,24 @@
       "Score": 0
     },
     {
-      "Key": "gh:reukix/reloc",
+      "Key": "gh:sherlock-project/sherlock",
       "Known": false,
-      "TimeUtc": "2026-11-28T18:04:50Z",
-      "Title": "Reukix/Reloc: iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA) [Trendshift #3]",
-      "Url": "https://trendshift.io/repositories/379705",
-      "Project": "https://github.com/Reukix/Reloc",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "sherlock-project/sherlock: Hunt down social media accounts by username across social networks [+23807 stars this month]",
+      "Url": "https://github.com/sherlock-project/sherlock",
+      "Project": "https://github.com/sherlock-project/sherlock",
       "Sources": [
-        "Trendshift"
+        "GitHub Trending"
       ],
       "Score": 0
     },
     {
-      "Key": "gh:pithings/unkernel",
+      "Key": "gh:anomalyco/opencode-rune",
       "Known": false,
       "TimeUtc": "2026-11-28T18:04:50Z",
-      "Title": "pithings/unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second. [Trendshift #2]",
-      "Url": "https://trendshift.io/repositories/360041",
-      "Project": "https://github.com/pithings/unkernel",
+      "Title": "anomalyco/opencode-rune: OpenCode (Rune) desktop client and embeddable Rune session crates [Trendshift #8]",
+      "Url": "https://trendshift.io/repositories/382447",
+      "Project": "https://github.com/anomalyco/opencode-rune",
       "Sources": [
         "Trendshift"
       ],
@@ -697,24 +685,12 @@
       "Score": 0
     },
     {
-      "Key": "gh:anomalyco/opencode-rune",
+      "Key": "gh:reukix/reloc",
       "Known": false,
       "TimeUtc": "2026-11-28T18:04:50Z",
-      "Title": "anomalyco/opencode-rune: OpenCode (Rune) desktop client and embeddable Rune session crates [Trendshift #8]",
-      "Url": "https://trendshift.io/repositories/382447",
-      "Project": "https://github.com/anomalyco/opencode-rune",
-      "Sources": [
-        "Trendshift"
-      ],
-      "Score": 0
-    },
-    {
-      "Key": "gh:trustno1-coder/victory-nvidia",
-      "Known": false,
-      "TimeUtc": "2026-11-28T18:04:50Z",
-      "Title": "trustno1-coder/VIctory-NVIDIA: VIctory (Xbox Series compatibility layer) made to draw everything on NVIDIA cards: no skipped draws on capped descriptor heaps, Series S interface plane, half-scale Series S at about 20-22 fps on an RTX 5070. Fork of VIctory-7900XTX. No game files. [Trendshift #1]",
-      "Url": "https://trendshift.io/repositories/380324",
-      "Project": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "Title": "Reukix/Reloc: iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA) [Trendshift #3]",
+      "Url": "https://trendshift.io/repositories/379705",
+      "Project": "https://github.com/Reukix/Reloc",
       "Sources": [
         "Trendshift"
       ],
@@ -727,6 +703,30 @@
       "Title": "gary23w/f-ck_data_brokers [Trendshift #12]",
       "Url": "https://trendshift.io/repositories/380888",
       "Project": "https://github.com/gary23w/f-ck_data_brokers",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:pithings/unkernel",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "pithings/unkernel: A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second. [Trendshift #2]",
+      "Url": "https://trendshift.io/repositories/360041",
+      "Project": "https://github.com/pithings/unkernel",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:trustno1-coder/victory-nvidia",
+      "Known": false,
+      "TimeUtc": "2026-11-28T18:04:50Z",
+      "Title": "trustno1-coder/VIctory-NVIDIA: VIctory (Xbox Series compatibility layer) made to draw everything on NVIDIA cards: no skipped draws on capped descriptor heaps, Series S interface plane, half-scale Series S at about 20-22 fps on an RTX 5070. Fork of VIctory-7900XTX. No game files. [Trendshift #1]",
+      "Url": "https://trendshift.io/repositories/380324",
+      "Project": "https://github.com/trustno1-coder/VIctory-NVIDIA",
       "Sources": [
         "Trendshift"
       ],
@@ -1093,14 +1093,14 @@
       "Score": 4
     },
     {
-      "Key": "gh:vercel-labs/agent-browser",
+      "Key": "gh:pingdotgg/t3code",
       "Known": true,
       "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "agent-browser (vercel-labs/agent-browser) [11995 installs 24h]",
-      "Url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
-      "Project": "https://github.com/vercel-labs/agent-browser",
+      "Title": "pingdotgg/t3code: The best way to control Claude Code, Codex and more from any computer or phone [+51428 stars this month]",
+      "Url": "https://github.com/pingdotgg/t3code",
+      "Project": "https://github.com/pingdotgg/t3code",
       "Sources": [
-        "skills.sh Trending"
+        "GitHub Trending"
       ],
       "Score": 4
     },
@@ -1111,42 +1111,6 @@
       "Title": "mvanhorn/last30days-skill: AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary [+5072 stars this week]",
       "Url": "https://github.com/mvanhorn/last30days-skill",
       "Project": "https://github.com/mvanhorn/last30days-skill",
-      "Sources": [
-        "GitHub Trending"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:flowkit-labs/skills",
-      "Known": true,
-      "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "website-builder (flowkit-labs/skills) [14807 installs 24h, +1 more]",
-      "Url": "https://www.skills.sh/flowkit-labs/skills/website-builder",
-      "Project": "https://github.com/flowkit-labs/skills",
-      "Sources": [
-        "skills.sh Trending"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:vercel-labs/skills",
-      "Known": true,
-      "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "find-skills (vercel-labs/skills) [12697 installs 24h]",
-      "Url": "https://www.skills.sh/vercel-labs/skills/find-skills",
-      "Project": "https://github.com/vercel-labs/skills",
-      "Sources": [
-        "skills.sh Trending"
-      ],
-      "Score": 4
-    },
-    {
-      "Key": "gh:pingdotgg/t3code",
-      "Known": true,
-      "TimeUtc": "2026-11-28T18:04:51Z",
-      "Title": "pingdotgg/t3code: The best way to control Claude Code, Codex and more from any computer or phone [+51428 stars this month]",
-      "Url": "https://github.com/pingdotgg/t3code",
-      "Project": "https://github.com/pingdotgg/t3code",
       "Sources": [
         "GitHub Trending"
       ],
@@ -1165,6 +1129,42 @@
       "Score": 1
     },
     {
+      "Key": "gh:flowkit-labs/skills",
+      "Known": true,
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "website-builder (flowkit-labs/skills) [14807 installs 24h, +1 more]",
+      "Url": "https://www.skills.sh/flowkit-labs/skills/website-builder",
+      "Project": "https://github.com/flowkit-labs/skills",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:vercel-labs/skills",
+      "Known": true,
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "find-skills (vercel-labs/skills) [12697 installs 24h]",
+      "Url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+      "Project": "https://github.com/vercel-labs/skills",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Score": 0
+    },
+    {
+      "Key": "gh:vercel-labs/agent-browser",
+      "Known": true,
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "agent-browser (vercel-labs/agent-browser) [11995 installs 24h]",
+      "Url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+      "Project": "https://github.com/vercel-labs/agent-browser",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Score": 0
+    },
+    {
       "Key": "gh:heygen-com/hyperframes",
       "Known": true,
       "TimeUtc": "2026-11-28T18:04:51Z",
@@ -1174,7 +1174,7 @@
       "Sources": [
         "skills.sh Trending"
       ],
-      "Score": 0
+      "Score": -4
     }
   ]
 }

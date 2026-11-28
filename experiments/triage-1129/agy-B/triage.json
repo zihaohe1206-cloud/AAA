@@ -1,0 +1,45 @@
+[
+  {
+    "url": "https://github.com/designed-by-ai/skills",
+    "source": "skills.sh",
+    "status": "rejected",
+    "score": 0,
+    "note": "Sleek (sleek.design) 付费移动 UI 设计 SaaS 的 REST API 封装技能（MIT，需 SLEEK_API_KEY）；与 AAA 检索/多 agent/日报无关且依赖付费服务，24h 近 2 万安装疑似商业引流，丢弃。"
+  },
+  {
+    "url": "https://github.com/gencraft-labs/skills",
+    "source": "skills.sh",
+    "status": "rejected",
+    "score": 0,
+    "note": "通过 runcomfy CLI 路由多款云端生图模型的封装技能（MIT）；AAA 已有本地 RTX ComfyUI 生图技能且不走付费云 API，24h 1.4 万安装疑似引流/刷量，丢弃。"
+  },
+  {
+    "url": "https://github.com/firecrawl/firecrawl",
+    "source": "GitHub",
+    "status": "parked",
+    "reopen": "核实 Firecrawl Alexandria 550+ 数据源的开源/免费边界后，评估是否接入 AAA 检索环节或写进日报",
+    "score": 2,
+    "note": "知名开源网页抓取与 Agent 知识基础设施（2024-04 创建，AGPL-3.0，200k+ stars），近期推出 Alexandria 统一接入 550+ 数据源与 MCP/CLI；直接对应 AAA 检索与日报选题，搁置待核实免费与自托管边界。"
+  },
+  {
+    "url": "https://github.com/qu-skills/superpowers",
+    "source": "skills.sh",
+    "status": "rejected",
+    "score": 0,
+    "note": "无许可证、蹭 obra/superpowers 命名的 inference.sh 云 API 技能镜像包（含 ai-avatar-video）；来历不明且属 skills.sh 刷量/镜像噪声，丢弃。"
+  },
+  {
+    "url": "https://github.com/uxpilot-ai/user-interview-skill",
+    "source": "skills.sh",
+    "status": "rejected",
+    "score": 0,
+    "note": "UX Pilot 发布的 1:1 用户访谈提纲生成与审计纯文本技能（Apache-2.0，有来历）；属产品/UX 调研领域，与 AAA 的检索、多 agent 派活和日报流程无关，丢弃。"
+  },
+  {
+    "url": "https://github.com/101-skills/superpowers",
+    "source": "skills.sh",
+    "status": "rejected",
+    "score": 0,
+    "note": "与 qu-skills/superpowers 同质的 inference.sh 云 API 技能镜像（MIT，含 ai-video-generation）；蹭 superpowers 命名且属 skills.sh 镜像/刷量噪声，丢弃。"
+  }
+]

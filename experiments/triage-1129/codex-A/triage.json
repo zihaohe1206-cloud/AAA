@@ -1,0 +1,8 @@
+[
+  {"url":"https://github.com/Maxteabag/turbotap","source":"HN","status":"read","score":1,"note":"Rust CLI 通过 Wi‑Fi 驱动实体 iPhone，仓库有源码、发布包和基准复现材料，可借鉴多 agent 操作工具的应用白名单和停止开关。"},
+  {"url":"https://github.com/Ri4dH/ramgod","source":"HN","status":"parked","reopen":"有可用的低内存 Apple Silicon Mac，或上游提供 Windows 支持后，用相同 GGUF 对照 llama.cpp。","score":1,"note":"从 SSD 流式加载 MoE 专家以运行超过内存容量的模型，作者公开了 A/B 脚本和两种模型的结果，可供本地推理选型参考，目前只支持 Apple Silicon。"},
+  {"url":"https://github.com/AlexJoom/herdr-space-groups","source":"HN","status":"read","score":1,"note":"Herdr 社区扩展给工作区加分组和置顶，公开了 JavaScript 源码、配置步骤和演示源文件，可为多 agent 会话视图借鉴持久化分组。"},
+  {"url":"https://github.com/code-forge-temple/agentic-signal","source":"HN","status":"read","score":2,"note":"节点编辑器可编排 Ollama 工作流，仓库有源码、版本发布和工作流模板，值得以后用离线输入比较其结构化输出与 AAA 采样到审阅的交接。"},
+  {"url":"https://github.com/beltsh/superpowers","source":"skills.sh","status":"rejected","score":0,"note":"ai-video-generation 是 inference.sh 云视频服务的 CLI 指南，公开了模型调用示例，榜单热度没有带来可用于 AAA 本地视频流程的新技术证据。"},
+  {"url":"https://github.com/uxpilot-ai/frontend-design-skill","source":"skills.sh","status":"rejected","score":0,"note":"ui-design 用 UX Pilot 托管画布生成设计再实现到代码，仓库有技能和实施指南，服务推广与安装量没有提供足以调整 AAA 离线日报制作的证据。"}
+]
