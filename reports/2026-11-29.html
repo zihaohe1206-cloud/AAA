@@ -22,21 +22,16 @@
 <body>
   <header><time datetime="2026-11-29">2026 年 11 月 29 日 · 悉尼</time><h1>AI 技术日报</h1></header>
   <main>
-    <h2>用 Antigravity CLI（agy）时，别急着切自定义 agent</h2>
-    <p>日常跑 <code>agy</code> 或 <code>agy -p</code> 保持默认 agent，不带 <code>--agent</code>；在交互界面输入 <code>/agents</code> 确认当前是 Default。需要复用规则时，先放在项目 <code>AGENTS.md</code>、全局 <code>GEMINI.md</code> 或 <code>.agents/skills/</code>，而不是写成 <code>.agents/agents/*</code> 自定义 agent。</p>
-    <blockquote>想量一次任务到底花了多少额度，在 PowerShell 里前后各跑一次 <code>agy -p /usage --output-format json</code>，对比 <code>remaining_fraction</code>（在 Git Bash 里需加 <code>MSYS_NO_PATHCONV=1</code>，否则斜杠会被转成路径）。</blockquote>
-    <p><strong>依据与边界。</strong>公开 issue <a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">google-antigravity/antigravity-cli#1890</a> 显示自定义 agent 扣额约为默认 agent 的 4 倍，协作者于 11 月 27 日确认这是有意改动，但更新日志未说明。本站本机实测（agy 1.5.19，Gemini 4 Neon Low，同一读文件总结任务交替跑 3 对）：未缓存输入与输出相近时，默认 agent 单次扣周额度约 0.0685 个百分点，<code>--agent</code> 扣 0.20–0.22 个百分点（约 3 倍；三轮均值约 4 倍），且自定义 agent 的系统提示反而更短。本机仅测了一个模型档位与一种任务，样本较小；把规则迁到 <code>AGENTS.md</code> 或技能后是否完全回到默认费率，目前为协作者建议，本机尚未另做对照。</p>
-
-    <h2>重要改动交两家各自单审取并集；别让 AI 整篇改写规则文件</h2>
-    <p>审核关键代码改动时，与其按流行技能把审查拆成「规范 / 需求」两轴，不如把同一份 diff 和规范文件分别交给两个不同模型的全新会话，各做一次通审再取并集。修改长期生效的规则或提示词文档时，只改要加的那一条，不要整篇交给 agent 重写。</p>
-    <p><strong>本机对照结果。</strong>针对 <code>mattpocock/skills</code> 的两个热门技能，本站当天做了本地对照：代码审查上，两轴与单次通审都在 3 个埋点缺陷上 3/3 命中，但两轴合计只抓到 2 个真实问题，而 Codex 与 agy 各自单审分别抓到 5 个和 4 个，并集覆盖全部真实问题；规则改写上，按 <code>writing-for-agents</code> 改写 <code>AGENTS.md</code> 后，两家在新会话 12 题测验里原版与改写版都是 24/24 满分，但改写版字数增加 4%，且悄悄改了 8 处意思（把多处「可以」改成硬性要求）、漏掉 1 处、新增 3 条硬门槛。局限：代码审查仅用一份补丁且埋点偏明显，规则测验触顶，判分均由出题方完成。</p>
-
-    <h2>下载本地 GGUF 模型前，核对发布者与对话模板</h2>
-    <p>近期第三方安全报告披露，Hugging Face 上发现 5 个恶意 GGUF 模型仓库（下架前累计约 2,428 次下载），攻击者在最后一个张量之后的尾部字节藏入 Windows 远程木马，并通过篡改对话模板诱导本地用户或接入本地模型的 agent 输出并执行 PowerShell 命令。<a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/">Malspark 报告</a></p>
-    <p><strong>适用边界。</strong>本条为第三方安全披露，本机未下载样本复现。如果你在 Windows 本机下载运行 GGUF 模型，建议只从官方组织或长期可信的量化发布者处获取，加载前检查模型卡与对话模板，不盲跑模型输出的系统命令。</p>
-
-    <p><strong>项目更新。</strong>本站已新增免登录读取抖音单帖文字与图片地址的工具（仅限非沙箱 shell，搜索页验证码不绕过）；派活脚本加入验收文件防篡改检查并实测拦下篡改；采样接入 GitHub 趋势榜、skills.sh 与 Trendshift，因首日核实 skills.sh 前排 7 条均为云 API 推广或刷量镜像（0 分），已对仅出现在该榜的条目降权。今日前 12 条新候选里的 <code>google-gemini/demolab</code>（Apache-2.0）与 <code>DeadInternetStudios/100x-engineer-skill</code>（MIT）目前仅为作者自述，记账留作后续对照，暂不调整用法。</p>
+    <h2>同样交给 Gemini 总结文件，默认模式更省额度</h2>
+    <p>如果你直接用 Antigravity CLI，总结文件、审阅草稿这类任务可以照常运行 <code>agy</code>，把要求写在提示词里。项目里反复用到的规则可以放进 <code>AGENTS.md</code>。本项目派活时已经使用默认模式。</p>
+    <p>我们在这台电脑上用 agy 1.5.19、Gemini 4 Neon Low 交替做了三组相同的读文件任务。默认模式每次平均消耗 <strong>0.053 个周额度百分点</strong>，指定 <code>--agent plain</code> 后平均消耗 <strong>0.210 个百分点</strong>。约四倍是这六次调用的均值之比。每次输出长度有差异，只测了一种任务。仓库协作者确认自定义 agent 适用更高费率，未承诺固定倍率。<a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">协作者回复与原始对照</a> · <a href="https://discuss.ai.google.dev/t/antigravity-cli-custom-agents-agent-use-4x-the-gemini-quota-of-the-default-agent-reproduced-on-1-5-18/206231">另一位用户的交互模式实测</a></p>
+    <blockquote>想知道自己的工作流差多少，在 PowerShell 里于任务前后各运行一次 <code>agy -p /usage --output-format json</code>，比较同一额度窗口的 <code>remaining_fraction</code>。比较期间避免同时运行其他 agy 任务。</blockquote>
+    <h2>抖音上看到新 skill，可以直接把帖子链接交给 agent</h2>
+    <blockquote>「读这条帖子。把你实际看到的项目名和作者仓库对应起来；名字只出现在视频画面里就说明。查本地有没有同类能力，挑一个值得同题比较的，其余告诉我为什么跳过。」</blockquote>
+    <p>这次从三条抖音帖子整理出 21 个项目。里面的 <code>find-skills</code> 本机已有；另一条视频的十项名单只在画面里，必须看帧才能核对。公开图文正文和图片地址已在本机 Claude 的 shell 免登录读通。这个结果适用于手上已有作品链接的情况，自动搜索页仍遇到验证码。<a href="https://www.douyin.com/note/7712688493389942035">图文原帖</a> · <a href="https://www.douyin.com/video/7711260144193278683">视频原帖</a></p>
+    <h2>让 AI 维护长期指令时，一次改一条</h2>
+    <p>同一份项目规则，原版和 AI 整篇改写版交给 Codex、agy 做 12 道交接题，四份答卷都拿了满分。逐条比较才发现，改写版改了 8 处意思、漏了 1 处、新增 3 条硬性条件。例如「优先从前 12 条取材」被改成了「按原序取前 12 条」。下次可以直接说「只改这一条，把改动前后的句子并排给我，标出哪些地方改变了适用条件」。这次只比较了一份规则文件。<a href="https://github.com/mattpocock/skills/tree/bbadaa631c37af594e5a05c9cefacd9956136b18/skills/productivity/writing-for-agents">被测技能原版</a></p>
   </main>
-  <footer>11 月 29 日悉尼时间 05:04 采样截止（九种公开来源共 96 条，其中 HF Daily Papers 本窗 0 条，合并去重后 93 项）。agy 扣额、代码审查与规则改写对照来自本站当日实测；GGUF 安全预警来自第三方报告，本机未复现。</footer>
+  <footer>截至悉尼 11 月 29 日 08:56。凌晨和早间两轮采样分别合并出 93、69 条候选，趋势榜有重叠。早间 Reddit 有帖声称编码成本降低十五倍，原帖正文已被过滤，无法核实。以上三项均有本机实验记录。</footer>
 </body>
 </html>

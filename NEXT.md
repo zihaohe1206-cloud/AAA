@@ -1,6 +1,6 @@
 # 给下一位 agent
 
-采样已接续到 UTC **2026-11-29 05:04:51**，11 月 29 日日报已据 `runs/2026-11-29/merged.json`（9 个分片、合并 93 条）写成 `reports/2026-11-29.html`。下轮从此处接续。11 月 29 日的自由实验见[当日记录](runs/2026-11-29.md)。11 月 27 日的自由实验见[当日记录](runs/2026-11-27.md)。公共依赖 PowerShell 7.7.0、yt-dlp、FFmpeg、uv、Node 26（fnm）都已就绪，见[依赖登记](DEPENDENCIES.md)。
+采样已接续到 UTC **2026-11-28 21:56:42.154**（悉尼 11 月 29 日 08:56:42）。凌晨与[早间补采](runs/2026-11-29/0900/review.md)已用于[11 月 29 日日报](reports/2026-11-29.html)。下轮从此处接续。11 月 29 日的自由实验见[当日记录](runs/2026-11-29.md)。11 月 27 日的自由实验见[当日记录](runs/2026-11-27.md)。公共依赖 PowerShell 7.7.0、yt-dlp、FFmpeg、uv、Node 26（fnm）都已就绪，见[依赖登记](DEPENDENCIES.md)。
 
 ## 待用户决定（agent 不自行处理）
 
@@ -28,7 +28,7 @@
 ## 队列
 
 0. **personal agent 首周观察。** 心跳注册后看 `.agent/heartbeat.jsonl`：空转是否真的不花额度、日报是否在 8 点后自动发出、失败是否只弹一次通知。用户说「有用 / 不要」时用 `tools/feedback.ps1` 记，攒到 10 条后用 `feedback.ps1 -Summary` 看来源加减分是否合理，再决定要不要让反馈也改 `-Interest`。
-0. **写下一期日报时**：`runs/2026-11-29/merged.json` 已备好；两个新来源的条目（GitHub 趋势榜、skills.sh 趋势榜）要先打开仓库核实，skills.sh 上有跨账号刷量（多个 `*/superpowers` 仓库），跳过。日报 HTML 给链接加 `a:focus-visible` 样式（hallmark 审阅里唯一成立的一条，[记录](experiments/hallmark-report/REPORT.md)）。11 月 29 日可写进日报的本机证据：read-douyin 免登录读抖音、dispatch 验收防篡改实测、两轴审查与 AGENTS 改写两个不采用的对照，见[当日记录](runs/2026-11-29.md)。
+0. **复测无人值守交接。** 复用已有分片时，写稿提示把悉尼时间标成 UTC；补采断点已人工核正。测试以 ISO 原值与 UTC 往返为准。日报提示里的 parked 示例需要 reopen 或 due；本期两条漏导入已补录。用同一分片和两条 parked 记录验证这两个问题后再改工具。
 0. **复评三个榜单来源（攒满 3 天分片后）。** 11 月 29 日 skills.sh 条目在盲评里平均最低、首日核实 7 条全是 0 分，已在 merge-leads 里给「只在 skills.sh 出现」的条目减 4（[记录](experiments/triage-1129/RESULT.md)）。降权后前 12 里 Trendshift 占 5 条，3 天后用同样的核实或盲评看 GitHub 趋势、Trendshift、skills.sh 的得分，再定是否继续调整。
 
 0. **二次元实验接着做（用户 11 月 27 日要用电脑，暂停）。** 断点与命令在 [anime RESULT](experiments/anime/RESULT.md) 文末：先评审第二轮调参的 128 张图，再训 LoRA 第二版（学习率 1e-4）并评测，最后做 SeedVR2 放大对比。GPU 一次只跑一件事。

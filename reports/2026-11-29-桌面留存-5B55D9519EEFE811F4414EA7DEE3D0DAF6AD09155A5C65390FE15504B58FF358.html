@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="aaa-daily-report" content="2026-11-29">
+  <title>AI 技术日报 · 2026 年 11 月 29 日</title>
+  <style>
+    :root { color-scheme: light; font: 17px/1.8 "Microsoft YaHei", system-ui, sans-serif; color: #172e32; background: #f4f5f0; }
+    body { max-width: 44rem; margin: auto; padding: clamp(20px, 5vw, 72px) 24px; }
+    header { border-bottom: 2px solid #275b53; padding-bottom: 1rem; }
+    h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.2; margin: .25em 0; }
+    h2 { font-size: 1.25rem; margin: 1.6em 0 .45em; }
+    p { margin: .55em 0; }
+    time, footer { color: #4d625f; font-size: .86rem; }
+    blockquote { margin: 1rem 0; border-left: 3px solid #357569; padding: .7rem 1rem; background: #e5eeea; }
+    a { color: #185b50; text-underline-offset: .16em; }
+    a:focus-visible { outline: 2px solid #185b50; outline-offset: 3px; }
+    footer { border-top: 1px solid #bac7c0; margin-top: 2rem; padding-top: .7rem; }
+  </style>
+</head>
+<body>
+  <header><time datetime="2026-11-29">2026 年 11 月 29 日 · 悉尼</time><h1>AI 技术日报</h1></header>
+  <main>
+    <h2>用 Antigravity CLI（agy）时，别急着切自定义 agent</h2>
+    <p>日常跑 <code>agy</code> 或 <code>agy -p</code> 保持默认 agent，不带 <code>--agent</code>；在交互界面输入 <code>/agents</code> 确认当前是 Default。需要复用规则时，先放在项目 <code>AGENTS.md</code>、全局 <code>GEMINI.md</code> 或 <code>.agents/skills/</code>，而不是写成 <code>.agents/agents/*</code> 自定义 agent。</p>
+    <blockquote>想量一次任务到底花了多少额度，在 PowerShell 里前后各跑一次 <code>agy -p /usage --output-format json</code>，对比 <code>remaining_fraction</code>（在 Git Bash 里需加 <code>MSYS_NO_PATHCONV=1</code>，否则斜杠会被转成路径）。</blockquote>
+    <p><strong>依据与边界。</strong>公开 issue <a href="https://github.com/google-antigravity/antigravity-cli/issues/1890">google-antigravity/antigravity-cli#1890</a> 显示自定义 agent 扣额约为默认 agent 的 4 倍，协作者于 11 月 27 日确认这是有意改动，但更新日志未说明。本站本机实测（agy 1.5.19，Gemini 4 Neon Low，同一读文件总结任务交替跑 3 对）：未缓存输入与输出相近时，默认 agent 单次扣周额度约 0.0685 个百分点，<code>--agent</code> 扣 0.20–0.22 个百分点（约 3 倍；三轮均值约 4 倍），且自定义 agent 的系统提示反而更短。本机仅测了一个模型档位与一种任务，样本较小；把规则迁到 <code>AGENTS.md</code> 或技能后是否完全回到默认费率，目前为协作者建议，本机尚未另做对照。</p>
+
+    <h2>重要改动交两家各自单审取并集；别让 AI 整篇改写规则文件</h2>
+    <p>审核关键代码改动时，与其按流行技能把审查拆成「规范 / 需求」两轴，不如把同一份 diff 和规范文件分别交给两个不同模型的全新会话，各做一次通审再取并集。修改长期生效的规则或提示词文档时，只改要加的那一条，不要整篇交给 agent 重写。</p>
+    <p><strong>本机对照结果。</strong>针对 <code>mattpocock/skills</code> 的两个热门技能，本站当天做了本地对照：代码审查上，两轴与单次通审都在 3 个埋点缺陷上 3/3 命中，但两轴合计只抓到 2 个真实问题，而 Codex 与 agy 各自单审分别抓到 5 个和 4 个，并集覆盖全部真实问题；规则改写上，按 <code>writing-for-agents</code> 改写 <code>AGENTS.md</code> 后，两家在新会话 12 题测验里原版与改写版都是 24/24 满分，但改写版字数增加 4%，且悄悄改了 8 处意思（把多处「可以」改成硬性要求）、漏掉 1 处、新增 3 条硬门槛。局限：代码审查仅用一份补丁且埋点偏明显，规则测验触顶，判分均由出题方完成。</p>
+
+    <h2>下载本地 GGUF 模型前，核对发布者与对话模板</h2>
+    <p>近期第三方安全报告披露，Hugging Face 上发现 5 个恶意 GGUF 模型仓库（下架前累计约 2,428 次下载），攻击者在最后一个张量之后的尾部字节藏入 Windows 远程木马，并通过篡改对话模板诱导本地用户或接入本地模型的 agent 输出并执行 PowerShell 命令。<a href="https://malspark.com/blog/malicious-gguf-models-hugging-face/">Malspark 报告</a></p>
+    <p><strong>适用边界。</strong>本条为第三方安全披露，本机未下载样本复现。如果你在 Windows 本机下载运行 GGUF 模型，建议只从官方组织或长期可信的量化发布者处获取，加载前检查模型卡与对话模板，不盲跑模型输出的系统命令。</p>
+
+    <p><strong>项目更新。</strong>本站已新增免登录读取抖音单帖文字与图片地址的工具（仅限非沙箱 shell，搜索页验证码不绕过）；派活脚本加入验收文件防篡改检查并实测拦下篡改；采样接入 GitHub 趋势榜、skills.sh 与 Trendshift，因首日核实 skills.sh 前排 7 条均为云 API 推广或刷量镜像（0 分），已对仅出现在该榜的条目降权。今日前 12 条新候选里的 <code>google-gemini/demolab</code>（Apache-2.0）与 <code>DeadInternetStudios/100x-engineer-skill</code>（MIT）目前仅为作者自述，记账留作后续对照，暂不调整用法。</p>
+  </main>
+  <footer>11 月 29 日悉尼时间 05:04 采样截止（九种公开来源共 96 条，其中 HF Daily Papers 本窗 0 条，合并去重后 93 项）。agy 扣额、代码审查与规则改写对照来自本站当日实测；GGUF 安全预警来自第三方报告，本机未复现。</footer>
+</body>
+</html>
