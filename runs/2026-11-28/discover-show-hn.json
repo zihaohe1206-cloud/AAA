@@ -1,0 +1,188 @@
+{
+  "source": "Show HN",
+  "since": "2026-11-26T22:00:18.0000000+00:00",
+  "until": "2026-11-28T06:22:53.0000000+00:00",
+  "fetchedUtc": "2026-11-28T06:23:18.7849361+00:00",
+  "interest": [
+    "agent",
+    "search",
+    "skill",
+    "benchmark",
+    "workflow",
+    "image",
+    "prompt",
+    "评测",
+    "提示词",
+    "检索"
+  ],
+  "leads": [
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T06:21:48Z",
+      "Title": "Show HN: Locus – A fast Windows database client built with Rust and GPUI",
+      "Url": "https://news.ycombinator.com/item?id=50675226",
+      "Project": "https://github.com/sao-coding/locus"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T06:12:54Z",
+      "Title": "Show HN: Sokak Lezzeti:Street Chef",
+      "Url": "https://news.ycombinator.com/item?id=50675185",
+      "Project": null
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T06:10:19Z",
+      "Title": "Show HN: SupplementDEX – Evidence-Based Dietary Supplements",
+      "Url": "https://news.ycombinator.com/item?id=50675175",
+      "Project": "https://www.supplementdex.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T06:03:11Z",
+      "Title": "Show HN: A web scraper for your AI agents",
+      "Url": "https://news.ycombinator.com/item?id=50675145",
+      "Project": "https://atlas-compiler.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T05:21:51Z",
+      "Title": "Show HN: Tidewall – A wallpaper that makes room for your windows (Mac, Windows)",
+      "Url": "https://news.ycombinator.com/item?id=50674969",
+      "Project": "https://github.com/Keshav-Madhav/tidewall"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T05:06:05Z",
+      "Title": "Show HN: WikiVectors – makes any LLM smarter",
+      "Url": "https://news.ycombinator.com/item?id=50674887",
+      "Project": "https://wikivectors.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T04:36:50Z",
+      "Title": "Show HN: Riffsheet – your coding agent breaks down a short video shot by shot",
+      "Url": "https://news.ycombinator.com/item?id=50674729",
+      "Project": "https://github.com/riffkit/riffsheet"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T03:52:18Z",
+      "Title": "Show HN: Mobile App Builder",
+      "Url": "https://news.ycombinator.com/item?id=50674470",
+      "Project": "https://iwantmy.app"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T03:35:45Z",
+      "Title": "Show HN: Our Build Studio – Track home builder upgrades and variation quotes",
+      "Url": "https://news.ycombinator.com/item?id=50674356",
+      "Project": "https://ourbuildstudio.com/app/demo"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T03:18:48Z",
+      "Title": "Show HN: Flokk Hunter – a browser stealth game about surveillance cameras",
+      "Url": "https://news.ycombinator.com/item?id=50674209",
+      "Project": "https://www.zeitgames.com/games/flokk-hunter"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-27T23:58:00Z",
+      "Title": "Show HN: OpenMessageBoard: a message board spec for people and AI agents",
+      "Url": "https://news.ycombinator.com/item?id=50672873",
+      "Project": null
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-27T20:29:33Z",
+      "Title": "Show HN: Sentinel, live monitoring tool for coding agent sabotage",
+      "Url": "https://news.ycombinator.com/item?id=50671343",
+      "Project": "https://github.com/run-llama/sentinel"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-27T19:58:45Z",
+      "Title": "Show HN: I gave my AI Agents Production backed Memory",
+      "Url": "https://news.ycombinator.com/item?id=50671006",
+      "Project": "https://usecodela.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-27T19:52:07Z",
+      "Title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck",
+      "Url": "https://news.ycombinator.com/item?id=50670940",
+      "Project": "https://www.clawdtime.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-27T18:20:28Z",
+      "Title": "Show HN: Flowmaps – the logic layer for agents and developers",
+      "Url": "https://news.ycombinator.com/item?id=50669993",
+      "Project": "https://flowmaps.ai/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-27T17:31:45Z",
+      "Title": "Show HN: Clam – Type plain English in Bash and an agent does it, no prefix",
+      "Url": "https://news.ycombinator.com/item?id=50669394",
+      "Project": "https://duy.run/clam"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-27T17:08:35Z",
+      "Title": "Show HN: Shandu 4.0 – Local sleek deep research agent that audits every citation",
+      "Url": "https://news.ycombinator.com/item?id=50669108",
+      "Project": "https://github.com/jolovicdev/shandu"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-27T16:01:15Z",
+      "Title": "Show HN: An MCP that searches X using your own Grokbot plan",
+      "Url": "https://news.ycombinator.com/item?id=50668372",
+      "Project": "https://github.com/marciob/grok-x-mcp"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-27T15:48:23Z",
+      "Title": "Show HN: Browser-CLI – coding agents in your own signed-in browser",
+      "Url": "https://news.ycombinator.com/item?id=50668235",
+      "Project": "https://github.com/phnx-labs/browser-cli"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-27T15:04:12Z",
+      "Title": "Show HN: AI agents can now call you",
+      "Url": "https://news.ycombinator.com/item?id=50667755",
+      "Project": "https://onair.io/blog/agents-can-call"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-27T15:00:00Z",
+      "Title": "Show HN: Kanvas – an open-source screen for your agents",
+      "Url": "https://news.ycombinator.com/item?id=50667702",
+      "Project": "https://github.com/open-kanvas/kanvas"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-27T14:48:13Z",
+      "Title": "Show HN: CoDesignFlo – Keep Figma in sync with the code your AI agents ship",
+      "Url": "https://news.ycombinator.com/item?id=50667572",
+      "Project": "https://github.com/orkestralai/codesignflo"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-27T14:05:56Z",
+      "Title": "Show HN: Permission Slips: only your prompt can issue coding-agent grants",
+      "Url": "https://news.ycombinator.com/item?id=50667091",
+      "Project": "https://github.com/kyisaiah47/permission-slips"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-27T13:12:37Z",
+      "Title": "Show HN: Reiji-Maigo – Zero-dep SQLite agent memory without vector DBs",
+      "Url": "https://news.ycombinator.com/item?id=50666547",
+      "Project": "https://github.com/zanex-dev/reiji-maigo"
+    }
+  ]
+}

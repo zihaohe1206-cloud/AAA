@@ -1,0 +1,188 @@
+{
+  "source": "Reddit",
+  "since": "2026-11-26T22:00:18.0000000+00:00",
+  "until": "2026-11-28T06:22:53.0000000+00:00",
+  "fetchedUtc": "2026-11-28T06:23:47.5006658+00:00",
+  "interest": [
+    "agent",
+    "search",
+    "skill",
+    "benchmark",
+    "workflow",
+    "image",
+    "prompt",
+    "评测",
+    "提示词",
+    "检索"
+  ],
+  "leads": [
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T02:01:59Z",
+      "Title": "Claude sabotages your ML research [r/LocalLLaMA 403]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y7aaod/",
+      "Project": "https://xxcancel.com/RealAstropulse/status/2126119408997466389"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T00:42:05Z",
+      "Title": "I stopped letting my coding agent sign off its own work. Open-source skill that splits QA into separate roles [r/ChatGPTCoding 2]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y78rb5/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T21:53:11Z",
+      "Title": "Anybody switch from Opus 5.5 Max to Google AI Ultra ($99)? How was the transition? [r/ClaudeCode 73]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y7550v/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T21:27:41Z",
+      "Title": "PSA: If you install the Claude browser extension, it can access all of your web history, website content, mouse position, keystroke logging, and is not protected by European consumer protections [r/ClaudeAI 185]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y74kwb/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T20:39:14Z",
+      "Title": "Claude isn’t just refusing ML work anymore. People are showing it will say yes, then quietly sabotage the training [r/ClaudeCode 2064]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T20:38:17Z",
+      "Title": "AMD-specific llama.cpp patch nearly doubles prefill/decode [r/LocalLLaMA 173]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y73gcc/",
+      "Project": "https://devnull.land/amd-specific-llama-cpp"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T17:09:12Z",
+      "Title": "54% faster generation by removing the Linux OS and llama.cpp [r/LocalLLaMA 286]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y6yfrt/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T17:08:35Z",
+      "Title": "Claude account access blocked and not restored [r/ClaudeCode 195]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y6yf7v/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T16:54:29Z",
+      "Title": "Started messing around out of curiosity. Now I am consumed with this project and it's starting to slowly come together. [r/ClaudeAI 349]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y6y26j/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T15:57:19Z",
+      "Title": "Custom linters are powerful [r/ChatGPTCoding 13]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y6wo0x/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T15:02:54Z",
+      "Title": "EU-built coding models as an API, beyond Mistral? [r/ChatGPTCoding 3]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y6vdnr/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T14:53:23Z",
+      "Title": "Is there even a point in using Sonnet 5.5? [r/ClaudeAI 239]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y6v5gw/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T14:38:01Z",
+      "Title": "MIT Professor Says After a Few Drinks, Anthropic Employees Start Talking About Overthrowing the Government and Taking Over the World [r/ClaudeCode 680]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y6usrh/",
+      "Project": "https://futurism.com/artificial-intelligence/mit-professor-anthropic-overthrowing-government"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T12:34:30Z",
+      "Title": "Do not use Claude for ML, including LLM or any kind of AI model work! [r/ClaudeCode 270]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y6s6ze/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T12:23:08Z",
+      "Title": "We have finally reached AGI level [r/ClaudeAI 636]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y6rzer/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T12:18:03Z",
+      "Title": "built an ai native app that translates all the major rural languages in bangladesh to standard bangla and vice versa, what more should i add? [r/ChatGPTCoding 3]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y6rw4b/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T11:58:48Z",
+      "Title": "sonnet 4.6 is LOWKEY the goat 🐐 [r/ClaudeAI 2151]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y6rja6/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T11:08:00Z",
+      "Title": "1 year of solo-building with AI left me with 30+ projects, 5 coding agents, worktree sprawl, and enterprise-level verification paralysis. How do I reset to a sane workflow? [r/ChatGPTCoding 11]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y6qp2v/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T10:17:58Z",
+      "Title": "Why do Claude and ChatGPT use rolling five hour windows instead of a monthly cap? [r/ChatGPTCoding 11]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y6pwbr/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T09:05:58Z",
+      "Title": "Claude Fable considers \"IP [copyright] reminders\" prompt injections and ignores them [r/ClaudeAI 429]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y6or6m/",
+      "Project": "https://x.com/blueemi99/status/2125982396075921701"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T08:33:51Z",
+      "Title": "Guys Haiku is totally great at coding too!!!!! [r/ClaudeCode 232]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y6o9l5/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T01:41:33Z",
+      "Title": "Nvidia halts chip shipments to South-East Asia amid US crackdown [r/LocalLLaMA 354]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y6h57r/",
+      "Project": "https://www.thenationalnews.com/future/technology/2026/11/26/nvidia-halts-chip-shipments-to-south-east-asia-amid-us-crackdown/"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-27T00:16:47Z",
+      "Title": "Inkling-2-Mini-Cyber Surgical 0.0065% weight edit for authorized cybersecurity research — MITRE-120 refusals 100→1, beats Qwen3.8-27B on CVE→CWE [r/LocalLLaMA 171]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y6flvh/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-26T23:41:56Z",
+      "Title": "My experience with Qwen_3.8_27B after two months of heavy usage [r/LocalLLaMA 291]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y6evzy/",
+      "Project": null
+    }
+  ]
+}

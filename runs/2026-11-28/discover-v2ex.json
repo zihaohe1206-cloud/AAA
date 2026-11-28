@@ -1,0 +1,90 @@
+{
+  "source": "V2EX",
+  "since": "2026-11-26T22:00:18.0000000+00:00",
+  "until": "2026-11-28T06:22:53.0000000+00:00",
+  "fetchedUtc": "2026-11-28T06:23:19.8222649+00:00",
+  "interest": [
+    "agent",
+    "search",
+    "skill",
+    "benchmark",
+    "workflow",
+    "image",
+    "prompt",
+    "评测",
+    "提示词",
+    "检索"
+  ],
+  "leads": [
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T06:12:45Z",
+      "Title": "做了一个 100% 本地的 Chrome 浏览记忆插件：关掉未读标签不怕忘，支持按正文关键词找回（无需账号）",
+      "Url": "https://www.v2ex.com/t/1260557",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T05:03:29Z",
+      "Title": "[开源] 受 Hermes 启发，做了个会记经验的 AI 浏览器插件",
+      "Url": "https://www.v2ex.com/t/1260543",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T04:43:16Z",
+      "Title": "一个可以在浏览器里撸猫的游戏，不用养猫也能吸猫 🐈",
+      "Url": "https://www.v2ex.com/t/1260539",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T04:22:50Z",
+      "Title": "因为忍受不了免费的机器翻译，开源了一款纯大模型浏览器双语对照插件",
+      "Url": "https://www.v2ex.com/t/1260537",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T04:08:11Z",
+      "Title": "给 Claude Code / DeepSeek Harness / Codex 接上 Google Trends，开源了个能查真实日搜量的工具",
+      "Url": "https://www.v2ex.com/t/1260534",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T03:34:04Z",
+      "Title": "做了个小工具，可以把一首歌拆成四轨",
+      "Url": "https://www.v2ex.com/t/1260529",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T03:17:27Z",
+      "Title": "受够锁机软件收费和冲动卸载，给安卓写了个免费无广的防冲动戒手机工具：涟漪（Ripple）",
+      "Url": "https://www.v2ex.com/t/1260525",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T03:15:08Z",
+      "Title": "受不了 UU 远程收费和 Sunshine 折腾，自己撸了个 Win → Mac 开源串流软件 nnStream",
+      "Url": "https://www.v2ex.com/t/1260524",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T02:16:41Z",
+      "Title": "[开源] 微子中枢 v0.6.3 更新：一键部署 AI 应用，新增 ComfyUI 绘画、AI 计费和多个 AI 提供方一键添加",
+      "Url": "https://www.v2ex.com/t/1260514",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T02:13:30Z",
+      "Title": "译哥 Poly：Mac 本机把视频换成另一种语言，并用原片音色配音（v 站用户送 10 个买断码）",
+      "Url": "https://www.v2ex.com/t/1260512",
+      "Project": null
+    }
+  ]
+}

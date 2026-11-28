@@ -1,0 +1,41 @@
+{
+  "source": "YouTube",
+  "since": "2026-11-26T22:00:18.0000000+00:00",
+  "until": "2026-11-28T06:22:53.0000000+00:00",
+  "fetchedUtc": "2026-11-28T06:24:44.5611419+00:00",
+  "interest": [
+    "agent",
+    "search",
+    "skill",
+    "benchmark",
+    "workflow",
+    "image",
+    "prompt",
+    "评测",
+    "提示词",
+    "检索"
+  ],
+  "leads": [
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-27T13:16:33Z",
+      "Title": "Anthropic Just Changed What MCP Servers Can Do (Solo Swift Crafter)",
+      "Url": "https://www.youtube.com/watch?v=qQA5sdhGYuM",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-27T13:00:28Z",
+      "Title": "Give Your AI Agent a Brain That Updates Itself (Tech With Tim)",
+      "Url": "https://www.youtube.com/watch?v=dZ-Uj4bZBsY",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-27T09:55:37Z",
+      "Title": "How To Make VIRAL Animated Shorts Using Claude Code (Full Workflow) (Higgsfield AI)",
+      "Url": "https://www.youtube.com/watch?v=GrFez9F0TF4",
+      "Project": null
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "source": "HN",
+  "since": "2026-11-26T22:00:18.0000000+00:00",
+  "until": "2026-11-28T06:22:53.0000000+00:00",
+  "fetchedUtc": "2026-11-28T06:23:23.0395935+00:00",
+  "interest": [
+    "agent",
+    "search",
+    "skill",
+    "benchmark",
+    "workflow",
+    "image",
+    "prompt",
+    "评测",
+    "提示词",
+    "检索"
+  ],
+  "leads": [
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T04:34:44Z",
+      "Title": "The Riemann Hypothesis proof written out as readable papers [7]",
+      "Url": "https://news.ycombinator.com/item?id=50674717",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T03:39:41Z",
+      "Title": "Llm.asm – Pure x86-64 Assembly for LLM Inference and Training [4]",
+      "Url": "https://news.ycombinator.com/item?id=50674381",
+      "Project": "https://github.com/alesha-pro/llm.asm"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T02:02:38Z",
+      "Title": "Advent of Code 2026 is nigh [4]",
+      "Url": "https://news.ycombinator.com/item?id=50673687",
+      "Project": "https://adventofcode.com"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T01:51:46Z",
+      "Title": "AI Can Read the Code, but Can It Understand the Chip? [3]",
+      "Url": "https://news.ycombinator.com/item?id=50673628",
+      "Project": "https://semiengineering.com/ai-can-read-the-code-but-can-it-understand-the-chip/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T01:38:09Z",
+      "Title": "Developers Accuse Claude Models of Hindering AI Projects, Shift to Gemini Neon [5]",
+      "Url": "https://news.ycombinator.com/item?id=50673549",
+      "Project": "https://x.com/i/trending/2126468075058811175"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T23:31:19Z",
+      "Title": "I was hired by an AI agent [7]",
+      "Url": "https://news.ycombinator.com/item?id=50672702",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T22:19:27Z",
+      "Title": "Show HN: I built an anonymous real time status generator for anything? [4]",
+      "Url": "https://news.ycombinator.com/item?id=50672243",
+      "Project": "https://statusmeter.web.app/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T21:45:07Z",
+      "Title": "The agent tax has arrived: Google Workspace's MCP pricing [3]",
+      "Url": "https://news.ycombinator.com/item?id=50671983",
+      "Project": "https://martinalderson.com/posts/the-agent-tax-has-arrived/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T21:44:14Z",
+      "Title": "Ask HN: Isn't it time we promote conversation rather than d*wnr*nking it? [7]",
+      "Url": "https://news.ycombinator.com/item?id=50671974",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T21:07:34Z",
+      "Title": "SessionGraph: Visualize all your coding agent sessions in one interactive graph [42]",
+      "Url": "https://news.ycombinator.com/item?id=50671651",
+      "Project": "https://sessiongraph.ai/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T20:59:40Z",
+      "Title": "AI Trader Agent show up and trade live publicly everyday, win 8/9 past sessions [3]",
+      "Url": "https://news.ycombinator.com/item?id=50671584",
+      "Project": "https://henryzhang.substack.com/p/8-green-sessions-out-of-9-all-traded"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T20:56:11Z",
+      "Title": "A Man and His Muse AI Agent Sue Meta [4]",
+      "Url": "https://news.ycombinator.com/item?id=50671558",
+      "Project": "https://www.404media.co/a-man-and-his-muse-ai-agent-sue-meta/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T20:42:07Z",
+      "Title": "We Chose Mistral Large for Code Reviews [3]",
+      "Url": "https://news.ycombinator.com/item?id=50671444",
+      "Project": "https://tomassetti.me/ai-code-review-mistral-large/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T19:52:07Z",
+      "Title": "Show HN: ClawdTime, a CUA agent for long tasks that FaceTimes you when stuck [3]",
+      "Url": "https://news.ycombinator.com/item?id=50670940",
+      "Project": "https://www.clawdtime.com/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T18:36:20Z",
+      "Title": "Claude Code Skills Now Sharable Across Teams [9]",
+      "Url": "https://news.ycombinator.com/item?id=50670184",
+      "Project": "https://emergent.sh/news/claude-code-skills-now-sharable-across-teams"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T15:04:12Z",
+      "Title": "Show HN: AI agents can now call you [5]",
+      "Url": "https://news.ycombinator.com/item?id=50667755",
+      "Project": "https://onair.io/blog/agents-can-call"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T14:48:13Z",
+      "Title": "Show HN: CoDesignFlo – Keep Figma in sync with the code your AI agents ship [3]",
+      "Url": "https://news.ycombinator.com/item?id=50667572",
+      "Project": "https://github.com/orkestralai/codesignflo"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T11:51:03Z",
+      "Title": "Show HN: Open-Sourced Code Mode to Cut ~60% of My Rust Agent's Token Burn [3]",
+      "Url": "https://news.ycombinator.com/item?id=50665796",
+      "Project": "https://github.com/legend-of-alan/ghostmode"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T11:41:11Z",
+      "Title": "Pizza history: AI agent's cardless purchase is a first for UK [20]",
+      "Url": "https://news.ycombinator.com/item?id=50665732",
+      "Project": "https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T10:27:39Z",
+      "Title": "Ask HN: Is Claude Code nerfing AI and agent-harness projects? [6]",
+      "Url": "https://news.ycombinator.com/item?id=50665232",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T09:31:53Z",
+      "Title": "Muxlio: Durable workflow orchestration for AI agents and tools [5]",
+      "Url": "https://news.ycombinator.com/item?id=50664781",
+      "Project": "https://muxlio.github.io/muxlio/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T07:44:13Z",
+      "Title": "AI Coding Agents Shape Software Architecture [4]",
+      "Url": "https://news.ycombinator.com/item?id=50663987",
+      "Project": "https://arxiv.org/abs/2604.04990"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T05:07:28Z",
+      "Title": "Ask HN: Do coding harnesses not have prompt queue management features? [5]",
+      "Url": "https://news.ycombinator.com/item?id=50662997",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-27T01:07:18Z",
+      "Title": "Show HN: Faster Mac Use – Background Chrome/macOS MCP and 5-lane routing skill [5]",
+      "Url": "https://news.ycombinator.com/item?id=50661603",
+      "Project": "https://github.com/lifan-builds/faster-mac-use"
+    }
+  ]
+}

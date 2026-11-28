@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="aaa-daily-report" content="2026-11-28">
+  <title>AI 技术日报 · 2026 年 11 月 28 日</title>
+  <style>
+    :root { color-scheme: light; font: 17px/1.8 "Microsoft YaHei", system-ui, sans-serif; color: #172e32; background: #f4f5f0; }
+    body { max-width: 44rem; margin: auto; padding: clamp(20px, 5vw, 72px) 24px; }
+    header { border-bottom: 2px solid #275b53; padding-bottom: 1rem; }
+    h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.2; margin: .25em 0; }
+    h2 { font-size: 1.25rem; margin: 1.6em 0 .45em; }
+    p { margin: .55em 0; }
+    time, footer { color: #4d625f; font-size: .86rem; }
+    blockquote { margin: 1rem 0; border-left: 3px solid #357569; padding: .7rem 1rem; background: #e5eeea; }
+    a { color: #185b50; text-underline-offset: .16em; }
+    footer { border-top: 1px solid #bac7c0; margin-top: 2rem; padding-top: .7rem; }
+  </style>
+</head>
+<body>
+  <header><time datetime="2026-11-28">2026 年 11 月 28 日 · 悉尼</time><h1>AI 技术日报</h1></header>
+  <main>
+    <h2>让 AI 写调研报告，交稿时问它两件事</h2>
+    <p>第一，哪些关键问题还没回答？第二，写出来的每句话，原文支持到什么程度？本站核对改写稿时发现，AI 有两处把“可以先试”改成了“先试”，给读者的建议更肯定了。</p>
+    <blockquote>请比较这几个工具能不能用于我的项目。先列出要查的问题：本机能否运行、需要什么账号、真实任务是否跑通过。交稿时，缺证据的项写“未核实”。再把原文和草稿交给另一个会话，让它逐句找出改了意思、漏掉限制、额外加了推论的地方，并给出对应原句。</blockquote>
+    <p><strong>为什么分两步？</strong>今天追到两个原作。DRBench Pro 的作者把每条评分标准对应到知识树中的一条关系，用来检查报告的覆盖范围；我们读取作者的原始数据，复算出 144 道题、24 个领域、44,102 条评分标准。Shandu 的审计器则对带数字引文标记的内容核对证据。本站先前的 8 份改写稿都没有这种标记，而已有逐句核对记录列出了 5 处问题。因此，审查这些稿子时，连没有引用的建议句也值得检查。Shandu 本轮只核对了源码，未运行整套工具。<a href="https://zjureal.com/DRBenchPro/">DRBench Pro 作者说明</a> · <a href="https://huggingface.co/papers/2611.34852">论文摘要</a> · <a href="https://github.com/jolovicdev/shandu/blob/04f1504b04368d8499ce0feaf3ed993ef2f1d83a/shandu/agents/auditor.py">Shandu 审计器源码</a></p>
+    <p>问题可以很少，但要写清边界。本站让两个 AI 评同一批 49 条视频字幕：事先列出哪些内容最多给 1 分、哪些给 0 分后，完全同分从 30 条升到 35 条，意见相反从 4 条降到 0 条。这个结果衡量评委一致程度，准确性还要看具体判例。</p>
+    <h2>本地生图：先改画面描述，再挑图放大</h2>
+    <p>给 agent 一句话后，让它先写清主体、构图、光线和必须保留的文字，再出小样。例如：“画一家雨夜茶馆，招牌写‘山海茶馆’。先给我两个构图，一个从街对面拍，一个从店门口拍；保留店名，再分别出图。”在本站 Z-Image Turbo 的 16 对同种子对照中，两位 AI 评委分别有 14 对和 15 对更偏好扩写版。这是本机这组题的结果，适合用来决定先试哪一步。</p>
+    <p><strong>项目更新。</strong>日报发布检查已用 25 种桌面和归档状态做测试，三种故意破坏都被发现。昨天日报提到的默认推理档也已更新：判断类任务用 low，写代码、审查、设计实验和多步排错用 medium；难以判断时用 medium。</p>
+  </main>
+  <footer>11 月 28 日悉尼时间 17:22 截止。六种公开来源共采样 107 条，合并后 104 项。生图、改写、字幕评分和发布检查来自本站前一日已完成的实验。</footer>
+</body>
+</html>

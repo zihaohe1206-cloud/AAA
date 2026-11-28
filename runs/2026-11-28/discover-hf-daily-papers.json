@@ -1,0 +1,174 @@
+{
+  "source": "HF Daily Papers",
+  "since": "2026-11-26T22:00:18.0000000+00:00",
+  "until": "2026-11-28T06:22:53.0000000+00:00",
+  "fetchedUtc": "2026-11-28T06:23:19.5893693+00:00",
+  "interest": [
+    "agent",
+    "search",
+    "skill",
+    "benchmark",
+    "workflow",
+    "image",
+    "prompt",
+    "评测",
+    "提示词",
+    "检索"
+  ],
+  "leads": [
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
+      "Url": "https://huggingface.co/papers/2611.34051",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
+      "Url": "https://huggingface.co/papers/2611.34232",
+      "Project": "https://github.com/OS-Copilot/OS-Omni"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+      "Url": "https://huggingface.co/papers/2611.34813",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
+      "Url": "https://huggingface.co/papers/2611.31619",
+      "Project": "https://github.com/therealram18/vernier"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "ProxyGenBench: Benchmarking Proxy-Guided Video Generation",
+      "Url": "https://huggingface.co/papers/2611.34457",
+      "Project": "https://github.com/2kxx/ProxyGenBench"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
+      "Url": "https://huggingface.co/papers/2611.34290",
+      "Project": "https://github.com/ghost233lism/StateWeaver"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "ShowNow: Fine-Grained Speculative Streaming for Responsive World Models",
+      "Url": "https://huggingface.co/papers/2611.34693",
+      "Project": "https://github.com/showlab/ShowNow"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
+      "Url": "https://huggingface.co/papers/2611.34852",
+      "Project": "https://github.com/ZJU-REAL/DRBenchPro"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "Boundary-Aware Policy Learning for Agent-Orchestrated Robot Manipulation",
+      "Url": "https://huggingface.co/papers/2611.32238",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "Revisiting LLMs as Context Engineers",
+      "Url": "https://huggingface.co/papers/2611.30494",
+      "Project": "https://github.com/costa-nus/LCEBench"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "When an AI agent makes a mistake in a database, what decides the damage?",
+      "Url": "https://huggingface.co/papers/2611.30483",
+      "Project": "https://github.com/libredb/agent-blast-radius"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "Guarding with Judgment: Learning to Intervene for Multimodal Safety",
+      "Url": "https://huggingface.co/papers/2611.28849",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "Generation as Reverse Encoding",
+      "Url": "https://huggingface.co/papers/2611.34782",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "Reading, Not Adapting: Unlocking Frozen Visual Knowledge for AI-Generated Image Detection",
+      "Url": "https://huggingface.co/papers/2611.34719",
+      "Project": "https://github.com/yunncheng/ReMoT"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "Damped Atomic Wave Integration Neurons (DAWIN): A Universal Primitive for Continuous-Time Spatiotemporal Learning",
+      "Url": "https://huggingface.co/papers/2611.30025",
+      "Project": "https://github.com/yumakemore/DAWIN"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "BiSAT: Bidirectionally Aligned Semantic-Acoustic Tokenization for Speech Language Models",
+      "Url": "https://huggingface.co/papers/2611.30723",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "Pretrained Tabular Features and the Measurement of Financial Proximity",
+      "Url": "https://huggingface.co/papers/2611.31491",
+      "Project": "https://github.com/marcusinthesky/free-foundations"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration",
+      "Url": "https://huggingface.co/papers/2611.32993",
+      "Project": "https://github.com/juntaoJianggavin/Radev"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "LayoutRecall: Preserving Appearance in Multi-Round 3D Layout-Controlled Image Editing",
+      "Url": "https://huggingface.co/papers/2611.33885",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "Markdown Is Not a Firewall: four coding agents, one rules file, four boundaries",
+      "Url": "https://huggingface.co/papers/2611.27112",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "InitFree-SfM: When Initialization-Free Bundle Adjustment meets Learned Structure-from-Motion",
+      "Url": "https://huggingface.co/papers/2611.31516",
+      "Project": "https://github.com/simonwebertum/initfree-sfm"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-27T00:00:00Z",
+      "Title": "So Many Ways to Multiply 3times3 Matrices: A Large Dataset of Rank-23 Schemes",
+      "Url": "https://huggingface.co/papers/2611.31155",
+      "Project": "https://github.com/dronperminov/rank23_3x3_dataset"
+    }
+  ]
+}
