@@ -49,8 +49,7 @@ exit 0
     Set-Content "$r/ledger.jsonl" ''
     Set-Content "$r/inbox.md" "# inbox`n`n- [x] old done`n- [ ] write a note about X`n- [ ] second task`n"
     git -C $r init -q; git -C $r -c user.name=t -c user.email=t@t add -A; git -C $r -c user.name=t -c user.email=t@t commit -q -m init
-    git -C $r config user.name t; git -C $r config user.email t@t
-    $r
+    $r   # no repo identity on purpose: this machine has no global one either, heartbeat must supply it
 }
 function Tick($r, [string] $Now, [string] $Agent = 'claude') {
     $global:LASTEXITCODE = 0
@@ -74,6 +73,7 @@ try {
     $files = @(git -C $r show --name-only --format= HEAD)
     Check 'inbox job completes' ($code -eq 0 -and $job.complete -and $job.result -eq 'fake done')
     Check 'inbox line is ticked with the result, the next one left open' ($inbox -match '- \[x\] write a note about X -- 2026-11-30 claude: fake done' -and $inbox -match '- \[ \] second task')
+    Check 'commit is authored as the agent' ((git -C $r log -1 --format='%an <%ae>') -eq 'Claude <claude@localhost>')
     Check 'commit holds only the job''s paths, not the concurrent edit' (($files -contains 'experiments-out.txt') -and ($files -contains 'inbox.md') -and ($files -notcontains 'unrelated.txt'))
     $call = @(Get-Content "$r/.agent/dispatch-calls.txt")[0]
     if ($env:HB_DEBUG) { Write-Host "  | call: $call" }
@@ -91,7 +91,7 @@ try {
     New-Item -ItemType Directory "$r/runs/2026-11-30" | Out-Null
     Set-Content "$r/runs/2026-11-30/merged.json" '{"leads":[]}'
     Set-Content "$r/runs/2026-11-30/discover-hn.json" '{"since":"2026-11-29T00:00:00Z","until":"2026-11-29T22:00:00Z"}'
-    git -C $r add -A; git -C $r commit -q -m "earlier sampling"   # committed before the job, like a morning sample
+    git -C $r add -A; git -C $r -c user.name=t -c user.email=t@t commit -q -m "earlier sampling"   # committed before the job, like a morning sample
     $code = Tick $r $morning
     $s = State $r '2026-11-30'
     $files = @(git -C $r show --name-only --format= HEAD)
@@ -140,7 +140,7 @@ $r = New-Repo
 try {
     New-Item -ItemType Directory "$r/runs/2026-11-30" | Out-Null
     Set-Content "$r/runs/2026-11-30/merged.json" '{"leads":[]}'
-    git -C $r add -A; git -C $r commit -q -m sample
+    git -C $r add -A; git -C $r -c user.name=t -c user.email=t@t commit -q -m sample
     $head = git -C $r rev-parse HEAD
     $env:FAKE_MODE = 'tamper'
     $c = Tick $r $morning

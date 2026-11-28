@@ -226,7 +226,9 @@ function Save-Commit([hashtable] $Job, [string] $Message) {
     $gone = @($paths | Where-Object { $exist -notcontains $_ })
     if ($exist) { & git @git add -A -- @exist; if ($LASTEXITCODE) { throw "git add failed ($LASTEXITCODE)" } }
     if ($gone) { & git @git rm -q --cached --ignore-unmatch -- @gone }
-    & git @git commit -q -m $Message -m "Agent: $($Job.agent) (unattended, tools/heartbeat.ps1)" -- @paths
+    # No global git identity on this machine; earlier commits carry the agent's name, e.g. Claude <claude@localhost>.
+    $name = (Get-Culture).TextInfo.ToTitleCase([string] $Job.agent)
+    & git @git -c "user.name=$name" -c "user.email=$($Job.agent)@localhost" commit -q -m $Message -m "Agent: $($Job.agent) (unattended, tools/heartbeat.ps1)" -- @paths
     if ($LASTEXITCODE) { throw "git commit failed ($LASTEXITCODE)" }
     $Job.commit = (& git @git rev-parse --short HEAD).Trim()
     $Job.committed = $paths
