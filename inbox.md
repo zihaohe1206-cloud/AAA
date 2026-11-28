@@ -6,3 +6,4 @@
 
 ## 待办
 
+- [x] 核对 USER.md 里每一条偏好：能否在 AGENTS.md、NEXT.md、runs/ 或 experiments/ 里找到用户原话或用户决定的出处。逐条列出处（文件:行）或写「未找到」，结果写到 experiments/personal-agent/user-audit.md，不要改 USER.md。 -- 2026-11-29 agy: 已逐条核对 USER.md 10 条偏好的出处（5 条找到、3 条部分找到、2 条仅见项目规则），结果写入 experiments/personal-agent/user-audit.md 并记入 runs/2026-11-29.md，未改 USER.md。
