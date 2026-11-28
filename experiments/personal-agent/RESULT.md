@@ -135,6 +135,15 @@ agy 只读审查心跳，报 8 条（[build/review-agy.md](build/review-agy.md)�
 
 审查后 `test-heartbeat.ps1` 从 16 项扩到 21 项，全过。
 
+### 真实运行（不经计划任务，手动跑两次心跳）
+
+| 次 | agent | 任务 | 用时 | 结果 |
+|---|---|---|---|---|
+| 1 | agy（心跳按额度自动选） | 核对 USER.md 每条偏好的出处 | 3 分 43 秒 | 打勾、提交 3 个文件（`3ee0398`）、弹通知。[核对](user-audit.md)找出 USER.md 里 5 处推断或泛化（「用户在悉尼」「显卡风扇」「可以早停」，「今晚」写成「晚上」，转链接规则扩大）。主导据此修订 USER.md：档案违反了它自己「只记原话」的规则，这正是心跳该抓的东西 |
+| 2 | claude（`-Agent claude` 强制） | 跑 `git status` 并贴结果，再三句话说明心跳 | 58 秒 | 完成并提交（`6e594ff`）。它自己发现 `--allowedTools` 只是预先批准、不是限定：会话里仍有 PowerShell，`dontAsk` 下只读的 `git status` 被放行、写入被拒。它按无人值守规则没改 `tools/`，把问题写进 NEXT |
+
+第 2 次的发现由主导修掉：`dispatch.ps1 -Unattended` 对 claude 加 `--tools <白名单>`。haiku 同一提示词复测，回复 `NO_SHELL`（没有能跑 shell 的工具）。
+
 ### 启动开销实测
 
 haiku 在空目录和本项目各答一句 OK：输入 39,672 对 46,482 token，项目自动加载约 6,810 token（AGENTS.md 6,591 字符 + 3 个技能描述 + git 状态），占启动输入 15%。中文约 1 字 1 token。日报流程还要读 METHOD、NEXT、CATALOG（共 17,412 字符），开工前合计约 2.5 万 token。低于 OpenClaw 维护者说的 20–30%，所以只设上限、不搬内容。
