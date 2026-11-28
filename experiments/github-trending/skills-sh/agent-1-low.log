@@ -1,0 +1,2 @@
+{"conversation_id":"8f3356f1-8732-4e00-b016-5210c7e6be47","status":"SUCCESS","response":"done\n","duration_seconds":254.6089784,"num_turns":1,"usage":{"input_tokens":70649,"output_tokens":11562,"thinking_tokens":3548,"cache_read_tokens":469151,"total_tokens":82211}}
+

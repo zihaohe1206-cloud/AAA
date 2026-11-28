@@ -7,7 +7,7 @@
 | [Agent Skills](https://agentskills.io/home) | 不同 agent 怎样发现同一个技能？ | 从 Remotion 官方文档的引用发现。规范中的 description 启发了本地检索实验。 |
 | [Microsoft Learn · PowerShell](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/sort-object?view=powershell-7.2) | 哪些采样参数在旧版 PowerShell 里可用？ | 11 月 25 日由采样报错查到命令参考，也从 PSScriptAnalyzer 仓库跟到规则表。旧版本链接可能跳到新版，须核对参数引入时间及本机命令。 |
 | [GitHub](https://github.com/) | 上游究竟改了什么？ | 通过文件提交和固定版本核对本机内容，也可反查贡献者的独立项目。 |
-| [抖音](https://www.douyin.com/) | 中文创作者如何操作、使用哪套提示词？ | 从已发现的作品追作者和被引用的创作者，或用新线索搜具体作品。注明索引文案、页面正文或实际视频。本站尚未验证可每日读取的抖音技术推荐流。 |
+| [抖音](https://www.douyin.com/) | 中文创作者如何操作、使用哪套提示词？ | 从已发现的作品追作者和被引用的创作者，或用新线索搜具体作品。注明索引文案、页面正文或实际视频。单帖可用 [read-douyin](tools/read-douyin.ps1) 免登录读标题、作者、正文和图片地址（2026-11-29，Claude shell）；搜索页对无头浏览器返回「验证码中间页」，按规则不绕过，作者主页链接也不在页面链接里，所以仍没有可每日读取的抖音推荐流，只能拿到链接后读。 |
 | [X 的 HN 投稿入口](https://news.ycombinator.com/from?site=x.com) | 其他开发者最近分享了哪些 X 作者或帖子？ | 先看提交链接，再对具体 status 用官方 oEmbed 核对署名和原帖日期。个人主页和转述按线索记录。这个入口受 HN 读者偏好影响，搭配作者官网。 |
 | [Hugging Face Daily Papers](https://huggingface.co/papers) | 哪些新方法公开了任务、数据或实现？ | 11 月 24 日找到 AutoPILOT，记录在本轮笔记。 |
 | [Show HN](https://news.ycombinator.com/show)、[V2EX 分享发现](https://www.v2ex.com/go/share) | 开发者最近做出了什么，复现时遇到什么？ | 已打开的中英文社区入口。下轮用作者原帖、演示或仓库验证。 |
@@ -22,6 +22,8 @@
 [发现脚本](tools/discover.ps1) 直接使用 [HN Search API](https://hn.algolia.com/api)、[HF Daily Papers](https://huggingface.co/papers) 和 [V2EX 创意作品](https://www.v2ex.com/go/create)。按源分别限量，输出时间、标题、原帖和可用的项目链接。HN 取窗口内的最新投稿；传 `-Interest` 时 HN 最多看窗口内 1000 条再按标题挑；HF 按入选时间筛选，同日沿用接口顺序；V2EX 能回看的范围取决于节点接口当前返回的列表。中断多日时应从网页归档或其他来源补读。抖音和 X 可独立轮换，不包含在这三个接口的条数里。
 
 11 月 27 日起加 `-YouTube` 开关（需 yt-dlp）：每个兴趣词用 YouTube“今天/本周”筛选搜索，再取精确上传时间按窗口截取，约每条 2–3 秒，PowerShell 7 与 5.1 都能跑。首测 6 条里打开 2 条，都追到账本里没有的原始资料（Vercel agent-desktop 仓库；Cursor/Fireworks 安全事件复盘和 Codex Action 提示注入链）。标题党多，要靠简介链接和 read-video 读内容判断。YouTube 用独立的 `-YouTubeQuery`（默认 claude code、codex cli、AI agent skills、MCP server）：拿 `search` 这类单个前缀词去搜会混进家庭视频。
+
+11 月 29 日起加 `-GitHubTrending` 开关：读 GitHub 官方趋势页的日、周、月三页（免登录 HTML），按「本期新增星数 / 期天数」去重和排序。依据：用户转来的三条抖音热榜帖子共 19 个仓库，现有采样事先一个都没采到；趋势月榜一页覆盖 10/19，周榜 1/19，日榜 0/19（[记录](experiments/github-trending/RESULT.md)）。趋势页是快照、没有历史，必须每天采样存分片。同日排除的替代：OSS Insight 趋势 API 官方标注自 2026-03 起数据不可用；Trendshift 首页可解析当日 25 条但无列表接口；skills.sh 的 `/trending` 页内嵌 600 条 `initialSkills` JSON、robots 允许抓取页面（禁止 `/api/`），可作为技能榜候选，还没接入，榜首有同仓库刷量迹象。
 
 11 月 27 日另加 `-HNStories`（HN 普通帖关键词检索，points≥3）和 `-Reddit`（[Arctic Shift](https://arctic-shift.photon-reddit.com/) 公共归档，默认 LocalLLaMA、ClaudeAI、ChatGPTCoding、ClaudeCode；字段里不能写 permalink，否则 400；连发会被限流，脚本间隔 1 秒）。Reddit 早期试跑（按最新截取）7 天 700 条、86 秒，实际只覆盖最后一天；现行做法是每版块平分名额、版块内按赞取、最多 20 页，同一 7 天窗输出 84 条（四版块各 21）、约 120 秒，GigaChat 4（232 赞）没进该周 LocalLLaMA 前 21，按日窗口会进。
 
