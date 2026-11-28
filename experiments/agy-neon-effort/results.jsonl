@@ -1,0 +1,10 @@
+{"effort":"low","rep":1,"seconds":60.0,"quota5hBefore":"100","quota5hAfter":"100","pass":30,"total":30,"fails":null}
+{"effort":"medium","rep":1,"seconds":104.0,"quota5hBefore":"100","quota5hAfter":"99","pass":30,"total":30,"fails":null}
+{"task":2,"effort":"low","rep":1,"outTokens":12480,"thinkTokens":5779,"seconds":113.0,"quota5hBefore":"99","quota5hAfter":"98","pass":56,"total":56,"fails":null}
+{"effort":"high","rep":1,"seconds":260.0,"quota5hBefore":"99","quota5hAfter":"94","pass":30,"total":30,"fails":null}
+{"task":2,"effort":"medium","rep":1,"outTokens":34317,"thinkTokens":24817,"seconds":273.0,"quota5hBefore":"99","quota5hAfter":"94","pass":56,"total":56,"fails":null}
+{"task":2,"effort":"high","rep":1,"outTokens":88721,"thinkTokens":63975,"seconds":720.0,"quota5hBefore":"99","quota5hAfter":"80","pass":56,"total":56,"fails":null}
+{"task":1,"effort":"xhigh","rep":1,"outTokens":64275,"thinkTokens":55896,"seconds":555.0,"quota5hBefore":"94","quota5hAfter":"77","pass":30,"total":30,"fails":null}
+{"task":2,"effort":"low","rep":2,"outTokens":13235,"thinkTokens":6264,"seconds":123.0,"quota5hBefore":"77","quota5hAfter":"76","pass":56,"total":56,"fails":null}
+{"task":2,"effort":"xhigh","rep":1,"outTokens":115635,"thinkTokens":93055,"seconds":995.0,"quota5hBefore":"99","quota5hAfter":"75","pass":56,"total":56,"fails":null}
+{"task":2,"effort":"low","rep":3,"outTokens":16758,"thinkTokens":6509,"seconds":150.0,"quota5hBefore":"76","quota5hAfter":"74","pass":56,"total":56,"fails":null}
