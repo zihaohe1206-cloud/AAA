@@ -28,6 +28,7 @@
 ## 队列
 
 0. **personal agent 首周观察。** 心跳注册后看 `.agent/heartbeat.jsonl`：空转是否真的不花额度、日报是否在 8 点后自动发出、失败是否只弹一次通知。用户说「有用 / 不要」时用 `tools/feedback.ps1` 记，攒到 10 条后用 `feedback.ps1 -Summary` 看来源加减分是否合理，再决定要不要让反馈也改 `-Interest`。
+0. **核实心跳的 Claude 工具白名单是否生效。** 11 月 29 日 inbox 冒烟测试中，被唤醒的 Claude 会话有 PowerShell 工具，而 `heartbeat.ps1` 传的 `-ClaudeTools` 只含 Read/Write/Edit/Glob/Grep/WebFetch/WebSearch（[记录](experiments/personal-agent/smoke-claude.md)）。查 `.agent/runs/2026-11-29-inbox-*/` 的 dispatch.jsonl 和 `dispatch.ps1` 是否把它转成 `--allowedTools` 或 `--tools`（只设 allowed 不会去掉其他工具）。要改 `tools/` 的话由有人值守的会话来做。
 0. **写下一期日报时**：`runs/2026-11-29/merged.json` 已备好；两个新来源的条目（GitHub 趋势榜、skills.sh 趋势榜）要先打开仓库核实，skills.sh 上有跨账号刷量（多个 `*/superpowers` 仓库），跳过。日报 HTML 给链接加 `a:focus-visible` 样式（hallmark 审阅里唯一成立的一条，[记录](experiments/hallmark-report/REPORT.md)）。11 月 29 日可写进日报的本机证据：read-douyin 免登录读抖音、dispatch 验收防篡改实测、两轴审查与 AGENTS 改写两个不采用的对照，见[当日记录](runs/2026-11-29.md)。
 0. **复评三个榜单来源（攒满 3 天分片后）。** 11 月 29 日 skills.sh 条目在盲评里平均最低、首日核实 7 条全是 0 分，已在 merge-leads 里给「只在 skills.sh 出现」的条目减 4（[记录](experiments/triage-1129/RESULT.md)）。降权后前 12 里 Trendshift 占 5 条，3 天后用同样的核实或盲评看 GitHub 趋势、Trendshift、skills.sh 的得分，再定是否继续调整。
 
