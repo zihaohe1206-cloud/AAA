@@ -15,7 +15,8 @@
     if (t.length > caption.length) caption = t;
   }
   const meta = document.querySelector('meta[name=description]');
-  const author = document.querySelector('[data-e2e=user-info]') || root.querySelector('[data-e2e=feed-video-nickname]');
+  // In the feed modal the page-level user-info can belong to the feed behind it; the modal's own nickname wins.
+  const author = root.querySelector('[data-e2e=feed-video-nickname]') || document.querySelector('[data-e2e=user-info]');
   const time = [...root.querySelectorAll('span')].map(s => s.innerText || '')
     .find(t => /\d{4}-\d{2}-\d{2} \d{2}:\d{2}/.test(t) && t.length < 40);
   return {

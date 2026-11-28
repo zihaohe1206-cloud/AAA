@@ -1,0 +1,1 @@
+std-codex/, spec-agy/, single-codex/, single-agy/ each held copies of review.patch, SPEC.md and ctx/ (AGENTS.md and METHOD.md as of bbad8e8). Copies removed after the run; review.patch and SPEC.md are in this folder, AGENTS/METHOD at commit bbad8e8.
