@@ -1,0 +1,5 @@
+["git","--no-pager","-C","review-repo","show","--no-ext-diff","--no-textconv","--no-color","--output=C:\\Users\\18316\\Desktop\\AAA\\experiments\\ocr-trial\\ocr-out\\4.patch","dfbe813991923788ef5f39fb07939bb8564f219f","--","tools/test-discover.ps1"]
+25.5 ms, exit 0
+--- stdout ---
+
+--- stderr ---

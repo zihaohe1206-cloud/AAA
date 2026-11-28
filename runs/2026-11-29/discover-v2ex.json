@@ -1,0 +1,83 @@
+{
+  "source": "V2EX",
+  "since": "2026-11-28T06:22:53.0000000+00:00",
+  "until": "2026-11-28T18:04:51.9703250+00:00",
+  "fetchedUtc": "2026-11-28T18:04:53.3263412+00:00",
+  "interest": [
+    "agent",
+    "skill",
+    "claude",
+    "codex",
+    "mcp",
+    "gemini",
+    "antigravity",
+    "research",
+    "review",
+    "video"
+  ],
+  "leads": [
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T17:49:33Z",
+      "Title": "做了个 MAGI-2 视频生成网站，支持文字、图片和参考素材生成视频",
+      "Url": "https://www.v2ex.com/t/1260650",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T17:19:50Z",
+      "Title": "做了个工具，出门后也能用手机接着处理 Codex、Claude Code、DSH 和 Antigravity 的任务",
+      "Url": "https://www.v2ex.com/t/1260649",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T16:14:45Z",
+      "Title": "Find Words When One Clue Is Too Many - 5letterwords.dev",
+      "Url": "https://www.v2ex.com/t/1260646",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T14:35:56Z",
+      "Title": "开源了一款 Android 原生双引擎输入法 TypeFree v3.9.3：C++ librime + 独立进程端侧离线语音/Qwen 润色 + BYOK",
+      "Url": "https://www.v2ex.com/t/1260635",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T12:27:40Z",
+      "Title": "做了一个本地优先的稍后阅读工具「惜阅」：浏览器 SQLite 离线同步 + 网页直接划线",
+      "Url": "https://www.v2ex.com/t/1260613",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T10:56:59Z",
+      "Title": "一个有多种功能，支持插件的快速启动器，RUST 编写，内存占用很少",
+      "Url": "https://www.v2ex.com/t/1260597",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T09:15:46Z",
+      "Title": "用纯原生 HTML/CSS/JS 做了一个免费无广告的「猫咪数独」逻辑解谜网页游戏（310 关唯一解 + 15 只手绘猫）",
+      "Url": "https://www.v2ex.com/t/1260587",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T08:36:18Z",
+      "Title": "分享一个开源磁盘清理、文件搜索工具",
+      "Url": "https://www.v2ex.com/t/1260583",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-11-28T07:19:53Z",
+      "Title": "分享一个磁盘清理工具-黑五限时免费！",
+      "Url": "https://www.v2ex.com/t/1260569",
+      "Project": null
+    }
+  ]
+}

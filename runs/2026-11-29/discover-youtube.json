@@ -1,0 +1,90 @@
+{
+  "source": "YouTube",
+  "since": "2026-11-28T06:22:53.0000000+00:00",
+  "until": "2026-11-28T18:04:51.9703250+00:00",
+  "fetchedUtc": "2026-11-28T18:05:44.5194822+00:00",
+  "interest": [
+    "agent",
+    "skill",
+    "claude",
+    "codex",
+    "mcp",
+    "gemini",
+    "antigravity",
+    "research",
+    "review",
+    "video"
+  ],
+  "leads": [
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-28T17:50:28Z",
+      "Title": " Chrome DevTools MCP | AI Can Now Debug Your Web Applications! (Java Techie)",
+      "Url": "https://www.youtube.com/watch?v=pQsPvq-UEGk",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-28T17:08:14Z",
+      "Title": "Black Friday Ads on Autopilot: Dreamina CLI �� Codex Tutorial (AI Product Photos & Videos) (MATLAB TECH)",
+      "Url": "https://www.youtube.com/watch?v=PmC2rzXKtrI",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-28T15:06:31Z",
+      "Title": "AI Agents Explained for Beginners (And How to Build One) (Roboverse)",
+      "Url": "https://www.youtube.com/watch?v=YwST-4bQzGk",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-28T14:00:29Z",
+      "Title": "94% Fewer Tokens? I Tested Gortex With Claude Code (Better Stack)",
+      "Url": "https://www.youtube.com/watch?v=6qQN_xW_0rc",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-28T13:00:19Z",
+      "Title": "MCP Servers Explained for Beginners (AI basics for devs) (Internet Made Coder)",
+      "Url": "https://www.youtube.com/watch?v=hAHdf8aN4Yw",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-28T12:00:17Z",
+      "Title": "I Stopped Turning Everything Into a Claude Agent.  Here's What I Do Now. (Cal Hyslop)",
+      "Url": "https://www.youtube.com/watch?v=DN70-bxC-sw",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-28T11:43:53Z",
+      "Title": "How to Build a Website with Claude Code to Make Money (Easy AI Coding)",
+      "Url": "https://www.youtube.com/watch?v=Kb5wU8IWXF4",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-28T09:17:14Z",
+      "Title": "Translate Games with Claude Code & Codex CLI in Translator++ (Dreamsavior)",
+      "Url": "https://www.youtube.com/watch?v=ijGbjumX9xA",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-28T09:00:05Z",
+      "Title": "Claude Code Agent Swarms are WILD! (Julian Goldie SEO)",
+      "Url": "https://www.youtube.com/watch?v=II13y6BcmF8",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-28T07:18:03Z",
+      "Title": "AI Agents: All You Need to Know (Setup, Uses, Risks) (Adjusted Films)",
+      "Url": "https://www.youtube.com/watch?v=jg9Lh3RK640",
+      "Project": null
+    }
+  ]
+}

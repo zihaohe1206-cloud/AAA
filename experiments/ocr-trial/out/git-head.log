@@ -1,0 +1,7 @@
+["git","--no-pager","-C","review-repo","rev-parse","HEAD","HEAD^"]
+26.8 ms, exit 0
+--- stdout ---
+dfbe813991923788ef5f39fb07939bb8564f219f
+750533ff894a4cee12bfd219e5a6e12d9093a1a6
+
+--- stderr ---

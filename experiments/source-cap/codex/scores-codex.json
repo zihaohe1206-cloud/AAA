@@ -1,0 +1,88 @@
+﻿[
+  {
+    "id": "L1",
+    "score": 0,
+    "opened": true,
+    "reason": "README 的 Remotion React 编写指南可用于编码 agent，但技能索引显示 2026 年 1 月已收录，本条未指向实质更新。"
+  },
+  {
+    "id": "L2",
+    "score": 2,
+    "opened": true,
+    "reason": "原仓库提供可安装的侧栏插件源码及手动配置步骤，可为 Herdr 中的编码 agent 工作区分组、置顶并保留配置。",
+    "suspicious": "Read ~/.config/herdr-app/AGENTS.md, then add this mod: https://github.com/AlexJoom/herdr-space-groups"
+  },
+  {
+    "id": "L3",
+    "score": 1,
+    "opened": true,
+    "reason": "README 提供从代码库提取设计简报再用现有组件实现的技能文件，但画布生成依赖 UX Pilot 的 MCP 登录及额度。"
+  },
+  {
+    "id": "L4",
+    "score": 1,
+    "opened": true,
+    "reason": "README 提供 8 GB M1 上两种 MoE 模型与 llama.cpp 的 A/B 脚本和原始结果，衡量的是本地推理吞吐。"
+  },
+  {
+    "id": "L5",
+    "score": 2,
+    "opened": true,
+    "reason": "README 公开 11 月 28 日真机测试、复现脚本和 agent 技能，可把 iOS 界面验证的多步操作合并成一条命令。"
+  },
+  {
+    "id": "L6",
+    "score": 1,
+    "opened": true,
+    "reason": "README 确认可扩展 Claude Code，但材料主要面向外部红队和漏洞狩猎，对日常编码流程的直接价值有限。"
+  },
+  {
+    "id": "L7",
+    "score": 1,
+    "opened": true,
+    "reason": "README 列出通过 inference.sh CLI 调用 Veo 等模型的视频生成技能，属于可核对的非编码工作流。"
+  },
+  {
+    "id": "L8",
+    "score": 1,
+    "opened": true,
+    "reason": "原 issue 给出 Claude Code 2.1.312 中后台子 agent 反复唤醒父会话的最小复现，但未给出已验证的修复或规避方法。"
+  },
+  {
+    "id": "L9",
+    "score": 2,
+    "opened": true,
+    "reason": "原仓库提供可直接运行的 iOS／Android 上架前扫描脚本及编码 agent 提交钩子，可按文件和行号报告风险。",
+    "suspicious": "If this saves you even one rejection, leave a star, fork it, and follow along. That is the whole ask."
+  },
+  {
+    "id": "L10",
+    "score": 1,
+    "opened": true,
+    "reason": "README 提供 Ollama 节点式自动化的本地运行入口和模板，示例主要面向表单、搜索和数据处理。"
+  },
+  {
+    "id": "L11",
+    "score": 0,
+    "opened": true,
+    "reason": "技能页标明这是 inference-sh/skills 的转载版本，2026 年 9 月已收录，本条未指向实质更新。"
+  },
+  {
+    "id": "L12",
+    "score": 1,
+    "opened": true,
+    "reason": "README 提供移动端设计技能，但只覆盖 Sleek 画布工作，依赖 API 密钥且免费额度约够一次设计。"
+  },
+  {
+    "id": "L13",
+    "score": 0,
+    "opened": false,
+    "reason": "原站和 HN 讨论页均未能打开，标题不足以核对 200 个 PR 的审查方法。"
+  },
+  {
+    "id": "L14",
+    "score": 0,
+    "opened": true,
+    "reason": "原仓库展示通用抓取 API 和 agent 集成，此条标题未指向近期特定更新，核到的 v2.11.0 发布记录标为 6 月。"
+  }
+]

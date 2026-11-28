@@ -1,0 +1,104 @@
+{
+  "source": "GitHub Trending",
+  "since": "2026-11-28T06:22:53.0000000+00:00",
+  "until": "2026-11-28T18:04:51.9703250+00:00",
+  "fetchedUtc": "2026-11-28T18:05:48.8511679+00:00",
+  "interest": [
+    "agent",
+    "skill",
+    "claude",
+    "codex",
+    "mcp",
+    "gemini",
+    "antigravity",
+    "research",
+    "review",
+    "video"
+  ],
+  "leads": [
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "pingdotgg/t3code: The best way to control Claude Code, Codex and more from any computer or phone [+51428 stars this month]",
+      "Url": "https://github.com/pingdotgg/t3code",
+      "Project": "https://github.com/pingdotgg/t3code"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. [+1372 stars today]",
+      "Url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "Project": "https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "cloudflare/security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings [+30171 stars this month]",
+      "Url": "https://github.com/cloudflare/security-audit-skill",
+      "Project": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "pbakaus/impeccable: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. [+28497 stars this month]",
+      "Url": "https://github.com/pbakaus/impeccable",
+      "Project": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "mjmirza/app-store-compliance: Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents. [+907 stars today]",
+      "Url": "https://github.com/mjmirza/app-store-compliance",
+      "Project": "https://github.com/mjmirza/app-store-compliance"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "Nutlope/hallmark: Anti-AI-slop design skill for Claude Code, Cursor, and Codex. [+24421 stars this month]",
+      "Url": "https://github.com/Nutlope/hallmark",
+      "Project": "https://github.com/Nutlope/hallmark"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "obra/superpowers: An agentic skills framework & software development methodology that works. [+809 stars today]",
+      "Url": "https://github.com/obra/superpowers",
+      "Project": "https://github.com/obra/superpowers"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "sherlock-project/sherlock: Hunt down social media accounts by username across social networks [+23807 stars this month]",
+      "Url": "https://github.com/sherlock-project/sherlock",
+      "Project": "https://github.com/sherlock-project/sherlock"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "milind-soni/OpenMausBot: Open-source Grok Bot alternative with a virtual machine that bots can use [+22900 stars this month]",
+      "Url": "https://github.com/milind-soni/OpenMausBot",
+      "Project": "https://github.com/milind-soni/OpenMausBot"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "mvanhorn/last30days-skill: AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary [+5072 stars this week]",
+      "Url": "https://github.com/mvanhorn/last30days-skill",
+      "Project": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "firecrawl/firecrawl: Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. [+717 stars today]",
+      "Url": "https://github.com/firecrawl/firecrawl",
+      "Project": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "XiaoYouChR/Ghost-Downloader-3: The only downloader you need. 下载器的集大成者。 [+664 stars today]",
+      "Url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "Project": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+    }
+  ]
+}

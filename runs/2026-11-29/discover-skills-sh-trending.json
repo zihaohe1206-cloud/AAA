@@ -1,0 +1,104 @@
+{
+  "source": "skills.sh Trending",
+  "since": "2026-11-28T06:22:53.0000000+00:00",
+  "until": "2026-11-28T18:04:51.9703250+00:00",
+  "fetchedUtc": "2026-11-28T18:05:49.2036314+00:00",
+  "interest": [
+    "agent",
+    "skill",
+    "claude",
+    "codex",
+    "mcp",
+    "gemini",
+    "antigravity",
+    "research",
+    "review",
+    "video"
+  ],
+  "leads": [
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "ai-video-generation (beltsh/superpowers) [28520 installs 24h, +19 more]",
+      "Url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+      "Project": "https://github.com/beltsh/superpowers"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "ui-design (uxpilot-ai/frontend-design-skill) [23617 installs 24h]",
+      "Url": "https://www.skills.sh/uxpilot-ai/frontend-design-skill/ui-design",
+      "Project": "https://github.com/uxpilot-ai/frontend-design-skill"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "design-mobile-apps (designed-by-ai/skills) [19139 installs 24h]",
+      "Url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+      "Project": "https://github.com/designed-by-ai/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "website-builder (flowkit-labs/skills) [14807 installs 24h, +1 more]",
+      "Url": "https://www.skills.sh/flowkit-labs/skills/website-builder",
+      "Project": "https://github.com/flowkit-labs/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "ai-image-generation (gencraft-labs/skills) [14634 installs 24h, +4 more]",
+      "Url": "https://www.skills.sh/gencraft-labs/skills/ai-image-generation",
+      "Project": "https://github.com/gencraft-labs/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "find-skills (vercel-labs/skills) [12697 installs 24h]",
+      "Url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+      "Project": "https://github.com/vercel-labs/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "agent-browser (vercel-labs/agent-browser) [11995 installs 24h]",
+      "Url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+      "Project": "https://github.com/vercel-labs/agent-browser"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "hyperframes (heygen-com/hyperframes) [11740 installs 24h, +8 more]",
+      "Url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
+      "Project": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "ai-avatar-video (qu-skills/superpowers) [8871 installs 24h, +19 more]",
+      "Url": "https://www.skills.sh/qu-skills/superpowers/ai-avatar-video",
+      "Project": "https://github.com/qu-skills/superpowers"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "remotion-best-practices (remotion-dev/skills) [8432 installs 24h, +13 more]",
+      "Url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+      "Project": "https://github.com/remotion-dev/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "user-interview-guide (uxpilot-ai/user-interview-skill) [5864 installs 24h]",
+      "Url": "https://www.skills.sh/uxpilot-ai/user-interview-skill/user-interview-guide",
+      "Project": "https://github.com/uxpilot-ai/user-interview-skill"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-11-28T18:04:51Z",
+      "Title": "ai-video-generation (101-skills/superpowers) [4713 installs 24h, +9 more]",
+      "Url": "https://www.skills.sh/101-skills/superpowers/ai-video-generation",
+      "Project": "https://github.com/101-skills/superpowers"
+    }
+  ]
+}

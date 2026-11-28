@@ -1,0 +1,5 @@
+["git","--no-pager","-C","review-repo","show","--no-ext-diff","--no-textconv","--no-color","--output=C:\\Users\\18316\\Desktop\\AAA\\experiments\\ocr-trial\\ocr-out\\3.patch","dfbe813991923788ef5f39fb07939bb8564f219f","--","tools/read-douyin.ps1"]
+25.6 ms, exit 0
+--- stdout ---
+
+--- stderr ---

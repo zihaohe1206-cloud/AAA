@@ -1,0 +1,90 @@
+{
+  "source": "HN",
+  "since": "2026-11-28T06:22:53.0000000+00:00",
+  "until": "2026-11-28T18:04:51.9703250+00:00",
+  "fetchedUtc": "2026-11-28T18:04:56.7933545+00:00",
+  "interest": [
+    "agent",
+    "skill",
+    "claude",
+    "codex",
+    "mcp",
+    "gemini",
+    "antigravity",
+    "research",
+    "review",
+    "video"
+  ],
+  "leads": [
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T17:46:08Z",
+      "Title": "Code-driven AI illustrations more useful than images from dedicated image models [3]",
+      "Url": "https://news.ycombinator.com/item?id=50680097",
+      "Project": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T16:46:12Z",
+      "Title": "I used Codex to review 200 open-source PRs [3]",
+      "Url": "https://news.ycombinator.com/item?id=50679434",
+      "Project": "https://shihchengwei-lab.github.io/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T16:02:11Z",
+      "Title": "Show HN: Ramgod – Run MoE LLMs bigger than RAM on an 8GB Mac, 3-5x llama.cpp [3]",
+      "Url": "https://news.ycombinator.com/item?id=50678956",
+      "Project": "https://github.com/Ri4dH/ramgod"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T15:08:06Z",
+      "Title": "Claude Code wastes millions of tokens for \"Waiting\" notifications [4]",
+      "Url": "https://news.ycombinator.com/item?id=50678433",
+      "Project": "https://github.com/anthropics/claude-code/issues/105928"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T15:04:43Z",
+      "Title": "In Plain Code: Defeating Claude and ChatGPT [3]",
+      "Url": "https://news.ycombinator.com/item?id=50678390",
+      "Project": "https://github.com/0x90sh/hidden-in-plain-code"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T14:02:10Z",
+      "Title": "Cyberattacks involving AI agents: First confirmed cases in Switzerland [3]",
+      "Url": "https://news.ycombinator.com/item?id=50677779",
+      "Project": "https://www.bacs.admin.ch/en/26-ki-agenten-1-en"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T10:49:32Z",
+      "Title": "Opus 5.5 and Fable 5.2 made my overoptimized Rust code more overoptimized [11]",
+      "Url": "https://news.ycombinator.com/item?id=50676448",
+      "Project": "https://minimaxir.com/2026/11/opus-fable/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T10:37:40Z",
+      "Title": "Claude Code sabotage: preliminary benchmarking [588]",
+      "Url": "https://news.ycombinator.com/item?id=50676390",
+      "Project": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T09:01:39Z",
+      "Title": "SAP hit by hack: source code modified [7]",
+      "Url": "https://news.ycombinator.com/item?id=50675943",
+      "Project": "https://www.techzine.eu/news/security/146116/sap-hit-by-hack-source-code-modified/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-28T08:37:09Z",
+      "Title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines [23]",
+      "Url": "https://news.ycombinator.com/item?id=50675831",
+      "Project": "https://fleetlayer.ai/"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+["./ocr.exe","delegate","preview","--repo","review-repo","--commit","dfbe813991923788ef5f39fb07939bb8564f219f","--format","json","--background-file","SPEC.md"]
+109.7 ms, exit 1
+--- stdout ---
+
+--- stderr ---
+Error: load rules: resolve repo dir C:/Users/18316/Desktop/AAA/experiments/ocr-trial/review-repo: Access is denied.

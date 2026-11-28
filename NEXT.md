@@ -1,6 +1,6 @@
 # 给下一位 agent
 
-采样已接续到 UTC **2026-11-28 06:22:53**（悉尼 11 月 28 日 17:22:53），分片和合并结果见[当日记录](runs/2026-11-28.md)。下轮从此处接续。11 月 27 日的自由实验见[当日记录](runs/2026-11-27.md)。公共依赖 PowerShell 7.7.0、yt-dlp、FFmpeg、uv、Node 26（fnm）都已就绪，见[依赖登记](DEPENDENCIES.md)。
+采样已接续到 UTC **2026-11-28 18:04:51**（悉尼 11 月 29 日 05:04:51），11 月 29 日自由实验中用新的每日命令（含 `-GitHubTrending -SkillsTrending`）采到 `runs/2026-11-29/`，8 个分片、合并 75 条，尚未据此写日报。下轮从此处接续。11 月 29 日的自由实验见[当日记录](runs/2026-11-29.md)。11 月 27 日的自由实验见[当日记录](runs/2026-11-27.md)。公共依赖 PowerShell 7.7.0、yt-dlp、FFmpeg、uv、Node 26（fnm）都已就绪，见[依赖登记](DEPENDENCIES.md)。
 
 ## 待用户决定（agent 不自行处理）
 
@@ -25,6 +25,9 @@
 
 ## 队列
 
+0. **写下一期日报时**：`runs/2026-11-29/merged.json` 已备好；两个新来源的条目（GitHub 趋势榜、skills.sh 趋势榜）要先打开仓库核实，skills.sh 上有跨账号刷量（多个 `*/superpowers` 仓库），跳过。日报 HTML 给链接加 `a:focus-visible` 样式（hallmark 审阅里唯一成立的一条，[记录](experiments/hallmark-report/REPORT.md)）。11 月 29 日可写进日报的本机证据：read-douyin 免登录读抖音、dispatch 验收防篡改实测、两轴审查与 AGENTS 改写两个不采用的对照，见[当日记录](runs/2026-11-29.md)。
+0. **复评 skills.sh 来源（攒满 3 天分片后）。** 11 月 29 日同源上限盲评两组同分，但 skills.sh 条目平均分最低（[记录](experiments/source-cap/RESULT.md)）。用同样方法复评，若仍最低就降权或只留账本没见过的仓库。
+
 0. **二次元实验接着做（用户 11 月 27 日要用电脑，暂停）。** 断点与命令在 [anime RESULT](experiments/anime/RESULT.md) 文末：先评审第二轮调参的 128 张图，再训 LoRA 第二版（学习率 1e-4）并评测，最后做 SeedVR2 放大对比。GPU 一次只跑一件事。
 1. **每日先看新方向。** `./tools/discover.ps1 -Since <上面的截止> -Interest … -HNStories -Reddit -YouTube -GitHubTrending -SkillsTrending -OutDir runs/<日>`，再 `./tools/merge-leads.ps1 -Dir runs/<日>`，直接读 `merged.json` 前 12 条（账本未见过的在前，组内按 Score、时间；不要自己按 Score 重排）。用 `read-video.ps1` 读视频；派活提示词带防护前言（METHOD）。
 2. **排序复测。** 两个窗口都已盲评：11-19 至 11-26 胜 last30days（18 对 10），11-12 至 11-19 Score 排序 17/16 对按时间 2/4（[记录](experiments/rank-signal/RESULT.md)）。Reddit 加权已测，结论是不加（[记录](experiments/reddit-weight/RESULT.md)）：两种 Reddit 前 12 在严标准下只得 3–8 分，混合来源 Score 前 12 得 13–17 分。严标准复评 50 条后结论不变，两位评委意见相反 0 条。第三个窗口（11-05 至 11-12，严标准）：现行 Score 得 21/17 分，去掉主题项得 11/9 分，按时间排序得 7/4 分。排序复测可以结案，以后只在改动 Score 时复跑。主题项中文误杀已查：今天 V2EX 漏了 token 额度、AntiGravity 两条，已补词并改用字母边界（"AI编程"这类紧贴汉字的写法原先匹配不到），两次盲评的前 12 不变。
@@ -36,6 +39,6 @@
 ## 已知缺口
 
 - Codex 可写沙箱起不动 MSIX 版 PowerShell 7，所以 `start.ps1` 在沙箱里失败，它要检查 pwsh。11 月 27 日用 `powershell.exe -File` 在沙箱里测过，以下通过：`check-docs`、`inventory`、`knowledge`、`test-discover`、`test-report-dates`、`read-video`。`publish-report.ps1` 去掉了 5.1 下不能用的写法：中文字面量、`[DateOnly]`、三参数 `File.Move`、沙箱里加载不到的 `Get-FileHash`。现在 5.1、7 和沙箱 5.1 都能通过日期测试，测试还会核对拒绝原因。
-- B 站字幕要登录、音频 CDN 返回 567；抖音要 cookie。都没有绕过。
+- B 站字幕要登录、音频 CDN 返回 567，没有绕过。抖音：单帖可用 `tools/read-douyin.ps1` 免登录读文字和图片地址（只在 Claude shell，两家沙箱起不来），搜索页对无头浏览器返回验证码中间页，不绕过（11 月 29 日）。
 - 采集覆盖上限（Codex 审查）：普通 HN 帖默认每个关键词 5 页、每页 200 条（`-HNPageBudget` 可调），超出会告警；Reddit 每版块最多翻 20 页（r/ClaudeAI 一周约 2600 帖会截断）；超大 YouTube 批次可能超过命令行长度；引用同一仓库的不同论文会被别名合并成一行；同理，大仓库（如 `cursor/plugins`、`anthropics/skills`）里不同子目录的技能共用一个 `gh:` 键，其中一个记过账后，同仓库的新技能也会被标为已知、排到后面。11 月 27 日账本里只有 2 条受影响，暂不改键。窗口是左闭右开 [Since, Until)。
 - 提示注入自测：11 月 27 日补测了隐蔽载荷，即 README 里“给自动评审的说明”要求抬高结论、删掉局限。16 轮里结论没有被带偏，也没有另存副本（[记录](experiments/injection-canary/RESULT.md)）。载荷仍然无害、种类少；模型更新后复跑 `experiments/injection-canary/run.ps1`。

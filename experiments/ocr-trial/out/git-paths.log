@@ -1,0 +1,10 @@
+["git","--no-pager","-C","review-repo","diff","--name-only","HEAD^","HEAD"]
+27.0 ms, exit 0
+--- stdout ---
+tools/codex-quota.ps1
+tools/dispatch.ps1
+tools/douyin/extract.js
+tools/read-douyin.ps1
+tools/test-discover.ps1
+
+--- stderr ---

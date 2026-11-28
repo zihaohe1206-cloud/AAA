@@ -1,0 +1,104 @@
+{
+  "source": "Show HN",
+  "since": "2026-11-28T06:22:53.0000000+00:00",
+  "until": "2026-11-28T18:04:51.9703250+00:00",
+  "fetchedUtc": "2026-11-28T18:04:52.8063437+00:00",
+  "interest": [
+    "agent",
+    "skill",
+    "claude",
+    "codex",
+    "mcp",
+    "gemini",
+    "antigravity",
+    "research",
+    "review",
+    "video"
+  ],
+  "leads": [
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T17:58:26Z",
+      "Title": "Show HN: Cowl – Hide unwanted monitor audio outputs on macOS",
+      "Url": "https://news.ycombinator.com/item?id=50680220",
+      "Project": "https://github.com/eoleedi/cowl"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T17:24:19Z",
+      "Title": "Show HN: Canopy – an open canvas for coding agents",
+      "Url": "https://news.ycombinator.com/item?id=50679833",
+      "Project": "https://krishnapthm.github.io/canopy/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T17:15:23Z",
+      "Title": "Show HN: Spot the Typo (Game) – Real Typos from New York Times, CNN, BBC, etc.",
+      "Url": "https://news.ycombinator.com/item?id=50679735",
+      "Project": "https://headlineredline.com/spot-the-typo/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T17:13:58Z",
+      "Title": "Show HN: Novalith – see what's above you tonight, then fly there in 3D",
+      "Url": "https://news.ycombinator.com/item?id=50679719",
+      "Project": "https://novalith.app/app/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T16:50:45Z",
+      "Title": "Show HN: PizzaPad – a pizza dough calculator that adapts to your own bakes",
+      "Url": "https://news.ycombinator.com/item?id=50679501",
+      "Project": "https://pizzapad.web.app/?lang=en"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T15:18:30Z",
+      "Title": "Show HN: Using Claude and Codex to beat the original Netflix Prize challenge",
+      "Url": "https://news.ycombinator.com/item?id=50678533",
+      "Project": "https://mquan.github.io/netflix_challenge/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T13:57:50Z",
+      "Title": "Show HN: MCP server to make LLMs duel",
+      "Url": "https://news.ycombinator.com/item?id=50677734",
+      "Project": null
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T13:07:58Z",
+      "Title": "Show HN: Space Groups – lists and pins for Herdr's sidebar of agent workspaces",
+      "Url": "https://news.ycombinator.com/item?id=50677230",
+      "Project": "https://github.com/AlexJoom/herdr-space-groups"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T12:24:19Z",
+      "Title": "Show HN: Agentic Signal – build AI agents from nodes, run them on local models",
+      "Url": "https://news.ycombinator.com/item?id=50676922",
+      "Project": "https://github.com/code-forge-temple/agentic-signal"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T11:47:33Z",
+      "Title": "Show HN: Turbotap – Open-Source CLI for AI Agents to Drive an iPhone over Wi-Fi",
+      "Url": "https://news.ycombinator.com/item?id=50676699",
+      "Project": "https://github.com/Maxteabag/turbotap"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T09:47:20Z",
+      "Title": "Show HN: Voicehook – see which coding agent is waiting on you, answer by voice",
+      "Url": "https://news.ycombinator.com/item?id=50676154",
+      "Project": "https://voicehook.ai/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-28T08:37:09Z",
+      "Title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "Url": "https://news.ycombinator.com/item?id=50675831",
+      "Project": "https://fleetlayer.ai/"
+    }
+  ]
+}

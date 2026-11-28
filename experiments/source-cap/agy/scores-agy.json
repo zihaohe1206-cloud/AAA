@@ -1,0 +1,86 @@
+[
+  {
+    "id": "L1",
+    "score": 2,
+    "opened": true,
+    "reason": "Remotion 官方的 AI 编码 agent 技能仓库，提供可复现安装的 remotion-best-practices 路由及细分编码规范技能。"
+  },
+  {
+    "id": "L2",
+    "score": 0,
+    "opened": false,
+    "reason": "仓库链接 github.com/AlexJoom/herdr-space-groups 无法公开检索或核对，按规则给 0 分。"
+  },
+  {
+    "id": "L3",
+    "score": 1,
+    "opened": true,
+    "reason": "面向编码 agent 的前端 UI 设计技能，但属于同类提示词约束且绑定 UX Pilot 生态，新颖性有限。"
+  },
+  {
+    "id": "L4",
+    "score": 1,
+    "opened": true,
+    "reason": "配合 llama.cpp 在 8GB Mac 上流式运行 MoE 本地模型的开源工具，具体可验证，但属于本地模型推理加速类，最多 1 分。"
+  },
+  {
+    "id": "L5",
+    "score": 2,
+    "opened": true,
+    "reason": "开源无头 CLI 工具，让 AI agent 通过 Wi-Fi 操控真机 iPhone 并执行多步流程，可直接扩展移动端编码与测试工作流。"
+  },
+  {
+    "id": "L6",
+    "score": 2,
+    "opened": true,
+    "reason": "面向 Claude Code 的开源安全审计与漏洞挖掘技能包，含 85 个技能、16 个斜杠命令及本地安装脚本，可直接复现使用。"
+  },
+  {
+    "id": "L7",
+    "score": 0,
+    "opened": true,
+    "reason": "实质是商业云服务 inference.sh (belt CLI) 的视频生成包装技能，需登录外部账号且与编码无关。"
+  },
+  {
+    "id": "L8",
+    "score": 1,
+    "opened": true,
+    "reason": "指出 Claude Code 后台 Waiting 通知触发全上下文重发并消耗大量 token 的具体 issue，对使用有参考价值但非新工具或完整方案。"
+  },
+  {
+    "id": "L9",
+    "score": 2,
+    "opened": true,
+    "reason": "开源应用商店合规预检 CLI 与编码 agent 技能，内置 125 条拒审模式与本地扫描脚本，可直接集成进 Claude Code/Codex 工作流。"
+  },
+  {
+    "id": "L10",
+    "score": 1,
+    "opened": true,
+    "reason": "基于 Ollama 的本地节点式通用 AI 工作流编排工具（邮件、日历、浏览器等），开源可验但并非专门面向编码 agent。"
+  },
+  {
+    "id": "L11",
+    "score": 0,
+    "opened": true,
+    "reason": "同样是 inference.sh (belt CLI) 生态的镜像包装技能，用于生成口播/营销数字人视频，与编码无关且依赖外部账号。"
+  },
+  {
+    "id": "L12",
+    "score": 1,
+    "opened": true,
+    "reason": "连接编码 agent 与外部设计工具 Sleek API 的移动端设计技能，虽涉及代码交付但强依赖外部账号与 API Key，可用条件有缺口。"
+  },
+  {
+    "id": "L13",
+    "score": 2,
+    "opened": true,
+    "reason": "用 Codex 审查 200 个开源 PR 的实证案例研究，给出了在 Apache Hudi、Felix、Dify 等项目上的真实缺陷检出与失败模式分析。"
+  },
+  {
+    "id": "L14",
+    "score": 0,
+    "opened": true,
+    "reason": "Firecrawl 是早已发布的成熟网页抓取与 MCP 基础设施项目，属于旧发布再次上榜传播。"
+  }
+]

@@ -1,0 +1,8 @@
+["./ocr.exe","--version"]
+2518.2 ms, exit 0
+--- stdout ---
+open-code-review v1.14.4 (d4f568f7) windows/amd64
+built at: 2026-11-26T02:19:59Z
+https://github.com/alibaba/open-code-review
+
+--- stderr ---

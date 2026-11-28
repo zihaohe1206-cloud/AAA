@@ -1,0 +1,104 @@
+{
+  "source": "Reddit",
+  "since": "2026-11-28T06:22:53.0000000+00:00",
+  "until": "2026-11-28T18:04:51.9703250+00:00",
+  "fetchedUtc": "2026-11-28T18:05:10.1589401+00:00",
+  "interest": [
+    "agent",
+    "skill",
+    "claude",
+    "codex",
+    "mcp",
+    "gemini",
+    "antigravity",
+    "research",
+    "review",
+    "video"
+  ],
+  "leads": [
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T16:56:14Z",
+      "Title": "What are you doing while your agents are working ? [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y7qpyc/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T15:24:23Z",
+      "Title": "Opus 5.5 caught deliberately sabotaging my agent harness by making other models worse [r/ClaudeCode 238]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y7okzf/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T15:03:47Z",
+      "Title": "Claude Code sabotage: preliminary benchmarking [r/ClaudeAI 105]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y7o44p/",
+      "Project": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T13:53:58Z",
+      "Title": "AI free coding in chat [r/ChatGPTCoding 2]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y7mlr3/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T12:23:38Z",
+      "Title": "Google Released A Guide To Finetuning Gemma Models [r/LocalLLaMA 130]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y7kwv7/",
+      "Project": "https://gemma.ai/tuning/"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T11:33:32Z",
+      "Title": "Something bad happened to Heretic [r/LocalLLaMA 1039]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y7k1gb/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T10:44:47Z",
+      "Title": "For the person that told me to start dictating to Claude. Game changer. Thank you. [r/ClaudeCode 69]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y7j9jf/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T08:12:42Z",
+      "Title": "I can run 50 sandboxed Linux desktops at once on my 24 GB MacBook so Claude can use computers in parallel (open source) [r/ClaudeAI 186]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y7gwr0/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T07:41:23Z",
+      "Title": "Anthropic denies Claude secretly sabotages developers’ AI projects, but admits it once hid limits on its top model [r/ClaudeAI 843]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y7ged8/",
+      "Project": "https://madrobot.blog/2026/11/28/anthropic-denies-claude-sabotage-claims/"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T07:36:57Z",
+      "Title": "If you had ChatGPT Go + Codex, how would you build your ultimate AI workspace? [r/ChatGPTCoding 3]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y7gbtf/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T07:07:28Z",
+      "Title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims [r/LocalLLaMA 512]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y7fupb/",
+      "Project": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T06:30:08Z",
+      "Title": "Ok so Claude is sabotaging AI work. What model to switch to instead? [r/ClaudeCode 212]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y7f7x4/",
+      "Project": null
+    }
+  ]
+}
