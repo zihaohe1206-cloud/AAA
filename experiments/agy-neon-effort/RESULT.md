@@ -31,6 +31,25 @@
 - **一定要显式写 `--model gemini-4-neon-medium`（或 low）**：默认 high，同样的活约 2.5 倍消耗。
 - 外部资料：Apidog 指南称 Google 建议复杂任务默认 high、high 失败再 xhigh（[来源](https://apidog.com/blog/gemini-4-neon-thinking-levels/)，作者转述，未见官方原文）；ComputingForGeeks 单题测得思考 token 从 LOW 约 1.9k 到 XHIGH 约 22k。本机数据显示在规格清楚的任务上 high 不必要。
 
+## 与 Codex、Claude 的耐用性对照（题 2，同日）
+
+同一 TASK2，脚本 [run-others.ps1](run-others.ps1)，记录 [results-others.jsonl](results-others.jsonl)。Codex `codex exec -s workspace-write`，额度用 `tools/codex-quota.ps1` 前后读；Claude 无头 `claude -p --model claude-opus-5-5 --effort <档>`，额度用会话用量工具前后读（含主会话几轮开销，偏高）。三家的“1%”各是自己套餐的百分比，不是同一单位：这里比的是“一个 5 小时窗口能跑几次”。
+
+| agent / 档 | 通过 | 墙钟 | 输出 token | 每次占 5 小时 | 周额度 |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Neon low | 56/56 ×3 | 113–150 秒 | 12.5–16.8k | ≈1% | 5 小时 26 点耗周 7 点 |
+| Neon medium | 56/56 | 273 秒 | 34.3k | ≈2.3% | 同上 |
+| Codex gpt-6.2-sol low | 56/56 | 101 秒 | 4.4k | 1%（39→38） | 3 次共 4 点未动周额度（63） |
+| Codex medium | 56/56 | 151 秒 | 6.7k | 1%（38→37） | 同上 |
+| Codex high | 56/56 | 196 秒 | 9.2k | 2%（37→35） | 同上 |
+| Claude Opus 5.5 low | 56/56 | 66 秒 | 7.1k | ≈1%（12→13） | 3 次共 5 点未动周额度（43） |
+| Claude Opus 5.5 medium ×2 | 56/56 ×2 | 146–169 秒 | 15.6–17.7k | ≈2%（8→10→12） | 同上 |
+
+- 按单次 5 小时消耗：**Neon medium ≈ Codex high ≈ Claude medium（约 2%）；Neon low ≈ Codex low/medium ≈ Claude low（约 1%）**。分数全部 56/56，题目分不出质量。
+- 周额度上 Neon 最紧：每用 5 小时窗口 1 点约耗周 0.27 点，满窗口约 3.7 次就耗尽一周；Codex、Claude 这几点都没让周额度挪动。
+- 速度：同为约 2% 档，Claude medium 最快（约 2.5 分钟），Codex high 约 3.3 分钟，Neon medium 约 4.5 分钟。
+- 额度读数是整数百分比，每格只跑 1–3 次，误差约 ±1 点。
+
 ## 局限
 
 - 两题都是规格清楚的单文件编码，天花板太低，没能分出档位质量差别；开放式设计、长链多步排错、读外部材料未测。下一步：找一道 low 会失败的题（例如在本仓库真实脚本里修一个需要跨文件推理的 bug），再比 low/medium/high。

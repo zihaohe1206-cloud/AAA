@@ -1,0 +1,6 @@
+{"task":2,"agent":"codex","effort":"low","rep":1,"seconds":101.0,"outTokens":4371,"thinkTokens":533,"quota5hBefore":"39","quota5hAfter":"38","pass":56,"total":56,"fails":null}
+{"task":2,"agent":"claude","effort":"medium","rep":1,"seconds":146.0,"outTokens":15607,"thinkTokens":null,"quota5hBefore":"","quota5hAfter":"","pass":56,"total":56,"fails":null}
+{"task":2,"agent":"codex","effort":"medium","rep":1,"seconds":151.0,"outTokens":6724,"thinkTokens":1671,"quota5hBefore":"38","quota5hAfter":"37","pass":56,"total":56,"fails":null}
+{"task":2,"agent":"claude","effort":"medium","rep":2,"seconds":169.0,"outTokens":17684,"thinkTokens":null,"quota5hBefore":"","quota5hAfter":"","pass":56,"total":56,"fails":null}
+{"task":2,"agent":"claude","effort":"low","rep":1,"seconds":66.0,"outTokens":7138,"thinkTokens":null,"quota5hBefore":"","quota5hAfter":"","pass":56,"total":56,"fails":null}
+{"task":2,"agent":"codex","effort":"high","rep":1,"seconds":196.0,"outTokens":9210,"thinkTokens":4170,"quota5hBefore":"37","quota5hAfter":"35","pass":56,"total":56,"fails":null}
