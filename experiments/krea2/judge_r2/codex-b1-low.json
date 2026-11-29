@@ -1,0 +1,14 @@
+[
+  {"id":"X01","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"A’s continuous neon border and balanced street reflections frame the entrance more cleanly."},
+  {"id":"X05","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"A’s angled façade and warmer light on the tea table give the entrance more depth."},
+  {"id":"X09","fidelity":"A","defects":"tie","aesthetics":"B","overall":"A","reason":"A shows the orange kite clearly airborne above the girl, while B places it against her raised hand."},
+  {"id":"X13","fidelity":"tie","defects":"B","aesthetics":"A","overall":"B","reason":"B separates the boy’s line hand from his reel hand, making his grip more believable."},
+  {"id":"X17","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B’s more frontal view gives the carved sign and weathered doorway a stronger visual hierarchy."},
+  {"id":"X21","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B balances the warmly lit doorway with the wet alley and its receding reflections."},
+  {"id":"X25","fidelity":"tie","defects":"B","aesthetics":"B","overall":"B","reason":"B separates the three tails cleanly and gives the fox a clearer stance on the rock."},
+  {"id":"X29","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"A’s broader window panes and more inset lamp give the reading nook a calmer composition."},
+  {"id":"X33","fidelity":"tie","defects":"A","aesthetics":"A","overall":"A","reason":"A’s reel grip and fish-shaped kite read more clearly, and the children’s interaction feels more natural."},
+  {"id":"X37","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B’s layered boats and warm water reflections frame the fisherman’s hands and net more clearly."},
+  {"id":"X41","fidelity":"B","defects":"tie","aesthetics":"B","overall":"B","reason":"B looks down at the mesh, making the net-mending action more convincing."},
+  {"id":"X45","fidelity":"tie","defects":"B","aesthetics":"A","overall":"B","reason":"A’s prominent background sign contains malformed characters, while B’s background lettering is less visibly distorted."}
+]

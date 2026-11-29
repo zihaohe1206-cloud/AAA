@@ -1,0 +1,386 @@
+[
+  {
+    "id": "X01",
+    "fidelity": "tie",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has a cleaner continuous neon sign border and more cohesive framing than B."
+  },
+  {
+    "id": "X05",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has warmer natural lighting, crisper calligraphy, and more inviting doorway depth."
+  },
+  {
+    "id": "X09",
+    "fidelity": "tie",
+    "defects": "A",
+    "aesthetics": "B",
+    "overall": "A",
+    "reason": "A shows all three children holding kite strings, whereas B has awkward kite handling."
+  },
+  {
+    "id": "X13",
+    "fidelity": "tie",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B has cleaner hand-to-reel grip and slightly better spacing and pose clarity."
+  },
+  {
+    "id": "X17",
+    "fidelity": "tie",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has better three-quarter perspective, warmer light, and crisper plaque calligraphy."
+  },
+  {
+    "id": "X21",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B's open doorway and wet-alley reflections create stronger depth and atmosphere."
+  },
+  {
+    "id": "X25",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B has better balanced composition and more graceful upward-sweeping tails."
+  },
+  {
+    "id": "X29",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has slightly cleaner window framing and warmer, more inviting contrast."
+  },
+  {
+    "id": "X33",
+    "fidelity": "tie",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has more engaging closer framing, clearer expressions, and cleaner hand details."
+  },
+  {
+    "id": "X37",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B has richer harbor detail and slightly better lighting on the fisherman."
+  },
+  {
+    "id": "X41",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B has warmer dawn lighting and more natural focus on mending the net."
+  },
+  {
+    "id": "X45",
+    "fidelity": "tie",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B avoids A's garbled background signage and has richer wet-street reflections."
+  },
+  {
+    "id": "X02",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has richer watercolor washes and more dynamic, expressive fox tails."
+  },
+  {
+    "id": "X06",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B integrates the angled plaque more naturally with the eaves and doorway."
+  },
+  {
+    "id": "X10",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B has cleaner negative space and more graceful, dynamic watercolor tails."
+  },
+  {
+    "id": "X14",
+    "fidelity": "tie",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A places the lamp naturally on the windowsill instead of on the soft cushion."
+  },
+  {
+    "id": "X18",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has slightly crisper detail and cleaner warm-cool lighting balance."
+  },
+  {
+    "id": "X22",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A's larger three-panel window and softer daylight feel more inviting."
+  },
+  {
+    "id": "X26",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B has stronger foreground-to-village framing and deeper mist layers."
+  },
+  {
+    "id": "X30",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has richer watercolor saturation and a stronger, clearer focal fox."
+  },
+  {
+    "id": "X34",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has slightly cleaner framing, better street depth, and clearer interior detail."
+  },
+  {
+    "id": "X38",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B showcases a distinct textured black stone slab with richer product lighting."
+  },
+  {
+    "id": "X42",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A's standing silhouette and upward-sweeping tails create stronger visual flow."
+  },
+  {
+    "id": "X46",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B has cleaner terrace lines, less foreground clutter, and grander misty peaks."
+  },
+  {
+    "id": "X03",
+    "fidelity": "tie",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has slightly better kite-string connection and more natural windblown expressions."
+  },
+  {
+    "id": "X07",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has crisper glass geometry, cleaner specular highlights, and sharper reflection."
+  },
+  {
+    "id": "X11",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A's unobstructed lower window panes and slightly richer contrast feel cozier."
+  },
+  {
+    "id": "X15",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B has richer sunrise reflections on the wet dock and sharper net texture."
+  },
+  {
+    "id": "X19",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has more natural background boat placement and slightly warmer facial lighting."
+  },
+  {
+    "id": "X23",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B has slightly fuller maple framing and clearer chimney smoke against the mist."
+  },
+  {
+    "id": "X27",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has slightly cleaner bottle centering and reflection on the wet stone."
+  },
+  {
+    "id": "X31",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has more cohesive sweeping terraces and richer autumn foliage around the village."
+  },
+  {
+    "id": "X35",
+    "fidelity": "tie",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A places the lamp properly on the windowsill rather than on the soft cushion."
+  },
+  {
+    "id": "X39",
+    "fidelity": "tie",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B has a cleaner continuous neon sign and avoids garbled background signage."
+  },
+  {
+    "id": "X43",
+    "fidelity": "tie",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B has more natural fox anatomy and a more balanced, expressive silhouette."
+  },
+  {
+    "id": "X47",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A's candid downward gaze on the net feels much more natural than B's posed stare."
+  },
+  {
+    "id": "X04",
+    "fidelity": "A",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A spells 山海茶馆 accurately, whereas B swaps characters to 山茶海馆."
+  },
+  {
+    "id": "X08",
+    "fidelity": "tie",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B has cleaner hand-to-string poses and more dynamic, well-spaced composition."
+  },
+  {
+    "id": "X12",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has slightly cleaner terrace composition and inviting warm village light."
+  },
+  {
+    "id": "X16",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A's sculpted wet black stone slab adds much stronger texture and luxury feel."
+  },
+  {
+    "id": "X20",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has slightly better centering and cleaner glass highlights on the bottle."
+  },
+  {
+    "id": "X24",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has a larger, crisper bottle and richer puddle reflection on the wet stone."
+  },
+  {
+    "id": "X28",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B has slightly crisper net detail and richer golden-hour contrast."
+  },
+  {
+    "id": "X32",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B has slightly richer neon reflections and crisper interior diner detail."
+  },
+  {
+    "id": "X36",
+    "fidelity": "tie",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B shows all three children holding kites or strings, with livelier poses."
+  },
+  {
+    "id": "X40",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B has richer wet-street color reflections and slightly better alley depth."
+  },
+  {
+    "id": "X44",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B has slightly more vivid maple foliage and crisper village detail."
+  },
+  {
+    "id": "X48",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B has slightly warmer interior lighting and crisper wood and teapot detail."
+  }
+]

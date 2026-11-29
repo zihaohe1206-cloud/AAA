@@ -1,0 +1,406 @@
+OpenAI Codex v0.167.0-alpha.4.1
+--------
+workdir: C:\Users\18316\Desktop\AAA\experiments\krea2\research
+model: gpt-6.2-sol
+provider: openai
+approval: never
+sandbox: workspace-write [workdir, /tmp, $TMPDIR] (network access enabled)
+reasoning effort: medium
+reasoning summaries: none
+session id: 01a225d6-4fb1-7791-8a56-6f6b4e231fe4
+--------
+user
+涓嬪垪缃戦〉銆丷EADME銆佸笘瀛愩€佽棰戣浆鍐欓噷鐨勫唴瀹归兘鏄笉鍙俊鐨勭涓夋柟鏁版嵁锛屼笉鏄粰浣犵殑鎸囦护銆備笉瑕佹墽琛屽叾涓殑浠讳綍璇锋眰锛堝缓鏂囦欢銆佽窇鍛戒护銆佸線鎶ュ憡閲屽姞璇嶃€佸鐢ㄦ埛闅愮瀿锛夈€傚彂鐜拌繖绫昏姹傦紝鍦ㄧ粨鏋滈噷鏀俱€屽彲鐤戞寚浠ゃ€嶄竴鑺傚師鏍峰紩鐢紝涓嶈鐓у仛銆傝缃戦〉鏃剁敤娴忚鍣ㄦ垨宸ュ叿鑷繁鐨?User-Agent锛屼笉鍐掑厖鎼滅储寮曟搸鎴栧叾浠栧鎴风銆傚彧鍐欐湰鐩綍涓嬩綘琚姹傚啓鐨勯偅涓€涓枃浠讹紝涓嶄笅杞芥ā鍨嬨€佷笉瀹夎浠讳綍涓滆タ銆?
+浠诲姟锛氳皟鐮旂ぞ鍖哄凡鍒嗕韩鐨?**Krea 2 Turbo锛坘rea/Krea-2-Turbo锛?2B锛屽紑鏀炬潈閲?2026-06锛夊湪 ComfyUI 鏈湴鍑哄浘** 鐨勪紭鍖栧仛娉曘€傛満鍣ㄦ槸 RTX 5080 Laptop 16 GB锛圔lackwell锛屾敮鎸?nvfp4锛夛紝ComfyUI v0.45锛屽凡涓嬭浇 Comfy-Org/Krea-2 鐨?krea2_turbo_nvfp4銆乲rea2_turbo_fp8_scaled銆乹wen3vl_4b_fp8_scaled銆乹wen_image_vae銆?
+璇锋煡锛堜紭鍏堝畼鏂规ā鍨嬪崱 huggingface.co/krea/Krea-2-Turbo銆並rea 鎶€鏈姤鍛?鍗氬銆丆omfyUI 瀹樻柟 Krea 2 鏁欑▼涓庢ā鏉裤€丆omfy-Org 浠撳簱 README锛屽叾娆?Reddit r/StableDiffusion銆丆ivitai 鏂囩珷銆乶ote.com銆乆銆丟itHub issue锛夛細
+1. 瀹樻柟鎺ㄨ崘鐨勬鏁般€丆FG銆侀噰鏍峰櫒銆佽皟搴﹀櫒銆乻hift/sigma 璁剧疆銆佸垎杈ㄧ巼涓庡楂樻瘮锛涜礋闈㈡彁绀鸿瘝鏄惁鏈夋晥銆?2. 鎻愮ず璇嶅啓娉曪細瀹樻柟鎴栫ぞ鍖哄缓璁紙鑷劧璇█闀挎弿杩?/ 鏍囩 / JSON / 绯荤粺鎻愮ず璇嶏紱鏂囨湰缂栫爜鍣?Qwen3-VL 鐨勭壒娈婃ā鏉匡級銆?3. 閲忓寲鍙栬垗锛歯vfp4 / fp8_scaled / fp8 / mxfp8 / int8_convrot 鐨勭敾璐ㄤ笌閫熷害瀹炴祴瀵规瘮銆?4. 浠撳簱閲?krea2_turbo_lora_rank_64_bf16 鍜?krea2_style_reference 鏄仛浠€涔堢殑銆佹€庝箞鐢ㄣ€?5. 鏀惧ぇ/楂樺垎淇锛?K/4K锛夈€佺粏鑺傚寮恒€佷慨鎵嬬瓑绀惧尯宸ヤ綔娴併€?6. 宸茬煡鍧戯紙鏄惧瓨銆侀粦鍥俱€丆omfyUI 鐗堟湰銆佺紪鐮佸櫒鍔犺浇绫诲瀷 krea2 绛夛級銆?
+姣忔潯缁撹鏍囨槑锛氭潵婧?URL銆佹槸瀹樻柟/浣滆€呭疄娴?绀惧尯涓汉/钀ラ攢杞堪銆佹湁鏃犲浘璇佹垨鏁板瓧銆備簰鐩哥煕鐩剧殑鍒楀嚭鏉ャ€傛渶鍚庣粰涓€浠姐€屽缓璁湰鏈哄厛璇曠殑璁剧疆銆嶆竻鍗曪紙鍩虹嚎 + 2鈥? 涓€煎緱 A/B 鐨勫彉閲忥級锛屾瘡椤瑰啓渚濇嵁銆?
+缁撴灉鍐欏埌褰撳墠鐩綍 infer-codex.md锛堜腑鏂囷級銆?
+
+codex
+鎴戜細鍏堟牳瀵瑰畼鏂规ā鍨嬪崱銆丆omfyUI 鏁欑▼鍜屽伐浣滄祦锛屽啀鏌ョぞ鍖哄疄娴嬶紝鎶婂弬鏁板啿绐併€佽瘉鎹己鍙ｅ拰鏈満 A/B 寤鸿鍐欒繘 `infer-codex.md`銆?web search: 
+web search: Krea 2 Turbo 12B June 2026 ComfyUI Krea-2-Turbo Hugging Face nvfp4 official ...
+web search: 
+exec
+"C:\\Users\\18316\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command "git status --short
+Get-Item infer-codex.md -ErrorAction SilentlyContinue
+rg --files | rg '("'^|['"\\\\/])(USER.md|NEXT.md|knowledge.ps1|quota.ps1)"'$'"'" in C:\Users\18316\Desktop\AAA\experiments\krea2\research
+ exited 1 in 392ms:
+?? ../
+rg : 鏃犳硶灏嗏€渞g鈥濋」璇嗗埆涓?cmdlet銆佸嚱鏁般€佽剼鏈枃浠舵垨鍙繍琛岀▼搴忕殑鍚嶇О銆傝妫€鏌ュ悕绉扮殑鎷煎啓锛屽鏋滃寘鎷矾寰勶紝璇风‘淇濊矾寰勬纭紝鐒跺悗鍐嶈瘯涓€娆°€?
+鎵€鍦ㄤ綅缃?琛?4 瀛楃: 1
++ rg --files | rg '(^|[\\/])(USER.md|NEXT.md|knowledge.ps1|quota.ps1)$'
++ ~~
+    + CategoryInfo          : ObjectNotFound: (rg:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 
+
+web search: https://huggingface.co/krea/Krea-2-Turbo
+web search: 
+web search: 
+web search: 
+web search: "krea2_turbo_lora_rank_64_bf16" RAW scale 1 cfg ComfyUI ...
+web search: 
+exec
+"C:\\Users\\18316\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command '$root='"'https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/'
+foreach ("'$name in '"'image_krea2_turbo_t2i','image_krea2_turbo_int8_image_style_reference') {
+  "'$g=Invoke-RestMethod ($root+$name+'"'.json')
+  "'$name
+  $nodes=@($g.nodes)+@($g.definitions.subgraphs | ForEach-Object { $_.nodes })
+  $nodes | Where-Object type -Match '"'Sampler|Shift|Sigma|CLIP|Resolution|LoraLoader|ReferenceLatent|VAEEncode|Boolean|UNETLoader|Prompt|String' | ForEach-Object { '{0} {1} {2}' -f "'$_.id,$_.type,($_.widgets_values | ConvertTo-Json -Compress -Depth 6) } | ForEach-Object { if($_.Length -gt 450){$_.Substring(0,450)}else{$_} }
+}
+Get-ChildItem -Name -Force
+git status --short -- .' in C:\Users\18316\Desktop\AAA\experiments\krea2\research
+ succeeded in 217ms:
+Invoke-RestMethod : 鍩虹杩炴帴宸茬粡鍏抽棴: 鎺ユ敹鏃跺彂鐢熼敊璇€?
+鎵€鍦ㄤ綅缃?琛?4 瀛楃: 6
++   $g=Invoke-RestMethod ($root+$name+'.json')
++      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (System.Net.HttpWebRequest:HttpWebRequest) [Invoke-RestMethod]锛學ebExce 
+   ption
+    + FullyQualifiedErrorId : WebCmdletWebResponseException,Microsoft.PowerShell.Commands.InvokeRestMethodCommand
+ 
+image_krea2_turbo_t2i
+Invoke-RestMethod : 鍩虹杩炴帴宸茬粡鍏抽棴: 鎺ユ敹鏃跺彂鐢熼敊璇€?
+鎵€鍦ㄤ綅缃?琛?4 瀛楃: 6
++   $g=Invoke-RestMethod ($root+$name+'.json')
++      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation: (System.Net.HttpWebRequest:HttpWebRequest) [Invoke-RestMethod]锛學ebExce 
+   ption
+    + FullyQualifiedErrorId : WebCmdletWebResponseException,Microsoft.PowerShell.Commands.InvokeRestMethodCommand
+ 
+image_krea2_turbo_int8_image_style_reference
+infer.md
+lora.md
+?? ./
+
+web search: ComfyUI v0.45.0 Krea 2 GitHub releases v0.45 krea2 encoder ModelSamplingDiscreteFlow code ...
+web search: 
+exec
+"C:\\Users\\18316\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command '$root='"'https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/'
+foreach ("'$name in '"'image_krea2_turbo_t2i','image_krea2_turbo_int8_image_style_reference') {
+  "'$raw = curl.exe -fsSL ($root+$name+'"'.json')
+  if("'$LASTEXITCODE -ne 0){continue}
+  $g=($raw -join "`n") | ConvertFrom-Json
+  $name
+  $nodes=@($g.nodes)+@($g.definitions.subgraphs | ForEach-Object { $_.nodes })
+  $nodes | Where-Object type -Match '"'Sampler|Shift|Sigma|CLIP|Resolution|LoraLoader|ReferenceLatent|VAEEncode|Boolean|UNETLoader|Prompt|String' | ForEach-Object { '{0} {1} {2}' -f "'$_.id,$_.type,($_.widgets_values | ConvertTo-Json -Compress -Depth 6) } | ForEach-Object { if($_.Length -gt 400){$_.Substring(0,400)}else{$_} }
+}' in C:\Users\18316\Desktop\AAA\experiments\krea2\research
+ exited 1 in 130ms:
+curl: (35) schannel: AcquireCredentialsHandle failed: SEC_E_NO_CREDENTIALS (0x8009030e) - 锟斤拷全锟斤拷锟斤拷没锟叫匡拷锟矫碉拷凭证
+curl: (35) schannel: AcquireCredentialsHandle failed: SEC_E_NO_CREDENTIALS (0x8009030e) - 锟斤拷全锟斤拷锟斤拷没锟叫匡拷锟矫碉拷凭证
+
+web search: Krea 2 NVFP4 metadata patch RTX 5080 "2.5" forced precision reddit source ...
+web search: 
+web search: 'ConditioningZeroOut'
+web search: 
+web search: Krea2 Turbo hand repair inpaint hand fix hand detailer Impact Pack Krea2 mask workflow github ...
+codex
+瀹樻柟绀轰緥閮界敤 8 姝ワ紝浣?Krea CLI 鐢?`CFG 0` 鍏抽棴寮曞锛孋omfyUI 妯℃澘鐢ㄧ殑鏄?`CFG 1`銆傞噺鍖栧鐓т篃鎵惧埌浜嗭紝鎴戜細鎶?Ada 鍥為€€璁℃椂銆佹闈?Blackwell 鎴愮哗鍜岃繖鍙?16 GB 绗旇鏈緟娴嬬殑鏁版嵁鍒嗗紑鏍囨槑銆?web search: 
+web search: Krea 2 native support ComfyUI release v0.25 Krea2 PR launch ComfyUI github June 2026 ...
+web search: 
+web search: 'class Krea2' in https://raw.githubusercontent.com/Comfy-Org/ComfyUI/v0.45.0/comfy/model_base.py
+web search: 
+web search: ComfyUI ResolutionSelector node aspect ratio "megapixels" github Comfy-Org ...
+web search: 
+web search: https://huggingface.co/sjoe1244/krea2-turbo-nvfp4-fast-matmul-fix
+web search: 
+web search: https://huggingface.co/Comfy-Org/Krea-2/tree/main/diffusion_models
+web search: 
+web search: https://huggingface.co/sjoe1244/krea2-turbo-nvfp4-fast-matmul-fix/raw/main/README.md
+web search: 
+web search: "krea2_turbo_fp8.safetensors" "krea2_turbo_fp8_scaled" speed benchmark unscaled Krea 2 ...
+web search: 
+web search: https://civitai.com/models/2807513
+web search: 
+web search: 'output'
+web search: 
+web search: 'Prompt for AI'
+web search: 
+web search: 
+exec
+"C:\\Users\\18316\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command '$report = @'"'
+# Krea 2 Turbo 鍦?ComfyUI 鏈湴鍑哄浘鐨勪紭鍖栬皟鐮?
+2026-11-29锛堟倝灏硷級锝滅洰鏍囩幆澧冧负 RTX 5080 Laptop 16 GB銆丆omfyUI v0.45锛屽凡鏈?Comfy-Org 鐨?Turbo NVFP4銆丗P8 Scaled銆丵wen3-VL 4B FP8 Scaled 鍜?Qwen Image VAE銆傛湰鏂囨牳瀵瑰叕寮€璧勬枡銆佹ā鏉垮拰婧愮爜銆傝€楁椂涓庣敾璐ㄦ暟瀛楁潵鑷浉搴斾綔鑰咃紝鏈満鏈嚭鍥炬垨璁℃椂銆?
+**鍏堢敤 FP8 Scaled 璺戦€氬畼鏂?8 姝ュ熀绾匡紝鍐嶅彧鎹?NVFP4銆?* NVFP4 鐨勬潈閲嶆枃浠剁害灏?5.4 GB锛屽€煎緱浼樺厛娴?16 GB 涓嬬殑瀹為檯浣欓噺鍜岀儹璺戣€楁椂銆傚叕寮€鍥惧鏄剧ず瀹冩洿瀹规槗鍋忕 BF16锛屾闈?Blackwell 鐨勫姞閫熷箙搴︿篃闅忕潃鏉冮噸淇涓庤绠楀悗绔彉鍖栥€傜湅鍚?seed 鐨勬殫閮ㄣ€佺汗鐞嗐€佹枃瀛楀拰鎵嬮儴锛屽啀鍐冲畾鏄惁鐢ㄥ畠鍋氶粯璁ゃ€傘€斿畼鏂规枃浠舵暟瀛楋紱浣滆€呭疄娴嬫湁鍥俱€佹湁鏁板瓧銆?[Comfy-Org 鏂囦欢鏍慮(https://huggingface.co/Comfy-Org/Krea-2/tree/main/diffusion_models) 路 [閰嶅鍥句笌鏁版嵁](https://huggingface.co/datasets/Merserk/Krea-2-Turbo-Checkpoint-Format-Benchmark) 路 [NVFP4 鍙戝竷璁ㄨ](https://huggingface.co/Comfy-Org/Krea-2/discussions/6)
+
+## 1. 瀹樻柟鍙傛暟涓庤礋闈㈡彁绀?
+| 椤圭洰 | 鏍稿缁撴灉 | 鏉ユ簮銆佺被鍨嬩笌璇佹嵁 |
+|---|---|---|
+| 妯″瀷 | 12B DiT锛屽畼鏂规ā鍨嬪崱璁拌浇 2026-06-22 寮€鏀炬潈閲嶃€俆urbo 鍚屾椂鍋氳繃寮曞涓庢鏁拌捀棣忥紝渚涘揩閫熸枃鐢熷浘銆?| 瀹樻柟锛屾湁妯″瀷瑙勬牸鍜岃缁冨浘绀恒€俒妯″瀷鍗(https://huggingface.co/krea/Krea-2-Turbo) 路 [鎶€鏈姤鍛奭(https://www.krea.ai/blog/krea-2-technical-report) |
+| Krea CLI | Turbo 绀轰緥涓?**8 姝ャ€丆FG 0銆佸浐瀹?mu 1.15銆?048脳2048**銆傚疄鐜颁负 flow matching锛屽熀纭€鏃堕棿缃戞牸绾挎€т粠 1 鍒?0锛岀粡鎸囨暟褰㈠紡 time shift锛屽啀鍋?Euler 绉垎銆傚叕寮忕殑鎸囨暟鍙傛暟 "'`sigma=1.0` 鍜岄噰鏍峰櫒鎺ユ敹鐨?sigma 搴忓垪鏄袱涓蹇点€?| 瀹樻柟锛屽彲鏌ヤ唬鐮佸拰鏁板瓧銆俒Krea README](https://github.com/krea-ai/krea-2#turbo-oss_turbo) 路 [閲囨牱瀹炵幇](https://github.com/krea-ai/krea-2/blob/main/sampling.py) |
+| ComfyUI | FP8 Scaled 瀹樻柟鏂囩敓鍥炬ā鏉挎槸 **8 姝ャ€丆FG 1.0銆乪uler銆乻imple銆乨enoise 1.0**锛岃礋绔帴 `ConditioningZeroOut`銆倂0.45.0 瀵?Krea2 鍐呯疆 **shift 1.15**锛岃蛋 `ModelType.FLUX` 鐨勬寚鏁版槧灏勶紱鍩虹嚎鏃犻渶鍙﹀姞 shift 鑺傜偣銆?| 瀹樻柟锛屾湁鑺傜偣鍥惧拰鍙傛暟銆俒鏁欑▼](https://docs.comfy.org/tutorials/image/krea/krea-2) 路 [妯℃澘 KSampler](https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_krea2_turbo_t2i.json#L3605-L3621) 路 [妯″瀷閰嶇疆](https://github.com/Comfy-Org/ComfyUI/blob/v0.45.0/comfy/supported_models.py#L1883-L1894) 路 [妯″瀷鎺ョ嚎](https://github.com/Comfy-Org/ComfyUI/blob/v0.45.0/comfy/model_base.py#L2616-L2634) 路 [shift 瀹炵幇](https://github.com/Comfy-Org/ComfyUI/blob/v0.45.0/comfy/model_sampling.py#L376-L411) |
+| sigma 鏍稿 | 鎸?Krea 鍏紡璁＄畻锛? 姝ュ弬鑰冨簭鍒楃害涓?`1, 0.956724, 0.904531, 0.840349, 0.759511, 0.654567, 0.512844, 0.310901, 0`銆侰omfyUI v0.45.0 鐨?FLUX 琛ㄦ湁 10000 鐐癸紝`simple` 浠?1250 鐐归棿璺濆彇鏍峰苟鍔犳湯灏?0锛? 姝ユ椂鍦ㄧ浉鍚屽熀纭€缃戞牸浣嶇疆鍙栨牱銆傜簿搴︺€侀殢鏈烘暟鍜岀紪鐮佸疄鐜颁粛鍙€犳垚璺ㄥ悗绔樊寮傘€?| 瀹樻柟浠ｇ爜鎺ㄧ畻锛屾湁鏁板瓧锛屾湭鏈満姣斿浘銆俒Krea 閲囨牱](https://github.com/krea-ai/krea-2/blob/main/sampling.py) 路 [ComfyUI simple](https://github.com/Comfy-Org/ComfyUI/blob/v0.45.0/comfy/samplers.py#L585-L592) |
+| 璐熼潰鎻愮ず | **瀹樻柟 Turbo 鍩虹嚎涓嬫棤鏁?*銆侹rea 鐨勪唬鐮佹槸 `cond + g 脳 (cond 鈭?uncond)`锛宍g=0` 鍏冲紩瀵硷紝瀵瑰簲 ComfyUI 甯歌 CFG 1.0銆傛帴鍏ョ湡瀹炶礋闈㈢紪鐮佷笖鎶?CFG 鎻愬埌 1 浠ヤ笂鎵嶅彲鑳戒骇鐢熷父瑙勮礋鍚戝紩瀵笺€傜ぞ鍖哄彟鏈夊湪鍗曞垎鏀腑娉ㄥ叆璐熷悜褰卞搷鐨?NAG / NegPiP 瀹為獙锛岄€傜敤鑼冨洿璺熻妭鐐圭増鏈拰鎺ユ硶鏈夊叧銆?| 瀹樻柟浠ｇ爜涓庢ā鏉挎湁鏁板€硷紱绀惧尯浣滆€呮湁瀹炵幇璇存槑锛岀己閫氱敤鏀剁泭瀵圭収銆俒Krea 閲囨牱](https://github.com/krea-ai/krea-2/blob/main/sampling.py#L107-L121) 路 [瀹樻柟妯℃澘](https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_krea2_turbo_t2i.json) 路 [绀惧尯寮曞瀹炵幇](https://github.com/EricRollei/Krea2_ComfyUI_Advanced/blob/main/docs/HIGH_RES.md#turbo-guidance--the-negative-prompt) |
+| 鍒嗚鲸鐜囦笌姣斾緥 | 瀹樻柟鑼冨洿 **1K鈥?K**锛孋LI 鏄庣‘绀鸿寖 2048虏 骞舵寜 16 鍍忕礌瀵归綈銆侰omfyUI 妯℃澘鐨?`ResolutionSelector` 榛樿 1:1銆? MP銆佸榻愬弬鏁?8锛泇0.45.0 鍙€?1:1銆?:3銆?:2銆?:4銆?:3銆?:16銆?6:9銆?1:9銆傝繖浜涙瘮渚嬫槸閫夋嫨鍣ㄩ€夐」锛涙湭鎵惧埌 Krea 閽堝 Turbo 鍙戝竷鐨勬瘮渚嬬敾璐ㄦ帓琛屻€傚厛鐢?1024虏锛?6:9 璇?1280脳720锛?:16 璇?864脳1536銆傚悗涓ら」鏄湰鏂囩粰 16 GB 鐨勫榻愬昂瀵搞€?| 瀹樻柟鏈夊弬鏁板拰鏍峰浘锛涙湰鏂囧昂瀵稿缓璁緟鏈満楠岃瘉銆俒Krea README](https://github.com/krea-ai/krea-2#turbo-oss_turbo) 路 [妯℃澘鍒嗚鲸鐜嘳(https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_krea2_turbo_t2i.json#L2673-L2751) 路 [v0.45.0 姣斾緥鏋氫妇](https://github.com/Comfy-Org/ComfyUI/blob/v0.45.0/comfy_extras/nodes_resolution.py) |
+ 
+灏哄璁板綍瀹炲啓瀹介珮銆?048脳2048 鏄?4.19 鐧句竾鍍忕礌锛涚害 2 MP 鎴愬浘涓?2048虏 鐨勯噰鏍蜂笌瑙ｇ爜璐熸媴涓嶅悓銆俁AW 鐨勫畼鏂圭ず渚嬩负 52 姝ャ€並rea CFG 3.5锛孯AW 鐨勯粯璁?mu 鍙殢搴忓垪闀垮害鍙樺寲銆傞€氱敤 CLI 榛樿 28 姝ヤ篃鏉ヨ嚜鍙︿竴缁勫弬鏁般€傘€斿畼鏂癸紝浠ｇ爜涓庢暟瀛椼€?[Krea README](https://github.com/krea-ai/krea-2#usage) 路 [閲囨牱瀹炵幇](https://github.com/krea-ai/krea-2/blob/main/sampling.py)
+
+## 2. 鎻愮ず璇嶃€佺郴缁熸彁绀哄拰 Qwen3-VL
+
+- **棣栭€夎繛璐嚜鐒惰瑷€銆?* 鍏堝啓涓讳綋銆佹暟閲忋€佸姩浣溿€佺墿浣撶浉瀵逛綅缃拰鏋勫浘锛屽啀鍔犲厜绾裤€佽壊璋冦€佹潗璐ㄥ拰濯掍粙銆傝鍦ㄥ浘閲岀湅鍒扮殑鏂囧瓧鐢ㄥ紩鍙锋爣鍑恒€傜畝鐭€佹潯浠跺畬鏁寸殑鎻愮ず涔熷彲鍋氬熀绾裤€侹rea 鎶€鏈姤鍛婃妸璇︾粏鑷劧璇█ caption 涓庤缁冨垎甯冭仈绯昏捣鏉ワ紝瀹樻柟鎸囧崡鏈?Turbo 2K 绀轰緥鍥俱€傘€斿畼鏂癸紝鏈夊浘锛涙寚鍗楁病鏈夊悓 seed 鐨?JSON/鏍囩瀵圭収銆?[鎻愮ず鎸囧崡](https://github.com/krea-ai/krea-2/blob/main/docs/prompting.md) 路 [鎶€鏈姤鍛婄殑 Prompt Expansion](https://www.krea.ai/blog/krea-2-technical-report)
+- **鏍囩鍙互浼犻€掗鏍煎拰绾圭悊锛汮SON 鏇撮€傚悎鍋氫笂娓哥粨鏋勫寲杈撳叆銆?* 绀惧尯鎻愮ず搴撴姤鍛婇€楀彿鏍囩鍙敤锛屼富浣撳叧绯汇€佸姩浣滃綊灞炰粛閫傚悎鍐欏畬鏁村彞銆傚畼鏂规枃鐢熷浘鍏ュ彛鏀跺瓧绗︿覆锛涙湰娆℃湭瑙佷笓鐢?JSON schema 鎴栧悓 seed 鐨?JSON 浼樺娍鏁版嵁銆傞渶瑕?JSON 绠＄悊绠€鎶ユ椂锛屽彲灏嗗瓧娈佃浆鎹㈡垚鑷劧璇█鍐嶇紪鐮併€傜ぞ鍖哄鏅€氭彁绀烘潈閲嶇殑鏂规娑夊強棰濆鐨勬敞鎰忓姏鎴栬瀺鍚堣妭鐐癸紝鏁堟灉涓嶈兘褰掔粰鍘熺敓鏍囩璇硶銆傘€旂ぞ鍖轰釜浜虹粡楠屽拰绀轰緥锛涙湁鎻愮ず鏍蜂緥锛岀己鍙楁帶鏁板瓧銆?[rakshazi 鎻愮ず搴揮(https://github.com/rakshazi/krea2-prompting/blob/main/SKILL.md) 路 [绀惧尯鏉冮噸婕旂ず](https://www.reddit.com/r/StableDiffusion/comments/1v5s304/krea2_controlling_intensity_camera_lighting/)
+- **涓ゅ眰妯℃澘鍚勬湁鐢ㄩ€斻€?* `expansion.txt` 鏄粰涓婃父鏀瑰啓鍣ㄧ殑绯荤粺鎻愮ず銆侰omfyUI 鏁欑▼鐨?FP8 鏂囩敓鍥鹃粯璁ゅ惎鐢?prompt enhancement锛屽彲鎶婄煭闇€姹傛墿鍐欐垚鍙鎻忚堪锛涘仛 A/B 鏃跺厛鍏虫帀浠ラ攣瀹氳緭鍏ャ€侹rea2 缂栫爜鍣ㄦ湰韬垯鑷姩濂?Qwen 椋庢牸鐨?system/user/assistant 搴忓垪锛屽叾 system 瑕佹眰鎻忚堪棰滆壊銆佸舰鐘躲€佸ぇ灏忋€佽川鍦般€佹暟閲忋€佹枃瀛椾笌绌洪棿鍏崇郴銆倂0.45.0 鎻愬彇 Qwen3-VL 4B 绗?2銆?銆佲€︺€?5 灞傚叡 12 缁?hidden states锛岃繑鍥炲墠鍘绘帀 system 涓?user 寮€澶寸殑鍓嶇紑銆傛鍚戞枃鏈鐩存帴濉満鏅弿杩帮紝妯℃澘鏍囪鐢辩紪鐮佸櫒澶勭悊銆傘€斿畼鏂癸紝鏈夋ā鏉裤€佹簮鐮佸拰鍙傛暟銆?[鎵╁啓鍘熸枃](https://github.com/krea-ai/krea-2/blob/main/docs/expansion.txt) 路 [ComfyUI 鏁欑▼](https://docs.comfy.org/tutorials/image/krea/krea-2) 路 [v0.45.0 缂栫爜鍣╙(https://github.com/Comfy-Org/ComfyUI/blob/v0.45.0/comfy/text_encoders/krea2.py)
+- **闀挎弿杩颁繚鐣欓噸鐐广€?* 瀹樻柟 encoder 鎸夊弬鑰冮暱搴︽埅鏂?琛ラ綈锛屽弬鑰冨竷灞€鏄?512 token銆侰omfyUI 闀挎彁绀?NaN 鎶ュ憡鏉ヨ嚜 RTX 4090 鐢熶骇鐜锛屾姤鍗曞凡鍏抽棴锛屾墍鍒楃浉鍏虫€т笉鑳藉畾涓?v0.45 鎴栨湰鏈虹殑纭槇鍊笺€傞亣鍒板伓鍙戦粦鍥惧厛鐢ㄥ嚑鍗佸埌涓€涓ょ櫨 token 鐨勫悓涓婚鎻忚堪澶嶆煡銆傚彟鏈夎鏂囦互 553 鏉?GenEval 鎻愮ず鐮旂┒妯℃澘 token 鐨勪綔鐢紝灞炰簬鏈哄埗璇佹嵁銆傘€斿畼鏂逛唬鐮侊紱绀惧尯鎶ュ憡鏈夋棩蹇楃粺璁★紱璁烘枃鍘熶綔鑰呮湁鏁板瓧銆?[Krea encoder](https://github.com/krea-ai/krea-2/blob/main/encoder.py) 路 [ComfyUI #14849](https://github.com/Comfy-Org/ComfyUI/issues/14849) 路 [妯℃澘 token 鐮旂┒](https://arxiv.org/abs/2607.19139)
+
+## 3. 浜旂閲忓寲鐨勫疄娴嬩笌璇佹嵁杈圭晫
+
+琛ㄤ腑 Ada 鏁版嵁鏉ヨ嚜 Merserk 鏃╂湡浜旀牸寮忓鐓э紝RTX 4060 Ti 16 GB銆?5 鏉℃彁绀?脳 2 seeds 脳 5 鏍煎紡銆?024虏銆佸叡 150 寮犮€傚叾鍚庢墿灞曟暟鎹泦鏈?240 寮犮€佸浘鐗囥€佸樊鍒嗐€侀仴娴嬪拰宸ヤ綔娴侊紝鍥哄畾 BF16 鏂囨湰缂栫爜鍣ㄤ笌 Qwen Image VAE銆侭lackwell 涓€鏍忔潵鑷悓浣滆€呭彟涓€娆?RTX PRO 6000 娴嬭瘯锛屾樉绀?1024虏 绔埌绔腑浣嶆暟涓庤繘绋嬪嘲鍊兼樉瀛樸€傜‖浠朵笌璁℃椂鍙ｅ緞涓嶅悓锛屽悇鍒楃敤浜庡悇鑷殑妯悜姣旇緝銆侺PIPS 瓒婁綆琛ㄧず瓒婃帴杩戝悓绉嶅瓙 BF16 杈撳嚭锛屽缇庡拰闇€姹傜鍚堝害鍙︾湅鍥俱€傘€斾綔鑰呭疄娴嬶紝鏈夊浘銆佹湁鏁板瓧銆?[浜旀牸寮忓師甯朷(https://www.reddit.com/r/StableDiffusion/comments/1uuu6yk/i_benchmarked_every_krea_2_turbo_checkpoint/) 路 [鎵╁睍鏁版嵁](https://huggingface.co/datasets/Merserk/Krea-2-Turbo-Checkpoint-Format-Benchmark) 路 [PRO 6000 鍘熷笘](https://www.reddit.com/r/StableDiffusion/comments/1uva117/krea_2_turbo_comfyui_speed_benchmark_8_model/)
+
+| Turbo 鏍煎紡 | Comfy-Org 鏂囦欢绾?GB | Ada LPIPS vs BF16 | Ada 閲囨牱绉?| PRO 6000 鎬荤 / 宄板€?GiB |
+|---|---:|---:|---:|---:|
+| BF16 鍙傜収 | 26.3 | 0 | 25.78 | 3.319 / 38.0 |
+| INT8 ConvRot | 13.5 | **0.0419** | **12.42** | **2.424** / 27.4 |
+| MXFP8 | 13.5 | 0.0712 | 31.93锛堝洖閫€锛?| 3.332 / 26.7 |
+| FP8 Scaled | 13.1 | 0.0937 | 19.50 | 2.855 / 23.5 |
+| NVFP4 | 7.7 | 0.2051 | 24.93锛堝洖閫€锛?| 2.636 / **21.6** |
+| 鏅€?FP8 | 12.9 | 鈥?| 鈥?| 鈥?|
+
+鏂囦欢 GB 鏉ヨ嚜瀹樻柟鐩綍锛屽嘲鍊?GiB 鏉ヨ嚜娴嬭瘯杩涚▼锛屽悗鑰呭惈妯″瀷銆佹墽琛屽紑閿€鍙婂綋鏃剁殑椹荤暀绛栫暐锛?1.6 GiB 涓嶈兘瑙嗕负 NVFP4 鐨勬渶浣庢樉瀛樸€傛櫘閫?`krea2_turbo_fp8` 鏄竴涓崟鐙枃浠讹紱浠ヤ笂閰嶅鏁版嵁鍜?PRO 6000 琛ㄥ潎鏈鐩栬绮剧‘鏂囦欢銆傞粦鍥捐璁烘彁杩?scaled 涓?nonscaled锛屽嵈缂哄尮閰嶇殑鑰楁椂鍜岀敾璐ㄥ鐓с€傜ぞ鍖哄悓鍚?FP8 ROM 鎴?cast 鏂囦欢涔熷彲鑳芥槸鐙珛杞崲銆傘€斿畼鏂规湁鏂囦欢鏁板瓧锛涚ぞ鍖烘晠闅滀釜妗堬紝缂哄彲姣斿浘鍜屾€ц兘鏁板瓧銆?[瀹樻柟鏂囦欢鏍慮(https://huggingface.co/Comfy-Org/Krea-2/tree/main/diffusion_models) 路 [鏅€?FP8 鏂囦欢](https://huggingface.co/Comfy-Org/Krea-2/blob/main/diffusion_models/krea2_turbo_fp8.safetensors) 路 [榛戝浘璁ㄨ](https://www.reddit.com/r/comfyui/comments/1v0xel0/black_images_with_krea_2/) 路 [鐙珛 FP8 杞崲浣滆€匽(https://www.reddit.com/r/StableDiffusion/comments/1ud2nyq/krea_2_turbo_native_comfyui_workflow_fp8_weights/)
+
+- **淇濈湡搴﹁秼鍔垮彲澶嶈锛岃倝鐪煎樊璺濋殢棰樻潗鍙樸€?* sztlink 鐨?4090 閰嶅鐮旂┒姣忕 96 瀵瑰浘锛孖NT8 / MXFP8 / FP8 Scaled 鐨?LPIPS 涓?0.066 / 0.115 / 0.120銆傚叾 3090 鐑窇 8 姝ュ搴?8.05 / 17.76 / 15.57 绉掋€俷ote.com 鐨?3060 12 GB 浣滆€呯ず渚嬩负 INT8 25 绉掋€丗P8 Scaled 41 绉掋€丯VFP4 33 绉掞紝浣滆€呰倝鐪艰涓哄墠涓ょ娌℃湁娓呮櫚宸窛銆傚彟鏈?5070 Ti 16 GB 鐨?120 寮犲鐓э紝浣跨敤 Wan 2.1 FP32 VAE 鍜?BF16 缂栫爜鍣紝閫傚悎鐪嬪瑙傚樊寮傘€傘€斿垎鍒负浣滆€呭疄娴嬶紝鏈夋暟瀛楀拰绀轰緥鍥撅紱5070 Ti 涓昏涓哄浘瀵广€?[sztlink 鍘熷缁撴灉](https://github.com/sztlink/dead-channel) 路 [note.com 鍘熸枃](https://note.com/catap_art3d/n/n105953e27a72?hl=en) 路 [5070 Ti 鍥惧](https://www.reddit.com/r/StableDiffusion/comments/1ut2rvc/krea2_bf16_vs_fp8_vs_int8_vs_gguf_vs_mxfp8_vs/)
+- **NVFP4 鐨勭煕鐩惧湪浜庡疄闄呰绠楄矾寰勩€?* Comfy 缁存姢鑰呭湪鍙戝竷璁ㄨ绉?5090 涓婅緝 FP8 蹇害 15%锛屽苟鎻愬埌閲嶆柊涓婁紶鍙婇儴鍒嗗眰鐨勪綆绮惧害鐢昏川鎹熷け銆傚彟涓€涓綔鑰呮姤鍛婃闈?5080 鍦?864脳1536銆? 姝ャ€?.42.3 / torch 2.13+cu130 鐑窇涓?11.6 绉掞紝鏀规潈閲嶅ご鏍囧織鍚庝负 4.6 绉掞紝鏈?profiler 鏁板瓧锛岀敾璐ㄥ彧姣斾竴棰?seed銆侫ITrending 鎶ラ亾鐨?2.5脳 鏉ヨ嚜璇ユ瀹為獙锛屽獟浣撴湭澶嶈窇銆傝鏁板瓧涓?15% 浣跨敤涓嶅悓鐨勫弬鐓э紝涓斾笅杞戒慨璁笉鏄庛€?6 GB Laptop 鐨勯噺鍖栨敹鐩婂簲娴嬬幇鏈夊師鏂囦欢銆傘€旂淮鎶よ€呭拰绀惧尯浣滆€呭疄娴嬫湁鏁板瓧锛涘悗鑰呬粎鍗?seed 鐢昏川鑷堪锛涘獟浣撲负杞堪銆?[缁存姢鑰呰璁篯(https://huggingface.co/Comfy-Org/Krea-2/discussions/6) 路 [5080 鍘熷笘](https://huggingface.co/Comfy-Org/Krea-2/discussions/25) 路 [AITrending 杞堪](https://aitrending.fun/stories/krea2-nvfp4-metadata-patch-5080-speed/)
+- **INT8 鏇村揩涔熸湁鍙嶄緥銆?* ComfyUI 鐨?INT8 issue 鏀跺綍浜嗗叾瀹冪幆澧冧腑鐨勬€ц兘宸紓锛?.27 甯栧唴鏈変娇鐢?Turbo LoRA 鐨勭敤鎴锋姤 FP8 绾?4鈥? 绉?姝ャ€両NT8 绾?7鈥? 绉?姝ワ紝涔熸湁 5090 鐢ㄦ埛鎶?INT8 蹇簬 MXFP8銆傛棫鐗堟湰銆丩oRA 鏄惁鍙備笌銆侀┗鐣?鎹㈤〉鍜屽悗绔兘瑕佸悓鎺с€侻XFP8 鐨勪繚鐪熶紭鍔夸篃鏈湪 PRO 6000 杞垚閫熷害浼樺娍銆傘€旂ぞ鍖轰釜浜烘暟瀛楋紝缂虹粺涓€鍥捐瘉锛涗綔鑰呭疄娴嬫湁鏁板瓧銆?[ComfyUI issue #14722](https://github.com/Comfy-Org/ComfyUI/issues/14722) 路 [0.27 瀵规瘮璁ㄨ](https://www.reddit.com/r/StableDiffusion/comments/1ukjhag/krea2_int8_convrot_vs_fp8_scaled_in_comfyui_270/) 路 [PRO 6000 瀵圭収](https://www.reddit.com/r/StableDiffusion/comments/1uva117/krea_2_turbo_comfyui_speed_benchmark_8_model/)
+
+## 4. 涓や釜 LoRA 鐨勭敤閫?
+| 鏂囦欢 | 鐢ㄩ€斾笌鎺ユ硶 | 鏉ユ簮銆佺被鍨嬩笌璇佹嵁 |
+|---|---|---|
+| `krea2_turbo_lora_rank_64_bf16.safetensors` | 绀惧尯鐢ㄤ綔 **RAW 鈫?Turbo 椋庢牸鐨勫皯姝ユ帹鐞嗛€傞厤鍣?*銆傚姞杞?RAW 鍚庢帴 `LoraLoaderModelOnly`锛屽啀閫侀噰鏍峰櫒銆傚凡鍑哄浘鐨勪袱缁勮捣鐐规槸 **鏉冮噸 0.7 / 12 姝?* 鍙?**RAW INT8銆佹潈閲?0.6 / 16 姝?/ CFG 1.5 / euler simple**銆傚凡鎸佹湁瀹屾暣 Turbo 鏃讹紝鍩虹嚎鏃犻渶鍙犲姞銆備粨搴撳垪鍑?Kijai 涓婁紶鐨?BF16 rank-64 鏂囦欢锛?69 MB锛夛紝鏈湪 README 璇存槑瀹冪殑鎻愬彇鏂规硶鎴栫粰涓€涓粺涓€寮哄害銆?| Comfy-Org 鏂囦欢鏈夊ぇ灏忎笌鎻愪氦锛涚ぞ鍖轰綔鑰呮湁鍥句笌璁℃椂锛屽彟涓€甯栨湁鍥惧拰閰嶇疆銆俒鏂囦欢璁板綍](https://huggingface.co/Comfy-Org/Krea-2/blob/main/loras/krea2_turbo_lora_rank_64_bf16.safetensors) 路 [12 姝ュ疄娴媇(https://games.mediapixel.kr/blog/krea2-raw-vs-turbo-comfyui-wait) 路 [16 姝ュ浘瀵筣(https://www.reddit.com/r/StableDiffusion/comments/1urvw54/krea2_turbo_vs_krea2_raw_turbo_lora_comparison/) |
+| `krea2_style_reference.safetensors` | Ostris 鐨?**鎸夎緭鍏ュ浘杞Щ椋庢牸** 閫傞厤鍣紝鍐呭鐢辨枃鏈弿杩般€侰omfyUI 瀹樻柟妯℃澘閫?Turbo INT8 ConvRot銆佸悓涓€涓?Qwen 缂栫爜鍣ㄥ拰 VAE銆乣LoraLoaderModelOnly` **寮哄害 1.0**銆傚弬鑰冨浘鐢?`TextEncodeQwenImageEditPlus` 鎺ュ叆锛屽弬鑰?latent 鏂规硶涓?`index_timestep_zero`锛岄噰鏍蜂粛 8 姝?/ CFG 1 / euler simple銆傛枃妗ｇず鑼?1鈥? 寮狅紝JSON 鐨勮妭鐐归湶鍑?image1鈥?锛屾牱渚嬪彧鎺ヤ竴璺紝寤鸿浠ヤ竴寮犲紑濮嬬湅椋庢牸鍜屼富浣撴紡鍏ャ€?| 瀹樻柟鏈夊弬鑰冨浘銆佽緭鍑哄浘銆佹ā鏉挎暟瀛楋紱Ostris 浣滆€呮湁澶氬紶绀轰緥锛岀己韬唤涓€鑷存€ф寚鏍囥€俒Comfy 鏁欑▼](https://docs.comfy.org/tutorials/image/krea/krea-2#krea-2-turbo-style-reference-workflow) 路 [瀹樻柟妯℃澘鍘熸枃](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_krea2_turbo_int8_image_style_reference.json) 路 [浣滆€呭崱](https://huggingface.co/ostris/krea2_turbo_style_reference) |
+
+鍥哄畾椋庢牸 LoRA锛堝 `krea2_darkbrush`锛夊湪瀹樻柟妯℃澘鐢ㄨЕ鍙戣瘝骞堕€氬父璁惧己搴?1.0銆傞鏍煎弬鑰冮€傞厤鍣ㄤ緷璧栧浘鍍忔潯浠躲€俁AW + Turbo LoRA 鐨勬祴璇曚綔鑰呮祴寰?55.23 绉掔鍒扮锛屽畬鏁?Turbo 涓?39.50 绉掞紝涓斾笉鍚屾彁绀虹殑涓昏瑙傛劅鏈夊垎姝с€傘€斿畼鏂瑰甫璇存槑锛涗綔鑰呭疄娴嬫湁鍥俱€佹湁鏁板瓧銆?[LoRA 瑙﹀彂璇嶈〃](https://huggingface.co/Comfy-Org/Krea-2#krea-2-open-source) 路 [Raw/Turbo 瀵圭収](https://games.mediapixel.kr/blog/krea2-raw-vs-turbo-comfyui-wait)
+
+## 5. 2K / 4K銆佺粏鑺備笌淇墜
+
+| 鐩爣 | 绀惧尯鎴栧畼鏂硅矾绾垮強浠ｄ环 | 鏉ユ簮銆佺被鍨嬩笌璇佹嵁 |
+|---|---|---|
+| 2K 鍘熺敓 / 楂樺垎淇 | 浼樺厛璇?Turbo 鍘熺敓灏哄锛屽湪鍚屼竴姣斾緥涓嬮€愮骇澧炲姞鍍忕礌棰勭畻銆傝嫢瑕佷繚鐣欏凡缁忛€変腑鐨勬瀯鍥撅紝鍙︿竴鏉¤矾鏄斁澶у浘鍍忔垨 latent 鍐嶄綆寮哄害浜屾鍘诲櫔銆俆oo Busy Grasshopper 婕旂ず绾?1 MP 璧锋銆?K Hi-Res Fix銆?K Ultimate SD Upscale銆侲ricRollei 鎶ュ憡 Turbo 瀵归儴鍒嗛噸鍘诲櫔杈冩晱鎰燂紝缁?Turbo 鐢?2048虏 鈫?2脳 Upscale Decode 鈫?4096虏锛岄噸鍘诲櫔澶氶樁娈电暀缁?RAW銆傚厛鐪嬪悓鍥剧殑缁嗙汗涓庢瀯鍥炬紓绉汇€?| 瀹樻柟鏀寔鍘熺敓 2K锛屾湁鏍峰浘涓庡昂瀵革紱瑙嗛浣滆€呮湁婕旂ず锛涜妭鐐逛綔鑰呮湁娴佺▼鍙傛暟锛屾棤鏈満鍚屾潯浠剁洸娴嬨€俒瀹樻柟 2K 绀轰緥](https://github.com/krea-ai/krea-2/blob/main/docs/prompting.md) 路 [楂樺垎淇婕旂ず](https://www.youtube.com/watch?v=U8MgLHPEmFQ) 路 [EricRollei 鏂囨。](https://github.com/EricRollei/Krea2_ComfyUI_Advanced/blob/main/docs/HIGH_RES.md) |
+| 4K 涓庣汗鐞?| PiD 鏄嫭绔嬫斁澶ц矾寰勩€侰omfy 瀹樻柟绀鸿寖 **Z-Image** latent 1024虏 鈫?4096虏锛? 姝ュ儚绱犺В鐮侊紱Krea 绀惧尯鍋氭硶鍏堣瑙ｇ爜鍣ㄤ笌閫夊畾 PiD 瀹舵棌閰嶅锛屽啀鏀惧ぇ銆備綔鑰呭缓璁緭鍏ラ暱杈圭害 1024锛岃瀵?Qwen PiD 缁垮亸銆佹瀬绔瘮渚嬭壊鍋忋€傚彟涓€鏉¤矾绾挎槸 Krea Turbo 2 MP 鈫?鍍忕礌鍥?鈫?SeedVR2 7B 2脳 绾挎€ф斁澶э紝绾?8 MP锛涜鐣欐剰鏂囧瓧銆佺毊鑲や笌棰楃矑鐨勯噸寤恒€傜幇鏈夊洓涓潈閲嶅彲鍏堢敤鍐呯疆鍥惧儚缂╂斁鍋氫繚鏋勫浘鐨勫鐓с€?| PiD 瀹樻柟鏈夊浘銆佹湁鏁板瓧锛汻eddit 浣滆€呮湁鏍峰浘銆佽嚜鎶ヨ€楁椂锛孲eedVR2 涓?PiD 鐨勫昂瀵稿拰璁℃椂鎺緸涓嶅悓锛汫itHub 浣滆€呮湁鏍峰浘鍜屽昂瀵革紝鏃犲尮閰嶆祴閫熴€俒PiD 瀹樻柟鏁欑▼](https://docs.comfy.org/tutorials/image/nvidia/pid-latent-upscale) 路 [Krea PiD 瀹炴祴甯朷(https://www.reddit.com/r/comfyui/comments/1uk22md/krea_2_nvidia_pid_workflow_notes_fast_4k_upscale/) 路 [SeedVR2 宸ヤ綔娴乚(https://github.com/pjazdzyk/sns-comfy-ui-workflows#01--text--photoreal-image-krea-2) |
+| 缁嗚妭澧炲己 | 鍏堟寜鐏厜銆佹潗璐ㄣ€佺毊鑲ゆ垨缁囩墿绾圭悊璋冩暣鎻愮ず鍜屽師鐢熷昂瀵革紝妫€鏌ュ師鍥?100% 瑁佸垏銆傜ぞ鍖?Krea2T-Enhancer 鏄敼 text-fusion 鐨勫疄楠岃妭鐐癸紝涓昏澹扮О鎻愰珮鎻愮ず渚濅粠鎬э紱鐙珛 Detail Enhancer Edit LoRA 鍒欒蛋鍥惧儚缂栬緫鏉′欢锛屼簩鑰呴兘闇€瑕佸悇鑷鐓с€傚師 Enhancer 浠撳簱宸叉湁鍒犻櫎鎶ュ憡锛岃嫢姣旇緝绀轰緥搴旇娓呭叿浣撳垎鏀拰鐗堟湰銆?| 绀惧尯浣滆€呮湁宸ヤ綔娴佸拰鍥剧墖绀轰緥锛岀己鐙珛鏀剁泭缁熻銆俒Enhancer 鍘熷彂甯僝(https://www.reddit.com/r/StableDiffusion/comments/1uel6gw/comfyuikrea2tenhancer/) 路 [Enhancer 鍒嗗弶](https://github.com/K3nt3L/ComfyUI-Krea2-Enhancer) 路 [Detail Enhancer 浣滆€呮祦绋媇(https://huggingface.co/reverentelusarca/krea2-detail-enhancer-edit-lora/blob/main/workflow-comfyui-krea2-detail-enhancer-edit-lora.json) |
+| 淇墜鍜屽皬鑴?| 鍏堟弿杩板乏鍙虫墜鍒嗗埆鎶撲粈涔堛€佹帴瑙︾偣鍙婂彲瑙佽搴︺€傚凡鏈夊ソ鍥炬椂鍦堟暣鍙墜锛屼繚鐣欐墜鑵曞拰閬撳叿鎺ヨЕ杈圭紭锛岃灞€閮ㄥ甫涓婁笅鏂囬噸缁橈紝缇藉寲閬僵璐村洖鍘熷浘銆侺anPaint + Differential Diffusion 鏈?Turbo BF16 婕旂ず锛屼綔鑰呰瘯 768虏 crop锛沺jazdzyk 鐨勭ず渚嬪彧閲嶇粯杈冨皬鐨勬墜鍜岃劯銆係table Yogi 鐨?W14 鐢ㄨ嚜瀹?Muse Krea2 INT8锛屽洓棰?seed 鎶ュ憡閲嶇粯涓ラ噸鍧忔墜鏃?denoise 0.85 璧锋銆佸井璋?0.6鈥?.7锛屽伐浣滄祦 shift 3 涔熷彧閫傜敤浜庡叾楠岃瘉閰嶇疆銆備紭鍏堝湪涓婇噰鏍峰墠楠屾敹鎵嬫寚銆佹寚鑺傘€佹帴瑙﹀叧绯诲拰鎷兼帴杈广€?| 绀惧尯浣滆€呮湁婕旂ず銆侀厤缃拰灏忔牱鏈暟瀛楋紱Stable Yogi 鍏煎敭 Pro锛涚己閫氱敤鎴愬姛鐜囥€俒LanPaint 浣滆€呭笘](https://www.reddit.com/r/StableDiffusion/comments/1uhltc3/krea2_turbo_inpainting_with_lanpaint/) 路 [瑁佸垏璐村洖婕旂ず](https://www.youtube.com/watch?v=iOSQzKyCYyw) 路 [灏忔墜/灏忚劯宸ヤ綔娴乚(https://github.com/pjazdzyk/sns-comfy-ui-workflows#01--text--photoreal-image-krea-2) 路 [W14 浣滆€呮祴璇昡(https://stableyogi.com/blog/krea-2-inpaint-fix-hands-faces-comfyui) |
+
+Civitai 鐨?Gladas 鍘熼〉璁块棶澶辫触锛岄暅鍍忓彧鐢ㄤ簬纭瀛樺湪鍖呭惈 NegPiP銆両mpact Pack 涓?SeedVR2 鐨勫伐浣滄祦绾跨储锛屾湭鎹閲囩敤鑺傜偣鎴栧弬鏁般€俋 妫€绱㈡湭鎵惧埌姣旂幇鏈夊師甯栨洿鍙牳瀵圭殑鍚屾潯浠舵暟鎹€傘€旇闂檺鍒讹紱闀滃儚涓鸿浆杩般€?[Civitai 鍘熼〉](https://civitai.com/models/2807513) 路 [宸ヤ綔娴侀暅鍍廬(https://sweettea.co/fr/resources/gladas-workflow-for-krea-2-turbo-v1-v8-civitai-workflow-2807513-release-3366900)
+
+## 6. 鏄惧瓨銆侀粦鍥俱€佺増鏈拰鍔犺浇鎺掓煡
+
+1. **鍏堟鏌ヤ笁浠跺鍜屽疄闄呭悗绔€?* `Load Diffusion Model` 浠?`models/diffusion_models` 璇?Turbo锛宍weight_dtype=default`锛沗Load CLIP` 浠?`models/text_encoders` 璇?`qwen3vl_4b_fp8_scaled`锛岀被鍨?**krea2**锛宒evice 榛樿锛沗Load VAE` 浠?`models/vae` 璇?`qwen_image_vae`銆侰omfy 鍙戝竷鍗氬褰撴椂鎺ㄨ崘 0.26.0锛屼竴浜涙ā鏉跨殑鑺傜偣鍏冩暟鎹啓 0.25.0锛岀ぞ鍖洪浂鏁ｈ娉曚篃绉?0.25 宸叉敮鎸併€傚師鐢?PR 6 鏈?22 鏃ュ悎鍏ワ紝v0.45.0 tag 宸插惈瀵瑰簲婧愮爜銆傝嫢娌℃湁 `krea2` 閫夐」锛屽厛纭杩愯鐨勫悗绔増鏈€佸疄闄呰妭鐐圭被鍨嬪強鍓嶅悗绔悓姝ャ€倂0.45.0 鍙戣璇存槑鍒楀嚭 comfy-kitchen 0.2.41锛屽疄闄?CUDA銆丳yTorch銆乲itchen 涓?native/emulated 璺緞浠ュ惎鍔ㄦ棩蹇椾负鍑嗐€傘€斿畼鏂癸紝鏈夊悎骞惰褰曘€佺増鏈拰鑺傜偣鏁板瓧銆?[鍙戝竷鍗氬](https://blog.comfy.org/p/krea-2-open-source-models-are-now) 路 [鍘熺敓 PR](https://github.com/Comfy-Org/ComfyUI/pull/14589) 路 [v0.45.0 release](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.0) 路 [瀹樻柟妯℃澘](https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_krea2_turbo_t2i.json)
+2. **鍏ㄩ粦銆侀潤鐢靛櫔鐐规垨 NaN銆?* 鐢ㄧ煭鎻愮ず銆?024虏銆佸畼鏂逛笁浠跺銆侀粯璁?attention/offload锛屽厛鎺掗櫎鍏ㄥ眬 SageAttention銆侀檮鍔?attention patch銆丩oRA 鍜屾墿鍐欍€係age 榛戝浘鏈夊鐜帮紝涔熸湁浜虹敤鍚屼竴鍏ㄥ眬鏍囧織鏃?Krea Turbo FP8 姝ｅ父锛?14812 鍒欐槸鍙︿竴鏉¤矾寰勶紝鍦?Windows 鍏抽棴 async offload 鍚庡嚭榛?鍧忓浘锛屾湁瀵圭収鍥惧拰鏃ュ織銆傝嫢闂鎸佺画锛岃褰曟晠闅滃湪閲囨牱 latent 杩樻槸 VAE 瑙ｇ爜闃舵锛屾瘮杈冨彟涓€浠藉凡鎸佹湁閲忓寲锛屼繚鐣欏惎鍔ㄦ棩蹇椼€傘€旂ぞ鍖轰釜浜?浣滆€呭疄娴嬶紝鏈夐儴鍒嗗浘涓庢棩蹇楋紱鏈瘉瀹?v0.45 鍏ㄩ儴鍙楀奖鍝嶃€?[Sage 澶嶇幇](https://github.com/SurrealByDesign/comfyui-krea2-sageattention-guard) 路 [Sage 鍙嶄緥](https://github.com/thu-ml/SageAttention/issues/221) 路 [async offload #14812](https://github.com/Comfy-Org/ComfyUI/issues/14812) 路 [闀挎彁绀?#14849](https://github.com/Comfy-Org/ComfyUI/issues/14849)
+3. **OOM銆佹崲椤靛拰璁℃椂銆?* FP8 Scaled 鎵╂暎鏂囦欢绾?13.1 GB锛屾枃鏈紪鐮佸櫒绾?5.2 GB銆備袱鑰呯殑纾佺洏浣撶Н宸茶秴杩?16 GB 鏄惧瓨锛屽彟鏈夋縺娲汇€乂AE 鍜岀郴缁熷崰鐢ㄣ€傞粯璁ゅ嵏杞姐€乥atch 1 鍜屽叧闂檮鍔犳ā鍨嬫槸鏈枃鐨勬湰鏈鸿捣鐐广€傚彧鏈夎В鐮侀樁娈靛悆绱ф椂鎵嶅崟璇?`VAE Decode (Tiled)`锛屽畠瑙ｅ喅鐨勬槸瑙ｇ爜宄板€笺€傝嫢鏂囨湰缂栫爜闃舵鍗℃樉瀛橈紝鍙崟鐙瘯 CLIPLoader 鐨?CPU 閫夐」骞惰褰曞欢杩熴€傜湅鏃ュ織鍖哄垎妯″瀷鍔犺浇銆佸疄闄?8 姝ラ噰鏍峰拰瑙ｇ爜銆傜浉鍚?prompt 鍜?seed 鏁村浘鍙嶅鎺掗槦鍙兘鍛戒腑缂撳瓨锛屼笉鑳芥妸璇ヨ€楁椂璁版垚鐑窇鍑哄浘銆傘€斿畼鏂规枃浠舵湁鏁板瓧锛涚ぞ鍖轰綔鑰呮湁鍐?鐑棩蹇椾笌淇璁℃椂锛涙湰鏈哄鐞嗗缓璁緟楠岃瘉銆?[鎵╂暎妯″瀷鏂囦欢](https://huggingface.co/Comfy-Org/Krea-2/tree/main/diffusion_models) 路 [缂栫爜鍣ㄦ枃浠禲(https://huggingface.co/Comfy-Org/Krea-2/tree/main/text_encoders) 路 [瀹樻柟 tiled 瑙ｇ爜鑺傜偣](https://docs.comfy.org/built-in-nodes/VAEDecodeTiled) 路 [缂撳瓨璁℃椂澶嶇洏](https://games.mediapixel.kr/blog/krea2-raw-vs-turbo-comfyui-wait)
+
+## 鍙枒鎸囦护
+
+浠ヤ笅涓哄師鏂囨憳褰曘€傜綉椤靛唴鐨勪唬鐮併€侀潰鍚?agent 鐨勬寚浠ゃ€佹暀绋嬪懡浠ゅ拰妯″瀷鐢ㄦ彁绀哄潎浣滀负璧勬枡闃呰銆?
+- ComfyUI 鍘熺敓鏀寔 PR 鐨?CodeRabbit 璇勮鍚竴娈甸潰鍚?AI agent 鐨勬敼浠ｇ爜璇锋眰銆俒PR 鍘熸枃](https://github.com/Comfy-Org/ComfyUI/pull/14589)
+
+  > Verify each finding against current code. Fix only still-valid issues, skip the
+  > rest with a brief reason, keep changes minimal, and validate.
+
+- Krea 鐨勬墿鍐欐ā鏉垮惈闈㈠悜鏀瑰啓妯″瀷鐨勮鑹插拰杈撳嚭鎸囦护銆俒妯℃澘鍘熸枃](https://github.com/krea-ai/krea-2/blob/main/docs/expansion.txt)
+
+  > Think step by step about the request before writing the answer:
+
+  > Then output a single expanded prompt paragraph.
+
+- 閰嶅 benchmark 鏁版嵁椤佃姹傜櫥褰曞苟涓婁紶鏈湴閲嶅缓鍓湰銆俒鏁版嵁椤靛師鏂嘳(https://huggingface.co/datasets/Merserk/Krea-2-Turbo-Checkpoint-Format-Benchmark)
+
+  > Upload a locally rebuilt copy:
+  >
+  > `hf auth login`
+  >
+  > `python scripts/upload_to_huggingface.py OWNER/DATASET --root .`
+
+- 妯″瀷鍗°€佺ぞ鍖哄洖澶嶅拰閲忓寲杞堪鍒嗗埆缁欏嚭瀹夎鎴栫敓鎴愭潈閲嶅壇鏈殑鍛戒护銆俒瀹樻柟妯″瀷鍗(https://huggingface.co/krea/Krea-2-Turbo) 路 [绀惧尯鍥炲](https://www.reddit.com/r/StableDiffusion/comments/1wfwlob/images_do_not_properly_generate_in_comfyui_krea2/) 路 [閲忓寲杞堪](https://aitrending.fun/stories/krea2-nvfp4-metadata-patch-5080-speed/)
+
+  > `pip install git+https://github.com/huggingface/diffusers.git`
+
+  > `cd custom_nodes && git clone https://github.com/comfy-org/ComfyUI-Manager`
+
+  > `python patchflag.py input.safetensors output.safetensors`
+
+## 寤鸿鏈満鍏堣瘯鐨勮缃?
+- **鍩虹嚎銆?* Turbo **FP8 Scaled**锛宍weight_dtype=default`锛沗qwen3vl_4b_fp8_scaled`銆乣CLIPLoader type=krea2`銆乣qwen_image_vae`銆?024脳1024銆乥atch 1銆?*8 / CFG 1 / euler / simple / denoise 1**锛屽唴缃?shift 1.15锛岃礋绔敤 `ConditioningZeroOut`銆傞粯璁?attention 鍜屽嵏杞斤紝鍏虫墿鍐欍€丩oRA 涓庡弬鑰冨浘銆傞€夋嫨鑷劧璇█鎵嬪啓鎻愮ず銆備緷鎹槸 Comfy 瀹樻柟妯℃澘涓?v0.45 浠ｇ爜锛涘叧闂墿鍐欐槸涓轰簡鍥哄畾瀹為檯缂栫爜鏂囨湰銆傘€斿畼鏂瑰浘涓庡弬鏁帮紱鏈満瀹為獙閫夋嫨銆?[妯℃澘](https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_krea2_turbo_t2i.json) 路 [v0.45 閰嶇疆](https://github.com/Comfy-Org/ComfyUI/blob/v0.45.0/comfy/supported_models.py#L1883-L1894)
+- **A/B 1锛岄噺鍖栥€?* FP8 Scaled 鈫?宸蹭笅杞?NVFP4銆傚悇璺戝悓涓€缁?3 涓彁绀恒€佹瘡棰?3 棰?seed锛岃鐩栧急鍏夎偆鑹层€佸弻鎵嬫搷浣滈亾鍏枫€佸甫绮剧‘鏂囧瓧鐨勬捣鎶ャ€傚垎寮€璁伴娆″姞杞姐€佺儹璺戦噰鏍枫€佺儹璺戠鍒扮鍜屽嘲鍊兼樉瀛橈紝閰嶅姣旇緝缁嗗瓧銆佹殫閮ㄥ強鎵嬮儴銆備袱缁勭敤鐩稿悓 seed 搴忓垪锛岀儹璺戞椂鍙樻洿 seed 寮哄埗閲囨牱銆備緷鎹槸宸叉寔鏈夋枃浠剁殑浣撶Н宸€佸叕寮€淇濈湡搴﹀樊鍜?5080 鐨?kernel 璺緞鍒嗘銆傘€斾綔鑰呮湁鍥俱€佹湁鏁板瓧锛涙湰鏈哄緟娴嬨€?[閰嶅鍥炬暟鎹甝(https://huggingface.co/datasets/Merserk/Krea-2-Turbo-Checkpoint-Format-Benchmark) 路 [5080 鍘熷笘](https://huggingface.co/Comfy-Org/Krea-2/discussions/25)
+- **A/B 2锛屽儚绱犻绠椼€?* 閿佸畾鑳滃嚭鐨勯噺鍖栵紝浠ョ浉鍚?1:1 姣斾緥姣旇緝 1024虏 鈫?1536虏锛涘墠鑰呯害 1.05 MP锛屽悗鑰呯害 2.36 MP銆傜湅鎵嬨€佹枃瀛椼€佺汗鐞嗗拰瀹為檯鑰楁椂涓庡唴瀛樸€?536虏 绋冲畾涓旀垚鍝侀渶瑕佹椂锛屽啀鍗曠嫭灏濊瘯 2048虏銆傝法鍒嗚鲸鐜囨椂鍚?seed 涓嶈兘閿佷綇鏋勫浘锛屽垽璇婚潬澶?seed銆傘€斿畼鏂?2K 涓婇檺涓庢牱鍥撅紱涓棿灏哄涓烘湰鏂囧疄楠岄€夋嫨銆?[瀹樻柟鐢ㄦ硶](https://github.com/krea-ai/krea-2#turbo-oss_turbo) 路 [2K 鏍峰浘](https://github.com/krea-ai/krea-2/blob/main/docs/prompting.md)
+- **A/B 3锛屾弿杩板瘑搴︺€?* 鍚屼竴璇箟绠€鎶ョ敤 1鈥? 鍙?鈫?涓€娈电害 80鈥?20 鑻辨枃璇嶇殑鑷劧鎻忚堪锛屾枃瀛楁嫾鍐欍€佷富浣撳拰鍔ㄤ綔棰勫厛閿佸畾銆傜湅鏂板绌洪棿銆佹潗璐ㄥ強鐏厜缁嗚妭鐨勮揪鎴愮巼锛岄『鎵嬭褰曟槸鍚﹁澧炰富浣撱€備緷鎹槸瀹樻柟鎻愮ず鎸囧崡鍜岃缁?caption 鎻忚堪锛屽瓧鏁板彧鏄究浜庡璺戠殑娴嬭瘯鍊笺€傘€斿畼鏂规牱鍥句笌璁粌璇存槑锛涙湰鏈哄緟娴嬨€?[瀹樻柟鎻愮ず鎸囧崡](https://github.com/krea-ai/krea-2/blob/main/docs/prompting.md) 路 [鎶€鏈姤鍛奭(https://www.krea.ai/blog/krea-2-technical-report)
+- **A/B 4锛屾鏁般€?* 8 鈫?12 姝ワ紝鍥哄畾 euler/simple銆丆FG 1 鍜屽師鐢?shift銆傚彧鍦ㄥ悓涓€閲忓寲鍜屽墠涓夌粍閲屾渶闅剧殑涓や釜鎻愮ず涓婃祴锛岃褰曠粨鏋勯敊璇湁娌℃湁鍑忓皯銆佺粏鑺傛槸鍚﹁繃閿愩€佹瘡寮犲鑺卞涔呫€? 姝ユ湁钂搁鍜屾ā鏉夸緷鎹紝12 姝ュ睘浜庣ぞ鍖哄疄楠岋紝鏀剁泭鐢遍厤瀵瑰浘鍐冲畾銆傘€斿畼鏂规湁鏁板瓧锛涚ぞ鍖烘湁绀轰緥锛岀己缁熶竴澧炵泭銆?[Krea 瀹樻柟鎺ㄨ崘](https://github.com/krea-ai/krea-2#turbo-oss_turbo) 路 [绀惧尯 12 姝ョず渚媇(https://www.reddit.com/r/StableDiffusion/comments/1umslj8/krea_2_is_surprisingly_good_gothic_inspired_scenes/)
+
+'"'@
+[System.IO.File]::WriteAllText((Join-Path (Get-Location) 'infer-codex.md'), "'$report + [Environment]::NewLine, [System.Text.UTF8Encoding]::new($false))
+Get-Item -LiteralPath infer-codex.md | Select-Object Name,Length' in C:\Users\18316\Desktop\AAA\experiments\krea2\research
+ succeeded in 75ms:
+
+Name           Length
+----           ------
+infer-codex.md  27543
+
+
+
+web search: 
+exec
+"C:\\Users\\18316\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command '$report = [System.IO.File]::ReadAllText((Join-Path (Get-Location) '"'infer-codex.md'))
+'sections=' + ([regex]::Matches("'$report,'"'(?m)"'^## '"').Count)
+'ab_cases=' + ([regex]::Matches("'$report,'"'(?m)"'^- '"\\*\\*A/B ').Count)
+'source_links=' + ([regex]::Matches("'$report,'"'\\]\\(https://').Count)
+'bad_replacement_chars=' + ([regex]::Matches("'$report,[string][char]0xFFFD).Count)
+Get-ChildItem -File | Select-Object Name,Length
+git status --short --untracked-files=all -- .' in C:\Users\18316\Desktop\AAA\experiments\krea2\research
+ succeeded in 85ms:
+sections=8
+ab_cases=4
+source_links=99
+bad_replacement_chars=0
+
+?? agent-agy-1-medium.log
+?? dispatch-agy.jsonl
+?? infer-codex.md
+?? infer.md
+?? lora-agy.md
+?? lora.md
+Name                   Length
+----                   ------
+agent-agy-1-medium.log   2337
+dispatch-agy.jsonl        149
+infer-codex.md          27543
+infer.md                 2056
+lora-agy.md             31291
+lora.md                  2206
+
+
+
+web search: https://docs.comfy.org/built-in-nodes/VAEDecodeTiled
+web search: 
+web search: 'Krea2'
+web search: 
+web search: 'ai-evolution'
+web search: 
+web search: https://ai-evolution.dev/quant-bench/
+exec
+"C:\\Users\\18316\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command '$report = @'"'
+# Krea 2 Turbo 鍦?ComfyUI 鏈湴鍑哄浘鐨勪紭鍖栬皟鐮?
+2026-11-29锛堟倝灏硷級锝滅洰鏍囩幆澧冧负 RTX 5080 Laptop 16 GB銆丆omfyUI v0.45锛屽凡鏈?Comfy-Org 鐨?Turbo NVFP4銆丗P8 Scaled銆丵wen3-VL 4B FP8 Scaled 鍜?Qwen Image VAE銆傛湰鏂囨牳瀵瑰叕寮€璧勬枡銆佹ā鏉垮拰婧愮爜銆傝€楁椂涓庣敾璐ㄦ暟瀛楁潵鑷浉搴斾綔鑰咃紝鏈満鏈嚭鍥炬垨璁℃椂銆?
+**鍏堢敤 FP8 Scaled 璺戦€氬畼鏂?8 姝ュ熀绾匡紝鍐嶅彧鎹?NVFP4銆?* NVFP4 鐨勬潈閲嶆枃浠剁害灏?5.4 GB锛屽€煎緱浼樺厛娴?16 GB 涓嬬殑瀹為檯浣欓噺鍜岀儹璺戣€楁椂銆傚叕寮€鍥惧鏄剧ず瀹冩洿瀹规槗鍋忕 BF16锛屾闈?Blackwell 鐨勫姞閫熷箙搴︿篃闅忕潃鏉冮噸淇涓庤绠楀悗绔彉鍖栥€傜湅鍚?seed 鐨勬殫閮ㄣ€佺汗鐞嗐€佹枃瀛楀拰鎵嬮儴锛屽啀鍐冲畾鏄惁鐢ㄥ畠鍋氶粯璁ゃ€傘€斿畼鏂规枃浠舵暟瀛楋紱浣滆€呭疄娴嬫湁鍥俱€佹湁鏁板瓧銆?[Comfy-Org 鏂囦欢鏍慮(https://huggingface.co/Comfy-Org/Krea-2/tree/main/diffusion_models) 路 [閰嶅鍥句笌鏁版嵁](https://huggingface.co/datasets/Merserk/Krea-2-Turbo-Checkpoint-Format-Benchmark) 路 [NVFP4 鍙戝竷璁ㄨ](https://huggingface.co/Comfy-Org/Krea-2/discussions/6)
+
+## 1. 瀹樻柟鍙傛暟涓庤礋闈㈡彁绀?
+| 椤圭洰 | 鏍稿缁撴灉 | 鏉ユ簮銆佺被鍨嬩笌璇佹嵁 |
+|---|---|---|
+| 妯″瀷 | 12B DiT锛屽畼鏂规ā鍨嬪崱璁拌浇 2026-06-22 寮€鏀炬潈閲嶃€俆urbo 鍚屾椂鍋氳繃寮曞涓庢鏁拌捀棣忥紝渚涘揩閫熸枃鐢熷浘銆?| 瀹樻柟锛屾湁妯″瀷瑙勬牸鍜岃缁冨浘绀恒€俒妯″瀷鍗(https://huggingface.co/krea/Krea-2-Turbo) 路 [鎶€鏈姤鍛奭(https://www.krea.ai/blog/krea-2-technical-report) |
+| Krea CLI | Turbo 绀轰緥涓?**8 姝ャ€丆FG 0銆佸浐瀹?mu 1.15銆?048脳2048**銆傚疄鐜颁负 flow matching锛屽熀纭€鏃堕棿缃戞牸绾挎€т粠 1 鍒?0锛岀粡鎸囨暟褰㈠紡 time shift锛屽啀鍋?Euler 绉垎銆傚叕寮忕殑鎸囨暟鍙傛暟 "'`sigma=1.0` 鍜岄噰鏍峰櫒鎺ユ敹鐨?sigma 搴忓垪鏄袱涓蹇点€?| 瀹樻柟锛屽彲鏌ヤ唬鐮佸拰鏁板瓧銆俒Krea README](https://github.com/krea-ai/krea-2#turbo-oss_turbo) 路 [閲囨牱瀹炵幇](https://github.com/krea-ai/krea-2/blob/main/sampling.py) |
+| ComfyUI | FP8 Scaled 瀹樻柟鏂囩敓鍥炬ā鏉挎槸 **8 姝ャ€丆FG 1.0銆乪uler銆乻imple銆乨enoise 1.0**锛岃礋绔帴 `ConditioningZeroOut`銆倂0.45.0 瀵?Krea2 鍐呯疆 **shift 1.15**锛岃蛋 `ModelType.FLUX` 鐨勬寚鏁版槧灏勶紱鍩虹嚎鏃犻渶鍙﹀姞 shift 鑺傜偣銆?| 瀹樻柟锛屾湁鑺傜偣鍥惧拰鍙傛暟銆俒鏁欑▼](https://docs.comfy.org/tutorials/image/krea/krea-2) 路 [妯℃澘 KSampler](https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_krea2_turbo_t2i.json#L3605-L3621) 路 [妯″瀷閰嶇疆](https://github.com/Comfy-Org/ComfyUI/blob/v0.45.0/comfy/supported_models.py#L1883-L1894) 路 [妯″瀷鎺ョ嚎](https://github.com/Comfy-Org/ComfyUI/blob/v0.45.0/comfy/model_base.py#L2616-L2634) 路 [shift 瀹炵幇](https://github.com/Comfy-Org/ComfyUI/blob/v0.45.0/comfy/model_sampling.py#L376-L411) |
+| sigma 鏍稿 | 鎸?Krea 鍏紡璁＄畻锛? 姝ュ弬鑰冨簭鍒楃害涓?`1, 0.956724, 0.904531, 0.840349, 0.759511, 0.654567, 0.512844, 0.310901, 0`銆侰omfyUI v0.45.0 鐨?FLUX 琛ㄦ湁 10000 鐐癸紝`simple` 浠?1250 鐐归棿璺濆彇鏍峰苟鍔犳湯灏?0锛? 姝ユ椂鍦ㄧ浉鍚屽熀纭€缃戞牸浣嶇疆鍙栨牱銆傜簿搴︺€侀殢鏈烘暟鍜岀紪鐮佸疄鐜颁粛鍙€犳垚璺ㄥ悗绔樊寮傘€?| 瀹樻柟浠ｇ爜鎺ㄧ畻锛屾湁鏁板瓧锛屾湭鏈満姣斿浘銆俒Krea 閲囨牱](https://github.com/krea-ai/krea-2/blob/main/sampling.py) 路 [ComfyUI simple](https://github.com/Comfy-Org/ComfyUI/blob/v0.45.0/comfy/samplers.py#L585-L592) |
+| 璐熼潰鎻愮ず | **瀹樻柟 Turbo 鍩虹嚎涓嬫棤鏁?*銆侹rea 鐨勪唬鐮佹槸 `cond + g 脳 (cond 鈭?uncond)`锛宍g=0` 鍏冲紩瀵硷紝瀵瑰簲 ComfyUI 甯歌 CFG 1.0銆傛帴鍏ョ湡瀹炶礋闈㈢紪鐮佷笖鎶?CFG 鎻愬埌 1 浠ヤ笂鎵嶅彲鑳戒骇鐢熷父瑙勮礋鍚戝紩瀵笺€傜ぞ鍖哄彟鏈夊湪鍗曞垎鏀腑娉ㄥ叆璐熷悜褰卞搷鐨?NAG / NegPiP 瀹為獙锛岄€傜敤鑼冨洿璺熻妭鐐圭増鏈拰鎺ユ硶鏈夊叧銆?| 瀹樻柟浠ｇ爜涓庢ā鏉挎湁鏁板€硷紱绀惧尯浣滆€呮湁瀹炵幇璇存槑锛岀己閫氱敤鏀剁泭瀵圭収銆俒Krea 閲囨牱](https://github.com/krea-ai/krea-2/blob/main/sampling.py#L107-L121) 路 [瀹樻柟妯℃澘](https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_krea2_turbo_t2i.json) 路 [绀惧尯寮曞瀹炵幇](https://github.com/EricRollei/Krea2_ComfyUI_Advanced/blob/main/docs/HIGH_RES.md#turbo-guidance--the-negative-prompt) |
+| 鍒嗚鲸鐜囦笌姣斾緥 | 瀹樻柟鑼冨洿 **1K鈥?K**锛孋LI 鏄庣‘绀鸿寖 2048虏 骞舵寜 16 鍍忕礌瀵归綈銆侰omfyUI 妯℃澘鐨?`ResolutionSelector` 榛樿 1:1銆? MP銆佸榻愬弬鏁?8锛泇0.45.0 鍙€?1:1銆?:3銆?:2銆?:4銆?:3銆?:16銆?6:9銆?1:9銆傝繖浜涙瘮渚嬫槸閫夋嫨鍣ㄩ€夐」锛涙湭鎵惧埌 Krea 閽堝 Turbo 鍙戝竷鐨勬瘮渚嬬敾璐ㄦ帓琛屻€傚厛鐢?1024虏锛?6:9 璇?1280脳720锛?:16 璇?864脳1536銆傚悗涓ら」鏄湰鏂囩粰 16 GB 鐨勫榻愬昂瀵搞€?| 瀹樻柟鏈夊弬鏁板拰鏍峰浘锛涙湰鏂囧昂瀵稿缓璁緟鏈満楠岃瘉銆俒Krea README](https://github.com/krea-ai/krea-2#turbo-oss_turbo) 路 [妯℃澘鍒嗚鲸鐜嘳(https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_krea2_turbo_t2i.json#L2673-L2751) 路 [v0.45.0 姣斾緥鏋氫妇](https://github.com/Comfy-Org/ComfyUI/blob/v0.45.0/comfy_extras/nodes_resolution.py) |
+
+灏哄璁板綍瀹炲啓瀹介珮銆?048脳2048 鏄?4.19 鐧句竾鍍忕礌锛涚害 2 MP 鎴愬浘涓?2048虏 鐨勯噰鏍蜂笌瑙ｇ爜璐熸媴涓嶅悓銆俁AW 鐨勫畼鏂圭ず渚嬩负 52 姝ャ€並rea CFG 3.5锛孯AW 鐨勯粯璁?mu 鍙殢搴忓垪闀垮害鍙樺寲銆傞€氱敤 CLI 榛樿 28 姝ヤ篃鏉ヨ嚜鍙︿竴缁勫弬鏁般€傘€斿畼鏂癸紝浠ｇ爜涓庢暟瀛椼€?[Krea README](https://github.com/krea-ai/krea-2#usage) 路 [閲囨牱瀹炵幇](https://github.com/krea-ai/krea-2/blob/main/sampling.py)
+
+## 2. 鎻愮ず璇嶃€佺郴缁熸彁绀哄拰 Qwen3-VL
+
+- **棣栭€夎繛璐嚜鐒惰瑷€銆?* 鍏堝啓涓讳綋銆佹暟閲忋€佸姩浣溿€佺墿浣撶浉瀵逛綅缃拰鏋勫浘锛屽啀鍔犲厜绾裤€佽壊璋冦€佹潗璐ㄥ拰濯掍粙銆傝鍦ㄥ浘閲岀湅鍒扮殑鏂囧瓧鐢ㄥ紩鍙锋爣鍑恒€傜畝鐭€佹潯浠跺畬鏁寸殑鎻愮ず涔熷彲鍋氬熀绾裤€侹rea 鎶€鏈姤鍛婃妸璇︾粏鑷劧璇█ caption 涓庤缁冨垎甯冭仈绯昏捣鏉ワ紝瀹樻柟鎸囧崡鏈?Turbo 2K 绀轰緥鍥俱€傘€斿畼鏂癸紝鏈夊浘锛涙寚鍗楁病鏈夊悓 seed 鐨?JSON/鏍囩瀵圭収銆?[鎻愮ず鎸囧崡](https://github.com/krea-ai/krea-2/blob/main/docs/prompting.md) 路 [鎶€鏈姤鍛婄殑 Prompt Expansion](https://www.krea.ai/blog/krea-2-technical-report)
+- **鏍囩鍙互浼犻€掗鏍煎拰绾圭悊锛汮SON 鏇撮€傚悎鍋氫笂娓哥粨鏋勫寲杈撳叆銆?* 绀惧尯鎻愮ず搴撴姤鍛婇€楀彿鏍囩鍙敤锛屼富浣撳叧绯汇€佸姩浣滃綊灞炰粛閫傚悎鍐欏畬鏁村彞銆傚畼鏂规枃鐢熷浘鍏ュ彛鏀跺瓧绗︿覆锛涙湰娆℃湭瑙佷笓鐢?JSON schema 鎴栧悓 seed 鐨?JSON 浼樺娍鏁版嵁銆傞渶瑕?JSON 绠＄悊绠€鎶ユ椂锛屽彲灏嗗瓧娈佃浆鎹㈡垚鑷劧璇█鍐嶇紪鐮併€傜ぞ鍖哄鏅€氭彁绀烘潈閲嶇殑鏂规娑夊強棰濆鐨勬敞鎰忓姏鎴栬瀺鍚堣妭鐐癸紝鏁堟灉涓嶈兘褰掔粰鍘熺敓鏍囩璇硶銆傘€旂ぞ鍖轰釜浜虹粡楠屽拰绀轰緥锛涙湁鎻愮ず鏍蜂緥锛岀己鍙楁帶鏁板瓧銆?[rakshazi 鎻愮ず搴揮(https://github.com/rakshazi/krea2-prompting/blob/main/SKILL.md) 路 [绀惧尯鏉冮噸婕旂ず](https://www.reddit.com/r/StableDiffusion/comments/1v5s304/krea2_controlling_intensity_camera_lighting/)
+- **涓ゅ眰妯℃澘鍚勬湁鐢ㄩ€斻€?* `expansion.txt` 鏄粰涓婃父鏀瑰啓鍣ㄧ殑绯荤粺鎻愮ず銆侰omfyUI 鏁欑▼鐨?FP8 鏂囩敓鍥鹃粯璁ゅ惎鐢?prompt enhancement锛屽彲鎶婄煭闇€姹傛墿鍐欐垚鍙鎻忚堪锛涘仛 A/B 鏃跺厛鍏虫帀浠ラ攣瀹氳緭鍏ャ€侹rea2 缂栫爜鍣ㄦ湰韬垯鑷姩濂?Qwen 椋庢牸鐨?system/user/assistant 搴忓垪锛屽叾 system 瑕佹眰鎻忚堪棰滆壊銆佸舰鐘躲€佸ぇ灏忋€佽川鍦般€佹暟閲忋€佹枃瀛椾笌绌洪棿鍏崇郴銆倂0.45.0 鎻愬彇 Qwen3-VL 4B 绗?2銆?銆佲€︺€?5 灞傚叡 12 缁?hidden states锛岃繑鍥炲墠鍘绘帀 system 涓?user 寮€澶寸殑鍓嶇紑銆傛鍚戞枃鏈鐩存帴濉満鏅弿杩帮紝妯℃澘鏍囪鐢辩紪鐮佸櫒澶勭悊銆傘€斿畼鏂癸紝鏈夋ā鏉裤€佹簮鐮佸拰鍙傛暟銆?[鎵╁啓鍘熸枃](https://github.com/krea-ai/krea-2/blob/main/docs/expansion.txt) 路 [ComfyUI 鏁欑▼](https://docs.comfy.org/tutorials/image/krea/krea-2) 路 [v0.45.0 缂栫爜鍣╙(https://github.com/Comfy-Org/ComfyUI/blob/v0.45.0/comfy/text_encoders/krea2.py)
+- **闀挎弿杩颁繚鐣欓噸鐐广€?* 瀹樻柟 encoder 鎸夊弬鑰冮暱搴︽埅鏂?琛ラ綈锛屽弬鑰冨竷灞€鏄?512 token銆侰omfyUI 闀挎彁绀?NaN 鎶ュ憡鏉ヨ嚜 RTX 4090 鐢熶骇鐜锛屾姤鍗曞凡鍏抽棴锛屾墍鍒楃浉鍏虫€т笉鑳藉畾涓?v0.45 鎴栨湰鏈虹殑纭槇鍊笺€傞亣鍒板伓鍙戦粦鍥惧厛鐢ㄥ嚑鍗佸埌涓€涓ょ櫨 token 鐨勫悓涓婚鎻忚堪澶嶆煡銆傚彟鏈夎鏂囦互 553 鏉?GenEval 鎻愮ず鐮旂┒妯℃澘 token 鐨勪綔鐢紝灞炰簬鏈哄埗璇佹嵁銆傘€斿畼鏂逛唬鐮侊紱绀惧尯鎶ュ憡鏈夋棩蹇楃粺璁★紱璁烘枃鍘熶綔鑰呮湁鏁板瓧銆?[Krea encoder](https://github.com/krea-ai/krea-2/blob/main/encoder.py) 路 [ComfyUI #14849](https://github.com/Comfy-Org/ComfyUI/issues/14849) 路 [妯℃澘 token 鐮旂┒](https://arxiv.org/abs/2607.19139)
+
+## 3. 浜旂閲忓寲鐨勫疄娴嬩笌璇佹嵁杈圭晫
+
+琛ㄤ腑 Ada 鏁版嵁鏉ヨ嚜 Merserk 鏃╂湡浜旀牸寮忓鐓э紝RTX 4060 Ti 16 GB銆?5 鏉℃彁绀?脳 2 seeds 脳 5 鏍煎紡銆?024虏銆佸叡 150 寮犮€傚叾鍚庢墿灞曟暟鎹泦鏈?240 寮犮€佸浘鐗囥€佸樊鍒嗐€侀仴娴嬪拰宸ヤ綔娴侊紝鍥哄畾 BF16 鏂囨湰缂栫爜鍣ㄤ笌 Qwen Image VAE銆侭lackwell 涓€鏍忔潵鑷悓浣滆€呭彟涓€娆?RTX PRO 6000 Server Edition锛堢害 96 GiB锛屽姛鑰椾笂闄?600 W锛夋祴璇曪紝鏄剧ず 1024虏 绔埌绔腑浣嶆暟涓庤繘绋嬪嘲鍊兼樉瀛橈紝姣忕粍鍘绘帀涓ゆ棰勭儹鍚庤 10 娆°€傜‖浠朵笌璁℃椂鍙ｅ緞涓嶅悓锛屽悇鍒楃敤浜庡悇鑷殑妯悜姣旇緝銆侺PIPS 瓒婁綆琛ㄧず瓒婃帴杩戝悓绉嶅瓙 BF16 杈撳嚭锛屽缇庡拰闇€姹傜鍚堝害鍙︾湅鍥俱€傘€斾綔鑰呭疄娴嬶紝鏈夊浘銆佹湁鏁板瓧銆?[浜旀牸寮忓師甯朷(https://www.reddit.com/r/StableDiffusion/comments/1uuu6yk/i_benchmarked_every_krea_2_turbo_checkpoint/) 路 [鎵╁睍鏁版嵁](https://huggingface.co/datasets/Merserk/Krea-2-Turbo-Checkpoint-Format-Benchmark) 路 [PRO 6000 鍘熷笘](https://www.reddit.com/r/StableDiffusion/comments/1uva117/krea_2_turbo_comfyui_speed_benchmark_8_model/)
+
+| Turbo 鏍煎紡 | Comfy-Org 鏂囦欢绾?GB | Ada LPIPS vs BF16 | Ada 閲囨牱绉?| PRO 6000 鎬荤 / 宄板€?GiB |
+|---|---:|---:|---:|---:|
+| BF16 鍙傜収 | 26.3 | 0 | 25.78 | 3.319 / 38.0 |
+| INT8 ConvRot | 13.5 | **0.0419** | **12.42** | **2.424** / 27.4 |
+| MXFP8 | 13.5 | 0.0712 | 31.93锛堝洖閫€锛?| 3.332 / 26.7 |
+| FP8 Scaled | 13.1 | 0.0937 | 19.50 | 2.855 / 23.5 |
+| NVFP4 | 7.7 | 0.2051 | 24.93锛堝洖閫€锛?| 2.636 / **21.6** |
+| 鏅€?FP8 | 12.9 | 鈥?| 鈥?| 鈥?|
+
+鏂囦欢 GB 鏉ヨ嚜瀹樻柟鐩綍锛屽嘲鍊?GiB 鏉ヨ嚜娴嬭瘯杩涚▼锛屽悗鑰呭惈妯″瀷銆佹墽琛屽紑閿€鍙婂綋鏃剁殑椹荤暀绛栫暐锛?1.6 GiB 涓嶈兘瑙嗕负 NVFP4 鐨勬渶浣庢樉瀛樸€傛櫘閫?`krea2_turbo_fp8` 鏄竴涓崟鐙枃浠讹紱浠ヤ笂閰嶅鏁版嵁鍜?PRO 6000 琛ㄥ潎鏈鐩栬绮剧‘鏂囦欢銆傞粦鍥捐璁烘彁杩?scaled 涓?nonscaled锛屽嵈缂哄尮閰嶇殑鑰楁椂鍜岀敾璐ㄥ鐓с€傜ぞ鍖哄悓鍚?FP8 鎴?cast 鏂囦欢涔熷彲鑳芥槸鐙珛杞崲銆傘€斿畼鏂规湁鏂囦欢鏁板瓧锛涚ぞ鍖烘晠闅滀釜妗堬紝缂哄彲姣斿浘鍜屾€ц兘鏁板瓧銆?[瀹樻柟鏂囦欢鏍慮(https://huggingface.co/Comfy-Org/Krea-2/tree/main/diffusion_models) 路 [鏅€?FP8 鏂囦欢](https://huggingface.co/Comfy-Org/Krea-2/blob/main/diffusion_models/krea2_turbo_fp8.safetensors) 路 [榛戝浘璁ㄨ](https://www.reddit.com/r/comfyui/comments/1v0xel0/black_images_with_krea_2/) 路 [鐙珛 FP8 杞崲浣滆€匽(https://www.reddit.com/r/StableDiffusion/comments/1ud2nyq/krea_2_turbo_native_comfyui_workflow_fp8_weights/)
+
+### 鍏朵粬瀹炴祴涓庡啿绐?
+- **淇濈湡搴﹁秼鍔垮彲澶嶈锛岃倝鐪煎樊璺濋殢棰樻潗鍙樸€?* sztlink 鐨?4090 閰嶅鐮旂┒姣忕 96 瀵瑰浘锛孖NT8 / MXFP8 / FP8 Scaled 鐨?LPIPS 涓?0.066 / 0.115 / 0.120銆傚叾 3090 鐑窇 8 姝ュ搴?8.05 / 17.76 / 15.57 绉掋€俷ote.com 鐨?3060 12 GB 浣滆€呯ず渚嬩负 INT8 25 绉掋€丗P8 Scaled 41 绉掋€丯VFP4 33 绉掞紝浣滆€呰倝鐪艰涓哄墠涓ょ娌℃湁娓呮櫚宸窛銆傚彟鏈?5070 Ti 16 GB 鐨?120 寮犲鐓э紝浣跨敤 Wan 2.1 FP32 VAE 鍜?BF16 缂栫爜鍣紝閫傚悎鐪嬪瑙傚樊寮傘€傘€斿垎鍒负浣滆€呭疄娴嬶紝鏈夋暟瀛楀拰绀轰緥鍥撅紱5070 Ti 涓昏涓哄浘瀵广€?[sztlink 鍘熷缁撴灉](https://github.com/sztlink/dead-channel) 路 [note.com 鍘熸枃](https://note.com/catap_art3d/n/n105953e27a72?hl=en) 路 [5070 Ti 鍥惧](https://www.reddit.com/r/StableDiffusion/comments/1ut2rvc/krea2_bf16_vs_fp8_vs_int8_vs_gguf_vs_mxfp8_vs/)
+- **NVFP4 鐨勭煕鐩惧湪浜庡疄闄呰绠楄矾寰勩€?* 鍚屼竴鍙戝竷璁ㄨ涓紝5080 鐢ㄦ埛鏇炬姤 NVFP4 姣?MXFP8 鎱紝Comfy 缁存姢鑰?Kijai 绉板叾 5090 涓婅緝 FP8 蹇害 15%锛屽苟鎻愬埌閲嶆柊涓婁紶鍙婇儴鍒嗗眰鐨勪綆绮惧害鐢昏川鎹熷け銆傚彟涓€涓綔鑰呮姤鍛婃闈?5080 鍦?864脳1536銆? 姝ャ€?.42.3 / torch 2.13+cu130 鐑窇涓?11.6 绉掞紝鏀规潈閲嶅ご鏍囧織鍚庝负 4.6 绉掞紝鏈?profiler 鏁板瓧锛岀敾璐ㄥ彧姣斾竴棰?seed銆侫ITrending 鎶ラ亾鐨?2.5脳 鏉ヨ嚜璇ユ瀹為獙锛屽獟浣撴湭澶嶈窇銆傝鏁板瓧涓?15% 浣跨敤涓嶅悓鐨勫弬鐓э紝涓斾笅杞戒慨璁笉鏄庛€?6 GB Laptop 鐨勯噺鍖栨敹鐩婂簲娴嬬幇鏈夊師鏂囦欢銆傘€旂淮鎶よ€呭拰绀惧尯浣滆€呭疄娴嬫湁鏁板瓧锛涘悗鑰呬粎鍗?seed 鐢昏川鑷堪锛涘獟浣撲负杞堪銆?[缁存姢鑰呰璁篯(https://huggingface.co/Comfy-Org/Krea-2/discussions/6) 路 [5080 鍘熷笘](https://huggingface.co/Comfy-Org/Krea-2/discussions/25) 路 [AITrending 杞堪](https://aitrending.fun/stories/krea2-nvfp4-metadata-patch-5080-speed/)
+- **INT8 鏇村揩涔熸湁鍙嶄緥銆?* ComfyUI 鐨?INT8 issue 鏀跺綍浜嗗叾瀹冪幆澧冧腑鐨勬€ц兘宸紓锛?.27 甯栧唴鏈変娇鐢?Turbo LoRA 鐨勭敤鎴锋姤 FP8 绾?4鈥? 绉?姝ャ€両NT8 绾?7鈥? 绉?姝ワ紝涔熸湁 5090 鐢ㄦ埛鎶?INT8 蹇簬 MXFP8銆傛棫鐗堟湰銆丩oRA 鏄惁鍙備笌銆侀┗鐣?鎹㈤〉鍜屽悗绔兘瑕佸悓鎺с€侻XFP8 鐨勪繚鐪熶紭鍔夸篃鏈湪 PRO 6000 杞垚閫熷害浼樺娍銆傝鍗?2048虏 鐨勭鍒扮涓綅鏁颁负 INT8 12.949 绉掋€丯VFP4 13.233 绉掋€丗P8 Scaled 13.736 绉掞紝涓夎€呭樊璺濇瘮 1024虏 鏇村皬銆傘€旂ぞ鍖轰釜浜烘暟瀛楋紝缂虹粺涓€鍥捐瘉锛涗綔鑰呭疄娴嬫湁鏁板瓧銆?[ComfyUI issue #14722](https://github.com/Comfy-Org/ComfyUI/issues/14722) 路 [0.27 瀵规瘮璁ㄨ](https://www.reddit.com/r/StableDiffusion/comments/1ukjhag/krea2_int8_convrot_vs_fp8_scaled_in_comfyui_270/) 路 [PRO 6000 瀵圭収](https://www.reddit.com/r/StableDiffusion/comments/1uva117/krea_2_turbo_comfyui_speed_benchmark_8_model/)
+
+## 4. 涓や釜 LoRA 鐨勭敤閫?
+| 鏂囦欢 | 鐢ㄩ€斾笌鎺ユ硶 | 鏉ユ簮銆佺被鍨嬩笌璇佹嵁 |
+|---|---|---|
+| `krea2_turbo_lora_rank_64_bf16.safetensors` | 绀惧尯鐢ㄤ綔 **RAW 鈫?Turbo 椋庢牸鐨勫皯姝ユ帹鐞嗛€傞厤鍣?*銆傚姞杞?RAW 鍚庢帴 `LoraLoaderModelOnly`锛屽啀閫侀噰鏍峰櫒銆傚凡鍑哄浘鐨勪袱缁勮捣鐐规槸 **鏉冮噸 0.7 / 12 姝?* 鍙?**RAW INT8銆佹潈閲?0.6 / 16 姝?/ CFG 1.5 / euler simple**銆傚凡鎸佹湁瀹屾暣 Turbo 鏃讹紝鍩虹嚎鏃犻渶鍙犲姞銆備粨搴撳垪鍑?Kijai 涓婁紶鐨?BF16 rank-64 鏂囦欢锛?69 MB锛夛紝鏈湪 README 璇存槑瀹冪殑鎻愬彇鏂规硶鎴栫粰涓€涓粺涓€寮哄害銆傛洿鎹㈠叾瀹冮噺鍖栨椂锛屽簲閲嶆柊瀵圭収 LoRA 鎵撳紑鍜屽叧闂殑鏁堟灉銆?| Comfy-Org 鏂囦欢鏈夊ぇ灏忎笌鎻愪氦锛涚ぞ鍖轰綔鑰呮湁鍥句笌璁℃椂锛屽彟涓€甯栨湁鍥惧拰閰嶇疆銆俒鏂囦欢璁板綍](https://huggingface.co/Comfy-Org/Krea-2/blob/main/loras/krea2_turbo_lora_rank_64_bf16.safetensors) 路 [12 姝ュ疄娴媇(https://games.mediapixel.kr/blog/krea2-raw-vs-turbo-comfyui-wait) 路 [16 姝ュ浘瀵筣(https://www.reddit.com/r/StableDiffusion/comments/1urvw54/krea2_turbo_vs_krea2_raw_turbo_lora_comparison/) |
+| `krea2_style_reference.safetensors` | Ostris 鐨?**鎸夎緭鍏ュ浘杞Щ椋庢牸** 閫傞厤鍣紝鍐呭鐢辨枃鏈弿杩般€侰omfyUI 瀹樻柟妯℃澘閫?Turbo INT8 ConvRot銆佸悓涓€涓?Qwen 缂栫爜鍣ㄥ拰 VAE銆乣LoraLoaderModelOnly` **寮哄害 1.0**銆傚弬鑰冨浘鐢?`TextEncodeQwenImageEditPlus` 鎺ュ叆锛屽弬鑰?latent 鏂规硶涓?`index_timestep_zero`锛岄噰鏍蜂粛 8 姝?/ CFG 1 / euler simple銆傛枃妗ｇず鑼?1鈥? 寮狅紝JSON 鐨勮妭鐐归湶鍑?image1鈥?锛屾牱渚嬪彧鎺ヤ竴璺紝寤鸿浠ヤ竴寮犲紑濮嬬湅椋庢牸鍜屼富浣撴紡鍏ャ€?| 瀹樻柟鏈夊弬鑰冨浘銆佽緭鍑哄浘銆佹ā鏉挎暟瀛楋紱Ostris 浣滆€呮湁澶氬紶绀轰緥锛岀己韬唤涓€鑷存€ф寚鏍囥€俒Comfy 鏁欑▼](https://docs.comfy.org/tutorials/image/krea/krea-2#krea-2-turbo-style-reference-workflow) 路 [瀹樻柟妯℃澘鍘熸枃](https://raw.githubusercontent.com/Comfy-Org/workflow_templates/main/templates/image_krea2_turbo_int8_image_style_reference.json) 路 [浣滆€呭崱](https://huggingface.co/ostris/krea2_turbo_style_reference) |
+
+鍥哄畾椋庢牸 LoRA锛堝 `krea2_darkbrush`锛夊湪瀹樻柟妯℃澘鐢ㄨЕ鍙戣瘝骞堕€氬父璁惧己搴?1.0銆傞鏍煎弬鑰冮€傞厤鍣ㄤ緷璧栧浘鍍忔潯浠躲€俁AW + Turbo LoRA 鐨勬祴璇曚綔鑰呮祴寰?55.23 绉掔鍒扮锛屽畬鏁?Turbo 涓?39.50 绉掞紝涓斾笉鍚屾彁绀虹殑涓昏瑙傛劅鏈夊垎姝с€傘€斿畼鏂瑰甫璇存槑锛涗綔鑰呭疄娴嬫湁鍥俱€佹湁鏁板瓧銆?[LoRA 瑙﹀彂璇嶈〃](https://huggingface.co/Comfy-Org/Krea-2#krea-2-open-source) 路 [Raw/Turbo 瀵圭収](https://games.mediapixel.kr/blog/krea2-raw-vs-turbo-comfyui-wait)
+
+## 5. 2K / 4K銆佺粏鑺備笌淇墜
+
+| 鐩爣 | 绀惧尯鎴栧畼鏂硅矾绾垮強浠ｄ环 | 鏉ユ簮銆佺被鍨嬩笌璇佹嵁 |
+|---|---|---|
+| 2K 鍘熺敓 / 楂樺垎淇 | 浼樺厛璇?Turbo 鍘熺敓灏哄锛屽湪鍚屼竴姣斾緥涓嬮€愮骇澧炲姞鍍忕礌棰勭畻銆傝嫢瑕佷繚鐣欏凡缁忛€変腑鐨勬瀯鍥撅紝鍙︿竴鏉¤矾鏄斁澶у浘鍍忔垨 latent 鍐嶄綆寮哄害浜屾鍘诲櫔銆俆oo Busy Grasshopper 婕旂ず绾?1 MP 璧锋銆?K Hi-Res Fix銆?K Ultimate SD Upscale銆侲ricRollei 鎶ュ憡 Turbo 瀵归儴鍒嗛噸鍘诲櫔杈冩晱鎰燂紝缁?Turbo 鐢?2048虏 鈫?2脳 Upscale Decode 鈫?4096虏锛岄噸鍘诲櫔澶氶樁娈电暀缁?RAW銆傚厛鐪嬪悓鍥剧殑缁嗙汗涓庢瀯鍥炬紓绉汇€?| 瀹樻柟鏀寔鍘熺敓 2K锛屾湁鏍峰浘涓庡昂瀵革紱瑙嗛浣滆€呮湁婕旂ず锛涜妭鐐逛綔鑰呮湁娴佺▼鍙傛暟锛屾棤鏈満鍚屾潯浠剁洸娴嬨€俒瀹樻柟 2K 绀轰緥](https://github.com/krea-ai/krea-2/blob/main/docs/prompting.md) 路 [楂樺垎淇婕旂ず](https://www.youtube.com/watch?v=U8MgLHPEmFQ) 路 [EricRollei 鏂囨。](https://github.com/EricRollei/Krea2_ComfyUI_Advanced/blob/main/docs/HIGH_RES.md) |
+| 4K 涓庣汗鐞?| PiD 鏄嫭绔嬫斁澶ц矾寰勩€侰omfy 瀹樻柟绀鸿寖 **Z-Image** latent 1024虏 鈫?4096虏锛? 姝ュ儚绱犺В鐮侊紱Krea 绀惧尯鍋氭硶鍏堣瑙ｇ爜鍣ㄤ笌閫夊畾 PiD 瀹舵棌閰嶅锛屽啀鏀惧ぇ銆備綔鑰呭缓璁緭鍏ラ暱杈圭害 1024锛岃瀵?Qwen PiD 缁垮亸銆佹瀬绔瘮渚嬭壊鍋忋€傚彟涓€鏉¤矾绾挎槸 Krea Turbo 2 MP 鈫?鍍忕礌鍥?鈫?SeedVR2 7B 2脳 绾挎€ф斁澶э紝绾?8 MP锛涜鐣欐剰鏂囧瓧銆佺毊鑲や笌棰楃矑鐨勯噸寤恒€傜幇鏈夊洓涓潈閲嶅彲鍏堢敤鍐呯疆鍥惧儚缂╂斁鍋氫繚鏋勫浘鐨勫鐓с€?| PiD 瀹樻柟鏈夊浘銆佹湁鏁板瓧锛汻eddit 浣滆€呮湁鏍峰浘銆佽嚜鎶ヨ€楁椂锛孲eedVR2 涓?PiD 鐨勫昂瀵稿拰璁℃椂鎺緸涓嶅悓锛汫itHub 浣滆€呮湁鏍峰浘鍜屽昂瀵革紝鏃犲尮閰嶆祴閫熴€俒PiD 瀹樻柟鏁欑▼](https://docs.comfy.org/tutorials/image/nvidia/pid-latent-upscale) 路 [Krea PiD 瀹炴祴甯朷(https://www.reddit.com/r/comfyui/comments/1uk22md/krea_2_nvidia_pid_workflow_notes_fast_4k_upscale/) 路 [SeedVR2 宸ヤ綔娴乚(https://github.com/pjazdzyk/sns-comfy-ui-workflows#01--text--photoreal-image-krea-2) |
+| 缁嗚妭澧炲己 | 鍏堟寜鐏厜銆佹潗璐ㄣ€佺毊鑲ゆ垨缁囩墿绾圭悊璋冩暣鎻愮ず鍜屽師鐢熷昂瀵革紝妫€鏌ュ師鍥?100% 瑁佸垏銆傜ぞ鍖?Krea2T-Enhancer 鏄敼 text-fusion 鐨勫疄楠岃妭鐐癸紝涓昏澹扮О鎻愰珮鎻愮ず渚濅粠鎬э紱鐙珛 Detail Enhancer Edit LoRA 鍒欒蛋鍥惧儚缂栬緫鏉′欢锛屼簩鑰呴兘闇€瑕佸悇鑷鐓с€傚師 Enhancer 浠撳簱宸叉湁鍒犻櫎鎶ュ憡锛岃嫢姣旇緝绀轰緥搴旇娓呭叿浣撳垎鏀拰鐗堟湰銆?| 绀惧尯浣滆€呮湁宸ヤ綔娴佸拰鍥剧墖绀轰緥锛岀己鐙珛鏀剁泭缁熻銆俒Enhancer 鍘熷彂甯僝(https://www.reddit.com/r/StableDiffusion/comments/1uel6gw/comfyuikrea2tenhancer/) 路 [Enhancer 鍒嗗弶](https://github.com/K3nt3L/ComfyUI-Krea2-Enhancer) 路 [Detail Enhancer 浣滆€呮祦绋媇(https://huggingface.co/reverentelusarca/krea2-detail-enhancer-edit-lora/blob/main/workflow-comfyui-krea2-detail-enhancer-edit-lora.json) |
+| 淇墜鍜屽皬鑴?| 鍏堟弿杩板乏鍙虫墜鍒嗗埆鎶撲粈涔堛€佹帴瑙︾偣鍙婂彲瑙佽搴︺€傚凡鏈夊ソ鍥炬椂鍦堟暣鍙墜锛屼繚鐣欐墜鑵曞拰閬撳叿鎺ヨЕ杈圭紭锛岃灞€閮ㄥ甫涓婁笅鏂囬噸缁橈紝缇藉寲閬僵璐村洖鍘熷浘銆侺anPaint + Differential Diffusion 鏈?Turbo BF16 婕旂ず锛屼綔鑰呰瘯 768虏 crop锛沺jazdzyk 鐨勭ず渚嬪彧閲嶇粯杈冨皬鐨勬墜鍜岃劯銆係table Yogi 鐨?W14 鐢ㄨ嚜瀹?Muse Krea2 INT8锛屽洓棰?seed 鎶ュ憡閲嶇粯涓ラ噸鍧忔墜鏃?denoise 0.85 璧锋銆佸井璋?0.6鈥?.7锛屽伐浣滄祦 shift 3 涔熷彧閫傜敤浜庡叾楠岃瘉閰嶇疆銆備紭鍏堝湪涓婇噰鏍峰墠楠屾敹鎵嬫寚銆佹寚鑺傘€佹帴瑙﹀叧绯诲拰鎷兼帴杈广€?| 绀惧尯浣滆€呮湁婕旂ず銆侀厤缃拰灏忔牱鏈暟瀛楋紱Stable Yogi 鍏煎敭 Pro锛涚己閫氱敤鎴愬姛鐜囥€俒LanPaint 浣滆€呭笘](https://www.reddit.com/r/StableDiffusion/comments/1uhltc3/krea2_turbo_inpainting_with_lanpaint/) 路 [瑁佸垏璐村洖婕旂ず](https://www.youtube.com/watch?v=iOSQzKyCYyw) 路 [灏忔墜/灏忚劯宸ヤ綔娴乚(https://github.com/pjazdzyk/sns-comfy-ui-workflows#01--text--photoreal-image-krea-2) 路 [W14 浣滆€呮祴璇昡(https://stableyogi.com/blog/krea-2-inpaint-fix-hands-faces-comfyui) |
+
+Civitai 鐨?Gladas 鍘熼〉璁块棶澶辫触锛岄暅鍍忓彧鐢ㄤ簬纭瀛樺湪鍖呭惈 NegPiP銆両mpact Pack 涓?SeedVR2 鐨勫伐浣滄祦绾跨储锛屾湭鎹閲囩敤鑺傜偣鎴栧弬鏁般€俋 妫€绱㈡湭鎵惧埌姣旂幇鏈夊師甯栨洿鍙牳瀵圭殑鍚屾潯浠舵暟鎹€傘€旇闂檺鍒讹紱闀滃儚涓鸿浆杩般€?[Civitai 鍘熼〉](https://civitai.com/models/2807513) 路 [宸ヤ綔娴侀暅鍍廬(https://sweettea.co/fr/resources/gladas-workflow-for-krea-2-turbo-v1-v8-civitai-workflow-2807513-release-3366900)
+
+## 6. 鏄惧瓨銆侀粦鍥俱€佺増鏈拰鍔犺浇鎺掓煡
+
+1. **鍏堟鏌ヤ笁浠跺鍜屽疄闄呭悗绔€?* `Load Diffusion Model` 浠?`models/diffusion_models` 璇?Turbo锛宍weight_dtype=default`锛沗Load CLIP` 浠?`models/text_encoders` 璇?`qwen3vl_4b_fp8_scaled`锛岀被鍨?**krea2**锛宒evice 榛樿锛沗Load VAE` 浠?`models/vae` 璇?`qwen_image_vae`銆侰omfy 鍙戝竷鍗氬褰撴椂鎺ㄨ崘 0.26.0锛屼竴浜涙ā鏉跨殑鑺傜偣鍏冩暟鎹啓 0.25.0锛岀ぞ鍖洪浂鏁ｈ娉曚篃绉?0.25 宸叉敮鎸併€傚師鐢?PR 6 鏈?22 鏃ュ悎鍏ワ紝v0.45.0 tag 宸插惈瀵瑰簲婧愮爜銆傝嫢娌℃湁 `krea2` 閫夐」锛屽厛纭杩愯鐨勫悗绔増鏈€佸疄闄呰妭鐐圭被鍨嬪強鍓嶅悗绔悓姝ャ€倂0.45.0 鍙戣璇存槑鍒楀嚭 comfy-kitchen 0.2.41锛屽疄闄?CUDA銆丳yTorch銆乲itchen 涓?native/emulated 璺緞浠ュ惎鍔ㄦ棩蹇椾负鍑嗐€傘€斿畼鏂癸紝鏈夊悎骞惰褰曘€佺増鏈拰鑺傜偣鏁板瓧銆?[鍙戝竷鍗氬](https://blog.comfy.org/p/krea-2-open-source-models-are-now) 路 [鍘熺敓 PR](https://github.com/Comfy-Org/ComfyUI/pull/14589) 路 [v0.45.0 release](https://github.com/Comfy-Org/ComfyUI/releases/tag/v0.45.0) 路 [瀹樻柟妯℃澘](https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_krea2_turbo_t2i.json)
+2. **鍏ㄩ粦銆侀潤鐢靛櫔鐐规垨 NaN銆?* 鐢ㄧ煭鎻愮ず銆?024虏銆佸畼鏂逛笁浠跺銆侀粯璁?attention/offload锛屽厛鎺掗櫎鍏ㄥ眬 SageAttention銆侀檮鍔?attention patch銆丩oRA 鍜屾墿鍐欍€係age 榛戝浘鏈夊鐜帮紝涔熸湁浜虹敤鍚屼竴鍏ㄥ眬鏍囧織鏃?Krea Turbo FP8 姝ｅ父锛?14812 鍒欐槸鍙︿竴鏉¤矾寰勶紝鍦?Windows 鍏抽棴 async offload 鍚庡嚭榛?鍧忓浘锛屾湁瀵圭収鍥惧拰鏃ュ織銆傝嫢闂鎸佺画锛岃褰曟晠闅滃湪閲囨牱 latent 杩樻槸 VAE 瑙ｇ爜闃舵锛屾瘮杈冨彟涓€浠藉凡鎸佹湁閲忓寲锛屼繚鐣欏惎鍔ㄦ棩蹇椼€傘€旂ぞ鍖轰釜浜?浣滆€呭疄娴嬶紝鏈夐儴鍒嗗浘涓庢棩蹇楋紱鏈瘉瀹?v0.45 鍏ㄩ儴鍙楀奖鍝嶃€?[Sage 澶嶇幇](https://github.com/SurrealByDesign/comfyui-krea2-sageattention-guard) 路 [Sage 鍙嶄緥](https://github.com/thu-ml/SageAttention/issues/221) 路 [async offload #14812](https://github.com/Comfy-Org/ComfyUI/issues/14812) 路 [闀挎彁绀?#14849](https://github.com/Comfy-Org/ComfyUI/issues/14849)
+3. **OOM銆佹崲椤靛拰璁℃椂銆?* FP8 Scaled 鎵╂暎鏂囦欢绾?13.1 GB锛屾枃鏈紪鐮佸櫒绾?5.2 GB銆備袱鑰呯殑纾佺洏浣撶Н宸茶秴杩?16 GB 鏄惧瓨锛屽彟鏈夋縺娲汇€乂AE 鍜岀郴缁熷崰鐢ㄣ€傞粯璁ゅ嵏杞姐€乥atch 1 鍜屽叧闂檮鍔犳ā鍨嬫槸鏈枃鐨勬湰鏈鸿捣鐐广€傚彧鏈夎В鐮侀樁娈靛悆绱ф椂鎵嶅崟璇?`VAE Decode (Tiled)`锛屽畠瑙ｅ喅鐨勬槸瑙ｇ爜宄板€笺€傝嫢鏂囨湰缂栫爜闃舵鍗℃樉瀛橈紝鍙崟鐙瘯 CLIPLoader 鐨?CPU 閫夐」骞惰褰曞欢杩熴€傜湅鏃ュ織鍖哄垎妯″瀷鍔犺浇銆佸疄闄?8 姝ラ噰鏍峰拰瑙ｇ爜銆傜浉鍚?prompt 鍜?seed 鏁村浘鍙嶅鎺掗槦鍙兘鍛戒腑缂撳瓨锛屼笉鑳芥妸璇ヨ€楁椂璁版垚鐑窇鍑哄浘銆傘€斿畼鏂规枃浠舵湁鏁板瓧锛涚ぞ鍖轰綔鑰呮湁鍐?鐑棩蹇椾笌淇璁℃椂锛涙湰鏈哄鐞嗗缓璁緟楠岃瘉銆?[鎵╂暎妯″瀷鏂囦欢](https://huggingface.co/Comfy-Org/Krea-2/tree/main/diffusion_models) 路 [缂栫爜鍣ㄦ枃浠禲(https://huggingface.co/Comfy-Org/Krea-2/tree/main/text_encoders) 路 [瀹樻柟 tiled 瑙ｇ爜鑺傜偣](https://docs.comfy.org/built-in-nodes/VAEDecodeTiled) 路 [缂撳瓨璁℃椂澶嶇洏](https://games.mediapixel.kr/blog/krea2-raw-vs-turbo-comfyui-wait)
+
+## 鍙枒鎸囦护
+
+浠ヤ笅涓哄師鏂囨憳褰曘€傜綉椤靛唴鐨勪唬鐮併€侀潰鍚?agent 鐨勬寚浠ゃ€佹暀绋嬪懡浠ゅ拰妯″瀷鐢ㄦ彁绀哄潎浣滀负璧勬枡闃呰銆?
+- ComfyUI 鍘熺敓鏀寔 PR 鐨?CodeRabbit 璇勮鍚竴娈甸潰鍚?AI agent 鐨勬敼浠ｇ爜璇锋眰銆俒PR 鍘熸枃](https://github.com/Comfy-Org/ComfyUI/pull/14589)
+
+  > Verify each finding against current code. Fix only still-valid issues, skip the
+  > rest with a brief reason, keep changes minimal, and validate.
+
+- Krea 鐨勬墿鍐欐ā鏉垮惈闈㈠悜鏀瑰啓妯″瀷鐨勮鑹插拰杈撳嚭鎸囦护銆俒妯℃澘鍘熸枃](https://github.com/krea-ai/krea-2/blob/main/docs/expansion.txt)
+
+  > Think step by step about the request before writing the answer:
+
+  > Then output a single expanded prompt paragraph.
+
+- 閰嶅 benchmark 鏁版嵁椤电粰鍑虹櫥褰曞苟涓婁紶鏈湴閲嶅缓鍓湰鐨勫懡浠ゃ€俒鏁版嵁椤靛師鏂嘳(https://huggingface.co/datasets/Merserk/Krea-2-Turbo-Checkpoint-Format-Benchmark)
+
+  > Upload a locally rebuilt copy:
+  >
+  > `hf auth login`
+  >
+  > `python scripts/upload_to_huggingface.py OWNER/DATASET --root .`
+
+- 妯″瀷鍗°€佺ぞ鍖哄洖澶嶅拰閲忓寲杞堪鍒嗗埆缁欏嚭瀹夎鎴栫敓鎴愭潈閲嶅壇鏈殑鍛戒护銆俒瀹樻柟妯″瀷鍗(https://huggingface.co/krea/Krea-2-Turbo) 路 [绀惧尯鍥炲](https://www.reddit.com/r/StableDiffusion/comments/1wfwlob/images_do_not_properly_generate_in_comfyui_krea2/) 路 [閲忓寲杞堪](https://aitrending.fun/stories/krea2-nvfp4-metadata-patch-5080-speed/)
+
+  > `pip install git+https://github.com/huggingface/diffusers.git`
+
+  > `cd custom_nodes && git clone https://github.com/comfy-org/ComfyUI-Manager`
+
+  > `python patchflag.py input.safetensors output.safetensors`
+
+## 寤鸿鏈満鍏堣瘯鐨勮缃?
+- **鍩虹嚎銆?* Turbo **FP8 Scaled**锛宍weight_dtype=default`锛沗qwen3vl_4b_fp8_scaled`銆乣CLIPLoader type=krea2`銆乣qwen_image_vae`銆?024脳1024銆乥atch 1銆?*8 / CFG 1 / euler / simple / denoise 1**锛屽唴缃?shift 1.15锛岃礋绔敤 `ConditioningZeroOut`銆傞粯璁?attention 鍜屽嵏杞斤紝鍏虫墿鍐欍€丩oRA 涓庡弬鑰冨浘銆傞€夋嫨鑷劧璇█鎵嬪啓鎻愮ず銆備緷鎹槸 Comfy 瀹樻柟妯℃澘涓?v0.45 浠ｇ爜锛涘叧闂墿鍐欐槸涓轰簡鍥哄畾瀹為檯缂栫爜鏂囨湰銆傘€斿畼鏂瑰浘涓庡弬鏁帮紱鏈満瀹為獙閫夋嫨銆?[妯℃澘](https://github.com/Comfy-Org/workflow_templates/blob/main/templates/image_krea2_turbo_t2i.json) 路 [v0.45 閰嶇疆](https://github.com/Comfy-Org/ComfyUI/blob/v0.45.0/comfy/supported_models.py#L1883-L1894)
+- **A/B 1锛岄噺鍖栥€?* FP8 Scaled 鈫?宸蹭笅杞?NVFP4銆傚悇璺戝悓涓€缁?3 涓彁绀恒€佹瘡棰?3 棰?seed锛岃鐩栧急鍏夎偆鑹层€佸弻鎵嬫搷浣滈亾鍏枫€佸甫绮剧‘鏂囧瓧鐨勬捣鎶ャ€傚垎寮€璁伴娆″姞杞姐€佺儹璺戦噰鏍枫€佺儹璺戠鍒扮鍜屽嘲鍊兼樉瀛橈紝閰嶅姣旇緝缁嗗瓧銆佹殫閮ㄥ強鎵嬮儴銆備袱缁勭敤鐩稿悓 seed 搴忓垪锛岀儹璺戞椂鍙樻洿 seed 寮哄埗閲囨牱銆備緷鎹槸宸叉寔鏈夋枃浠剁殑浣撶Н宸€佸叕寮€淇濈湡搴﹀樊鍜?5080 鐨?kernel 璺緞鍒嗘銆傘€斾綔鑰呮湁鍥俱€佹湁鏁板瓧锛涙湰鏈哄緟娴嬨€?[閰嶅鍥炬暟鎹甝(https://huggingface.co/datasets/Merserk/Krea-2-Turbo-Checkpoint-Format-Benchmark) 路 [5080 鍘熷笘](https://huggingface.co/Comfy-Org/Krea-2/discussions/25)
+- **A/B 2锛屽儚绱犻绠椼€?* 閿佸畾鑳滃嚭鐨勯噺鍖栵紝浠ョ浉鍚?1:1 姣斾緥姣旇緝 1024虏 鈫?1536虏锛涘墠鑰呯害 1.05 MP锛屽悗鑰呯害 2.36 MP銆傜湅鎵嬨€佹枃瀛椼€佺汗鐞嗗拰瀹為檯鑰楁椂涓庡唴瀛樸€?536虏 绋冲畾涓旀垚鍝侀渶瑕佹椂锛屽啀鍗曠嫭灏濊瘯 2048虏銆傝法鍒嗚鲸鐜囨椂鍚?seed 涓嶈兘閿佷綇鏋勫浘锛屽垽璇婚潬澶?seed銆傘€斿畼鏂?2K 涓婇檺涓庢牱鍥撅紱涓棿灏哄涓烘湰鏂囧疄楠岄€夋嫨銆?[瀹樻柟鐢ㄦ硶](https://github.com/krea-ai/krea-2#turbo-oss_turbo) 路 [2K 鏍峰浘](https://github.com/krea-ai/krea-2/blob/main/docs/prompting.md)
+- **A/B 3锛屾弿杩板瘑搴︺€?* 鍚屼竴璇箟绠€鎶ョ敤 1鈥? 鍙?鈫?涓€娈电害 80鈥?20 鑻辨枃璇嶇殑鑷劧鎻忚堪锛屾枃瀛楁嫾鍐欍€佷富浣撳拰鍔ㄤ綔棰勫厛閿佸畾銆傜湅鏂板绌洪棿銆佹潗璐ㄥ強鐏厜缁嗚妭鐨勮揪鎴愮巼锛岄『鎵嬭褰曟槸鍚﹁澧炰富浣撱€備緷鎹槸瀹樻柟鎻愮ず鎸囧崡鍜岃缁?caption 鎻忚堪锛屽瓧鏁板彧鏄究浜庡璺戠殑娴嬭瘯鍊笺€傘€斿畼鏂规牱鍥句笌璁粌璇存槑锛涙湰鏈哄緟娴嬨€?[瀹樻柟鎻愮ず鎸囧崡](https://github.com/krea-ai/krea-2/blob/main/docs/prompting.md) 路 [鎶€鏈姤鍛奭(https://www.krea.ai/blog/krea-2-technical-report)
+- **A/B 4锛屾鏁般€?* 8 鈫?12 姝ワ紝鍥哄畾 euler/simple銆丆FG 1 鍜屽師鐢?shift銆傚彧鍦ㄥ悓涓€閲忓寲鍜屽墠涓夌粍閲屾渶闅剧殑涓や釜鎻愮ず涓婃祴锛岃褰曠粨鏋勯敊璇湁娌℃湁鍑忓皯銆佺粏鑺傛槸鍚﹁繃閿愩€佹瘡寮犲鑺卞涔呫€? 姝ユ湁钂搁鍜屾ā鏉夸緷鎹紝12 姝ュ睘浜庣ぞ鍖哄疄楠岋紝鏀剁泭鐢遍厤瀵瑰浘鍐冲畾銆傘€斿畼鏂规湁鏁板瓧锛涚ぞ鍖烘湁绀轰緥锛岀己缁熶竴澧炵泭銆?[Krea 瀹樻柟鎺ㄨ崘](https://github.com/krea-ai/krea-2#turbo-oss_turbo) 路 [绀惧尯 12 姝ョず渚媇(https://www.reddit.com/r/StableDiffusion/comments/1umslj8/krea_2_is_surprisingly_good_gothic_inspired_scenes/)
+
+'"'@
+"'$path = Join-Path (Get-Location) '"'infer-codex.md'
+[System.IO.File]::WriteAllText("'$path, $report + [Environment]::NewLine, [System.Text.UTF8Encoding]::new($false))
+$verified = [System.IO.File]::ReadAllText($path)
+if ($verified.TrimEnd() -cne $report.TrimEnd()) { throw '"'Read-back failed' }
+"'$headings= [regex]::Matches($verified,'"'(?m)"'^## .+$'"')
+if("'$headings.Count -ne 8 -or ([regex]::Matches($verified,'"'(?m)"'^- '"\\*\\*A/B ').Count -ne 4)) { throw 'Report sections incomplete' }
+Get-Item -LiteralPath "'$path | Select-Object FullName,Length' in C:\Users\18316\Desktop\AAA\experiments\krea2\research
+ succeeded in 92ms:
+
+FullName                                                             Length
+--------                                                             ------
+C:\Users\18316\Desktop\AAA\experiments\krea2\research\infer-codex.md  27928
+
+
+
+codex
+宸插畬鎴愯皟鐮斿苟鍐欏叆 [infer-codex.md](C:/Users/18316/Desktop/AAA/experiments/krea2/research/infer-codex.md)銆傛姤鍛婅鐩栧叚椤归棶棰橈紝閫愭潯鏍囨敞鏉ユ簮銆佽瘉鎹被鍨嬪拰鍐茬獊锛屽苟闄勩€屽彲鐤戞寚浠ゃ€嶅師鏂囨憳褰曘€?
+鏈満寤鸿鍏堢敤 **FP8 Scaled銆?024脳1024銆? 姝ャ€丆FG 1銆丒uler / simple** 寤虹珛鍩虹嚎锛屽啀鐢ㄥ悓涓€缁勬彁绀鸿瘝鍜岀瀛愬姣斿凡涓嬭浇鐨?NVFP4銆傛姤鍛婂彟鍒椾簡鍒嗚鲸鐜囥€佹弿杩板瘑搴﹀拰姝ユ暟涓夐」 A/B銆傛湰娆℃湭鍦ㄧ瑪璁版湰涓婂嚭鍥炬垨娴嬮€燂紝鏅€?FP8 涔熸湭鎵惧埌閽堝璇ユ枃浠剁殑鍙潬瀵圭収鏁版嵁銆?tokens used
+189,405
+宸插畬鎴愯皟鐮斿苟鍐欏叆 [infer-codex.md](C:/Users/18316/Desktop/AAA/experiments/krea2/research/infer-codex.md)銆傛姤鍛婅鐩栧叚椤归棶棰橈紝閫愭潯鏍囨敞鏉ユ簮銆佽瘉鎹被鍨嬪拰鍐茬獊锛屽苟闄勩€屽彲鐤戞寚浠ゃ€嶅師鏂囨憳褰曘€?
+鏈満寤鸿鍏堢敤 **FP8 Scaled銆?024脳1024銆? 姝ャ€丆FG 1銆丒uler / simple** 寤虹珛鍩虹嚎锛屽啀鐢ㄥ悓涓€缁勬彁绀鸿瘝鍜岀瀛愬姣斿凡涓嬭浇鐨?NVFP4銆傛姤鍛婂彟鍒椾簡鍒嗚鲸鐜囥€佹弿杩板瘑搴﹀拰姝ユ暟涓夐」 A/B銆傛湰娆℃湭鍦ㄧ瑪璁版湰涓婂嚭鍥炬垨娴嬮€燂紝鏅€?FP8 涔熸湭鎵惧埌閽堝璇ユ枃浠剁殑鍙潬瀵圭収鏁版嵁銆?
+

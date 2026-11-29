@@ -1,0 +1,14 @@
+[
+  {"id":"X02","fidelity":"tie","defects":"B","aesthetics":"A","overall":"B","reason":"B has more varied roofs and field details, while A repeats near-identical houses and straw stacks."},
+  {"id":"X06","fidelity":"tie","defects":"B","aesthetics":"B","overall":"B","reason":"B separates the three tails more clearly and gives the fox a more convincing stance on the rock."},
+  {"id":"X10","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B gives the open book, mug, and lamp more breathing room on the window seat."},
+  {"id":"X14","fidelity":"tie","defects":"B","aesthetics":"A","overall":"B","reason":"B has a coherent floor lamp, while A’s lamp appears to have a second shade behind it."},
+  {"id":"X18","fidelity":"tie","defects":"A","aesthetics":"A","overall":"A","reason":"Both signs read 山海茶馆 in their respective directions. A avoids B’s garbled secondary lettering."},
+  {"id":"X22","fidelity":"B","defects":"tie","aesthetics":"B","overall":"B","reason":"B clearly places the bottle on wet black pebbles. A’s flat black surface is harder to identify as stone."},
+  {"id":"X26","fidelity":"A","defects":"B","aesthetics":"B","overall":"A","reason":"A shows the orange kite airborne on a line, while B places it directly against the child’s raised hand."},
+  {"id":"X30","fidelity":"B","defects":"tie","aesthetics":"B","overall":"B","reason":"B shows all three kites clearly airborne, with wind visible in the surf and the children’s hair."},
+  {"id":"X34","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B’s tighter framing draws attention to the lit book, textured textiles, and rain streaks on the window."},
+  {"id":"X38","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"Both signs read OPEN LATE. B’s street reflections and receding storefronts give the scene more depth."},
+  {"id":"X42","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"A uses translucent washes and negative space to frame the fox and its luminous tails."},
+  {"id":"X46","fidelity":"A","defects":"tie","aesthetics":"A","overall":"A","reason":"A shows the fisherman pinching individual strands of mesh, making the repair clearer than B’s grip on the rim."}
+]

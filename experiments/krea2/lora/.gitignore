@@ -1,0 +1,9 @@
+/musubi-tuner/
+/.uv-cache/
+/.python/
+/.python-bin/
+/.tmp/
+/cache/
+/output/
+# PNGs are copies of experiments/anime/lora/dataset/kiri/*.png (rebuild: copy them here; captions kept in git)
+/dataset/**/*.png

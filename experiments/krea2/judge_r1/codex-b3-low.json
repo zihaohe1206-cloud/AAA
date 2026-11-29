@@ -1,0 +1,14 @@
+[
+  {"id":"X03","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"A’s angled storefront and wet street reflections give the scene more depth."},
+  {"id":"X07","fidelity":"tie","defects":"A","aesthetics":"A","overall":"A","reason":"A’s net hangs more naturally and forms a clearer diagonal from the fisherman’s hands."},
+  {"id":"X11","fidelity":"tie","defects":"A","aesthetics":"B","overall":"A","reason":"A avoids the malformed background lettering visible on B’s neighboring storefronts."},
+  {"id":"X15","fidelity":"tie","defects":"A","aesthetics":"B","overall":"A","reason":"A avoids B’s near-identical upright smoke plumes and repetitive placement of haystacks."},
+  {"id":"X19","fidelity":"A","defects":"tie","aesthetics":"B","overall":"A","reason":"A clearly shows the bottle standing on wet black stone with a visibly rough edge."},
+  {"id":"X23","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"Both plaques read correctly right to left. B’s sunlit table makes the entrance more inviting."},
+  {"id":"X27","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B gives the glowing sign more breathing room and carries the eye farther down the street."},
+  {"id":"X31","fidelity":"B","defects":"tie","aesthetics":"B","overall":"B","reason":"B places the sign above the shop entrance. A hangs it inside the window."},
+  {"id":"X35","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"Both plaques read correctly in their respective directions. A’s oblique view adds depth and street context."},
+  {"id":"X39","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B’s simpler lamp silhouette and more varied bookshelf arrangement give the nook a more settled composition."},
+  {"id":"X43","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B’s candlelit book and sharply defined rain trails make the nook feel more intimate."},
+  {"id":"X47","fidelity":"tie","defects":"B","aesthetics":"B","overall":"B","reason":"B’s dip tube reads as one coherent curve, while A’s appears to fork near the base."}
+]

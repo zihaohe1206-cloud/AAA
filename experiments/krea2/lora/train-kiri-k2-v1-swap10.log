@@ -1,0 +1,75 @@
+The following values were not passed to `accelerate launch` and had defaults used instead:
+	`--num_processes` was set to a value of `1`
+	`--num_machines` was set to a value of `1`
+	`--dynamo_backend` was set to a value of `'no'`
+To avoid this warning pass in values for each of the problematic parameters or run `accelerate config`.
+C:\Users\18316\Desktop\AAA\experiments\krea2\lora\musubi-tuner\.venv\Lib\site-packages\einops\einops.py:847: SyntaxWarning: invalid escape sequence '\s'
+  \sum_{c, d, g} x[a, b, c] * y[c, b, d] * z[a, g, k]
+INFO:musubi_tuner.training.trainer_base:Load dataset config from dataset.toml
+INFO:musubi_tuner.dataset.datasources:glob images in dataset/kiri
+INFO:musubi_tuner.dataset.datasources:found 30 images
+INFO:musubi_tuner.dataset.config_utils:[Dataset 0]
+  is_image_dataset: True
+  resolution: (1024, 1024)
+  batch_size: 1
+  num_repeats: 1
+  caption_extension: ".txt"
+  enable_bucket: True
+  bucket_no_upscale: False
+  cache_directory: "cache/kiri"
+  debug_dataset: False
+    image_directory: "dataset/kiri"
+    image_jsonl_file: "None"
+    control_directory: "None"
+    multiple_target: False
+    fp_latent_window_size: 9
+    fp_1f_clean_indices: None
+    fp_1f_target_index: None
+    fp_1f_no_post: False
+    no_resize_control: False
+    control_resolution: None
+
+
+INFO:musubi_tuner.dataset.bucket:bucket: (848, 1232), count: 16
+INFO:musubi_tuner.dataset.bucket:bucket: (1024, 1024), count: 14
+INFO:musubi_tuner.dataset.bucket:total batches: 30
+INFO:musubi_tuner.training.trainer_base:preparing accelerator
+INFO:musubi_tuner.training.trainer_base:DiT precision: torch.bfloat16, weight precision: None
+INFO:musubi_tuner.training.trainer_base:Loading DiT model from C:\Users\18316\Desktop\AAA\experiments\krea2\lora\..\..\..\tools\image\base\models\diffusion_models\krea2_raw_bf16.safetensors
+INFO:musubi_tuner.krea2.krea2_utils:Loading Krea 2 DiT weights from C:\Users\18316\Desktop\AAA\experiments\krea2\lora\..\..\..\tools\image\base\models\diffusion_models\krea2_raw_bf16.safetensors (fp8 scaled)
+INFO:musubi_tuner.utils.lora_utils:Loading model files: ['C:\\Users\\18316\\Desktop\\AAA\\experiments\\krea2\\lora\\..\\..\\..\\tools\\image\\base\\models\\diffusion_models\\krea2_raw_bf16.safetensors']
+INFO:musubi_tuner.utils.lora_utils:Loading state dict with FP8 optimization. Dtype of weight: None, hook enabled: False
+Trying to import sageattention
+Failed to import sageattention
+accelerator device: cuda
+Loading krea2_raw_bf16.safetensors:   0%|          | 0/430 [00:00<?, ?key/s]Loading krea2_raw_bf16.safetensors:  35%|███▌      | 152/430 [00:00<00:00, 540.82key/s]Loading krea2_raw_bf16.safetensors:  48%|████▊     | 207/430 [00:04<00:05, 40.68key/s] Loading krea2_raw_bf16.safetensors:  54%|█████▎    | 231/430 [00:05<00:06, 32.61key/s]Loading krea2_raw_bf16.safetensors:  57%|█████▋    | 245/430 [00:06<00:06, 29.16key/s]Loading krea2_raw_bf16.safetensors:  59%|█████▉    | 254/430 [00:06<00:06, 26.69key/s]Loading krea2_raw_bf16.safetensors:  61%|██████    | 261/430 [00:07<00:06, 25.60key/s]Loading krea2_raw_bf16.safetensors:  62%|██████▏   | 266/430 [00:07<00:06, 24.93key/s]Loading krea2_raw_bf16.safetensors:  63%|██████▎   | 270/430 [00:07<00:07, 22.03key/s]Loading krea2_raw_bf16.safetensors:  64%|██████▎   | 274/430 [00:07<00:06, 22.99key/s]Loading krea2_raw_bf16.safetensors:  65%|██████▍   | 278/430 [00:08<00:07, 20.02key/s]Loading krea2_raw_bf16.safetensors:  66%|██████▌   | 282/430 [00:08<00:06, 21.40key/s]Loading krea2_raw_bf16.safetensors:  66%|██████▋   | 285/430 [00:08<00:07, 18.60key/s]Loading krea2_raw_bf16.safetensors:  67%|██████▋   | 288/430 [00:08<00:07, 18.86key/s]Loading krea2_raw_bf16.safetensors:  68%|██████▊   | 292/430 [00:09<00:07, 18.97key/s]Loading krea2_raw_bf16.safetensors:  69%|██████▊   | 295/430 [00:09<00:08, 16.26key/s]Loading krea2_raw_bf16.safetensors:  70%|██████▉   | 299/430 [00:09<00:06, 19.68key/s]Loading krea2_raw_bf16.safetensors:  70%|███████   | 302/430 [00:09<00:08, 14.96key/s]Loading krea2_raw_bf16.safetensors:  71%|███████   | 306/430 [00:09<00:06, 17.94key/s]Loading krea2_raw_bf16.safetensors:  72%|███████▏  | 309/430 [00:10<00:07, 15.97key/s]Loading krea2_raw_bf16.safetensors:  72%|███████▏  | 311/430 [00:10<00:07, 15.41key/s]Loading krea2_raw_bf16.safetensors:  73%|███████▎  | 316/430 [00:10<00:06, 17.61key/s]Loading krea2_raw_bf16.safetensors:  74%|███████▍  | 318/430 [00:10<00:07, 14.56key/s]Loading krea2_raw_bf16.safetensors:  75%|███████▍  | 322/430 [00:10<00:05, 18.30key/s]Loading krea2_raw_bf16.safetensors:  76%|███████▌  | 325/430 [00:11<00:06, 15.79key/s]Loading krea2_raw_bf16.safetensors:  76%|███████▌  | 327/430 [00:11<00:06, 15.38key/s]Loading krea2_raw_bf16.safetensors:  77%|███████▋  | 332/430 [00:11<00:05, 18.22key/s]Loading krea2_raw_bf16.safetensors:  78%|███████▊  | 334/430 [00:11<00:06, 14.64key/s]Loading krea2_raw_bf16.safetensors:  79%|███████▊  | 338/430 [00:11<00:05, 18.12key/s]Loading krea2_raw_bf16.safetensors:  79%|███████▉  | 341/430 [00:12<00:05, 15.84key/s]Loading krea2_raw_bf16.safetensors:  80%|███████▉  | 343/430 [00:12<00:05, 15.06key/s]Loading krea2_raw_bf16.safetensors:  81%|████████  | 347/430 [00:12<00:04, 19.48key/s]Loading krea2_raw_bf16.safetensors:  81%|████████▏ | 350/430 [00:13<00:07, 10.90key/s]Loading krea2_raw_bf16.safetensors:  82%|████████▏ | 354/430 [00:13<00:05, 14.02key/s]Loading krea2_raw_bf16.safetensors:  83%|████████▎ | 357/430 [00:13<00:06, 11.47key/s]Loading krea2_raw_bf16.safetensors:  83%|████████▎ | 359/430 [00:13<00:06, 10.69key/s]Loading krea2_raw_bf16.safetensors:  84%|████████▍ | 363/430 [00:13<00:04, 14.64key/s]Loading krea2_raw_bf16.safetensors:  85%|████████▌ | 366/430 [00:14<00:06, 10.46key/s]Loading krea2_raw_bf16.safetensors:  86%|████████▌ | 369/430 [00:14<00:04, 12.78key/s]Loading krea2_raw_bf16.safetensors:  87%|████████▋ | 372/430 [00:14<00:04, 12.64key/s]Loading krea2_raw_bf16.safetensors:  87%|████████▋ | 374/430 [00:15<00:05,  9.85key/s]Loading krea2_raw_bf16.safetensors:  88%|████████▊ | 377/430 [00:15<00:04, 12.17key/s]Loading krea2_raw_bf16.safetensors:  88%|████████▊ | 380/430 [00:15<00:04, 11.99key/s]Loading krea2_raw_bf16.safetensors:  89%|████████▉ | 382/430 [00:15<00:04,  9.63key/s]Loading krea2_raw_bf16.safetensors:  90%|████████▉ | 385/430 [00:15<00:03, 12.21key/s]Loading krea2_raw_bf16.safetensors:  90%|█████████ | 388/430 [00:16<00:03, 11.95key/s]Loading krea2_raw_bf16.safetensors:  91%|█████████ | 390/430 [00:16<00:04,  9.75key/s]Loading krea2_raw_bf16.safetensors:  91%|█████████▏| 393/430 [00:16<00:03, 12.11key/s]Loading krea2_raw_bf16.safetensors:  92%|█████████▏| 396/430 [00:16<00:02, 11.76key/s]Loading krea2_raw_bf16.safetensors:  93%|█████████▎| 398/430 [00:17<00:03,  9.03key/s]Loading krea2_raw_bf16.safetensors:  95%|█████████▌| 409/430 [00:17<00:00, 22.22key/s]Loading krea2_raw_bf16.safetensors:  98%|█████████▊| 420/430 [00:17<00:00, 35.46key/s]Loading krea2_raw_bf16.safetensors: 100%|██████████| 430/430 [00:17<00:00, 46.55key/s]Loading krea2_raw_bf16.safetensors: 100%|██████████| 430/430 [00:17<00:00, 24.41key/s]
+INFO:musubi_tuner.modules.fp8_optimization_utils:Number of optimized Linear layers: 224
+INFO:musubi_tuner.modules.fp8_optimization_utils:Number of monkey-patched Linear layers: 224
+INFO:musubi_tuner.training.trainer_base:enable swap 10 blocks to CPU from device: cuda, use pinned memory: False, H2D-only: False
+INFO:musubi_tuner.networks.lora:create LoRA network. base dim (rank): 32, alpha: 32.0
+INFO:musubi_tuner.networks.lora:neuron dropout: p=None, rank dropout: p=None, module dropout: p=None
+INFO:musubi_tuner.networks.lora:create LoRA for U-Net/DiT: 264 modules.
+INFO:musubi_tuner.networks.lora:enable LoRA for U-Net: 264 modules
+INFO:musubi_tuner.training.trainer_base:use 8-bit AdamW optimizer | {}
+INFO:musubi_tuner.training.trainer_base:set DiT model name for metadata: C:\Users\18316\Desktop\AAA\experiments\krea2\lora\..\..\..\tools\image\base\models\diffusion_models\krea2_raw_bf16.safetensors
+INFO:musubi_tuner.training.trainer_base:set VAE model name for metadata: C:\Users\18316\Desktop\AAA\experiments\krea2\lora\..\..\..\tools\image\base\models\vae\qwen_image_vae.safetensors
+Krea 2: Block swap enabled. Swapping 10 of 28 blocks to device cuda. Supports backward: True
+import network module: networks.lora_krea2
+prepare optimizer, data loader etc.
+override steps. steps for 64 epochs is / 指定エポックまでのステップ数: 1920
+running training / 学習開始
+  num train items / 学習画像、動画数: 30
+  num batches per epoch / 1epochのバッチ数: 30
+  num epochs / epoch数: 64
+  batch size per device / バッチサイズ: 1
+  gradient accumulation steps / 勾配を合計するステップ数 = 1
+  total optimization steps / 学習ステップ数: 1920
+steps:   0%|          | 0/1920 [00:00<?, ?it/s]INFO:musubi_tuner.training.trainer_base:network weights will be saved as torch.float32 (default)
+INFO:musubi_tuner.training.trainer_base:DiT dtype: torch.float32, device: cuda:0
+C:\Users\18316\Desktop\AAA\experiments\krea2\lora\musubi-tuner\.venv\Lib\site-packages\einops\einops.py:847: SyntaxWarning: invalid escape sequence '\s'
+  \sum_{c, d, g} x[a, b, c] * y[c, b, d] * z[a, g, k]
+C:\Users\18316\Desktop\AAA\experiments\krea2\lora\musubi-tuner\.venv\Lib\site-packages\einops\einops.py:847: SyntaxWarning: invalid escape sequence '\s'
+  \sum_{c, d, g} x[a, b, c] * y[c, b, d] * z[a, g, k]
+INFO:musubi_tuner.dataset.cache_io:epoch is incremented. current_epoch: 0, epoch: 1
+INFO:musubi_tuner.dataset.cache_io:epoch is incremented. current_epoch: 0, epoch: 1
+steps:   0%|          | 1/1920 [03:19<106:35:29, 199.96s/it]steps:   0%|          | 0/1920 [00:00<?, ?it/s]             steps:   0%|          | 1/1920 [00:00<?, ?it/s]steps:   0%|          | 1/1920 [00:00<?, ?it/s, avr_loss=0.118]steps:   0%|          | 2/1920 [01:57<62:45:55, 117.81s/it, avr_loss=0.118]steps:   0%|          | 2/1920 [01:57<62:45:55, 117.81s/it, avr_loss=0.108]steps:   0%|          | 3/1920 [03:52<61:53:44, 116.24s/it, avr_loss=0.108]steps:   0%|          | 3/1920 [03:52<61:53:44, 116.24s/it, avr_loss=0.136]steps:   0%|          | 4/1920 [05:15<55:53:20, 105.01s/it, avr_loss=0.136]steps:   0%|          | 4/1920 [05:15<55:53:20, 105.01s/it, avr_loss=0.143]steps:   0%|          | 5/1920 [06:40<53:16:53, 100.16s/it, avr_loss=0.143]steps:   0%|          | 5/1920 [06:40<53:16:53, 100.16s/it, avr_loss=0.152]

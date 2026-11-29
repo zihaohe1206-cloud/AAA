@@ -1,0 +1,338 @@
+{
+ "X01": {
+  "comp": "K1",
+  "A": "z:claude_fp4",
+  "B": "k8_claude",
+  "prompt": "P6",
+  "seed": 22
+ },
+ "X02": {
+  "comp": "K1",
+  "A": "k8_claude",
+  "B": "z:claude_fp4",
+  "prompt": "P2",
+  "seed": 22
+ },
+ "X03": {
+  "comp": "K1",
+  "A": "k8_claude",
+  "B": "z:claude_fp4",
+  "prompt": "P4",
+  "seed": 22
+ },
+ "X04": {
+  "comp": "K2",
+  "A": "k8_claude",
+  "B": "k4_claude",
+  "prompt": "P3",
+  "seed": 22
+ },
+ "X05": {
+  "comp": "K1",
+  "A": "z:claude_fp4",
+  "B": "k8_claude",
+  "prompt": "P6",
+  "seed": 11
+ },
+ "X06": {
+  "comp": "K2",
+  "A": "k8_claude",
+  "B": "k4_claude",
+  "prompt": "P6",
+  "seed": 11
+ },
+ "X07": {
+  "comp": "K2",
+  "A": "k8_claude",
+  "B": "k4_claude",
+  "prompt": "P1",
+  "seed": 22
+ },
+ "X08": {
+  "comp": "K2",
+  "A": "k4_claude",
+  "B": "k8_claude",
+  "prompt": "P6",
+  "seed": 22
+ },
+ "X09": {
+  "comp": "K3",
+  "A": "k8_claude",
+  "B": "k8_short",
+  "prompt": "P3",
+  "seed": 11
+ },
+ "X10": {
+  "comp": "K2",
+  "A": "k4_claude",
+  "B": "k8_claude",
+  "prompt": "P7",
+  "seed": 22
+ },
+ "X11": {
+  "comp": "K1",
+  "A": "z:claude_fp4",
+  "B": "k8_claude",
+  "prompt": "P4",
+  "seed": 11
+ },
+ "X12": {
+  "comp": "K1",
+  "A": "k8_claude",
+  "B": "z:claude_fp4",
+  "prompt": "P2",
+  "seed": 11
+ },
+ "X13": {
+  "comp": "K2",
+  "A": "k8_claude",
+  "B": "k4_claude",
+  "prompt": "P8",
+  "seed": 22
+ },
+ "X14": {
+  "comp": "K1",
+  "A": "k8_claude",
+  "B": "z:claude_fp4",
+  "prompt": "P7",
+  "seed": 11
+ },
+ "X15": {
+  "comp": "K3",
+  "A": "k8_short",
+  "B": "k8_claude",
+  "prompt": "P2",
+  "seed": 22
+ },
+ "X16": {
+  "comp": "K3",
+  "A": "k8_short",
+  "B": "k8_claude",
+  "prompt": "P5",
+  "seed": 22
+ },
+ "X17": {
+  "comp": "K3",
+  "A": "k8_short",
+  "B": "k8_claude",
+  "prompt": "P2",
+  "seed": 11
+ },
+ "X18": {
+  "comp": "K3",
+  "A": "k8_claude",
+  "B": "k8_short",
+  "prompt": "P5",
+  "seed": 11
+ },
+ "X19": {
+  "comp": "K1",
+  "A": "z:claude_fp4",
+  "B": "k8_claude",
+  "prompt": "P3",
+  "seed": 22
+ },
+ "X20": {
+  "comp": "K2",
+  "A": "k4_claude",
+  "B": "k8_claude",
+  "prompt": "P2",
+  "seed": 11
+ },
+ "X21": {
+  "comp": "K3",
+  "A": "k8_short",
+  "B": "k8_claude",
+  "prompt": "P1",
+  "seed": 11
+ },
+ "X22": {
+  "comp": "K3",
+  "A": "k8_claude",
+  "B": "k8_short",
+  "prompt": "P3",
+  "seed": 22
+ },
+ "X23": {
+  "comp": "K2",
+  "A": "k4_claude",
+  "B": "k8_claude",
+  "prompt": "P5",
+  "seed": 22
+ },
+ "X24": {
+  "comp": "K3",
+  "A": "k8_claude",
+  "B": "k8_short",
+  "prompt": "P8",
+  "seed": 11
+ },
+ "X25": {
+  "comp": "K2",
+  "A": "k4_claude",
+  "B": "k8_claude",
+  "prompt": "P5",
+  "seed": 11
+ },
+ "X26": {
+  "comp": "K1",
+  "A": "z:claude_fp4",
+  "B": "k8_claude",
+  "prompt": "P8",
+  "seed": 11
+ },
+ "X27": {
+  "comp": "K2",
+  "A": "k4_claude",
+  "B": "k8_claude",
+  "prompt": "P4",
+  "seed": 11
+ },
+ "X28": {
+  "comp": "K2",
+  "A": "k8_claude",
+  "B": "k4_claude",
+  "prompt": "P2",
+  "seed": 22
+ },
+ "X29": {
+  "comp": "K2",
+  "A": "k4_claude",
+  "B": "k8_claude",
+  "prompt": "P1",
+  "seed": 11
+ },
+ "X30": {
+  "comp": "K1",
+  "A": "k8_claude",
+  "B": "z:claude_fp4",
+  "prompt": "P8",
+  "seed": 22
+ },
+ "X31": {
+  "comp": "K3",
+  "A": "k8_short",
+  "B": "k8_claude",
+  "prompt": "P4",
+  "seed": 22
+ },
+ "X32": {
+  "comp": "K2",
+  "A": "k4_claude",
+  "B": "k8_claude",
+  "prompt": "P8",
+  "seed": 11
+ },
+ "X33": {
+  "comp": "K3",
+  "A": "k8_claude",
+  "B": "k8_short",
+  "prompt": "P6",
+  "seed": 22
+ },
+ "X34": {
+  "comp": "K3",
+  "A": "k8_claude",
+  "B": "k8_short",
+  "prompt": "P7",
+  "seed": 22
+ },
+ "X35": {
+  "comp": "K1",
+  "A": "k8_claude",
+  "B": "z:claude_fp4",
+  "prompt": "P5",
+  "seed": 22
+ },
+ "X36": {
+  "comp": "K1",
+  "A": "z:claude_fp4",
+  "B": "k8_claude",
+  "prompt": "P7",
+  "seed": 22
+ },
+ "X37": {
+  "comp": "K3",
+  "A": "k8_claude",
+  "B": "k8_short",
+  "prompt": "P4",
+  "seed": 11
+ },
+ "X38": {
+  "comp": "K2",
+  "A": "k4_claude",
+  "B": "k8_claude",
+  "prompt": "P4",
+  "seed": 22
+ },
+ "X39": {
+  "comp": "K2",
+  "A": "k8_claude",
+  "B": "k4_claude",
+  "prompt": "P7",
+  "seed": 11
+ },
+ "X40": {
+  "comp": "K3",
+  "A": "k8_claude",
+  "B": "k8_short",
+  "prompt": "P8",
+  "seed": 22
+ },
+ "X41": {
+  "comp": "K2",
+  "A": "k4_claude",
+  "B": "k8_claude",
+  "prompt": "P3",
+  "seed": 11
+ },
+ "X42": {
+  "comp": "K3",
+  "A": "k8_claude",
+  "B": "k8_short",
+  "prompt": "P6",
+  "seed": 11
+ },
+ "X43": {
+  "comp": "K3",
+  "A": "k8_claude",
+  "B": "k8_short",
+  "prompt": "P7",
+  "seed": 11
+ },
+ "X44": {
+  "comp": "K1",
+  "A": "k8_claude",
+  "B": "z:claude_fp4",
+  "prompt": "P1",
+  "seed": 11
+ },
+ "X45": {
+  "comp": "K1",
+  "A": "k8_claude",
+  "B": "z:claude_fp4",
+  "prompt": "P1",
+  "seed": 22
+ },
+ "X46": {
+  "comp": "K3",
+  "A": "k8_short",
+  "B": "k8_claude",
+  "prompt": "P1",
+  "seed": 22
+ },
+ "X47": {
+  "comp": "K1",
+  "A": "z:claude_fp4",
+  "B": "k8_claude",
+  "prompt": "P3",
+  "seed": 11
+ },
+ "X48": {
+  "comp": "K1",
+  "A": "z:claude_fp4",
+  "B": "k8_claude",
+  "prompt": "P5",
+  "seed": 11
+ }
+}

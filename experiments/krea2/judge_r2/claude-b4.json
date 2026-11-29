@@ -1,0 +1,14 @@
+[
+{"id":"X04","fidelity":"A","defects":"A","aesthetics":"A","overall":"A","reason":"A reads 山海茶館 right-to-left; B order scrambled as 山茶海館"},
+{"id":"X08","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B more dynamic poses and better kite spacing"},
+{"id":"X12","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"A warmer color and clearer village focus"},
+{"id":"X16","fidelity":"A","defects":"tie","aesthetics":"A","overall":"A","reason":"A has actual stone slab; B just wet surface"},
+{"id":"X20","fidelity":"tie","defects":"tie","aesthetics":"tie","overall":"tie","reason":"Near-identical images"},
+{"id":"X24","fidelity":"B","defects":"tie","aesthetics":"B","overall":"B","reason":"B clearly shows stone; A surface ambiguous glossy table"},
+{"id":"X28","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"Near-identical; A slightly cleaner net"},
+{"id":"X32","fidelity":"tie","defects":"tie","aesthetics":"tie","overall":"tie","reason":"Near-identical, both correct text"},
+{"id":"X36","fidelity":"tie","defects":"A","aesthetics":"A","overall":"A","reason":"A cleaner kites; B girl's kite string detached oddly"},
+{"id":"X40","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"Near-identical; B slightly richer street detail"},
+{"id":"X44","fidelity":"tie","defects":"tie","aesthetics":"tie","overall":"tie","reason":"Near-identical images"},
+{"id":"X48","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"Both read 山海茶馆; A warmer interior detail"}
+]

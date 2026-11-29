@@ -1,0 +1,34 @@
+[
+ {
+  "kind": "t2i",
+  "clip": "qwen3vl_4b_fp8_scaled.safetensors",
+  "clip_type": "krea2",
+  "vae": "qwen_image_vae.safetensors",
+  "steps": 8,
+  "cfg": 1,
+  "sampler": "euler",
+  "scheduler": "simple",
+  "w": 1024,
+  "h": 1024,
+  "unet": "krea2_turbo_fp8_scaled.safetensors",
+  "prompt": "Full-color outdoor photograph, a small stone harbor at dawn, low sun just above the sea horizon frame-right throwing warm orange side light and long shadows across wet concrete, camera at seated eye level about two meters away. In the foreground and center, an East Asian man in his seventies with deeply tanned brown skin, a short white beard and thin gray hair under a faded navy knit cap sits on an upturned blue plastic crate. He wears a patched olive canvas jacket over a gray wool sweater and rubber boots streaked with dried salt. He holds a green nylon fishing net across his knees with both hands, pulling a frayed section taut with his left hand while his right hand threads a wooden netting needle through a torn mesh; his knuckles are swollen and his fingernails are chipped. A coil of yellow rope and a dented aluminum kettle sit on the ground frame-left. Behind him, two wooden fishing boats with peeling white and red paint rest against the quay, their masts dark silhouettes against a pale peach sky with thin gray clouds. A few gulls are small dark shapes over the water in the upper right.",
+  "seed": 11,
+  "name": "k_k8_claude_P1_s11"
+ },
+ {
+  "kind": "t2i",
+  "clip": "qwen3vl_4b_fp8_scaled.safetensors",
+  "clip_type": "krea2",
+  "vae": "qwen_image_vae.safetensors",
+  "steps": 8,
+  "cfg": 1,
+  "sampler": "euler",
+  "scheduler": "simple",
+  "w": 1024,
+  "h": 1024,
+  "unet": "krea2_turbo_nvfp4.safetensors",
+  "prompt": "Full-color outdoor photograph, a small stone harbor at dawn, low sun just above the sea horizon frame-right throwing warm orange side light and long shadows across wet concrete, camera at seated eye level about two meters away. In the foreground and center, an East Asian man in his seventies with deeply tanned brown skin, a short white beard and thin gray hair under a faded navy knit cap sits on an upturned blue plastic crate. He wears a patched olive canvas jacket over a gray wool sweater and rubber boots streaked with dried salt. He holds a green nylon fishing net across his knees with both hands, pulling a frayed section taut with his left hand while his right hand threads a wooden netting needle through a torn mesh; his knuckles are swollen and his fingernails are chipped. A coil of yellow rope and a dented aluminum kettle sit on the ground frame-left. Behind him, two wooden fishing boats with peeling white and red paint rest against the quay, their masts dark silhouettes against a pale peach sky with thin gray clouds. A few gulls are small dark shapes over the water in the upper right.",
+  "seed": 11,
+  "name": "k_k4_claude_P1_s11"
+ }
+]

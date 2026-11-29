@@ -1,0 +1,386 @@
+[
+  {
+    "id": "X01",
+    "fidelity": "B",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "B",
+    "reason": "B clearly depicts a multi-tailed fox spirit, whereas A looks like an ordinary fox with faint wisps."
+  },
+  {
+    "id": "X05",
+    "fidelity": "B",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "B",
+    "reason": "B clearly shows a multi-tailed fox spirit with spirit flames, while A looks like a regular fox."
+  },
+  {
+    "id": "X09",
+    "fidelity": "tie",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both match the prompt, but A includes a stray softbox in the frame while B is cleaner and sharper."
+  },
+  {
+    "id": "X13",
+    "fidelity": "tie",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both match all elements, but A has cleaner poses and fewer awkward kite-string connections than B."
+  },
+  {
+    "id": "X17",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both fit the prompt well, and B has far stronger autumn color, foreground framing, and layered composition."
+  },
+  {
+    "id": "X21",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both match the prompt cleanly, and B offers richer environmental storytelling and warmer sunrise lighting."
+  },
+  {
+    "id": "X25",
+    "fidelity": "B",
+    "defects": "B",
+    "aesthetics": "tie",
+    "overall": "B",
+    "reason": "B renders all four characters 山海茶馆 accurately, while A garbles the character 海."
+  },
+  {
+    "id": "X29",
+    "fidelity": "tie",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Nearly identical scenes, but A has cleaner net mesh without the stray pale band visible in B."
+  },
+  {
+    "id": "X33",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both fit the prompt cleanly, and B has richer watercolor color, lighting, and character expression."
+  },
+  {
+    "id": "X37",
+    "fidelity": "A",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A clearly places the neon sign above a noodle shop with moody rainy-night atmosphere, whereas B is an interior close-up."
+  },
+  {
+    "id": "X41",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Nearly identical compositions with the same stray softbox, but B's beveled bottle catches highlights more attractively."
+  },
+  {
+    "id": "X45",
+    "fidelity": "tie",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has far better dawn lighting, composition, and a more coherent fishing net than B."
+  },
+  {
+    "id": "X02",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both fit the prompt well, and A has more cohesive traditional architecture, mist, and layered framing."
+  },
+  {
+    "id": "X06",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Nearly identical watercolor illustrations, but A has cleaner framing without the heavy dark rock in B's lower right."
+  },
+  {
+    "id": "X10",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Nearly identical cozy nooks, but A has slightly cleaner lighting and avoids the stray vertical blind cords in B."
+  },
+  {
+    "id": "X14",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both match the prompt cleanly, and A feels warmer and cozier with richer depth and lighting."
+  },
+  {
+    "id": "X18",
+    "fidelity": "A",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A cleanly renders 山海茶馆 above an old-street teahouse, while B prints literal brackets and adds a garbled second sign."
+  },
+  {
+    "id": "X22",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both fit the prompt cleanly, and B's wet black pebbles and warm amber reflections look more visually striking."
+  },
+  {
+    "id": "X26",
+    "fidelity": "tie",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B has more natural expressions, better framing, and coherent kites compared to A's odd floating orange fish."
+  },
+  {
+    "id": "X30",
+    "fidelity": "tie",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both match the prompt, but A has warmer framing, more natural faces, and cleaner composition than B."
+  },
+  {
+    "id": "X34",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both match the prompt cleanly, and B has far richer moody lighting, textures, and rainy-day atmosphere."
+  },
+  {
+    "id": "X38",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Nearly identical rainy noodle-shop scenes, with A offering slightly cleaner framing and sharper storefront details."
+  },
+  {
+    "id": "X42",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both fit the prompt cleanly, and B has richer watercolor washes, character charm, and lush forest depth."
+  },
+  {
+    "id": "X46",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both match the prompt well, and B has richer environmental storytelling and warmer golden sunrise lighting."
+  },
+  {
+    "id": "X03",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both match the prompt cleanly, and A has a more cinematic alley perspective and richer neon atmosphere."
+  },
+  {
+    "id": "X07",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Nearly identical scenes, with A offering slightly better framing and a more balanced horizon."
+  },
+  {
+    "id": "X11",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both fit the prompt cleanly, and B has stronger rainy-alley depth and moody cinematic lighting."
+  },
+  {
+    "id": "X15",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both match the prompt well, and B has far stronger autumn colors, foreground framing, and layered depth."
+  },
+  {
+    "id": "X19",
+    "fidelity": "tie",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B is a clean luxury product shot, while A has a large distracting softbox intruding on the left."
+  },
+  {
+    "id": "X23",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both render 山海茶馆 cleanly in nearly identical scenes, with B having slightly warmer, more inviting sunlight."
+  },
+  {
+    "id": "X27",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Nearly identical scenes, with B avoiding the cut-off red sign on the left edge and framing slightly cleaner."
+  },
+  {
+    "id": "X31",
+    "fidelity": "B",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B clearly places the neon sign above a noodle shop with atmospheric street framing, unlike A's window close-up."
+  },
+  {
+    "id": "X35",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both render 山海茶馆 cleanly, and A has a more atmospheric old-street perspective and warmer sunlight."
+  },
+  {
+    "id": "X39",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Nearly identical cozy nooks, with B having a slightly cleaner lamp silhouette and fuller bookshelf framing."
+  },
+  {
+    "id": "X43",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both fit the prompt cleanly, and B's candlelit warmth against the rain-streaked window is much more atmospheric."
+  },
+  {
+    "id": "X47",
+    "fidelity": "tie",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both have a stray softbox, but B has a cleaner bottle while A has a split atomizer tube and huge softbox."
+  },
+  {
+    "id": "X04",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Nearly identical studio shots, with A having slightly crisper glass highlights and better vertical centering."
+  },
+  {
+    "id": "X08",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Very similar watercolor fox spirits, with A having cleaner tail flow and better-balanced negative space."
+  },
+  {
+    "id": "X12",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both fit the prompt well, and A has more harmonious traditional architecture and softer, cleaner framing."
+  },
+  {
+    "id": "X16",
+    "fidelity": "tie",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B renders 山海茶馆 cleanly with a richer teahouse-and-street scene, while A has garbled small side characters."
+  },
+  {
+    "id": "X20",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Nearly identical autumn villages, with B having slightly fuller foreground maple framing and warmer village detail."
+  },
+  {
+    "id": "X24",
+    "fidelity": "tie",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both match all elements, and B has far better golden-hour lighting, candid poses, and natural photography."
+  },
+  {
+    "id": "X28",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Nearly identical autumn villages, with B having a slightly cleaner foreground without cropped haystacks at the bottom edge."
+  },
+  {
+    "id": "X32",
+    "fidelity": "tie",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Very similar beach scenes, but A avoids the awkward empty-handed raised arm of the girl in yellow in B."
+  },
+  {
+    "id": "X36",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both match the prompt cleanly, and B feels warmer and cozier with richer depth and fuller bookshelves."
+  },
+  {
+    "id": "X40",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both fit the prompt cleanly, and B has far better golden-hour lighting and candid natural motion."
+  },
+  {
+    "id": "X44",
+    "fidelity": "tie",
+    "defects": "B",
+    "aesthetics": "A",
+    "overall": "B",
+    "reason": "Both match the prompt, and B avoids the stray pale band in A's net while clearly showing active mending."
+  },
+  {
+    "id": "X48",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both render 山海茶馆 cleanly, and B captures the old-street setting, carved plaque, and warm sunlight much better."
+  }
+]

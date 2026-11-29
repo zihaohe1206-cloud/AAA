@@ -1,0 +1,14 @@
+[
+  {"id":"X03","fidelity":"tie","defects":"B","aesthetics":"A","overall":"B","reason":"B has a more natural running stride on the girl in yellow and a more continuous green kite tail."},
+  {"id":"X07","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"A uses balanced highlights to define the cap, glass edges, and reflection more clearly."},
+  {"id":"X11","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B balances the window grid and warm lamplight, with clearer spacing between the book, mug, and lamp."},
+  {"id":"X15","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"A balances the fisherman and boats while the net leads diagonally into the foreground."},
+  {"id":"X19","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B leaves more breathing room around the sun and separates the two boats more clearly."},
+  {"id":"X23","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"A gives the village and winding path clearer definition against the valley mist."},
+  {"id":"X27","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"A angles the softbox edge toward the bottle and gives its reflection more room on the stone."},
+  {"id":"X31","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"A uses the terraced curves and winding path to lead the eye through the village."},
+  {"id":"X35","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B groups the cushions and places the lamp beside the open book, giving the seat a clear focal point."},
+  {"id":"X39","fidelity":"tie","defects":"B","aesthetics":"A","overall":"B","reason":"B has fewer conspicuous garbled characters on surrounding signs while keeping OPEN LATE legible."},
+  {"id":"X43","fidelity":"tie","defects":"B","aesthetics":"A","overall":"B","reason":"B separates the three tails more clearly and gives the fox a more legible stance on the rock."},
+  {"id":"X47","fidelity":"A","defects":"tie","aesthetics":"B","overall":"A","reason":"A keeps the fisherman's gaze near his work, making the repair read more clearly."}
+]

@@ -1,0 +1,14 @@
+[
+{"id":"X02","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"Both fine; A stronger color contrast and composition"},
+{"id":"X06","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"Both correct text; B more atmospheric depth and lighting"},
+{"id":"X10","fidelity":"tie","defects":"B","aesthetics":"B","overall":"B","reason":"A tail mass muddled; B cleaner tail and balance"},
+{"id":"X14","fidelity":"tie","defects":"B","aesthetics":"B","overall":"B","reason":"A has odd cushion cut off at right edge; B tidier"},
+{"id":"X18","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"Near identical; A warmer, fuller lamp glow"},
+{"id":"X22","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"A larger window and brighter cozy lighting"},
+{"id":"X26","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B deeper mist layering and framing"},
+{"id":"X30","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"A more balanced composition; B fox cramped to right"},
+{"id":"X34","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"Both correct; B richer depth and interior detail"},
+{"id":"X38","fidelity":"B","defects":"tie","aesthetics":"B","overall":"B","reason":"B shows actual black stone; A is flat wet surface"},
+{"id":"X42","fidelity":"tie","defects":"A","aesthetics":"A","overall":"A","reason":"B tails tangle oddly around body; A cleaner"},
+{"id":"X46","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"A stronger foreground framing and focal tree"}
+]

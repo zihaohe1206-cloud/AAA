@@ -1,0 +1,14 @@
+[
+  {"id":"X04","fidelity":"A","defects":"A","aesthetics":"A","overall":"A","reason":"A reads 山海茶馆 right to left. B swaps 海 and 茶."},
+  {"id":"X08","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B keeps the red kite fully in frame and gives the running children more dynamic poses."},
+  {"id":"X12","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"A’s winding path draws the eye from the terraces into the village."},
+  {"id":"X16","fidelity":"A","defects":"tie","aesthetics":"A","overall":"A","reason":"A clearly shows the wet black stone through its rough, exposed edge."},
+  {"id":"X20","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B’s smaller visible softbox and brighter bottle edges keep attention on the perfume."},
+  {"id":"X24","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"A’s larger bottle and fuller reflection make the wet stone an integral part of the composition."},
+  {"id":"X28","fidelity":"tie","defects":"A","aesthetics":"A","overall":"A","reason":"A’s net has a more consistent mesh, and the fisherman’s grip reads more naturally."},
+  {"id":"X32","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B balances the bright sign with the wet alley and warm, occupied interior."},
+  {"id":"X36","fidelity":"B","defects":"B","aesthetics":"B","overall":"B","reason":"B shows the left child gripping a visible kite line, making all three children’s participation clearer."},
+  {"id":"X40","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B’s colored street reflections and warm window light give the storefront more depth."},
+  {"id":"X44","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B’s foreground sheaves, winding path, and misty ridges create a stronger sense of depth."},
+  {"id":"X48","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"A’s brighter interior lets the viewer read the furniture and tea service more clearly."}
+]

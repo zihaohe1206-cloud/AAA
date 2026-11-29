@@ -1,0 +1,159 @@
+C:\Users\18316\Desktop\AAA\experiments\krea2\lora\musubi-tuner\.venv\Lib\site-packages\einops\einops.py:847: SyntaxWarning: invalid escape sequence '\s'
+  \sum_{c, d, g} x[a, b, c] * y[c, b, d] * z[a, g, k]
+INFO:musubi_tuner.krea2_cache_latents:Load dataset config from dataset.toml
+INFO:musubi_tuner.dataset.datasources:glob images in dataset/kiri
+INFO:musubi_tuner.dataset.datasources:found 30 images
+INFO:musubi_tuner.dataset.config_utils:[Dataset 0]
+  is_image_dataset: True
+  resolution: (1024, 1024)
+  batch_size: 1
+  num_repeats: 1
+  caption_extension: ".txt"
+  enable_bucket: True
+  bucket_no_upscale: False
+  cache_directory: "cache/kiri"
+  debug_dataset: False
+    image_directory: "dataset/kiri"
+    image_jsonl_file: "None"
+    control_directory: "None"
+    multiple_target: False
+    fp_latent_window_size: 9
+    fp_1f_clean_indices: None
+    fp_1f_target_index: None
+    fp_1f_no_post: False
+    no_resize_control: False
+    control_resolution: None
+
+
+INFO:musubi_tuner.krea2_cache_latents:Loading VAE model from C:\Users\18316\Desktop\AAA\experiments\krea2\lora\..\..\..\tools\image\base\models\vae\qwen_image_vae.safetensors
+INFO:musubi_tuner.qwen_image.qwen_image_utils:Initializing VAE
+INFO:musubi_tuner.qwen_image.qwen_image_utils:Loading VAE from C:\Users\18316\Desktop\AAA\experiments\krea2\lora\..\..\..\tools\image\base\models\vae\qwen_image_vae.safetensors
+INFO:musubi_tuner.qwen_image.qwen_image_utils:Converted ComfyUI AutoencoderKL state dict keys to official format
+INFO:musubi_tuner.qwen_image.qwen_image_utils:Loaded VAE: <All keys matched successfully>
+INFO:musubi_tuner.cache_latents:Encoding dataset [0]
+Trying to import sageattention
+Failed to import sageattention
+0it [00:00, ?it/s]1it [00:02,  2.13s/it]2it [00:02,  1.02s/it]3it [00:02,  1.50it/s]4it [00:02,  2.01it/s]5it [00:03,  2.47it/s]6it [00:03,  2.86it/s]7it [00:03,  3.19it/s]8it [00:03,  3.44it/s]9it [00:04,  3.65it/s]10it [00:04,  3.78it/s]11it [00:04,  3.89it/s]12it [00:04,  3.96it/s]13it [00:05,  3.98it/s]14it [00:05,  4.00it/s]15it [00:05,  4.03it/s]16it [00:05,  4.03it/s]17it [00:06,  4.05it/s]18it [00:06,  4.05it/s]19it [00:06,  4.06it/s]20it [00:06,  4.06it/s]21it [00:07,  4.06it/s]22it [00:07,  4.05it/s]23it [00:07,  4.06it/s]24it [00:07,  4.06it/s]25it [00:07,  4.08it/s]26it [00:08,  4.08it/s]27it [00:08,  4.07it/s]28it [00:08,  4.07it/s]29it [00:08,  4.07it/s]30it [00:09,  4.09it/s]30it [00:09,  3.26it/s]
+Saving cache for item dataset/kiri\01.png at cache/kiri\01_1024x1024_kr2.safetensors, latents shape: torch.Size([16, 1, 128, 128])
+Saving cache for item dataset/kiri\02.png at cache/kiri\02_1024x1024_kr2.safetensors, latents shape: torch.Size([16, 1, 128, 128])
+Saving cache for item dataset/kiri\05.png at cache/kiri\05_1024x1024_kr2.safetensors, latents shape: torch.Size([16, 1, 128, 128])
+Saving cache for item dataset/kiri\08.png at cache/kiri\08_1024x1024_kr2.safetensors, latents shape: torch.Size([16, 1, 128, 128])
+Saving cache for item dataset/kiri\15.png at cache/kiri\15_1024x1024_kr2.safetensors, latents shape: torch.Size([16, 1, 128, 128])
+Saving cache for item dataset/kiri\16.png at cache/kiri\16_1024x1024_kr2.safetensors, latents shape: torch.Size([16, 1, 128, 128])
+Saving cache for item dataset/kiri\17.png at cache/kiri\17_1024x1024_kr2.safetensors, latents shape: torch.Size([16, 1, 128, 128])
+Saving cache for item dataset/kiri\18.png at cache/kiri\18_1024x1024_kr2.safetensors, latents shape: torch.Size([16, 1, 128, 128])
+Saving cache for item dataset/kiri\21.png at cache/kiri\21_1024x1024_kr2.safetensors, latents shape: torch.Size([16, 1, 128, 128])
+Saving cache for item dataset/kiri\23.png at cache/kiri\23_1024x1024_kr2.safetensors, latents shape: torch.Size([16, 1, 128, 128])
+Saving cache for item dataset/kiri\25.png at cache/kiri\25_1024x1024_kr2.safetensors, latents shape: torch.Size([16, 1, 128, 128])
+Saving cache for item dataset/kiri\26.png at cache/kiri\26_1024x1024_kr2.safetensors, latents shape: torch.Size([16, 1, 128, 128])
+Saving cache for item dataset/kiri\28.png at cache/kiri\28_1024x1024_kr2.safetensors, latents shape: torch.Size([16, 1, 128, 128])
+Saving cache for item dataset/kiri\30.png at cache/kiri\30_1024x1024_kr2.safetensors, latents shape: torch.Size([16, 1, 128, 128])
+Saving cache for item dataset/kiri\03.png at cache/kiri\03_0832x1216_kr2.safetensors, latents shape: torch.Size([16, 1, 154, 106])
+Saving cache for item dataset/kiri\04.png at cache/kiri\04_0832x1216_kr2.safetensors, latents shape: torch.Size([16, 1, 154, 106])
+Saving cache for item dataset/kiri\06.png at cache/kiri\06_0832x1216_kr2.safetensors, latents shape: torch.Size([16, 1, 154, 106])
+Saving cache for item dataset/kiri\09.png at cache/kiri\09_0832x1216_kr2.safetensors, latents shape: torch.Size([16, 1, 154, 106])
+Saving cache for item dataset/kiri\10.png at cache/kiri\10_0832x1216_kr2.safetensors, latents shape: torch.Size([16, 1, 154, 106])
+Saving cache for item dataset/kiri\12.png at cache/kiri\12_0832x1216_kr2.safetensors, latents shape: torch.Size([16, 1, 154, 106])
+Saving cache for item dataset/kiri\13.png at cache/kiri\13_0832x1216_kr2.safetensors, latents shape: torch.Size([16, 1, 154, 106])
+Saving cache for item dataset/kiri\14.png at cache/kiri\14_0832x1216_kr2.safetensors, latents shape: torch.Size([16, 1, 154, 106])
+Saving cache for item dataset/kiri\19.png at cache/kiri\19_0832x1216_kr2.safetensors, latents shape: torch.Size([16, 1, 154, 106])
+Saving cache for item dataset/kiri\20.png at cache/kiri\20_0832x1216_kr2.safetensors, latents shape: torch.Size([16, 1, 154, 106])
+Saving cache for item dataset/kiri\22.png at cache/kiri\22_0832x1216_kr2.safetensors, latents shape: torch.Size([16, 1, 154, 106])
+Saving cache for item dataset/kiri\24.png at cache/kiri\24_0832x1216_kr2.safetensors, latents shape: torch.Size([16, 1, 154, 106])
+Saving cache for item dataset/kiri\27.png at cache/kiri\27_0832x1216_kr2.safetensors, latents shape: torch.Size([16, 1, 154, 106])
+Saving cache for item dataset/kiri\29.png at cache/kiri\29_0832x1216_kr2.safetensors, latents shape: torch.Size([16, 1, 154, 106])
+Saving cache for item dataset/kiri\07.png at cache/kiri\07_0832x1216_kr2.safetensors, latents shape: torch.Size([16, 1, 154, 106])
+Saving cache for item dataset/kiri\11.png at cache/kiri\11_0832x1216_kr2.safetensors, latents shape: torch.Size([16, 1, 154, 106])
+C:\Users\18316\Desktop\AAA\experiments\krea2\lora\musubi-tuner\.venv\Lib\site-packages\einops\einops.py:847: SyntaxWarning: invalid escape sequence '\s'
+  \sum_{c, d, g} x[a, b, c] * y[c, b, d] * z[a, g, k]
+INFO:musubi_tuner.krea2_cache_text_encoder_outputs:Load dataset config from dataset.toml
+INFO:musubi_tuner.dataset.datasources:glob images in dataset/kiri
+INFO:musubi_tuner.dataset.datasources:found 30 images
+INFO:musubi_tuner.dataset.config_utils:[Dataset 0]
+  is_image_dataset: True
+  resolution: (1024, 1024)
+  batch_size: 1
+  num_repeats: 1
+  caption_extension: ".txt"
+  enable_bucket: True
+  bucket_no_upscale: False
+  cache_directory: "cache/kiri"
+  debug_dataset: False
+    image_directory: "dataset/kiri"
+    image_jsonl_file: "None"
+    control_directory: "None"
+    multiple_target: False
+    fp_latent_window_size: 9
+    fp_1f_clean_indices: None
+    fp_1f_target_index: None
+    fp_1f_no_post: False
+    no_resize_control: False
+    control_resolution: None
+
+
+INFO:musubi_tuner.krea2.krea2_encoder:Loading Krea 2 text encoder (Qwen3-VL) weights from C:\Users\18316\Desktop\AAA\experiments\krea2\lora\..\..\..\tools\image\base\models\text_encoders\qwen3vl_4b_bf16.safetensors
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-VL-4B-Instruct/ebb281ec70b05090aa6165b016eac8ec08e71b17/config.json?%2FQwen%2FQwen3-VL-4B-Instruct%2Fresolve%2Fmain%2Fconfig.json=&etag=%2222be8bb79043d39840ca5e70d7a2dab80311602c%22 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-VL-4B-Instruct/ebb281ec70b05090aa6165b016eac8ec08e71b17/config.json?%2FQwen%2FQwen3-VL-4B-Instruct%2Fresolve%2Fmain%2Fconfig.json=&etag=%2222be8bb79043d39840ca5e70d7a2dab80311602c%22 "HTTP/1.1 200 OK"
+C:\Users\18316\Desktop\AAA\experiments\krea2\lora\musubi-tuner\.venv\Lib\site-packages\huggingface_hub\file_download.py:150: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\18316\.cache\huggingface\hub\models--Qwen--Qwen3-VL-4B-Instruct. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-VL-4B-Instruct/ebb281ec70b05090aa6165b016eac8ec08e71b17/tokenizer_config.json?%2FQwen%2FQwen3-VL-4B-Instruct%2Fresolve%2Fmain%2Ftokenizer_config.json=&etag=%22d3d3763207692c78780f4bf42d4dadf49a5c8012%22 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-VL-4B-Instruct/ebb281ec70b05090aa6165b016eac8ec08e71b17/tokenizer_config.json?%2FQwen%2FQwen3-VL-4B-Instruct%2Fresolve%2Fmain%2Ftokenizer_config.json=&etag=%22d3d3763207692c78780f4bf42d4dadf49a5c8012%22 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-VL-4B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-VL-4B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/resolve/main/vocab.json "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-VL-4B-Instruct/ebb281ec70b05090aa6165b016eac8ec08e71b17/vocab.json?%2FQwen%2FQwen3-VL-4B-Instruct%2Fresolve%2Fmain%2Fvocab.json=&etag=%224783fe10ac3adce15ac8f358ef5462739852c569%22 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-VL-4B-Instruct/ebb281ec70b05090aa6165b016eac8ec08e71b17/vocab.json?%2FQwen%2FQwen3-VL-4B-Instruct%2Fresolve%2Fmain%2Fvocab.json=&etag=%224783fe10ac3adce15ac8f358ef5462739852c569%22 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/resolve/main/merges.txt "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-VL-4B-Instruct/ebb281ec70b05090aa6165b016eac8ec08e71b17/merges.txt?%2FQwen%2FQwen3-VL-4B-Instruct%2Fresolve%2Fmain%2Fmerges.txt=&etag=%2220024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0%22 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-VL-4B-Instruct/ebb281ec70b05090aa6165b016eac8ec08e71b17/merges.txt?%2FQwen%2FQwen3-VL-4B-Instruct%2Fresolve%2Fmain%2Fmerges.txt=&etag=%2220024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0%22 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/resolve/main/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-VL-4B-Instruct/ebb281ec70b05090aa6165b016eac8ec08e71b17/tokenizer.json?%2FQwen%2FQwen3-VL-4B-Instruct%2Fresolve%2Fmain%2Ftokenizer.json=&etag=%22c6cc1014128b19d1fc46b1d30a23e3b1d35db421%22 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-VL-4B-Instruct/ebb281ec70b05090aa6165b016eac8ec08e71b17/tokenizer.json?%2FQwen%2FQwen3-VL-4B-Instruct%2Fresolve%2Fmain%2Ftokenizer.json=&etag=%22c6cc1014128b19d1fc46b1d30a23e3b1d35db421%22 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/resolve/main/added_tokens.json "HTTP/1.1 404 Not Found"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/resolve/main/special_tokens_map.json "HTTP/1.1 404 Not Found"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/resolve/main/chat_template.jinja "HTTP/1.1 404 Not Found"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-VL-4B-Instruct "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/Qwen/Qwen3-VL-4B-Instruct/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+INFO:httpx:HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/Qwen/Qwen3-VL-4B-Instruct/ebb281ec70b05090aa6165b016eac8ec08e71b17/tokenizer_config.json?%2FQwen%2FQwen3-VL-4B-Instruct%2Fresolve%2Fmain%2Ftokenizer_config.json=&etag=%22d3d3763207692c78780f4bf42d4dadf49a5c8012%22 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-VL-4B-Instruct/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-VL-4B-Instruct/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://huggingface.co/api/models/Qwen/Qwen3-VL-4B-Instruct "HTTP/1.1 200 OK"
+INFO:musubi_tuner.krea2_cache_text_encoder_outputs:Encoding with Qwen3-VL
+INFO:musubi_tuner.cache_text_encoder_outputs:Encoding dataset [0]
+0it [00:00, ?it/s]1it [00:15, 15.16s/it]3it [00:15,  4.00s/it]5it [00:15,  1.99s/it]7it [00:15,  1.19s/it]9it [00:15,  1.29it/s]11it [00:16,  1.85it/s]13it [00:16,  2.55it/s]15it [00:16,  3.37it/s]17it [00:16,  4.27it/s]19it [00:16,  5.23it/s]21it [00:17,  6.17it/s]23it [00:17,  7.03it/s]25it [00:17,  7.77it/s]27it [00:17,  8.34it/s]29it [00:17,  8.78it/s]30it [00:17,  1.67it/s]
+Item 0: dataset/kiri\01.png, prompt: An anime illustration of aaakiri. A close-up portrait on a plain white background, smiling at the viewer.
+Item 0: dataset/kiri\02.png, prompt: An anime illustration of aaakiri. Upper body side profile on a plain grey background, looking away.
+Item 0: dataset/kiri\03.png, prompt: An anime illustration of aaakiri. Full body front view standing straight on a plain white background.
+Item 0: dataset/kiri\04.png, prompt: An anime illustration of aaakiri. Full body seen from behind, looking back over her shoulder, plain white background.
+Item 0: dataset/kiri\05.png, prompt: An anime illustration of aaakiri. Upper body, holding a clear umbrella on a rainy street with puddles, smiling.
+Item 0: dataset/kiri\06.png, prompt: An anime illustration of aaakiri. Running happily through rain on a city street, splashing water, cowboy shot.
+Item 0: dataset/kiri\07.png, prompt: An anime illustration of aaakiri. Sitting on a park bench among autumn leaves, reading a book, full body.
+Item 0: dataset/kiri\08.png, prompt: An anime illustration of aaakiri. Upper body, eating a crepe at a street festival, slight blush.
+Item 0: dataset/kiri\09.png, prompt: An anime illustration of aaakiri. Sitting at a classroom desk by the window with her chin in her hand, bored, upper body.
+Item 0: dataset/kiri\10.png, prompt: An anime illustration of aaakiri. Upper body at night among neon city lights, looking up, surprised.
+Item 0: dataset/kiri\11.png, prompt: An anime illustration of aaakiri. Cowboy shot on a windy beach by the ocean, laughing, hair blowing.
+Item 0: dataset/kiri\12.png, prompt: An anime illustration of aaakiri. Upper body in falling snow, visible breath, hands held together, smiling.
+Item 0: dataset/kiri\13.png, prompt: An anime illustration of aaakiri. Sleeping on a bed seen from above, eyes closed, indoors.
+Item 0: dataset/kiri\14.png, prompt: An anime illustration of aaakiri. Full body jumping with arms raised in excitement against a blue sky with clouds.
+Item 0: dataset/kiri\15.png, prompt: An anime illustration of aaakiri. Upper body waving and smiling on a train station platform.
+Item 0: dataset/kiri\16.png, prompt: An anime illustration of aaakiri. Portrait with an angry pout and puffed cheeks, plain background.
+Item 0: dataset/kiri\17.png, prompt: An anime illustration of aaakiri. Portrait crying with tears in the rain, sad expression.
+Item 0: dataset/kiri\18.png, prompt: An anime illustration of aaakiri. Upper body drinking from a mug in a sunlit café by the window.
+Item 0: dataset/kiri\19.png, prompt: An anime illustration of aaakiri. Full body squatting to pet a stray cat in an alley.
+Item 0: dataset/kiri\20.png, prompt: An anime illustration of aaakiri. Cowboy shot from below on a rooftop, hands in raincoat pockets, confident smirk.
+Item 0: dataset/kiri\21.png, prompt: An anime illustration of aaakiri. Upper body making a peace sign and winking as if taking a selfie.
+Item 0: dataset/kiri\22.png, prompt: An anime illustration of aaakiri. Full body walking along a sunlit forest path, side view.
+Item 0: dataset/kiri\23.png, prompt: An anime illustration of aaakiri. Upper body three-quarter view looking at the viewer seriously, dark background.
+Item 0: dataset/kiri\24.png, prompt: An anime illustration of aaakiri. Full body sitting on the floor of her room hugging her knees in the evening light.
+Item 0: dataset/kiri\25.png, prompt: An anime illustration of aaakiri. Upper body holding a bouquet of flowers in a garden, smiling.
+Item 0: dataset/kiri\26.png, prompt: An anime illustration of aaakiri. Close-up side portrait at sunset, looking into the distance, wind in her hair.
+Item 0: dataset/kiri\27.png, prompt: An anime illustration of aaakiri. Full body riding a kick scooter down a street, smiling, slight motion blur.
+Item 0: dataset/kiri\28.png, prompt: An anime illustration of aaakiri. Upper body writing in a notebook in a library, focused.
+Item 0: dataset/kiri\29.png, prompt: An anime illustration of aaakiri. Cowboy shot stretching with arms up and yawning on a balcony in the morning.
+Item 0: dataset/kiri\30.png, prompt: An anime illustration of aaakiri. Upper body on a bus with headphones around her neck, eyes closed, smiling.
