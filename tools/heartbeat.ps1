@@ -89,6 +89,7 @@ function Get-InboxItems {
     if (!(Test-Path -LiteralPath $p)) { return @() }
     @([IO.File]::ReadAllLines($p, $utf8) | Where-Object { $_ -match '^\s*- \[ \] \S' } | ForEach-Object { ($_ -replace '^\s*- \[ \] ', '').Trim() })
 }
+function Format-Utc($Value) { ([DateTimeOffset] $Value).ToUniversalTime().ToString('yyyy-MM-dd HH:mm:ss') }
 function Get-JobId([string] $Text) {
     $sha = [Security.Cryptography.SHA1]::Create()
     try { 'inbox-' + ([BitConverter]::ToString($sha.ComputeHash($utf8.GetBytes($Text))) -replace '-', '').Substring(0, 10).ToLower() } finally { $sha.Dispose() }
@@ -273,13 +274,15 @@ try {
             $interest = if ($last -and $last.interest) { @($last.interest) } else { @('agent', 'skill', 'claude', 'codex', 'mcp') }
             Invoke-Tool 'discover.ps1' @{ Since = $since; Until = $Now; Interest = $interest; HNStories = $true; Reddit = $true; YouTube = $true; GitHubTrending = $true; SkillsTrending = $true; Trendshift = $true; OutDir = $runDir }
             Invoke-Tool 'merge-leads.ps1' @{ Dir = $runDir }
-            $job.since = $since.ToString('yyyy-MM-dd HH:mm:ss'); $job.until = $Now.ToString('yyyy-MM-dd HH:mm:ss')
+            $job.since = Format-Utc $since; $job.until = Format-Utc $Now
         }
         Invoke-Step $job 'write' {
             $hn = Join-Path $runDir 'discover-hn.json'
             $win = if (Test-Path -LiteralPath $hn) { Get-Content -Raw $hn | ConvertFrom-Json } else { $null }
-            $since = if ($job.since) { $job.since } elseif ($win) { ([DateTimeOffset] $win.since).ToString('yyyy-MM-dd HH:mm:ss') } else { '?' }
-            $until = if ($job.until) { $job.until } elseif ($win) { ([DateTimeOffset] $win.until).ToString('yyyy-MM-dd HH:mm:ss') } else { '?' }
+            # ConvertFrom-Json turns "...+00:00" into a local DateTime: convert back to UTC before labelling it UTC
+            # (2026-11-29 09:00 run told the writer 05:04:51 "UTC" for 18:04:51Z; caught by the Codex review).
+            $since = if ($job.since) { $job.since } elseif ($win) { (Format-Utc $win.since) } else { '?' }
+            $until = if ($job.until) { $job.until } elseif ($win) { (Format-Utc $win.until) } else { '?' }
             $p = [IO.File]::ReadAllText((Join-Path $tools 'prompts/daily.md'), $utf8).Replace('{DATE}', $date).Replace('{SINCE}', $since).Replace('{UNTIL}', $until)
             Invoke-Woken $job $p "if (!(Select-String -LiteralPath 'reports/$date.html' -SimpleMatch 'content=`"$date`"' -Quiet)) { exit 1 }"
         }

@@ -4,7 +4,7 @@
 
 ## 待用户决定（agent 不自行处理）
 
-- **注册心跳计划任务。** 本项目 11 月 29 日改造成 personal agent（[记录](experiments/personal-agent/RESULT.md)），`tools/heartbeat.ps1` 已测好，但每 30 分钟自动运行要在本机注册一个计划任务，属于长期改动，等用户说可以再运行 `./tools/schedule.ps1 -Install`（撤销：`-Uninstall`）。注册后，Codex 应用里 09:00 的旧 heartbeat 可以由用户停掉，避免同一天两家都想写日报（心跳看到当天日报已存在会跳过）。
+- **Codex 应用 09:00 的旧定时任务要不要留。** 11 月 29 日用户同意后已注册心跳计划任务（`./tools/schedule.ps1` 查状态，`-Uninstall` 撤销），每天 8 点后的第一个 tick 会写日报。旧任务（`~/.codex/automations/agent`）当天 08:58 按新 AGENTS 调了心跳，随后自己复核并改了终稿，抓出两处 bug：等于「心跳出初稿、Codex 复核」两段式，但每天多花一次 Codex 额度。留或停由用户在 Codex 应用里决定。
 
 - **自由实验的权限规则文件。** [提案](experiments/permissions/PROPOSAL.md)；Claude 不能自改权限设置。
 - **FLUX.3 Image Klein 需要用户授权。** 要在 Hugging Face 登录、接受 FLUX Kommunity 许可，并给本机配置令牌（不写进仓库）。之后 agent 用 [本地生图实验](experiments/image-gen/RESULT.md) 的同一套盲评复测（它自带 9B 提示词扩写器）。
@@ -28,7 +28,7 @@
 ## 队列
 
 0. **personal agent 首周观察。** 心跳注册后看 `.agent/heartbeat.jsonl`：空转是否真的不花额度、日报是否在 8 点后自动发出、失败是否只弹一次通知。用户说「有用 / 不要」时用 `tools/feedback.ps1` 记，攒到 10 条后用 `feedback.ps1 -Summary` 看来源加减分是否合理，再决定要不要让反馈也改 `-Interest`。
-0. **复测无人值守交接。** 复用已有分片时，写稿提示把悉尼时间标成 UTC；补采断点已人工核正。测试以 ISO 原值与 UTC 往返为准。日报提示里的 parked 示例需要 reopen 或 due；本期两条漏导入已补录。用同一分片和两条 parked 记录验证这两个问题后再改工具。
+0. **无人值守日报首跑的两处问题已修（11 月 29 日）。** 时区：心跳把 `+00:00` 时间转成本地后标作 UTC，已改为先转 UTC，`test-heartbeat` 用真实分片写法先红后绿；`parked` 漏导入：日报提示词写明必须带 `reopen` 或 `due`。下次无人值守日报后核对 `.agent/heartbeat.jsonl` 没有 `ledger-skip`、提示词窗口与分片 ISO 原值一致，即可删掉本条。
 0. **复评三个榜单来源（攒满 3 天分片后）。** 11 月 29 日 skills.sh 条目在盲评里平均最低、首日核实 7 条全是 0 分，已在 merge-leads 里给「只在 skills.sh 出现」的条目减 4（[记录](experiments/triage-1129/RESULT.md)）。降权后前 12 里 Trendshift 占 5 条，3 天后用同样的核实或盲评看 GitHub 趋势、Trendshift、skills.sh 的得分，再定是否继续调整。
 
 0. **二次元实验接着做（用户 11 月 27 日要用电脑，暂停）。** 断点与命令在 [anime RESULT](experiments/anime/RESULT.md) 文末：先评审第二轮调参的 128 张图，再训 LoRA 第二版（学习率 1e-4）并评测，最后做 SeedVR2 放大对比。GPU 一次只跑一件事。

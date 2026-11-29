@@ -94,7 +94,7 @@ $r = New-Repo
 try {
     New-Item -ItemType Directory "$r/runs/2026-11-30" | Out-Null
     Set-Content "$r/runs/2026-11-30/merged.json" '{"leads":[]}'
-    Set-Content "$r/runs/2026-11-30/discover-hn.json" '{"since":"2026-11-29T00:00:00Z","until":"2026-11-29T22:00:00Z"}'
+    Set-Content "$r/runs/2026-11-30/discover-hn.json" '{"since":"2026-11-29T00:00:00.0000000+00:00","until":"2026-11-29T22:00:00.9703250+00:00"}'   # real shards use +00:00, which ConvertFrom-Json turns into local time
     git -C $r add -A; git -C $r -c user.name=t -c user.email=t@t commit -q -m "earlier sampling"   # committed before the job, like a morning sample
     $code = Tick $r $morning
     $s = State $r '2026-11-30'
