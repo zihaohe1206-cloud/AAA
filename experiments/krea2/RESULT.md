@@ -39,6 +39,7 @@
 musubi-tuner 固定在 `f8a1b03`，Codex 搭环境（[SETUP](lora/SETUP.md)）。数据沿用二次元实验的原创角色 `aaakiri` 30 张，caption 只保留自然语言那行（Krea 2 偏好完整句子，外观不写以绑定触发词）。`lora/train.ps1`：Raw bf16 + `--fp8_base --fp8_scaled`、rank/alpha 32、1e-4、adamw8bit、shift 2.5（1024² 下等同 `krea2_shift`）、64 epoch（1920 步）每 8 epoch 存一次。
 
 - **块交换 10 层踩坑**：显存顶到 15.96 GB，功耗只有 78–104 W，**100 秒/步**（预计 53 小时，日志 `lora/train-kiri-k2-v1-swap10.log`）。这正是 agy 调研里写的 Windows 驱动「显存不足时静默借用系统内存」。改块交换 **20 层**后显存 14.7 GB、功耗 174 W、**9 秒/步**，快 11 倍，1920 步约 4.8 小时。以后 16 GB 笔记本从 20 起，不要从 10 起；agy 的建议值 10 是推测，此处实测否定。另一个办法是在 NVIDIA 控制面板为 Python 关闭系统内存回退（会直接 OOM 而不是变慢），属于改用户设置，未做。
+- **训完**：11 月 29 日 22:37，1920 步全程 9.1 s/步，avr_loss 0.099→0.081（`lora/train-kiri-k2-v1.log`）。检查点按 epoch 命名，1 epoch=30 步；评 epoch 16/32/48/64（480/960/1440/1920 步），任务 `lora/jobs_le1.json`。看训练图发现数据本身不统一：异色瞳多张两眼同为金色、左右也不固定，雀斑多数很淡，辫子左右不定，全身图只有 4 张，预计这几项会是 LoRA 的短板。
 - 评测：`lora/make_eval.py`，沿用 anime 的 8 个训练集外场景 × 种子 7/8、832×1216、参考图对照逐项核对 7 个外观特征（`anime/lora/JUDGE.md`、`judge/tally.py`）。基线两组：不加 LoRA 写全外观、不加 LoRA 只写触发词。
 
 ## 局限
