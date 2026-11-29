@@ -39,11 +39,15 @@ $roots = [ordered]@{
 
 foreach ($scope in $roots.Keys) {
     $root = $roots[$scope]
-    if (!(Test-Path -LiteralPath $root -PathType Container)) { continue }
+    $hasRoot = $false
+    try { $hasRoot = Test-Path -LiteralPath $root -PathType Container -ErrorAction Stop } catch { continue }
+    if (!$hasRoot) { continue }
     $pattern = if ($scope -like '*plugin-cache') { '*/*/*/skills/*/SKILL.md' }
         elseif ($scope -eq 'claude-synced') { '*/*/SKILL.md' }
         else { '*/SKILL.md' }
-    foreach ($file in (Get-ChildItem -Path (Join-Path $root $pattern) -File | Sort-Object FullName)) {
+    $skillFiles = @()
+    try { $skillFiles = @(Get-ChildItem -Path (Join-Path $root $pattern) -File -ErrorAction SilentlyContinue | Sort-Object FullName) } catch { continue }
+    foreach ($file in $skillFiles) {
         $for = if ($scope -like '*claude*') { 'claude' } else { 'codex' }
         if ($scope -like 'project*') {
             $link = Get-Item -LiteralPath (Join-Path $projectRoot ".claude/skills/$($file.Directory.Name)") -Force -ErrorAction SilentlyContinue
@@ -54,7 +58,7 @@ foreach ($scope in $roots.Keys) {
                 $for = 'codex,claude'
             }
         }
-        $raw = Get-Content -LiteralPath $file.FullName -Raw -Encoding utf8
+        try { $raw = Get-Content -LiteralPath $file.FullName -Raw -Encoding utf8 -ErrorAction Stop } catch { continue }
         $header = [regex]::Match($raw, '(?ms)^---\r?\n(.*?)^---\s*$').Groups[1].Value
         $name = [regex]::Match($header, '(?m)^name:[ \t]*(.+)$').Groups[1].Value.Trim().Trim('"', "'")
         if (!$name) { $name = $file.Directory.Name }
@@ -68,8 +72,10 @@ foreach ($scope in $roots.Keys) {
 
 # Project scripts are capabilities too (2026-11-27: a "video" search found nothing while tools/read-video.ps1 existed).
 # Their leading comment block is the description; test-*.ps1 are skipped. Any agent can run them.
-foreach ($file in (Get-ChildItem -Path (Join-Path $projectRoot 'tools/*.ps1') -File | Where-Object Name -notlike 'test-*' | Sort-Object Name)) {
-    $lines = @(Get-Content -LiteralPath $file.FullName -Encoding utf8 -TotalCount 12)
+$toolFiles = @()
+try { $toolFiles = @(Get-ChildItem -Path (Join-Path $projectRoot 'tools/*.ps1') -File -ErrorAction SilentlyContinue | Where-Object Name -notlike 'test-*' | Sort-Object Name) } catch { }
+foreach ($file in $toolFiles) {
+    try { $lines = @(Get-Content -LiteralPath $file.FullName -Encoding utf8 -TotalCount 12 -ErrorAction Stop) } catch { continue }
     $comment = @($lines | ForEach-Object { if ($_ -match '^\s*#\s?(.*)$') { $Matches[1] } else { $null } } | Where-Object { $_ -ne $null })
     $description = (($comment | Select-Object -First 4) -join ' ' -replace '\s+', ' ').Trim()
     $name = $file.BaseName

@@ -4,7 +4,7 @@
 #   pwsh -NoProfile -File tools/heartbeat.ps1 -Plan    print what is due and exit; wakes nothing, writes nothing
 # Due work, in order, at most one job per tick:
 #   1. daily  - today's report (Sydney date) when reports/<date>.html is missing and the local hour is >= -ReportHour,
-#               or an unfinished daily job from an earlier tick today. Steps: sample, write, ledger, publish, commit, notify.
+#               or an unfinished daily job from an earlier tick today. Steps: sample, write, verify, ledger, publish, commit, notify.
 #   2. inbox  - the first unchecked "- [ ] ..." line in inbox.md. Steps: run, mark, commit, notify.
 # Steps are checkpointed in .agent/state/<date>.json (git-ignored): a failed or interrupted job resumes at its first
 # unfinished step on the next tick. A job gets at most -MaxAttempts agent runs per day, then waits for a human; the
@@ -27,7 +27,8 @@ param(
     [int] $QuietFrom = 23, [int] $QuietTo = 7,
     [ValidateSet('', 'codex', 'claude', 'agy')] [string] $Agent = '',
     [switch] $Plan,
-    [switch] $NoNotify
+    [switch] $NoNotify,
+    [switch] $NoFactCheck
 )
 $ErrorActionPreference = 'Stop'
 $nowPinned = $PSBoundParameters.ContainsKey('Now')
@@ -77,14 +78,17 @@ function Get-FileSha256([string] $Path) {
     try { [BitConverter]::ToString($sha.ComputeHash($fs)) } finally { $fs.Dispose(); $sha.Dispose() }
 }
 function Get-ProtectedHash {
-    # Files this script itself executes or that steer git outside any sandbox. A woken agent must not change them:
-    # tools/ (run after the agent by this script), .agents/ (skills), .git/hooks and .git/config (core.fsmonitor etc.).
-    # inbox.md is guarded separately by Protect-InboxAfterAgent so user appends during a run are quarantined rather than killing the job.
+    # Files this script itself executes or that govern agent behavior and git outside any sandbox. A woken agent must
+    # not change them: tools/ (except large model/output dirs), .agents/, .git/hooks, .git/config, and core policy docs.
+    # inbox.md is guarded separately by Protect-InboxAfterAgent so user appends during a run are quarantined cleanly.
     $h = [ordered]@{}
     $files = @(foreach ($d in 'tools', '.agents', '.git/hooks') { $p = Join-Path $Root $d; if (Test-Path -LiteralPath $p) { Get-ChildItem -LiteralPath $p -Recurse -File -Force } })
-    $cfg = Join-Path $Root '.git/config'; if (Test-Path -LiteralPath $cfg) { $files += Get-Item -LiteralPath $cfg -Force }
+    foreach ($sf in '.git/config', 'AGENTS.md', 'USER.md', 'METHOD.md', 'CATALOG.md', 'runs/last-sample.json') {
+        $p = Join-Path $Root $sf
+        if (Test-Path -LiteralPath $p) { $files += Get-Item -LiteralPath $p -Force }
+    }
     foreach ($f in $files) {
-        if ($f.FullName -like '*\tools\video\.venv\*' -or $f.FullName -like '*\tools\video\.hf\*' -or $f.FullName -like '*\tools\image\*' -or $f.FullName -like '*\node_modules\*') { continue }
+        if ($f.FullName -like '*\tools\video\.venv\*' -or $f.FullName -like '*\tools\video\.hf\*' -or $f.FullName -like '*\tools\image\base\*' -or $f.FullName -like '*\tools\image\out\*' -or $f.FullName -like '*\node_modules\*') { continue }
         $h[$f.FullName.Substring($Root.Length + 1)] = Get-FileSha256 $f.FullName
     }
     $h
@@ -94,7 +98,7 @@ function Test-CommitAllowed([hashtable] $Job, [string] $RelPath) {
     $norm = ($RelPath -replace '\\', '/') -replace '^\./', ''
     if (!$norm -or $norm -like '.agent/*') { return $false }
     if ($Job.kind -eq 'daily') {
-        if ($norm -eq "reports/$date.html" -or $norm -eq "runs/$date.md" -or $norm -like "runs/$date/*" -or $norm -eq 'NEXT.md' -or $norm -eq 'ledger.jsonl') { return $true }
+        if ($norm -eq "reports/$date.html" -or $norm -eq "runs/$date.md" -or $norm -like "runs/$date/*" -or $norm -eq 'runs/last-sample.json' -or $norm -eq 'NEXT.md' -or $norm -eq 'ledger.jsonl') { return $true }
         foreach ($arch in @($Job.publishArchives)) {
             if ((($arch -replace '\\', '/') -replace '^\./', '') -eq $norm) { return $true }
         }
@@ -180,49 +184,84 @@ function Get-JobId([string] $Text) {
     $sha = [Security.Cryptography.SHA1]::Create()
     try { 'inbox-' + ([BitConverter]::ToString($sha.ComputeHash($utf8.GetBytes($Text))) -replace '-', '').Substring(0, 10).ToLower() } finally { $sha.Dispose() }
 }
-
-# ---- decide (no side effects) ----
-$state = Read-State
-$due = $null
-$daily = $state.jobs['daily']
-$reportFile = Join-Path $Root "reports/$date.html"
-function Test-Blocked($j) { $j.attempts -ge $MaxAttempts -or $j.failures -ge $MaxFailures }
-if ($daily -and !$daily.complete) {
-    if (!(Test-Blocked $daily)) { $due = @{ id = 'daily'; kind = 'daily' } }
-} elseif (!$daily -and !(Test-Path -LiteralPath $reportFile) -and $local.Hour -ge $ReportHour) {
-    $due = @{ id = 'daily'; kind = 'daily' }
+function Get-RootLockName([string] $Path) {
+    $resolved = $Path
+    try {
+        $di = [IO.DirectoryInfo]::new($Path)
+        $target = $di.ResolveLinkTarget($true)
+        if ($target) { $resolved = $target.FullName }
+    } catch { }
+    $sha = [Security.Cryptography.SHA256]::Create()
+    try { 'Local\AAA-Heartbeat-' + ([BitConverter]::ToString($sha.ComputeHash($utf8.GetBytes($resolved.TrimEnd('\', '/').ToLowerInvariant()))) -replace '-', '').Substring(0, 16) } finally { $sha.Dispose() }
 }
-if (!$due) {
-    # Resume an unfinished unblocked inbox job (e.g. mark succeeded, commit/notify failed) before taking a new line.
-    $pendingInbox = @($state.jobs.Values | Where-Object { $_.kind -eq 'inbox' -and !$_.complete -and !(Test-Blocked $_) } | Sort-Object started) | Select-Object -First 1
-    if ($pendingInbox) {
-        $due = @{ id = $pendingInbox.id; kind = 'inbox'; task = $pendingInbox.task }
-    } else {
-        foreach ($item in Get-InboxItems) {
-            $id = Get-JobId $item
-            $j = $state.jobs[$id]
-            if ($j -and ($j.complete -or (Test-Blocked $j))) { continue }
-            $due = @{ id = $id; kind = 'inbox'; task = $item }
-            break
+function Set-RepoTampered([hashtable] $Job, [string[]] $Files) {
+    $Job.tampered = @($Files | Sort-Object -Unique)
+    $Job.failures = $MaxFailures
+    Save-State
+    $halt = Join-Path $agentDir 'tampered.lock'
+    $doc = [ordered]@{ time = [DateTimeOffset]::UtcNow.ToString('o'); job = $Job.id; files = $Job.tampered }
+    [IO.File]::WriteAllText($halt, ($doc | ConvertTo-Json -Compress), $utf8)
+}
+function Test-Blocked($j) {
+    if ($j.failures -ge $MaxFailures) { return $true }
+    if ($j.attempts -ge $MaxAttempts) {
+        # Allow resuming post-agent steps (e.g. verify/publish after write already succeeded) when attempts hit cap.
+        $agentStep = if ($j.kind -eq 'daily') { 'write' } else { 'run' }
+        if ($j.steps -and $j.steps[$agentStep] -eq 'done') { return $false }
+        return $true
+    }
+    return $false
+}
+function Resolve-Due([hashtable] $CurState) {
+    $d = $null
+    $daily = $CurState.jobs['daily']
+    if ($daily -and !$daily.complete) {
+        if (!(Test-Blocked $daily)) { $d = @{ id = 'daily'; kind = 'daily' } }
+    } elseif (!$daily -and !(Test-Path -LiteralPath $reportFile) -and $local.Hour -ge $ReportHour) {
+        $d = @{ id = 'daily'; kind = 'daily' }
+    }
+    if (!$d) {
+        # Resume an unfinished unblocked inbox job (e.g. mark succeeded, commit/notify failed) before taking a new line.
+        $pendingInbox = @($CurState.jobs.Values | Where-Object { $_.kind -eq 'inbox' -and !$_.complete -and !(Test-Blocked $_) } | Sort-Object started) | Select-Object -First 1
+        if ($pendingInbox) {
+            $d = @{ id = $pendingInbox.id; kind = 'inbox'; task = $pendingInbox.task }
+        } else {
+            foreach ($item in Get-InboxItems) {
+                $id = Get-JobId $item
+                $j = $CurState.jobs[$id]
+                if ($j -and ($j.complete -or (Test-Blocked $j))) { continue }
+                $d = @{ id = $id; kind = 'inbox'; task = $item }
+                break
+            }
         }
     }
+    $d
 }
+
+$reportFile = Join-Path $Root "reports/$date.html"
 if ($Plan) {
+    $state = Read-State
+    $due = Resolve-Due $state
     [pscustomobject]@{ date = $date; localTime = $local.ToString('HH:mm'); due = $(if ($due) { $due.kind } else { 'nothing' }); id = $due.id; task = $due.task }
     return
 }
 New-Item -ItemType Directory -Force (Join-Path $agentDir 'state') | Out-Null
-if (!$due) { Write-Log 'idle'; return }
 
-# ---- lock: one tick at a time ----
-$lock = Join-Path $agentDir 'heartbeat.lock'
-if (Test-Path -LiteralPath $lock) {
-    $l = $null
-    try { $l = Get-Content -Raw -LiteralPath $lock | ConvertFrom-Json } catch { }   # unreadable lock: treat as stale
-    $alive = if ($l) { Get-Process -Id $l.pid -ErrorAction SilentlyContinue | Where-Object ProcessName -eq 'pwsh' }
-    if ($alive -and ([DateTimeOffset]::UtcNow - [DateTimeOffset] $l.started).TotalHours -lt 4) { Write-Log 'locked' @{ pid = $l.pid }; return }
-}
-[IO.File]::WriteAllText($lock, (@{ pid = $PID; started = [DateTimeOffset]::UtcNow.ToString('o') } | ConvertTo-Json -Compress), $utf8)
+# ---- lock before reading state or deciding due work (eliminates TOCTOU and stale-state double dispatch) ----
+$mutex = [Threading.Mutex]::new($false, (Get-RootLockName $Root))
+$locked = $false
+try {
+    try { $locked = $mutex.WaitOne(0) }
+    catch [Threading.AbandonedMutexException] { $locked = $true }
+    if (!$locked) { Write-Log 'locked'; return }
+    $tamperHalt = Join-Path $agentDir 'tampered.lock'
+    if (Test-Path -LiteralPath $tamperHalt -PathType Leaf) {
+        Write-Log 'tampered-halt' @{ file = $tamperHalt }
+        return
+    }
+    $state = Read-State
+    $due = Resolve-Due $state
+    if (!$due) { Write-Log 'idle'; return }
 
 function Send-Toast([string] $Title, [string] $Message, [string] $Link = '') {
     if ($NoNotify) { return }
@@ -234,11 +273,23 @@ function Send-Toast([string] $Title, [string] $Message, [string] $Link = '') {
     if ($Link) { $a += @('-Link', $Link) }
     & pwsh @a | Out-Null
 }
-function Select-Agent {
+function Select-Agent([string] $Exclude = '') {
+    if ($Agent -and !$Exclude) { return $Agent }
+    $quotaFile = Join-Path $tools 'quota.ps1'
+    if (Test-Path -LiteralPath $quotaFile -PathType Leaf) {
+        try {
+            $rows = @(& pwsh -NoProfile -File $quotaFile -Json | ConvertFrom-Json)
+            $usable = @($rows | Where-Object usable | Sort-Object { [int] $_.'5h' } -Descending)
+            if ($Exclude) {
+                $other = @($usable | Where-Object { $_.agent -ne $Exclude } | Select-Object -First 1)
+                if ($other) { return $other[0].agent }
+            }
+            $best = $usable | Select-Object -First 1
+            if ($best) { return $best.agent }
+        } catch { }
+    }
     if ($Agent) { return $Agent }
-    $rows = & pwsh -NoProfile -File (Join-Path $tools 'quota.ps1') -Json | ConvertFrom-Json
-    $best = @($rows | Where-Object usable | Sort-Object { [int] $_.'5h' } -Descending) | Select-Object -First 1
-    if ($best) { $best.agent } else { $null }
+    return $null
 }
 function Invoke-Woken([hashtable] $Job, [string] $TaskPrompt, [string] $Check) {
     $who = Select-Agent
@@ -251,8 +302,9 @@ function Invoke-Woken([hashtable] $Job, [string] $TaskPrompt, [string] $Check) {
     $promptFile = Join-Path $runDir 'prompt.md'
     $text = [IO.File]::ReadAllText((Join-Path $tools 'prompts/unattended.md'), $utf8) + "`n`n" + $TaskPrompt
     [IO.File]::WriteAllText($promptFile, $text, $utf8)
+    $dispatchLog = Join-Path $runDir 'dispatch.jsonl'
     $a = @('-NoProfile', '-File', (Join-Path $tools 'dispatch.ps1'), '-Agent', $who, '-Kind', 'design', '-PromptFile', $promptFile,
-        '-Dir', $Root, '-Log', (Join-Path $runDir 'dispatch.jsonl'), '-Web', '-Unattended',
+        '-Dir', $Root, '-Log', $dispatchLog, '-Web', '-Unattended',
         '-ClaudeTools', 'Read,Write,Edit,Glob,Grep,WebFetch,WebSearch', '-MaxEffort', 'high')
     if ($Check) { $a += @('-Check', $Check) }
     $guardBefore = Get-ProtectedHash
@@ -266,11 +318,22 @@ function Invoke-Woken([hashtable] $Job, [string] $TaskPrompt, [string] $Check) {
     $inboxGuard = Protect-InboxAfterAgent $Job $inboxBeforeLines
     if ($inboxGuard -ne 'ok') { $touched += 'inbox.md' }
     if ($touched) {
-        # Stop before this script runs anything the agent may have rewritten; a human looks at it (no auto-revert).
-        $Job.tampered = @($touched | Sort-Object -Unique)
-        $Job.failures = $MaxFailures
-        Save-State
+        # Stop before this script runs anything the agent may have rewritten; halt repo until human clears tampered.lock.
+        Set-RepoTampered $Job $touched
         throw "agent changed protected files, job stopped for a human: $($Job.tampered -join ', ')"
+    }
+    if ($code -eq 2) {
+        # P1-9: exit 2 before attempt 1 ever ran an agent is a pure quota deferral, not a job failure; roll back attempts.
+        $ranAgent = $false
+        if (Test-Path -LiteralPath $dispatchLog) {
+            $dRows = @([IO.File]::ReadAllLines($dispatchLog, $utf8) | Where-Object { $_.Trim() } | ForEach-Object { try { $_ | ConvertFrom-Json } catch { $null } } | Where-Object { $_ })
+            if (@($dRows | Where-Object { $_.status -ne 'quota-stop' -or $_.attempt -gt 1 }).Count -gt 0) { $ranAgent = $true }
+        }
+        if (!$ranAgent) {
+            $Job.attempts = [math]::Max(0, $Job.attempts - 1)
+            Save-State
+            throw [System.OperationCanceledException]::new("dispatch quota-stop before agent run ($who); log $runDir")
+        }
     }
     $dirtyAfterAgent = Get-DirtyState $Job
     $agentDelta = @($dirtyAfterAgent.Keys | Where-Object { !$dirtyBeforeAgent.Contains($_) -or $dirtyBeforeAgent[$_] -ne $dirtyAfterAgent[$_] })
@@ -306,12 +369,169 @@ function Invoke-Step([hashtable] $Job, [string] $Name, [scriptblock] $Body) {
         $Job.steps[$Name] = 'done'
         Save-State
         Write-Log 'step' @{ job = $Job.id; step = $Name }
+    } catch [System.OperationCanceledException] {
+        # Quota deferral is not a step failure; leave the step in its prior state so the next tick retries cleanly.
+        throw
     } catch {
         $Job.steps[$Name] = 'failed'
         $Job.error = "${Name}: $($_.Exception.Message)"
         Save-State
         throw
     }
+}
+function Get-LastSampleCheckpoint([string] $TodayRunDir) {
+    # Merge runs/last-sample.json and historical complete runs/**/discover-hn.json outside today's folder tree.
+    # Folders whose sibling sample-summary.json marks complete=false are skipped so partial failures are never bypassed next day.
+    $cands = [Collections.Generic.List[object]]::new()
+    $cpFile = Join-Path $Root 'runs/last-sample.json'
+    if (Test-Path -LiteralPath $cpFile -PathType Leaf) {
+        try { $c = Get-Content -Raw -LiteralPath $cpFile | ConvertFrom-Json; if ($c.until) { $cands.Add($c) } } catch { }
+    }
+    $runsRoot = Join-Path $Root 'runs'
+    $todayPrefix = $TodayRunDir.TrimEnd('\', '/') + '\'
+    if (Test-Path -LiteralPath $runsRoot -PathType Container) {
+        foreach ($f in @(Get-ChildItem -LiteralPath $runsRoot -Filter 'discover-hn.json' -Recurse -File -ErrorAction SilentlyContinue)) {
+            if ($f.Directory.FullName -eq $TodayRunDir -or $f.FullName.StartsWith($todayPrefix, [StringComparison]::OrdinalIgnoreCase)) { continue }
+            $sibSummary = Join-Path $f.Directory.FullName 'sample-summary.json'
+            if (Test-Path -LiteralPath $sibSummary -PathType Leaf) {
+                try {
+                    $s = Get-Content -Raw -LiteralPath $sibSummary | ConvertFrom-Json
+                    if ($s.complete -ne $true) { continue }
+                } catch { continue }
+            }
+            try { $c = Get-Content -Raw -LiteralPath $f.FullName | ConvertFrom-Json; if ($c.until) { $cands.Add($c) } } catch { }
+        }
+    }
+    if (!$cands.Count) { return $null }
+    @($cands | Sort-Object { [DateTimeOffset] $_.until })[-1]
+}
+function Get-NormalizedUrl([string] $Url) {
+    # Preserve exact repo subpaths/tags (e.g. /releases/tag/v1 vs v2) while dropping tracking query params and trailing slash.
+    $u = [uri] $Url
+    $hostName = ($u.Host -replace '^www\.').ToLowerInvariant()
+    $path = $u.AbsolutePath.TrimEnd('/')
+    $query = @($u.Query.TrimStart('?') -split '&' | Where-Object { $_ -and $_ -notmatch '^(utm_[a-z]+|ref|ref_src|share|spm|fbclid|gclid|si)=' } | Sort-Object) -join '&'
+    $hostName + $path + $(if ($query) { "?$query" })
+}
+function Test-DailyReportLinks([string] $HtmlPath, [string] $LedgerAddPath) {
+    $leadKeyScript = Join-Path $tools 'lead-key.ps1'
+    if (!(Test-Path -LiteralPath $leadKeyScript -PathType Leaf)) { throw 'required tools/lead-key.ps1 missing for daily link verification' }
+    . $leadKeyScript
+    $allowedUrls = [Collections.Generic.HashSet[string]]::new([StringComparer]::OrdinalIgnoreCase)
+    $allowedKeys = [Collections.Generic.HashSet[string]]::new([StringComparer]::Ordinal)
+    foreach ($srcFile in (Join-Path $Root 'ledger.jsonl'), $LedgerAddPath) {
+        if (!(Test-Path -LiteralPath $srcFile -PathType Leaf)) { continue }
+        foreach ($line in [IO.File]::ReadAllLines($srcFile, $utf8) | Where-Object { $_.Trim() }) {
+            try {
+                $r = $line | ConvertFrom-Json -ErrorAction Stop
+                if ($r.key) { [void] $allowedKeys.Add([string] $r.key) }
+                if ($r.url) {
+                    $uStr = [string] $r.url
+                    try { [void] $allowedUrls.Add((Get-NormalizedUrl $uStr)) } catch { }
+                    try { [void] $allowedKeys.Add((Get-LeadKey $uStr)) } catch { }
+                }
+            } catch { }
+        }
+    }
+    $rawHtml = [IO.File]::ReadAllText($HtmlPath, $utf8)
+    # Strip HTML comments so links inside comments are not checked, and reject forged VERDICT lines in report HTML.
+    $html = [regex]::Replace($rawHtml, '(?s)<!--.*?-->', '')
+    if ($html -match '(?m)^\s*VERDICT\s*:') { throw 'report HTML contains forbidden VERDICT: marker' }
+    $unlogged = [Collections.Generic.List[string]]::new()
+    foreach ($m in [regex]::Matches($html, '(?is)<a\b[^>]*\bhref\s*=\s*(?:"([^"]*)"|''([^'']*)''|([^\s"''=<>`]+))')) {
+        $rawHref = if ($m.Groups[1].Success) { $m.Groups[1].Value } elseif ($m.Groups[2].Success) { $m.Groups[2].Value } else { $m.Groups[3].Value }
+        $href = [Net.WebUtility]::HtmlDecode($rawHref).Trim()
+        if ($href -notmatch '^https?://') { continue }
+        $normUrl = try { Get-NormalizedUrl $href } catch { $href }
+        if ($allowedUrls.Contains($normUrl)) { continue }
+        # Fall back to canonical lead-key only for canonical paper/video/reddit or GitHub repo-root URLs (not arbitrary subpaths).
+        $uObj = try { [uri] $href } catch { $null }
+        $isGithubSubpath = $uObj -and (($uObj.Host -replace '^www\.').ToLowerInvariant() -eq 'github.com') -and ($uObj.AbsolutePath.Trim('/') -split '/').Count -gt 2
+        $k = try { Get-LeadKey $href } catch { $href }
+        if (!$isGithubSubpath -and $allowedKeys.Contains($k)) { continue }
+        if (!$unlogged.Contains($href)) { $unlogged.Add($href) }
+    }
+    if ($unlogged.Count) { throw "report cites URL(s) missing from ledger-add.jsonl/ledger.jsonl: $($unlogged -join ', ')" }
+}
+function Read-AgentResponseText([string] $Raw) {
+    if ([string]::IsNullOrWhiteSpace($Raw)) { return '' }
+    try {
+        $j = $Raw.Trim() | ConvertFrom-Json -ErrorAction Stop
+        foreach ($k in 'result', 'response', 'text') { if ($j.$k -is [string]) { return $j.$k } }
+    } catch { }
+    # Fallback when diagnostic lines precede a JSON reply: scan balanced {...} blocks from the end.
+    $len = $Raw.Length
+    $lastText = $null
+    $i = 0
+    while ($i -lt $len) {
+        if ($Raw[$i] -ne '{') { $i++; continue }
+        $start = $i; $depth = 0; $inStr = $false; $esc = $false; $end = -1
+        for ($j = $i; $j -lt $len; $j++) {
+            $ch = $Raw[$j]
+            if ($inStr) { if ($esc) { $esc = $false } elseif ($ch -eq '\') { $esc = $true } elseif ($ch -eq '"') { $inStr = $false } }
+            else { if ($ch -eq '"') { $inStr = $true } elseif ($ch -eq '{') { $depth++ } elseif ($ch -eq '}') { $depth--; if ($depth -eq 0) { $end = $j; break } } }
+        }
+        if ($end -lt 0) { break }
+        try {
+            $obj = $Raw.Substring($start, $end - $start + 1) | ConvertFrom-Json -ErrorAction Stop
+            foreach ($k in 'result', 'response', 'text') { if ($obj.$k -is [string]) { $lastText = $obj.$k; break } }
+            $i = $end + 1; continue
+        } catch { }
+        $i++
+    }
+    if ($null -ne $lastText) { return $lastText }
+    return $Raw
+}
+function Invoke-DailyFactCheck([hashtable] $Job) {
+    if ($NoFactCheck) { return }
+    $verifyPrompt = Join-Path $tools 'prompts/verify-daily.md'
+    if (!(Test-Path -LiteralPath $verifyPrompt -PathType Leaf)) { throw 'required tools/prompts/verify-daily.md missing for daily fact-check' }
+    $judge = Select-Agent -Exclude ([string] $Job.agent)
+    if (!$judge) { throw [System.OperationCanceledException]::new('no agent has usable quota for daily fact-check') }
+    $vDir = Join-Path $agentDir "runs/$date-daily-verify-$($Job.attempts)"
+    New-Item -ItemType Directory -Force $vDir | Out-Null
+    $pFile = Join-Path $vDir 'prompt.md'
+    $text = [IO.File]::ReadAllText((Join-Path $tools 'prompts/unattended.md'), $utf8) + "`n`n" +
+        [IO.File]::ReadAllText($verifyPrompt, $utf8).Replace('{DATE}', $date)
+    [IO.File]::WriteAllText($pFile, $text, $utf8)
+    $dLog = Join-Path $vDir 'dispatch.jsonl'
+    $a = @('-NoProfile', '-File', (Join-Path $tools 'dispatch.ps1'), '-Agent', $judge, '-Kind', 'judge', '-PromptFile', $pFile,
+        '-Dir', $Root, '-Log', $dLog, '-Web', '-Unattended',
+        '-ClaudeTools', 'Read,Glob,Grep,WebFetch,WebSearch', '-MaxEffort', 'low')
+    $guardBefore = Get-ProtectedHash
+    $inboxFile = Join-Path $Root 'inbox.md'
+    $inboxBeforeLines = if (Test-Path -LiteralPath $inboxFile) { @([IO.File]::ReadAllLines($inboxFile, $utf8)) } else { @() }
+    $ledgerAddPath = Join-Path $Root "runs/$date/ledger-add.jsonl"
+    $repBefore = Get-FileSha256 $reportFile
+    $addBefore = if (Test-Path -LiteralPath $ledgerAddPath -PathType Leaf) { Get-FileSha256 $ledgerAddPath } else { '<none>' }
+    & pwsh @a | Out-Null
+    $code = $LASTEXITCODE
+    $guardAfter = Get-ProtectedHash
+    $touched = @(@($guardBefore.Keys) + @($guardAfter.Keys) | Sort-Object -Unique | Where-Object { $guardBefore[$_] -ne $guardAfter[$_] })
+    $inboxGuard = Protect-InboxAfterAgent $Job $inboxBeforeLines
+    if ($inboxGuard -ne 'ok') { $touched += 'inbox.md' }
+    $repAfter = if (Test-Path -LiteralPath $reportFile -PathType Leaf) { Get-FileSha256 $reportFile } else { '<gone>' }
+    $addAfter = if (Test-Path -LiteralPath $ledgerAddPath -PathType Leaf) { Get-FileSha256 $ledgerAddPath } else { '<none>' }
+    if ($repAfter -ne $repBefore) { $touched += "reports/$date.html" }
+    if ($addAfter -ne $addBefore) { $touched += "runs/$date/ledger-add.jsonl" }
+    if ($touched) {
+        Set-RepoTampered $Job $touched
+        throw "verifier modified protected or read-only files: $($Job.tampered -join ', ')"
+    }
+    if ($code -eq 2) { throw [System.OperationCanceledException]::new("fact-check quota-stop ($judge)") }
+    if ($code -ne 0) { throw "fact-check dispatch exit $code ($judge); log $vDir" }
+    $logs = @(Get-ChildItem -LiteralPath $vDir -Filter 'agent-*.log' | Sort-Object LastWriteTime)
+    $verdict = ''
+    if ($logs) {
+        $raw = [IO.File]::ReadAllText($logs[-1].FullName, $utf8)
+        $outText = Read-AgentResponseText $raw
+        $m = @([regex]::Matches($outText, '(?m)^[ \t]*VERDICT:[ \t]*((?:PASS|FAIL)(?:\s+[^\r\n]*)?)[ \t]*$') | ForEach-Object { $_.Groups[1].Value.Trim() } | Where-Object { $_ -and $_ -notmatch '<[^>]+>' })
+        if ($m) { $verdict = $m[-1] }
+    }
+    $Job.verifyAgent = $judge
+    $Job.verifyVerdict = $verdict
+    Save-State
+    if ($verdict -notmatch '^PASS(?:\s|$)') { throw "fact-check did not pass ($judge): $(if ($verdict) { $verdict } else { 'missing VERDICT line' })" }
 }
 function Add-Breakpoint([hashtable] $Job) {
     $runLog = Join-Path $Root "runs/$date.md"
@@ -414,7 +634,7 @@ if (!$job) {
     $job = @{ id = $due.id; kind = $due.kind; task = $due.task; attempts = 0; failures = 0; steps = [ordered]@{}; before = @(Get-Dirty); started = $local.ToString('o') }
     $state.jobs[$due.id] = $job
 }
-$steps = if ($due.kind -eq 'daily') { 'sample', 'write', 'ledger', 'publish', 'commit', 'notify' } else { 'run', 'mark', 'commit', 'notify' }
+$steps = if ($due.kind -eq 'daily') { 'sample', 'write', 'verify', 'ledger', 'publish', 'commit', 'notify' } else { 'run', 'mark', 'commit', 'notify' }
 foreach ($s in $steps) { if (!$job.steps.Contains($s)) { $job.steps[$s] = 'todo' } }
 $job.complete = $false
 Save-State
@@ -424,21 +644,38 @@ try {
     if ($due.kind -eq 'daily') {
         $runDir = Join-Path $Root "runs/$date"
         Invoke-Step $job 'sample' {
-            if (Test-Path -LiteralPath (Join-Path $runDir 'merged.json')) { return }
-            $beforeSample = @(Get-Dirty)
-            # Continue from the newest earlier HN shard's window end and reuse its interest words (AGENTS daily step 3).
-            # Today's folder is skipped: a half-finished sample from a failed tick must not shrink the window.
-            $last = Get-ChildItem -Path (Join-Path $Root 'runs/*/discover-hn.json') -ErrorAction SilentlyContinue |
-                Where-Object { $_.Directory.FullName -ne $runDir } |
-                ForEach-Object { Get-Content -Raw $_.FullName | ConvertFrom-Json } | Sort-Object { [DateTimeOffset] $_.until } | Select-Object -Last 1
-            $since = if ($last) { [DateTimeOffset] $last.until } else { $Now.AddDays(-1) }
-            $interest = if ($last -and $last.interest) { @($last.interest) } else { @('agent', 'skill', 'claude', 'codex', 'mcp') }
-            Invoke-Tool 'discover.ps1' @{ Since = $since; Until = $Now; Interest = $interest; HNStories = $true; Reddit = $true; YouTube = $true; GitHubTrending = $true; SkillsTrending = $true; Trendshift = $true; OutDir = $runDir }
-            Invoke-Tool 'merge-leads.ps1' @{ Dir = $runDir }
-            $job.since = Format-Utc $since; $job.until = Format-Utc $Now
-            $sampleFiles = @(Get-Dirty | Where-Object { ($beforeSample -notcontains $_) -and (($_ -replace '\\', '/') -like "runs/$date/*") })
-            Add-UniquePath $job 'hostTouched' $sampleFiles
-            foreach ($sf in $sampleFiles) { $full = Join-Path $Root $sf; if (Test-Path -LiteralPath $full -PathType Leaf) { Set-JobHash $job 'hostHashes' $sf (Get-FileSha256 $full) } }
+            $summaryPath = Join-Path $runDir 'sample-summary.json'
+            $ranSample = $false
+            if (!(Test-Path -LiteralPath (Join-Path $runDir 'merged.json'))) {
+                $beforeSample = @(Get-Dirty)
+                # P1-11: shared checkpoint from runs/last-sample.json + recursive complete runs/**/discover-hn.json (excluding today).
+                $last = Get-LastSampleCheckpoint $runDir
+                $since = if ($last) { [DateTimeOffset] $last.until } else { $Now.AddDays(-1) }
+                $interest = if ($last -and $last.interest) { @($last.interest) } else { @('agent', 'skill', 'claude', 'codex', 'mcp') }
+                Invoke-Tool 'discover.ps1' @{ Since = $since; Until = $Now; Interest = $interest; HNStories = $true; Reddit = $true; YouTube = $true; GitHubTrending = $true; SkillsTrending = $true; Trendshift = $true; OutDir = $runDir }
+                Invoke-Tool 'merge-leads.ps1' @{ Dir = $runDir }
+                $job.since = Format-Utc $since; $job.until = Format-Utc $Now
+                $ranSample = $true
+                $sampleFiles = @(Get-Dirty | Where-Object { ($beforeSample -notcontains $_) -and (($_ -replace '\\', '/') -like "runs/$date/*") })
+                Add-UniquePath $job 'hostTouched' $sampleFiles
+                foreach ($sf in $sampleFiles) { $full = Join-Path $Root $sf; if (Test-Path -LiteralPath $full -PathType Leaf) { Set-JobHash $job 'hostHashes' $sf (Get-FileSha256 $full) } }
+            }
+            $job.sampleIncomplete = @()
+            if (Test-Path -LiteralPath $summaryPath -PathType Leaf) {
+                $sum = Get-Content -Raw -LiteralPath $summaryPath | ConvertFrom-Json
+                if ($sum.complete -eq $true) {
+                    if ($ranSample) {
+                        $cpFile = Join-Path $Root 'runs/last-sample.json'
+                        $cpDoc = [ordered]@{ since = $sum.since; until = $sum.until; interest = @($sum.interest); updatedUtc = [DateTimeOffset]::UtcNow.ToString('o') }
+                        [IO.File]::WriteAllText("$cpFile.partial", (ConvertTo-Json -InputObject $cpDoc -Depth 5), $utf8)
+                        Move-Item -LiteralPath "$cpFile.partial" -Destination $cpFile -Force
+                        Add-UniquePath $job 'hostTouched' @('runs/last-sample.json')
+                        Set-JobHash $job 'hostHashes' 'runs/last-sample.json' (Get-FileSha256 $cpFile)
+                    }
+                } else {
+                    $job.sampleIncomplete = @(@($sum.failed) + @($sum.partial) | Where-Object { $_ })
+                }
+            }
         }
         Invoke-Step $job 'write' {
             $hn = Join-Path $runDir 'discover-hn.json'
@@ -448,23 +685,87 @@ try {
             $since = if ($job.since) { $job.since } elseif ($win) { (Format-Utc $win.since) } else { '?' }
             $until = if ($job.until) { $job.until } elseif ($win) { (Format-Utc $win.until) } else { '?' }
             $p = [IO.File]::ReadAllText((Join-Path $tools 'prompts/daily.md'), $utf8).Replace('{DATE}', $date).Replace('{SINCE}', $since).Replace('{UNTIL}', $until)
+            $inc = @($job.sampleIncomplete | Where-Object { $_ })
+            if ($inc.Count -gt 0) {
+                $p += "`n`n注意：本轮以下来源采集未完整成功（$($inc -join '、')），请在日报页脚注明未能核实这些来源，且不要把 NEXT.md 的采样截止前移到本轮时间。"
+            }
+            if ($job.verifyFeedback) {
+                $p += "`n`n上一版草稿未通过发布前校验（$($job.verifyFeedback)），请修正 reports/$date.html 与 runs/$date/ledger-add.jsonl 后重新交付。"
+            }
             # Avoid naming reports/$date.html as a bare path token so dispatch Get-CheckGuard does not freeze a failed draft across retries.
             Invoke-Woken $job $p "if (!(Select-String -LiteralPath (Join-Path 'reports' ('$date' + '.html')) -SimpleMatch 'content=`"$date`"' -Quiet)) { exit 1 }"
+            $job.verifyFeedback = $null
+        }
+        Invoke-Step $job 'verify' {
+            if (!(Test-Path -LiteralPath $reportFile -PathType Leaf)) { throw "report missing before verify: reports/$date.html" }
+            $ledgerAddPath = Join-Path $runDir 'ledger-add.jsonl'
+            try {
+                Test-DailyReportLinks $reportFile $ledgerAddPath
+                $checkDocs = Join-Path $tools 'check-docs.ps1'
+                if (!(Test-Path -LiteralPath $checkDocs -PathType Leaf)) { throw 'required tools/check-docs.ps1 missing for daily verification' }
+                $global:LASTEXITCODE = 0
+                $cdOut = & $checkDocs -Root $Root 2>&1 | Out-String
+                if ($LASTEXITCODE -ne 0) { throw "check-docs.ps1 failed: $($cdOut.Trim())" }
+                Invoke-DailyFactCheck $job
+            } catch [System.OperationCanceledException] {
+                throw
+            } catch {
+                # Reset write to todo so the next tick actually revises the draft instead of re-rolling the judge on an unchanged file.
+                if (!$job.tampered) {
+                    $job.steps['write'] = 'todo'
+                    $job.verifyFeedback = $_.Exception.Message
+                    Save-State
+                }
+                throw
+            }
+            $job.verifiedReportHash = Get-FileSha256 $reportFile
+            $job.verifiedLedgerAddHash = if (Test-Path -LiteralPath $ledgerAddPath -PathType Leaf) { Get-FileSha256 $ledgerAddPath } else { '<none>' }
         }
         Invoke-Step $job 'ledger' {
+            # P1-12: verify draft/ledger-add still match verified hashes; validate all lines in a disposable copy with pinned date; import idempotently.
             $add = Join-Path $runDir 'ledger-add.jsonl'
+            $curAddHash = if (Test-Path -LiteralPath $add -PathType Leaf) { Get-FileSha256 $add } else { '<none>' }
+            if ($job.verifiedLedgerAddHash -and $curAddHash -ne $job.verifiedLedgerAddHash) {
+                $job.steps['verify'] = 'todo'; Save-State
+                throw "ledger-add.jsonl changed after verify; re-verification required"
+            }
             if (!(Test-Path -LiteralPath $add)) { return }
-            $imported = $false
-            foreach ($line in [IO.File]::ReadAllLines($add, $utf8) | Where-Object { $_.Trim() }) {
-                try { & (Join-Path $tools 'knowledge.ps1') -AddJson $line | Out-Null; $imported = $true } catch { Write-Log 'ledger-skip' @{ line = $line; error = $_.Exception.Message } }
+            $rawLines = [IO.File]::ReadAllLines($add, $utf8)
+            $entries = [Collections.Generic.List[object]]::new()
+            for ($li = 0; $li -lt $rawLines.Count; $li++) {
+                if ($rawLines[$li].Trim()) { $entries.Add([pscustomobject]@{ Num = ($li + 1); Text = $rawLines[$li] }) }
             }
-            if ($imported) {
-                Add-UniquePath $job 'hostTouched' @('ledger.jsonl')
-                $ledgerFile = Join-Path $Root 'ledger.jsonl'
-                if (Test-Path -LiteralPath $ledgerFile -PathType Leaf) { Set-JobHash $job 'hostHashes' 'ledger.jsonl' (Get-FileSha256 $ledgerFile) }
+            if (!$entries.Count) { return }
+            $pinnedToday = [datetime]::ParseExact($date, 'yyyy-MM-dd', [cultureinfo]::InvariantCulture)
+            $tmpLedger = Join-Path ([IO.Path]::GetTempPath()) ('hb-ledger-' + [guid]::NewGuid().ToString('N'))
+            New-Item -ItemType Directory -Force $tmpLedger | Out-Null
+            try {
+                $realLedger = Join-Path $Root 'ledger.jsonl'
+                if (Test-Path -LiteralPath $realLedger -PathType Leaf) { Copy-Item -LiteralPath $realLedger (Join-Path $tmpLedger 'ledger.jsonl') }
+                $bad = [Collections.Generic.List[string]]::new()
+                foreach ($e in $entries) {
+                    try { & (Join-Path $tools 'knowledge.ps1') -Root $tmpLedger -Today $pinnedToday -AddJson $e.Text -Idempotent | Out-Null }
+                    catch { $bad.Add("line $($e.Num): $($_.Exception.Message)") }
+                }
+                if ($bad.Count) {
+                    Write-Log 'ledger-invalid' @{ job = $job.id; errors = @($bad) }
+                    throw "ledger-add.jsonl has $($bad.Count) invalid line(s): $($bad -join '; ')"
+                }
+            } finally { Remove-Item -LiteralPath $tmpLedger -Recurse -Force -ErrorAction SilentlyContinue }
+            foreach ($e in $entries) {
+                & (Join-Path $tools 'knowledge.ps1') -Root $Root -Today $pinnedToday -AddJson $e.Text -Idempotent | Out-Null
             }
+            Add-UniquePath $job 'hostTouched' @('ledger.jsonl')
+            $ledgerFile = Join-Path $Root 'ledger.jsonl'
+            if (Test-Path -LiteralPath $ledgerFile -PathType Leaf) { Set-JobHash $job 'hostHashes' 'ledger.jsonl' (Get-FileSha256 $ledgerFile) }
         }
         Invoke-Step $job 'publish' {
+            if ($job.verifiedReportHash) {
+                if (!(Test-Path -LiteralPath $reportFile -PathType Leaf) -or (Get-FileSha256 $reportFile) -ne $job.verifiedReportHash) {
+                    $job.steps['verify'] = 'todo'; Save-State
+                    throw "reports/$date.html changed after verify; refusing to publish unverified draft"
+                }
+            }
             $beforePub = @(Get-Dirty)
             $global:LASTEXITCODE = 0
             $pubOut = @(& (Join-Path $tools 'publish-report.ps1') -Date $date)
@@ -510,10 +811,15 @@ try {
     Write-Log 'failed' @{ job = $job.id; error = "$($_.Exception.Message)"; failures = $job.failures }
     Add-Breakpoint $job
     if (Test-Blocked $job) {
-        if ($job.kind -eq 'inbox') { try { Set-InboxMark $job '!' "$date blocked: $($job.error)" } catch { Write-Log 'inbox-mark-skip' @{ job = $job.id; error = $_.Exception.Message } } }
-        Send-Toast 'AAA 需要你看一下' "$($job.id): $($job.error)" (Join-Path $Root "runs/$date.md")
+        if ($job.kind -eq 'inbox' -and !$job.tampered) { try { Set-InboxMark $job '!' "$date blocked: $($job.error)" } catch { Write-Log 'inbox-mark-skip' @{ job = $job.id; error = $_.Exception.Message } } }
+        # Never execute repo tools/notify.ps1 after a tamper event (notify.ps1 itself could be compromised).
+        if (!$job.tampered) { Send-Toast 'AAA 需要你看一下' "$($job.id): $($job.error)" (Join-Path $Root "runs/$date.md") }
     }
     exit 1
 } finally {
-    Remove-Item -LiteralPath $lock -ErrorAction SilentlyContinue
+    # inner job try-catch finished; mutex released in outer finally
+}
+} finally {
+    if ($locked) { try { $mutex.ReleaseMutex() } catch { } }
+    $mutex.Dispose()
 }

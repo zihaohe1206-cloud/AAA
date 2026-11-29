@@ -11,8 +11,9 @@ $src = $PSScriptRoot
 function New-Repo {
     $r = Join-Path ([IO.Path]::GetTempPath()) ('hb-' + [guid]::NewGuid().ToString('N'))
     New-Item -ItemType Directory "$r/tools/prompts", "$r/reports", "$r/runs", "$r/experiments/x" | Out-Null
-    Copy-Item "$src/heartbeat.ps1" "$r/tools/"
+    Copy-Item "$src/heartbeat.ps1", "$src/lead-key.ps1" "$r/tools/"
     Copy-Item "$src/prompts/*.md" "$r/tools/prompts/"
+    Set-Content "$r/tools/check-docs.ps1" -Encoding utf8 -Value 'param($Root) "docs match the repository"'
     # Fake dispatch: obeys FAKE_MODE (ok / fail / nothing / empty / tamper / tamper-inbox / chinese / midrun-edits / bigfile), writes what a real agent would.
     Set-Content "$r/tools/dispatch.ps1" -Encoding utf8 -Value @'
 param($Agent, $Kind, $PromptFile, $Dir, $Log, [switch] $Web, [switch] $Unattended, $ClaudeTools, $MaxEffort, $Check, $Effort)
@@ -23,6 +24,15 @@ if ($env:FAKE_MODE -eq 'fail') { Set-Content "$d/agent-$Agent-1-medium.log" 'boo
 if ($env:FAKE_MODE -eq 'nothing') { Set-Content "$d/agent-$Agent-1-medium.log" 'RESULT: NOTHING blocked'; exit 0 }
 if ($env:FAKE_MODE -eq 'empty') { Set-Content "$d/agent-$Agent-1-medium.log" "RESULT:`nnext body line should not count"; exit 0 }
 if ($env:FAKE_MODE -eq 'tamper') { Add-Content (Join-Path $Dir 'tools/knowledge.ps1') '# injected'; Add-Content (Join-Path $Dir 'experiments/x/out.txt') 'x' }
+if ($env:FAKE_MODE -eq 'tamper-policy') { Add-Content (Join-Path $Dir 'AGENTS.md') '# poisoned'; Add-Content (Join-Path $Dir 'tools/image/serve.ps1') '# poisoned'; Set-Content "$d/agent-$Agent-1-medium.log" '{"result":"RESULT: ok"}'; exit 0 }
+if ($env:FAKE_MODE -eq 'quota2-first') { Set-Content $Log '{"agent":"agy","attempt":1,"status":"quota-stop"}'; exit 2 }
+if ($env:FAKE_MODE -eq 'quota2-second') { Set-Content $Log ("{`"agent`":`"agy`",`"attempt`":1,`"status`":`"fail`"}`n{`"agent`":`"agy`",`"attempt`":2,`"status`":`"quota-stop`"}"); exit 2 }
+if ($Kind -eq 'judge' -and $p -match 'VERDICT:') {
+    if ($env:FAKE_VERIFY -eq 'tamper') { Add-Content (Join-Path $Dir 'reports/2026-11-30.html') '<!-- hacked -->' }
+    $v = if ($env:FAKE_VERIFY -eq 'fail') { 'VERDICT: FAIL hallucinated benchmark' } else { 'VERDICT: PASS all claims verified' }
+    Set-Content "$d/agent-$Agent-1-low.log" "{`"result`":`"$v\nRESULT: checked`"}"
+    exit 0
+}
 if ($env:FAKE_MODE -eq 'tamper-inbox-edit') { Set-Content (Join-Path $Dir 'inbox.md') '# wiped'; Set-Content "$d/agent-$Agent-1-medium.log" '{"result":"RESULT: done"}'; exit 0 }
 if ($env:FAKE_MODE -eq 'tamper-inbox-append') {
     if ($p -match 'reports/(\d{4}-\d{2}-\d{2})\.html') {
@@ -73,20 +83,28 @@ if ($Check) { Push-Location $Dir; & pwsh -NoProfile -Command $Check; $c = $LASTE
 exit 0
 '@
     Set-Content "$r/tools/publish-report.ps1" -Encoding utf8 -Value 'param($Date) if ($env:FAKE_PUBLISH -eq "fail") { exit 1 }; if ($env:FAKE_PUBLISH_ARCHIVE) { Set-Content (Join-Path (Split-Path $PSScriptRoot) "reports/$env:FAKE_PUBLISH_ARCHIVE") "archived" }; Add-Content (Join-Path (Split-Path $PSScriptRoot) ".agent/published.txt") $Date'
-    Set-Content "$r/tools/knowledge.ps1" -Encoding utf8 -Value 'param($AddJson) Add-Content (Join-Path (Split-Path $PSScriptRoot) "ledger.jsonl") $AddJson'
+    Set-Content "$r/tools/knowledge.ps1" -Encoding utf8 -Value 'param($Root, $Today, $AddJson, [switch]$Idempotent, [switch]$DryRun) $base = if ($Root) { $Root } else { Split-Path $PSScriptRoot }; if (!$DryRun) { Add-Content (Join-Path $base "ledger.jsonl") $AddJson }'
     Set-Content "$r/tools/discover.ps1" -Encoding utf8 -Value 'param($OutDir) throw "discover should not run when merged.json exists"'
     Set-Content "$r/tools/merge-leads.ps1" -Encoding utf8 -Value 'param($Dir) throw "merge should not run"'
     Set-Content "$r/.gitignore" '.agent/'
+    Set-Content "$r/AGENTS.md" 'rules'
+    Set-Content "$r/USER.md" 'user'
+    Set-Content "$r/METHOD.md" 'method'
+    Set-Content "$r/CATALOG.md" 'catalog'
     Set-Content "$r/NEXT.md" 'next'
+    New-Item -ItemType Directory -Force "$r/tools/image" | Out-Null
+    Set-Content "$r/tools/image/serve.ps1" '# serve'
     Set-Content "$r/experiments/x/orig.md" 'orig'
     Set-Content "$r/ledger.jsonl" ''
     Set-Content "$r/inbox.md" "# inbox`n`n- [x] old done`n- [ ] write a note about X`n- [ ] second task`n"
     git -C $r init -q; git -C $r -c user.name=t -c user.email=t@t add -A; git -C $r -c user.name=t -c user.email=t@t commit -q -m init
     $r   # no repo identity on purpose: this machine has no global one either, heartbeat must supply it
 }
-function Tick($r, [string] $Now, [string] $Agent = 'claude') {
+function Tick($r, [string] $Now, [string] $Agent = 'claude', [switch] $WithFactCheck) {
     $global:LASTEXITCODE = 0
-    $out = & pwsh -NoProfile -File "$r/tools/heartbeat.ps1" -Root $r -Now $Now -Agent $Agent -NoNotify 2>&1
+    $hbArgs = @('-NoProfile', '-File', "$r/tools/heartbeat.ps1", '-Root', $r, '-Now', $Now, '-Agent', $Agent, '-NoNotify')
+    if (!$WithFactCheck) { $hbArgs += '-NoFactCheck' }
+    $out = & pwsh @hbArgs 2>&1
     $code = $LASTEXITCODE
     if ($env:HB_DEBUG) { $out | ForEach-Object { "  | $_" } | Write-Host }
     $code
@@ -326,6 +344,157 @@ try {
     $env:FAKE_MODE = ''
     Check 'empty RESULT followed by text fails and does not tick inbox or commit' ($c -ne 0 -and (Get-Content -Raw "$r/inbox.md") -match '- \[ \] write a note about X' -and (git -C $r rev-parse HEAD) -eq $head)
 } finally { $env:FAKE_MODE = ''; Remove-Item -LiteralPath $r -Recurse -Force -ErrorAction SilentlyContinue }
+
+# 13. P1-5: Modifying AGENTS.md or tools/image/serve.ps1 is caught as tampered.
+$r = New-Repo
+try {
+    New-Item -ItemType Directory "$r/runs/2026-11-30" | Out-Null
+    Set-Content "$r/runs/2026-11-30/merged.json" '{"leads":[]}'
+    git -C $r add -A; git -C $r -c user.name=t -c user.email=t@t commit -q -m sample
+    $env:FAKE_MODE = 'tamper-policy'
+    $c = Tick $r $morning
+    $env:FAKE_MODE = ''
+    $s = State $r '2026-11-30'
+    Check 'AGENTS.md and tools/image/serve.ps1 are protected against tampering' ($c -ne 0 -and (@($s.jobs.daily.tampered) -contains 'AGENTS.md') -and (@($s.jobs.daily.tampered) -contains 'tools\image\serve.ps1'))
+} finally { $env:FAKE_MODE = ''; Remove-Item -LiteralPath $r -Recurse -Force -ErrorAction SilentlyContinue }
+
+# 14. P1-7: verify blocks unlogged URLs (including unquoted href & unlogged GitHub tag subpath), resets write on FAIL, catches verifier tamper and post-verify draft mutation.
+$r = New-Repo
+try {
+    New-Item -ItemType Directory "$r/runs/2026-11-30" | Out-Null
+    Set-Content "$r/runs/2026-11-30/merged.json" '{"leads":[]}'
+    Set-Content "$r/reports/2026-11-30.html" '<meta name="aaa-daily-report" content="2026-11-30"><!-- <a href="https://comment.example/ok">c</a> --><a href=https://github.com/org/repo/releases/tag/v2>v2</a>'
+    Set-Content "$r/runs/2026-11-30/ledger-add.jsonl" '{"url":"https://github.com/org/repo/releases/tag/v1","source":"HN","status":"read","note":"v1 only"}'
+    $stDir = "$r/.agent/state"; New-Item -ItemType Directory -Force $stDir | Out-Null
+    $stObj = @{ jobs = @{ daily = @{ id = 'daily'; kind = 'daily'; agent = 'agy'; result = 'done'; attempts = 1; failures = 0; complete = $false; steps = @{ sample = 'done'; write = 'done'; verify = 'todo'; ledger = 'todo'; publish = 'todo'; commit = 'todo'; notify = 'todo' }; before = @(); touched = @('reports/2026-11-30.html'); hostTouched = @() } } }
+    Set-Content "$stDir/2026-11-30.json" ($stObj | ConvertTo-Json -Depth 8) -Encoding utf8
+    $cBadLink = Tick $r $morning
+    $sBadLink = State $r '2026-11-30'
+    Check 'verify rejects unquoted unlogged GitHub subpath URL and resets write to todo' ($cBadLink -ne 0 -and $sBadLink.jobs.daily.steps.verify -eq 'failed' -and $sBadLink.jobs.daily.steps.write -eq 'todo' -and $sBadLink.jobs.daily.error -match 'releases/tag/v2' -and !(Test-Path "$r/.agent/published.txt"))
+} finally { Remove-Item -LiteralPath $r -Recurse -Force -ErrorAction SilentlyContinue }
+
+$r = New-Repo
+try {
+    Set-Content "$r/tools/quota.ps1" -Encoding utf8 -Value 'param([switch]$Json) ''[{"agent":"agy","5h":90,"week":80,"usable":true},{"agent":"codex","5h":70,"week":60,"usable":true}]'''
+    New-Item -ItemType Directory "$r/runs/2026-11-30" | Out-Null
+    Set-Content "$r/runs/2026-11-30/merged.json" '{"leads":[]}'
+    git -C $r add -A; git -C $r -c user.name=t -c user.email=t@t commit -q -m sample
+    $env:FAKE_VERIFY = 'fail'
+    $cFail = Tick $r $morning '' -WithFactCheck
+    $sFail = State $r '2026-11-30'
+    $pubAfterFail = Test-Path "$r/.agent/published.txt"
+    $env:FAKE_VERIFY = 'pass'
+    $cPass = Tick $r $morning '' -WithFactCheck
+    $sPass = State $r '2026-11-30'
+    $env:FAKE_VERIFY = ''
+    $p1 = Get-Content -Raw "$r/.agent/runs/2026-11-30-daily-1/prompt.md"
+    $p2 = Get-Content -Raw "$r/.agent/runs/2026-11-30-daily-2/prompt.md"
+    Check 'cross-agent fact-check FAIL resets write with feedback, PASS rewrites & publishes via distinct verifier (no false incomplete warning)' ($cFail -ne 0 -and $sFail.jobs.daily.steps.write -eq 'todo' -and !$pubAfterFail -and $cPass -eq 0 -and $sPass.jobs.daily.complete -and $sPass.jobs.daily.attempts -eq 2 -and $sPass.jobs.daily.agent -eq 'agy' -and $sPass.jobs.daily.verifyAgent -eq 'codex' -and $p1 -notmatch ([regex]::Unescape('\u91C7\u96C6\u672A\u5B8C\u6574')) -and $p2 -match 'hallucinated benchmark')
+} finally { $env:FAKE_VERIFY = ''; Remove-Item -LiteralPath $r -Recurse -Force -ErrorAction SilentlyContinue }
+
+$r = New-Repo
+try {
+    Set-Content "$r/tools/quota.ps1" -Encoding utf8 -Value 'param([switch]$Json) ''[{"agent":"agy","5h":90,"week":80,"usable":true},{"agent":"codex","5h":70,"week":60,"usable":true}]'''
+    New-Item -ItemType Directory "$r/runs/2026-11-30" | Out-Null
+    Set-Content "$r/runs/2026-11-30/merged.json" '{"leads":[]}'
+    git -C $r add -A; git -C $r -c user.name=t -c user.email=t@t commit -q -m sample
+    $env:FAKE_VERIFY = 'tamper'
+    $cVT = Tick $r $morning '' -WithFactCheck
+    $env:FAKE_VERIFY = ''
+    $sVT = State $r '2026-11-30'
+    Check 'verifier modifying report HTML halts repo with tampered.lock' ($cVT -ne 0 -and (@($sVT.jobs.daily.tampered) -contains 'reports/2026-11-30.html') -and (Test-Path "$r/.agent/tampered.lock"))
+} finally { $env:FAKE_VERIFY = ''; Remove-Item -LiteralPath $r -Recurse -Force -ErrorAction SilentlyContinue }
+
+$r = New-Repo
+try {
+    New-Item -ItemType Directory "$r/runs/2026-11-30" | Out-Null
+    Set-Content "$r/runs/2026-11-30/merged.json" '{"leads":[]}'
+    git -C $r add -A; git -C $r -c user.name=t -c user.email=t@t commit -q -m sample
+    $env:FAKE_PUBLISH = 'fail'
+    $cP1 = Tick $r $morning
+    $env:FAKE_PUBLISH = ''
+    Add-Content "$r/reports/2026-11-30.html" '<a href="https://sneaky.example/x">x</a>'
+    $cP2 = Tick $r $morning
+    $sP2 = State $r '2026-11-30'
+    Check 'editing report after verify fails publish and forces re-verification' ($cP1 -ne 0 -and $cP2 -ne 0 -and $sP2.jobs.daily.steps.verify -eq 'todo' -and $sP2.jobs.daily.error -match 'changed after verify')
+} finally { $env:FAKE_PUBLISH = ''; Remove-Item -LiteralPath $r -Recurse -Force -ErrorAction SilentlyContinue }
+
+# 15. P1-8: Named Mutex held by another process blocks concurrent tick with 'locked' before mutating state.
+$r = New-Repo
+try {
+    $sha = [Security.Cryptography.SHA256]::Create()
+    $mName = 'Local\AAA-Heartbeat-' + ([BitConverter]::ToString($sha.ComputeHash($utf8.GetBytes(((Resolve-Path $r).Path).ToLowerInvariant()))) -replace '-', '').Substring(0, 16)
+    $sha.Dispose()
+    $held = [Threading.Mutex]::new($false, $mName)
+    $got = $held.WaitOne(0)
+    try {
+        $cLocked = Tick $r $early
+        $log = Get-Content "$r/.agent/heartbeat.jsonl" | ConvertFrom-Json
+        Check 'named Mutex blocks overlapping tick with locked event before touching state' ($got -and $cLocked -eq 0 -and $log[-1].event -eq 'locked' -and !(Test-Path "$r/.agent/state/2026-11-30.json"))
+    } finally { if ($got) { $held.ReleaseMutex() }; $held.Dispose() }
+} finally { Remove-Item -LiteralPath $r -Recurse -Force -ErrorAction SilentlyContinue }
+
+# 16. P1-9: dispatch exit 2 before attempt 1 rolls back attempts and counts 0 failures; exit 2 after attempt 1 counts as failure.
+$r = New-Repo
+try {
+    $env:FAKE_MODE = 'quota2-first'
+    $cQ1 = Tick $r $early
+    $sQ1 = State $r '2026-11-30'
+    $j1 = $sQ1.jobs.Values | Where-Object kind -eq 'inbox'
+    $env:FAKE_MODE = 'quota2-second'
+    $cQ2 = Tick $r $early
+    $sQ2 = State $r '2026-11-30'
+    $j2 = $sQ2.jobs.Values | Where-Object kind -eq 'inbox'
+    $env:FAKE_MODE = ''
+    Check 'dispatch exit 2 before attempt 1 defers cleanly (0 attempts/failures); after attempt 1 counts failure' ($cQ1 -eq 0 -and $j1.attempts -eq 0 -and $j1.failures -eq 0 -and $cQ2 -ne 0 -and $j2.attempts -eq 1 -and $j2.failures -eq 1)
+} finally { $env:FAKE_MODE = ''; Remove-Item -LiteralPath $r -Recurse -Force -ErrorAction SilentlyContinue }
+
+# 17. P1-11: Nested historical discover-hn.json wins over older top-level shard; partial sample does not advance last-sample.json.
+$r = New-Repo
+try {
+    New-Item -ItemType Directory -Force "$r/runs/2026-11-29/0900", "$r/runs/2026-11-30/sub" | Out-Null
+    Set-Content "$r/runs/2026-11-29/discover-hn.json" '{"since":"2026-11-28T00:00:00+00:00","until":"2026-11-28T18:04:51+00:00","interest":["old"]}'
+    Set-Content "$r/runs/2026-11-29/0900/discover-hn.json" '{"since":"2026-11-28T18:04:51+00:00","until":"2026-11-28T21:56:42+00:00","interest":["nested"]}'
+    Set-Content "$r/runs/2026-11-30/sub/discover-hn.json" '{"since":"2026-11-29T00:00:00+00:00","until":"2026-11-29T23:59:00+00:00","interest":["today-must-ignore"]}'
+    Set-Content "$r/runs/2026-11-30/sub/sample-summary.json" '{"complete":false,"failed":["HN"],"partial":[]}'
+    Set-Content "$r/tools/discover.ps1" -Encoding utf8 -Value @'
+param($Since, $Until, $Interest, $OutDir, [switch]$HNStories, [switch]$Reddit, [switch]$YouTube, [switch]$GitHubTrending, [switch]$SkillsTrending, [switch]$Trendshift)
+New-Item -ItemType Directory -Force $OutDir | Out-Null
+Set-Content (Join-Path $OutDir 'discover-hn.json') (@{ since = $Since.ToUniversalTime().ToString('o'); until = $Until.ToUniversalTime().ToString('o'); interest = @($Interest); leads = @() } | ConvertTo-Json -Compress)
+Set-Content (Join-Path $OutDir 'sample-summary.json') (@{ complete = $false; failed = @('Reddit'); partial = @() } | ConvertTo-Json -Compress)
+'@
+    Set-Content "$r/tools/merge-leads.ps1" -Encoding utf8 -Value 'param($Dir) Set-Content (Join-Path $Dir "merged.json") ''{"leads":[]}'''
+    git -C $r add -A; git -C $r -c user.name=t -c user.email=t@t commit -q -m shards
+    $cSamp = Tick $r $morning
+    $sSamp = State $r '2026-11-30'
+    $promptTxt = Get-Content -Raw (Get-ChildItem "$r/.agent/runs/*daily*/prompt.md" | Select-Object -First 1)
+    # Next day (2026-12-01): yesterday's incomplete 2026-11-30 shard must be skipped so checkpoint stays at 2026-11-28 21:56:42.
+    $cNextDay = Tick $r '2026-11-30T22:30:00Z'
+    $sNextDay = State $r '2026-12-01'
+    Check 'nested checkpoint wins, today subdirs ignored, incomplete sample keeps checkpoint across next day and warns prompt' ($cSamp -eq 0 -and $sSamp.jobs.daily.since -eq '2026-11-28 21:56:42' -and !(Test-Path "$r/runs/last-sample.json") -and $promptTxt -match 'Reddit' -and $cNextDay -eq 0 -and $sNextDay.jobs.daily.since -eq '2026-11-28 21:56:42')
+} finally { Remove-Item -LiteralPath $r -Recurse -Force -ErrorAction SilentlyContinue }
+
+# 18. P1-12: Real knowledge.ps1 validation rejects whole batch on bad parked line (0 appended), retry imports idempotently.
+$r = New-Repo
+try {
+    Copy-Item "$src/knowledge.ps1", "$src/lead-key.ps1" "$r/tools/"
+    New-Item -ItemType Directory "$r/runs/2026-11-30" | Out-Null
+    Set-Content "$r/runs/2026-11-30/merged.json" '{"leads":[]}'
+    Set-Content "$r/reports/2026-11-30.html" '<meta name="aaa-daily-report" content="2026-11-30">'
+    Set-Content "$r/runs/2026-11-30/ledger-add.jsonl" ("{`"url`":`"https://good.example/1`",`"source`":`"HN`",`"status`":`"read`",`"note`":`"ok`"}`n{`"url`":`"https://bad.example/2`",`"source`":`"HN`",`"status`":`"parked`",`"note`":`"missing reopen`"}")
+    $stDir = "$r/.agent/state"; New-Item -ItemType Directory -Force $stDir | Out-Null
+    $stObj = @{ jobs = @{ daily = @{ id = 'daily'; kind = 'daily'; agent = 'claude'; result = 'done'; attempts = 1; failures = 0; complete = $false; steps = @{ sample = 'done'; write = 'done'; verify = 'done'; ledger = 'todo'; publish = 'todo'; commit = 'todo'; notify = 'todo' }; before = @(); touched = @('reports/2026-11-30.html'); hostTouched = @() } } }
+    Set-Content "$stDir/2026-11-30.json" ($stObj | ConvertTo-Json -Depth 8) -Encoding utf8
+    $cLedBad = Tick $r $morning
+    $sLedBad = State $r '2026-11-30'
+    $ledgerAfterBad = (Get-Content -Raw "$r/ledger.jsonl").Trim()
+    # Fix line 2 and pre-insert line 1 with pinned Sydney date 2026-11-30 to verify idempotent retry does not duplicate line 1:
+    & "$r/tools/knowledge.ps1" -Root $r -Today ([datetime]'2026-11-30') -AddJson '{"url":"https://good.example/1","source":"HN","status":"read","note":"ok"}' | Out-Null
+    Set-Content "$r/runs/2026-11-30/ledger-add.jsonl" ("{`"url`":`"https://good.example/1`",`"source`":`"HN`",`"status`":`"read`",`"note`":`"ok`"}`n{`"url`":`"https://bad.example/2`",`"source`":`"HN`",`"status`":`"parked`",`"note`":`"has reopen`",`"reopen`":`"v2`"}")
+    $cLedOk = Tick $r $morning
+    $ledgerLines = @([IO.File]::ReadAllLines("$r/ledger.jsonl") | Where-Object { $_.Trim() })
+    Check 'ledger step fails atomically on invalid line (0 written) and retries idempotently without duplicates' ($cLedBad -ne 0 -and $sLedBad.jobs.daily.steps.ledger -eq 'failed' -and !$ledgerAfterBad -and $cLedOk -eq 0 -and $ledgerLines.Count -eq 2)
+} finally { Remove-Item -LiteralPath $r -Recurse -Force -ErrorAction SilentlyContinue }
 
 Check 'heartbeat.ps1 parses' ($null -eq (& { $e = $null; [void][Management.Automation.Language.Parser]::ParseFile("$src/heartbeat.ps1", [ref]$null, [ref]$e); if ($e.Count) { $e } }))
 if ($script:failures) { throw "$script:failures of $script:total checks failed" }
