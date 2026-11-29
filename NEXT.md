@@ -4,10 +4,11 @@
 
 ## 待用户决定（agent 不自行处理）
 
-- **Codex 应用 09:00 的旧定时任务要不要留。** 11 月 29 日用户同意后已注册心跳计划任务（`./tools/schedule.ps1` 查状态，`-Uninstall` 撤销），每天 8 点后的第一个 tick 会写日报。旧任务（`~/.codex/automations/agent`）当天 08:58 按新 AGENTS 调了心跳，随后自己复核并改了终稿，抓出两处 bug：等于「心跳出初稿、Codex 复核」两段式，但每天多花一次 Codex 额度。留或停由用户在 Codex 应用里决定。
-
-- **自由实验的权限规则文件。** [提案](experiments/permissions/PROPOSAL.md)；Claude 不能自改权限设置。
 - **FLUX.3 Image Klein 需要用户授权。** 要在 Hugging Face 登录、接受 FLUX Kommunity 许可，并给本机配置令牌（不写进仓库）。之后 agent 用 [本地生图实验](experiments/image-gen/RESULT.md) 的同一套盲评复测（它自带 9B 提示词扩写器）。
+
+11 月 29 日晚已结（用户决定）：
+- Codex 应用 09:00 的旧定时任务不留。已派 Codex 把 `~/.codex/automations/agent/automation.toml` 的 `status` 从 `ACTIVE` 改为 `PAUSED`（只改这一行，已 diff 核对）；日报只由心跳计划任务写（`./tools/schedule.ps1` 查状态）。恢复：把这一行改回 `ACTIVE`，或在 Codex 应用里重新启用。下一个 09:00 核对它确实没跑；若 Codex 应用不认文件改动，请用户在应用里停用。
+- 权限规则文件提案不再等用户应用：用户说 Codex 现在权限更高，需要高权限的操作交给 Codex（METHOD「分工与额度」）。
 
 11 月 27 日已结（用户让 agent 自定）：
 - Codex 沙箱的 WinGet 权限已重置。`read-video.ps1` 在沙箱里跑通字幕和 GPU 转写两条路径，顺带修了 5.1 下的 stderr 问题。
