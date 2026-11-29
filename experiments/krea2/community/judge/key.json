@@ -1,0 +1,122 @@
+{
+ "X01": {
+  "sample": "portrait-001",
+  "local_seed_index": 0,
+  "A": "local",
+  "B": "ref"
+ },
+ "X02": {
+  "sample": "infographic-001",
+  "local_seed_index": 0,
+  "A": "local",
+  "B": "ref"
+ },
+ "X03": {
+  "sample": "illustration-001",
+  "local_seed_index": 0,
+  "A": "local",
+  "B": "ref"
+ },
+ "X04": {
+  "sample": "product-001",
+  "local_seed_index": 1,
+  "A": "ref",
+  "B": "local"
+ },
+ "X05": {
+  "sample": "portrait-001",
+  "local_seed_index": 1,
+  "A": "local",
+  "B": "ref"
+ },
+ "X06": {
+  "sample": "isometric-3d-001",
+  "local_seed_index": 0,
+  "A": "local",
+  "B": "ref"
+ },
+ "X07": {
+  "sample": "isometric-3d-001",
+  "local_seed_index": 1,
+  "A": "ref",
+  "B": "local"
+ },
+ "X08": {
+  "sample": "photography-001",
+  "local_seed_index": 0,
+  "A": "local",
+  "B": "ref"
+ },
+ "X09": {
+  "sample": "hangul-001",
+  "local_seed_index": 0,
+  "A": "ref",
+  "B": "local"
+ },
+ "X10": {
+  "sample": "crowd-001",
+  "local_seed_index": 0,
+  "A": "local",
+  "B": "ref"
+ },
+ "X11": {
+  "sample": "crowd-001",
+  "local_seed_index": 1,
+  "A": "ref",
+  "B": "local"
+ },
+ "X12": {
+  "sample": "typography-003",
+  "local_seed_index": 0,
+  "A": "local",
+  "B": "ref"
+ },
+ "X13": {
+  "sample": "hangul-001",
+  "local_seed_index": 1,
+  "A": "local",
+  "B": "ref"
+ },
+ "X14": {
+  "sample": "typography-003",
+  "local_seed_index": 1,
+  "A": "local",
+  "B": "ref"
+ },
+ "X15": {
+  "sample": "illustration-001",
+  "local_seed_index": 1,
+  "A": "ref",
+  "B": "local"
+ },
+ "X16": {
+  "sample": "infographic-001",
+  "local_seed_index": 1,
+  "A": "ref",
+  "B": "local"
+ },
+ "X17": {
+  "sample": "product-001",
+  "local_seed_index": 0,
+  "A": "ref",
+  "B": "local"
+ },
+ "X18": {
+  "sample": "animal-001",
+  "local_seed_index": 0,
+  "A": "local",
+  "B": "ref"
+ },
+ "X19": {
+  "sample": "animal-001",
+  "local_seed_index": 1,
+  "A": "local",
+  "B": "ref"
+ },
+ "X20": {
+  "sample": "photography-001",
+  "local_seed_index": 1,
+  "A": "ref",
+  "B": "local"
+ }
+}

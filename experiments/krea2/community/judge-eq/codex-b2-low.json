@@ -1,0 +1,12 @@
+[
+  {"id":"X02","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B centers the type block more comfortably and keeps the subtitle closer to the rule.","suspicious":["MEASURE TWICE","CUT ONCE"]},
+  {"id":"X04","fidelity":"A","defects":"tie","aesthetics":"A","overall":"A","reason":"A keeps the surrounding field dark and concentrates the hard highlight along the glass edge."},
+  {"id":"X06","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"Both bicycles are upright. A has a more cohesive workshop layout and better-integrated tool storage."},
+  {"id":"X08","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B frames the working hands more clearly and uses the window light to guide attention toward the bowl."},
+  {"id":"X10","fidelity":"A","defects":"tie","aesthetics":"A","overall":"A","reason":"A gives a higher view over more rows, with distant silhouettes dissolving into the stage glare."},
+  {"id":"X12","fidelity":"A","defects":"tie","aesthetics":"A","overall":"A","reason":"A’s fine paper grain reads more like a risograph print, and the quieter background gives the pin more emphasis."},
+  {"id":"X14","fidelity":"A","defects":"B","aesthetics":"A","overall":"A","reason":"A shows clearer paper tooth and visible orange–navy misregistration around the footer."},
+  {"id":"X16","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B gives the headline more breathing room and establishes a clearer scale difference between the two lines.","suspicious":["MEASURE TWICE","CUT ONCE"]},
+  {"id":"X18","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"Neither shows clear breath. B’s stronger rim light separates the guard hairs from the ochre background."},
+  {"id":"X20","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B balances the window and figure more comfortably, with a clearer highlight on the bowl and wheel."}
+]

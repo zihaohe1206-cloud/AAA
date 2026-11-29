@@ -1,0 +1,12 @@
+[
+  {"id":"X01","fidelity":"A","defects":"tie","aesthetics":"A","overall":"A","reason":"A shows clearer catchlights in both eyes while retaining natural skin texture and a soft shadow transition."},
+  {"id":"X03","fidelity":"A","defects":"B","aesthetics":"A","overall":"A","reason":"A makes the head a ball of yarn and carries the unraveling motif through the figure."},
+  {"id":"X05","fidelity":"A","defects":"tie","aesthetics":"B","overall":"A","reason":"A gives both eyes more distinct catchlights and keeps fine skin texture visible."},
+  {"id":"X07","fidelity":"B","defects":"B","aesthetics":"B","overall":"B","reason":"B has a more recognizable truing stand and cleaner object spacing. Both bicycles are upright."},
+  {"id":"X09","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"Both read 국수. A’s panel seam and weathered storefront framing make the stronger documentary composition."},
+  {"id":"X11","fidelity":"B","defects":"tie","aesthetics":"B","overall":"B","reason":"B fills more of the frame with densely layered silhouettes that fade into the stage glare."},
+  {"id":"X13","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"Both read 국수. B balances the lettering more evenly across the panel."},
+  {"id":"X15","fidelity":"A","defects":"A","aesthetics":"B","overall":"A","reason":"A keeps the loose thread continuous from the desktop to the frame edge."},
+  {"id":"X17","fidelity":"A","defects":"tie","aesthetics":"A","overall":"A","reason":"A has a narrower specular edge and a sharper reflection beneath the bottle."},
+  {"id":"X19","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"Neither shows clear breath. B’s stronger rim light separates the fox more cleanly from the background."}
+]

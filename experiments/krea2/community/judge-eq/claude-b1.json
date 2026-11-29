@@ -1,0 +1,12 @@
+[
+{"id":"X01","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B has cleaner directional light and shadow side; A flatter, both meet sweater and wall."},
+{"id":"X03","fidelity":"A","defects":"A","aesthetics":"A","overall":"A","reason":"A renders figure as yarn ball with unravelling thread; B is a normal person with striped clothes."},
+{"id":"X05","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B has stronger side light and shadow gradient; A more evenly lit and flatter."},
+{"id":"X07","fidelity":"tie","defects":"B","aesthetics":"B","overall":"B","reason":"B cleaner layout with truing stand clearly visible; A has odd open doorway and cluttered shelf."},
+{"id":"X09","fidelity":"tie","defects":"B","aesthetics":"B","overall":"B","reason":"Both read correctly; B has cleaner strokes with rust under screws, A has stray drips."},
+{"id":"X11","fidelity":"tie","defects":"A","aesthetics":"A","overall":"A","reason":"A has better glare and stage depth; B stage figures cropped and heads slightly mushy."},
+{"id":"X13","fidelity":"tie","defects":"B","aesthetics":"B","overall":"B","reason":"B has clearer brushwork and rust bleeding from screws; A has blotchy paint and odd marks."},
+{"id":"X15","fidelity":"A","defects":"A","aesthetics":"A","overall":"A","reason":"B's dashed thread is broken and figure is a person in coral; A thread runs off frame."},
+{"id":"X17","fidelity":"B","defects":"tie","aesthetics":"B","overall":"B","reason":"B shows crisper specular edge down spine and sharper reflection; A softer, dimmer."},
+{"id":"X19","fidelity":"B","defects":"B","aesthetics":"B","overall":"B","reason":"B has brighter rim light on guard hairs and ears forward; A looks less alert and darker."}
+]

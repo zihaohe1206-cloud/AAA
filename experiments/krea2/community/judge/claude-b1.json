@@ -1,0 +1,12 @@
+[
+{"id":"X01","fidelity":"A","defects":"tie","aesthetics":"A","overall":"A","reason":"A has stronger side light with shadow falling off and visible skin texture; B is more evenly lit."},
+{"id":"X03","fidelity":"A","defects":"A","aesthetics":"A","overall":"A","reason":"A renders the figure as yarn ball with loose thread; B is a normal man in striped sweater."},
+{"id":"X05","fidelity":"A","defects":"tie","aesthetics":"B","overall":"A","reason":"A shows more pore texture and natural look; B smoother but nicely lit."},
+{"id":"X07","fidelity":"tie","defects":"B","aesthetics":"B","overall":"B","reason":"B cleaner composition with clear truing stand and bike on stand; A cluttered with odd doorway."},
+{"id":"X09","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"Both correct text; B has better composition and rust bleeding from screw heads."},
+{"id":"X11","fidelity":"tie","defects":"B","aesthetics":"B","overall":"B","reason":"B shows denser crowd with cleaner heads and arms; A has an odd partial arm artifact."},
+{"id":"X13","fidelity":"A","defects":"tie","aesthetics":"A","overall":"A","reason":"A more weathered with rust streaks from screws; B's panel is cleaner."},
+{"id":"X15","fidelity":"A","defects":"A","aesthetics":"A","overall":"A","reason":"B's thread is dashed and broken; A has continuous thread running off frame."},
+{"id":"X17","fidelity":"B","defects":"tie","aesthetics":"B","overall":"B","reason":"B has crisper specular edge along the spine and sharper reflection beneath."},
+{"id":"X19","fidelity":"B","defects":"tie","aesthetics":"B","overall":"B","reason":"B has brighter rim light on guard hairs, sharper eye and ears forward."}
+]

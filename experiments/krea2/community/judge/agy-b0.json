@@ -1,0 +1,162 @@
+[
+  {
+    "id": "X01",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both match the brief cleanly; A has more engaging eye contact and slightly richer natural skin texture."
+  },
+  {
+    "id": "X03",
+    "fidelity": "A",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A depicts the figure as an unravelling ball of yarn; B has a human head and monitor cable."
+  },
+  {
+    "id": "X05",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both fulfill all details; A has more direct eye contact and slightly more natural skin texture."
+  },
+  {
+    "id": "X07",
+    "fidelity": "tie",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Neither puts the bike upside down, but B separates the bike and truing stand cleanly without merged geometry."
+  },
+  {
+    "id": "X09",
+    "fidelity": "tie",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both spell 국수 accurately; A has more authentic weathered metal texture, panel seams, and documentary realism."
+  },
+  {
+    "id": "X11",
+    "fidelity": "tie",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both match the brief; B has cleaner crowd silhouettes, stronger compression, and no stray corner artifact."
+  },
+  {
+    "id": "X13",
+    "fidelity": "tie",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both spell 국수 accurately; B has cleaner panel seams and more natural weathered paint and rust."
+  },
+  {
+    "id": "X15",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both miss the yarn-ball figure; B integrates the coral palette more cohesively with cleaner posture."
+  },
+  {
+    "id": "X17",
+    "fidelity": "B",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B nails the single crisp specular edge and deep shadow contrast with cleaner product photography."
+  },
+  {
+    "id": "X19",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Neither shows visible breath; B has a sharper eye, stronger rim light, and more compelling framing."
+  },
+  {
+    "id": "X02",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both execute the typography cleanly; A has slightly more generous margins and balanced vertical rhythm."
+  },
+  {
+    "id": "X04",
+    "fidelity": "A",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A keeps deep shadow around the bottle, while B's large bright surface glare breaks the low-key brief."
+  },
+  {
+    "id": "X06",
+    "fidelity": "tie",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Neither puts the bike upside down; A has slightly cleaner geometry and warmer, more cohesive clay lighting."
+  },
+  {
+    "id": "X08",
+    "fidelity": "A",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A captures real dust motes in a sunbeam with cleaner lighting, whereas B looks like rising steam."
+  },
+  {
+    "id": "X10",
+    "fidelity": "tie",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both match the brief; A has a more balanced stage composition and avoids B's bottom-right streak artifact."
+  },
+  {
+    "id": "X12",
+    "fidelity": "A",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A has authentic paper tooth and cleaner presentation; B has mottled surface artifacts and a garbled pin."
+  },
+  {
+    "id": "X14",
+    "fidelity": "A",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A nails the two-colour riso print, paper tooth, and slight misregistration with a coherent enamel pin."
+  },
+  {
+    "id": "X16",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both match the brief cleanly; B has more generous margins and refined typographic scale contrast."
+  },
+  {
+    "id": "X18",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Neither shows visible breath; A has a better-balanced full-body composition without cropping the tail."
+  },
+  {
+    "id": "X20",
+    "fidelity": "B",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B captures real dust motes in a sunbeam and avoids A's steam look and bucket artifacts."
+  }
+]

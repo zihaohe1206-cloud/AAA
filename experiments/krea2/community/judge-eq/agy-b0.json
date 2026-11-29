@@ -1,0 +1,162 @@
+[
+  {
+    "id": "X01",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both match all details cleanly; B has more balanced framing and natural expression."
+  },
+  {
+    "id": "X03",
+    "fidelity": "A",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A renders the figure's head and body as unravelling yarn; B has a normal head."
+  },
+  {
+    "id": "X05",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both meet all criteria; B has better composition, breathing room, and sweater texture."
+  },
+  {
+    "id": "X07",
+    "fidelity": "tie",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both miss the upside-down bike; B has cleaner layout and fewer bike-stand physics issues."
+  },
+  {
+    "id": "X09",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both render 국수 accurately; A has more authentic weathered metal texture and documentary context."
+  },
+  {
+    "id": "X11",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both satisfy all elements cleanly; A has stronger stage depth and more atmospheric lighting."
+  },
+  {
+    "id": "X13",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both render 국수 accurately; B has richer weathered patina and stronger documentary framing."
+  },
+  {
+    "id": "X15",
+    "fidelity": "tie",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both miss the yarn-ball head; A has stronger contrast, cleaner lines, and an unbroken thread."
+  },
+  {
+    "id": "X17",
+    "fidelity": "B",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B delivers the crisp upper-left specular edge and dramatic deep-shadow lighting better than A."
+  },
+  {
+    "id": "X19",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both miss visible breath; B has sharper eye and fur detail, crisper frost, and stronger framing."
+  },
+  {
+    "id": "X02",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both are spot-on; A has slightly more generous margins and cleaner spacing."
+  },
+  {
+    "id": "X04",
+    "fidelity": "A",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A keeps deep shadows around the bottle; B has a distracting bright glare across the surface."
+  },
+  {
+    "id": "X06",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both miss the upside-down bike; A has warmer lighting and a more cohesive workshop layout."
+  },
+  {
+    "id": "X08",
+    "fidelity": "A",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A renders realistic dust motes in the sunbeam; B shows artificial-looking steam rising from the bowl."
+  },
+  {
+    "id": "X10",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both meet all criteria; A has stronger long-lens crowd density and balanced stage composition."
+  },
+  {
+    "id": "X12",
+    "fidelity": "tie",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "Both miss small caps; A has authentic paper tooth while B has distracting blotchy artifacts."
+  },
+  {
+    "id": "X14",
+    "fidelity": "A",
+    "defects": "A",
+    "aesthetics": "A",
+    "overall": "A",
+    "reason": "A captures genuine riso misregistration and paper tooth; B has blotchy artifacts and a garbled pin."
+  },
+  {
+    "id": "X16",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both match all details cleanly; B has more generous margins and better typographic scale contrast."
+  },
+  {
+    "id": "X18",
+    "fidelity": "tie",
+    "defects": "tie",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "Both miss visible breath; B has richer golden rim light, crisper frost, and stronger presence."
+  },
+  {
+    "id": "X20",
+    "fidelity": "B",
+    "defects": "B",
+    "aesthetics": "B",
+    "overall": "B",
+    "reason": "B renders natural dust motes in the light beam; A shows artificial-looking steam rising from the bowl."
+  }
+]

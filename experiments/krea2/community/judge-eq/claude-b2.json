@@ -1,0 +1,12 @@
+[
+{"id":"X02","fidelity":"tie","defects":"tie","aesthetics":"A","overall":"A","reason":"Both correct; A slightly better balanced and centered composition."},
+{"id":"X04","fidelity":"A","defects":"tie","aesthetics":"A","overall":"A","reason":"B has a large grey backdrop contradicting deep shadow elsewhere; A is moody and compliant."},
+{"id":"X06","fidelity":"tie","defects":"A","aesthetics":"A","overall":"A","reason":"A richer, more coherent shop detail; B has empty doorway and sparser layout."},
+{"id":"X08","fidelity":"A","defects":"tie","aesthetics":"A","overall":"A","reason":"A shows clearer dust beam from window with rim light and refined composition."},
+{"id":"X10","fidelity":"A","defects":"tie","aesthetics":"A","overall":"A","reason":"A has denser hundreds of heads and more glare; both faceless."},
+{"id":"X12","fidelity":"A","defects":"A","aesthetics":"A","overall":"A","reason":"B card has blotchy odd texture and garbled pin; A cleaner two-colour print."},
+{"id":"X14","fidelity":"A","defects":"A","aesthetics":"A","overall":"A","reason":"A shows riso misregistration and clean pin; B pin is garbled with blotchy texture."},
+{"id":"X16","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B has more generous margins and better hierarchy; text identical otherwise."},
+{"id":"X18","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B has stronger rim light and slightly more alert, forward-facing look."},
+{"id":"X20","fidelity":"tie","defects":"tie","aesthetics":"B","overall":"B","reason":"B shows richer light shafts and dust motes in beam with better depth."}
+]
