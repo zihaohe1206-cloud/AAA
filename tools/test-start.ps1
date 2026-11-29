@@ -17,13 +17,13 @@ New-Skill "$lab\.agents\skills\one" 'one'
 $null = New-Item -ItemType Directory -Force "$lab\tools"
 Copy-Item (Join-Path $PSScriptRoot 'inventory.ps1') "$lab\tools"
 $found = @(Get-ProjectSkill)
-Add-Check 'unlinked skill is codex only' ($found.Count -eq 1 -and $found[0].ExpectedFor -eq 'codex')
+Add-Check 'unlinked skill is codex and agy' ($found.Count -eq 1 -and $found[0].ExpectedFor -eq 'codex,agy')
 
 $null = & $start -ProjectRoot $lab
 Add-Check 'link created' ((Get-Item "$lab\.claude\skills\one" -Force).LinkType -eq 'Junction')
 $null = & $start -ProjectRoot $lab
 $found = @(Get-ProjectSkill)
-Add-Check 'rerun is idempotent; listed once for both' ($found.Count -eq 1 -and $found[0].ExpectedFor -eq 'codex,claude')
+Add-Check 'rerun is idempotent; listed once for all three' ($found.Count -eq 1 -and $found[0].ExpectedFor -eq 'codex,claude,agy')
 
 New-Skill "$lab\.claude\skills\mine" 'mine'
 Rename-Item "$lab\.agents\skills\one" 'renamed'

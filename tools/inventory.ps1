@@ -1,5 +1,7 @@
 # Run from any directory. Return objects so agents can filter or export the snapshot.
-# ExpectedFor is inferred from location; confirm in the live session. Built-in skills are not on disk.
+# ExpectedFor is inferred from location; confirm in the live session.
+# Codex/Claude built-in skills are not on disk; agy built-in skills live under ~/.gemini/antigravity/builtin/skills.
+# Verified 2026-11-29 via live agy smoke: agy loads .agents/skills, ~/.agents/skills, and agy-builtin. Keep ASCII.
 [CmdletBinding()]
 param([string[]] $Query = @(''), [switch] $NoStem)
 
@@ -25,6 +27,7 @@ if (!$NoStem -and $terms.Count) {
 $projectRoot = Split-Path $PSScriptRoot -Parent
 $codexRoot = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME '.codex' }
 $claudeRoot = if ($env:CLAUDE_CONFIG_DIR) { $env:CLAUDE_CONFIG_DIR } else { Join-Path $HOME '.claude' }
+$agyRoot = Join-Path $HOME '.gemini/antigravity'
 $roots = [ordered]@{
     'project'      = Join-Path $projectRoot '.agents/skills'
     'user-agents'  = Join-Path $HOME '.agents/skills'
@@ -35,6 +38,7 @@ $roots = [ordered]@{
     'user-claude'    = Join-Path $claudeRoot 'skills'
     'claude-synced'  = Join-Path $claudeRoot 'skills/synced'
     'claude-plugin-cache' = Join-Path $claudeRoot 'plugins/cache'
+    'agy-builtin'         = Join-Path $agyRoot 'builtin/skills'
 }
 
 foreach ($scope in $roots.Keys) {
@@ -48,14 +52,17 @@ foreach ($scope in $roots.Keys) {
     $skillFiles = @()
     try { $skillFiles = @(Get-ChildItem -Path (Join-Path $root $pattern) -File -ErrorAction SilentlyContinue | Sort-Object FullName) } catch { continue }
     foreach ($file in $skillFiles) {
-        $for = if ($scope -like '*claude*') { 'claude' } else { 'codex' }
+        $for = if ($scope -eq 'agy-builtin') { 'agy' }
+            elseif ($scope -like '*claude*') { 'claude' }
+            elseif ($scope -in 'project', 'user-agents') { 'codex,agy' }
+            else { 'codex' }
         if ($scope -like 'project*') {
             $link = Get-Item -LiteralPath (Join-Path $projectRoot ".claude/skills/$($file.Directory.Name)") -Force -ErrorAction SilentlyContinue
             $target = if ($link.LinkType -eq 'Junction') { [IO.Path]::GetFullPath([string](@($link.Target)[0])).TrimEnd('\') }
             $shared = [IO.Path]::GetFullPath((Join-Path $projectRoot ".agents/skills/$($file.Directory.Name)"))
             if ($target -eq $shared) {
                 if ($scope -eq 'project-claude') { continue }   # same skill, already listed under 'project'
-                $for = 'codex,claude'
+                $for = 'codex,claude,agy'
             }
         }
         try { $raw = Get-Content -LiteralPath $file.FullName -Raw -Encoding utf8 -ErrorAction Stop } catch { continue }
@@ -81,5 +88,5 @@ foreach ($file in $toolFiles) {
     $name = $file.BaseName
     $text = "$name $description"
     if (!@($Query | Where-Object { $text.IndexOf($_, [StringComparison]::OrdinalIgnoreCase) -ge 0 }).Count) { continue }
-    [pscustomobject]@{ Scope = 'repo-tools'; ExpectedFor = 'codex,claude'; Name = $name; Description = $description; Path = $file.FullName }
+    [pscustomobject]@{ Scope = 'repo-tools'; ExpectedFor = 'codex,claude,agy'; Name = $name; Description = $description; Path = $file.FullName }
 }
