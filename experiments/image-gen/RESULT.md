@@ -63,3 +63,27 @@ Z-Image 官方模板设置：res_multistep / simple，8 步，CFG 1，ModelSampl
 - 每组 16 对，评委是两个大模型，没有人类评审。C1、C2、C6 的差距在噪声范围内。
 - 我的扩写是我（Claude）写的，评委里也有 Claude。不过 Codex 给出的差距同样悬殊（14:2），所以结论不依赖同家评委。
 - 只测了 1024² 方图和一个提示词风格。没测 LoRA、ControlNet、Z-Image 基础版（50 步，带 CFG）和 FLUX.3。
+
+## 外部评价：FLUX.3 Image Klein 与 Krea 2（2026-11-29 晚，只读资料，未在本机跑）
+
+用户问两者区别后要求调研评价。下面全是第三方或厂商资料，没有本机对照；“本站 16 GB 卡能不能跑”以外的结论都待本机复测。
+
+**一句话**：两者在盲投榜上都比现用的 Z-Image Turbo 高约 80–100 分，Klein 胜在快、改图和英文字，Krea 2 胜在画风和人像；**两者的中文字都没有证据说好**，而本站默认用 Z-Image 的主要理由正是中文招牌 16/16。
+
+| | FLUX.3 Image Klein | Krea 2（开放权重为 Medium 系） |
+|---|---|---|
+| Artificial Analysis 盲投 Elo（AA-Image-T2I v2.1，当晚读取） | 1040 ±11，开放权重榜第 4，总榜第 32 | 开放权重榜未收录；总榜 Krea 2 Medium Turbo 1020 ±11（第 48）、Medium 1014、闭源 Large 1036。开放的 Raw 来自 Medium 训练中途，Turbo 对应 Medium Turbo（据 buildfastwithai 转述技术报告） |
+| 同榜参照 | Z-Image Turbo 937 ±11（总榜第 83）；FLUX.2 klein 4B 838、9B 931 | 同左 |
+| 速度（Sogni 托管，同一硬件，1024²） | 1.8 s / 16 步；2048² 8.9 s | Turbo 3.9 s / 8 步；2048² 18.9 s（Z-Image 2.5 s / 11.8 s） |
+| 本地显存 | 5.6B + Qwen3-VL-4B 编码器；BFL 称 INT8 版 8 GB 可跑 | 12B；Comfy-Org fp8 Turbo 13.1 GB（HF 文件实测大小），16 GB 卡需先卸载编码器；RTX 4070 12 GB 有人跑通 |
+| 下载 | `black-forest-labs/flux-3-image-klein` 需登录接受许可（gated=auto） | `Comfy-Org/Krea-2` **不需登录**（gated=false）；官方 `krea/Krea-2-Turbo` 需登录。许可仍是 Krea 2 Community License |
+
+逐篇要点：
+
+- **Sogni 测速**（[原文](https://blog.sogni.ai/blogs/flux-3-image-klein-vs-turbo-models/)，托管商，四个模型都在卖，但给了逐图提示词和结果）：Klein 是唯一把海报两行英文字和麦片盒改字都做对的；Krea 2 Turbo、Z-Image 都多写了一个 “LIVE”。Klein 会在没要求时自己加乱码标签（香水瓶），建议提示词写 “no text”。Klein 最多 10 张参考图拼一个场景，每加一张多 2–5 秒；但改图时会重新取景，保人脸换姿势不如 Krea 2 Identity Edit。Sogni 默认文生图模型仍是 Krea 2 Turbo。
+- **Robert Gourley 20 提示词**（[原文](https://www.robertcreative.com/blog/z-image-turbo-vs-flux-3-klein-20-prompts)，RTX 5080 16 GB、ComfyUI、全精度、每题首个种子不重抽）：Z-Image Turbo 胜 8、Klein 胜 6、平 6；无可见瑕疵 11/20 对 9/20；乱码字 6 对 9；Klein 擅长动态（狗甩水、溅水），坏起来更怪（酒杯融进脸）。**注意他用的是 Klein Base 30 步 CFG 3.5**，中位 36 s，不是 16 步蒸馏版，速度和画质都不能直接套到蒸馏版。
+- **かみもと Krea 2 Raw 对 Turbo**（[原文](https://note.com/sepiablue/n/n2f80407e24fa)，RTX 4070 12 GB、ComfyUI 无界面、5 场景×5 种子、自训角色 LoRA）：Turbo fp8 平均 11.0 s，Raw bf16 28 步 92.5 s；Turbo 背景密度、光影略逊，手偶尔简化，LoRA 角色还原够用；作者上一篇称二次元画质与 Anima 相当；两者都写不好日文。他的用法是 Turbo 探索、固定种子换 Raw 出终稿。
+- **Krea 2 文字**：gradually.ai 转述 LMArena 文字类投票 Krea 2 Large 1116 对 FLUX.2 klein 9B 1058（Large 是闭源版）。中文没有找到任何一方的专门测评；Seedream 系站点称 BFL 自己承认 Klein 小字会错。
+- **buildfastwithai 综述**（[原文](https://www.buildfastwithai.com/blogs/krea-2-open-source-review-raw-turbo)）：多为发布稿转述（训练不含 AI 生成图、Qwen3-VL-4B 编码器、Qwen Image VAE、Raw 52 步 CFG 3.5），“2K 2 秒”无测量条件，不采信。
+
+**对本站的含义**：Krea 2 Turbo 不用用户授权就能下（约 13 GB fp8 + 编码器 + VAE），可以先测；Klein 仍等用户在 HF 同意许可。复测沿用本页同一套盲评，重点加中文招牌题和二次元题（对照 [anime](../anime/RESULT.md) 的 Anima）。Krea 2 下载前读 `LICENSE.pdf`，记下非商用/商用条件；跑 GPU 前确认用户不在用电脑。
