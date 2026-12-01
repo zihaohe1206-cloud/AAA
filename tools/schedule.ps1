@@ -1,5 +1,5 @@
 # Register, inspect or remove the scheduled job that runs tools/heartbeat.ps1: a Windows scheduled task, or a launchd
-# agent on macOS (branch below; -DryRun checked on a real Mac 2026-12-01, -Install not yet). Keep ASCII (5.1 and 7).
+# agent on macOS (branch below; -DryRun and -Install checked on a real Mac 2026-12-01). Keep ASCII (5.1 and 7).
 #   ./tools/schedule.ps1                 status: is the task registered, last/next run, last result
 #   ./tools/schedule.ps1 -Install -DryRun   print what would be registered, change nothing
 #   ./tools/schedule.ps1 -Install        register (current user, only while logged on, no admin, no password)
@@ -26,7 +26,7 @@ if ((Get-AaaPlatform) -eq 'mac') {
     # macOS: a per-user launchd agent in ~/Library/LaunchAgents, the counterpart of the logged-on-only Windows task.
     # StartInterval ticks while logged in; a tick missed during sleep runs once on wake. RunAtLoad covers logon.
     # launchd hands jobs a bare PATH, so the PATH at install time is written into the plist (agy, git, brew tools).
-    # Written 2026-12-01 without a Mac; -DryRun verified on a Mac the same day. Record the first real -Install in CATALOG.md.
+    # Written 2026-12-01 without a Mac; -DryRun and -Install verified on a Mac the same day (first tick exit 0, idle).
     $label = 'com.aaa.' + (($TaskName.ToLower() -replace '^aaa\s*', '') -replace '[^a-z0-9]+', '-').Trim('-')
     $plist = Join-Path $HOME "Library/LaunchAgents/$label.plist"
     $uid = if ($env:AAA_PLATFORM) { '501' } else { (& id -u).Trim() }   # forced platform = test on Windows, no id

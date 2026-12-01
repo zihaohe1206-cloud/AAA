@@ -23,7 +23,7 @@
 - `start.ps1`：通过，pwsh 7.7.0，建了 3 个技能符号链接，无问题。
 - `test-platform.ps1`：13 项全过，本机识别为 `mac`。
 - `notify.ps1 -Title test -Message hi`：osascript 返回 0，第二次发送时用户确认看到通知，系统没有要求额外授权。
-- `schedule.ps1 -Install -DryRun`：生成的 plist 有效，但 `ProgramArguments` 和 PATH 用的是 `/opt/homebrew/Cellar/powershell/7.7.0/libexec/pwsh`。pwsh 启动时会把 `$PSHOME` 放到 PATH 最前面，所以 `Get-Command pwsh` 找到的是带版本号的副本，下次 `brew upgrade` 后心跳就会失效。**已修**：优先用 `/opt/homebrew/bin/pwsh`（或 `/usr/local/bin/pwsh`），写入 plist 的 PATH 去掉 `$PSHOME`。没有真装定时任务。
+- `schedule.ps1 -Install -DryRun`：生成的 plist 有效，但 `ProgramArguments` 和 PATH 用的是 `/opt/homebrew/Cellar/powershell/7.7.0/libexec/pwsh`。pwsh 启动时会把 `$PSHOME` 放到 PATH 最前面，所以 `Get-Command pwsh` 找到的是带版本号的副本，下次 `brew upgrade` 后心跳就会失效。**已修**：优先用 `/opt/homebrew/bin/pwsh`（或 `/usr/local/bin/pwsh`），写入 plist 的 PATH 去掉 `$PSHOME`。当晚经用户同意真装（`-Install`）：`launchctl bootstrap` 成功，RunAtLoad 首跑退出码 0，`.agent/heartbeat.jsonl` 记一行 `idle`（当时没有到期任务，也就没有派 agent）。撤回：`./tools/schedule.ps1 -Uninstall`。
 - 其余测试：`test-discover`、`test-feedback`、`test-watch-releases`、`test-report-dates` 通过。另修两处在 Mac 上不成立的写法：
   - `heartbeat.ps1` 跳过大目录（`.venv`、`.hf`、模型目录、`node_modules`）的通配用的是反斜杠，Mac 上匹配不到，这些目录也会被算哈希。改成先把路径统一成 `/` 再匹配，Windows 上结果相同。`test-heartbeat` 期望的路径改为不分分隔符比较，修后 40/40 通过。
   - `check-docs.ps1` 会核对 DEPENDENCIES.md 里的 `%LOCALAPPDATA%\…\x.exe`，Mac 上必然报找不到。改成只在 Windows 核对，`test-check-docs` 对应那条也只在 Windows 跑。
