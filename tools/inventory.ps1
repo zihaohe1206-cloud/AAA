@@ -6,6 +6,7 @@
 param([string[]] $Query = @(''), [switch] $NoStem)
 
 $ErrorActionPreference = 'Stop'
+. (Join-Path $PSScriptRoot 'platform.ps1')
 # 2026-11-27 held-out test (experiments/inventory-zh, 12 Chinese tasks): Chinese-only queries found 0/12 because most
 # descriptions are English; agent-written Chinese+English terms found 9/12; also searching each whole English term
 # without a common suffix ("transcription" -> "transcript") found 10/12 with about the same number of rows.
@@ -58,7 +59,7 @@ foreach ($scope in $roots.Keys) {
             else { 'codex' }
         if ($scope -like 'project*') {
             $link = Get-Item -LiteralPath (Join-Path $projectRoot ".claude/skills/$($file.Directory.Name)") -Force -ErrorAction SilentlyContinue
-            $target = if ($link.LinkType -eq 'Junction') { [IO.Path]::GetFullPath([string](@($link.Target)[0])).TrimEnd('\') }
+            $target = Get-AaaLinkTarget $link
             $shared = [IO.Path]::GetFullPath((Join-Path $projectRoot ".agents/skills/$($file.Directory.Name)"))
             if ($target -eq $shared) {
                 if ($scope -eq 'project-claude') { continue }   # same skill, already listed under 'project'

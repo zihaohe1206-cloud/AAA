@@ -1,4 +1,4 @@
-# Send a local Windows toast notification without third-party modules or push services. Keep ASCII (5.1 and 7).
+# Send a local notification (Windows toast, macOS Notification Center) without third-party modules or push services. Keep ASCII (5.1 and 7).
 # Usage:
 #   pwsh -NoProfile -File tools/notify.ps1 -Title "Done" -Message "Summary" [-Link "C:\path\file.html"] [-DryRun] [-AppId "..."]
 # Rationale (2026-11-29 personal-agent build):
@@ -32,6 +32,18 @@ if (-not [string]::IsNullOrEmpty($EncodedPayload)) {
 
 if ([string]::IsNullOrWhiteSpace($Title)) {
     throw 'Title is required.'
+}
+
+. (Join-Path $PSScriptRoot 'platform.ps1')
+if ((Get-AaaPlatform) -ne 'windows') {
+    # macOS: Notification Center through osascript (built in, no third-party tool). A banner cannot carry a click target,
+    # so the link goes into the text. Untested on a real Mac as of 2026-12-01.
+    function ConvertTo-AppleString([string] $s) { '"' + ($s -replace '\\', '\\' -replace '"', '\"' -replace "[`r`n]+", ' ') + '"' }
+    $body = if ($Link) { "$Message ($Link)".Trim() } else { $Message }
+    $script = "display notification $(ConvertTo-AppleString $body) with title $(ConvertTo-AppleString $Title)"
+    if ($DryRun) { Write-Output $script; exit 0 }
+    & osascript -e $script
+    exit $LASTEXITCODE
 }
 
 if ($PSVersionTable.PSVersion.Major -ge 7 -and [string]::IsNullOrEmpty($EncodedPayload)) {

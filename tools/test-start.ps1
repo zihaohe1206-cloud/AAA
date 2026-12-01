@@ -15,7 +15,7 @@ function Get-ProjectSkill { @(& "$lab\tools\inventory.ps1" | Where-Object { $_.S
 
 New-Skill "$lab\.agents\skills\one" 'one'
 $null = New-Item -ItemType Directory -Force "$lab\tools"
-Copy-Item (Join-Path $PSScriptRoot 'inventory.ps1') "$lab\tools"
+Copy-Item (Join-Path $PSScriptRoot 'inventory.ps1'), (Join-Path $PSScriptRoot 'platform.ps1') "$lab\tools"
 $found = @(Get-ProjectSkill)
 Add-Check 'unlinked skill is codex and agy' ($found.Count -eq 1 -and $found[0].ExpectedFor -eq 'codex,agy')
 

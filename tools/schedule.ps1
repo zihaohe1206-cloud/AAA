@@ -1,4 +1,5 @@
-# Register, inspect or remove the Windows scheduled task that runs tools/heartbeat.ps1. Keep ASCII (5.1 and 7).
+# Register, inspect or remove the scheduled job that runs tools/heartbeat.ps1: a Windows scheduled task, or a launchd
+# agent on macOS (branch below, untested on a real Mac). Keep ASCII (5.1 and 7).
 #   ./tools/schedule.ps1                 status: is the task registered, last/next run, last result
 #   ./tools/schedule.ps1 -Install -DryRun   print what would be registered, change nothing
 #   ./tools/schedule.ps1 -Install        register (current user, only while logged on, no admin, no password)
@@ -19,7 +20,71 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 $root = Split-Path $PSScriptRoot -Parent
-$pwsh = Join-Path $env:LOCALAPPDATA 'Microsoft\WindowsApps\pwsh.exe'
+. (Join-Path $PSScriptRoot 'platform.ps1')
+
+if ((Get-AaaPlatform) -eq 'mac') {
+    # macOS: a per-user launchd agent in ~/Library/LaunchAgents, the counterpart of the logged-on-only Windows task.
+    # StartInterval ticks while logged in; a tick missed during sleep runs once on wake. RunAtLoad covers logon.
+    # launchd hands jobs a bare PATH, so the PATH at install time is written into the plist (agy, git, brew tools).
+    # Written 2026-12-01 without a Mac; check with -Install -DryRun first and record the first real run in CATALOG.md.
+    $label = 'com.aaa.' + (($TaskName.ToLower() -replace '^aaa\s*', '') -replace '[^a-z0-9]+', '-').Trim('-')
+    $plist = Join-Path $HOME "Library/LaunchAgents/$label.plist"
+    $uid = if ($env:AAA_PLATFORM) { '501' } else { (& id -u).Trim() }   # forced platform = test on Windows, no id
+    function ConvertTo-XmlText([string] $s) { [Security.SecurityElement]::Escape($s) }
+    if ($Uninstall) {
+        if (Test-Path -LiteralPath $plist) {
+            & launchctl bootout "gui/$uid/$label" 2>$null
+            Remove-Item -LiteralPath $plist
+            "removed '$label'"
+        } else { "'$label' is not registered" }
+        return
+    }
+    if ($Install) {
+        $pwshPath = (Get-Command pwsh -ErrorAction Stop).Source
+        $argsXml = (@($pwshPath, '-NoProfile', '-NonInteractive', '-File', (Join-Path $PSScriptRoot 'heartbeat.ps1')) |
+            ForEach-Object { "    <string>$(ConvertTo-XmlText $_)</string>" }) -join "`n"
+        $logFile = Join-Path $root '.tmp/heartbeat-launchd.log'
+        $xml = @"
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>$label</string>
+  <key>ProgramArguments</key>
+  <array>
+$argsXml
+  </array>
+  <key>WorkingDirectory</key><string>$(ConvertTo-XmlText $root)</string>
+  <key>EnvironmentVariables</key>
+  <dict><key>PATH</key><string>$(ConvertTo-XmlText $env:PATH)</string></dict>
+  <key>StartInterval</key><integer>$($Every * 60)</integer>
+  <key>RunAtLoad</key><true/>
+  <key>ProcessType</key><string>Background</string>
+  <key>StandardOutPath</key><string>$(ConvertTo-XmlText $logFile)</string>
+  <key>StandardErrorPath</key><string>$(ConvertTo-XmlText $logFile)</string>
+</dict>
+</plist>
+"@
+        if ($DryRun) { [pscustomobject]@{ Label = $label; Plist = $plist; Domain = "gui/$uid"; Repeat = "every $Every min, and at logon" }; $xml; return }
+        $null = New-Item -ItemType Directory -Force -Path (Split-Path $plist -Parent), (Split-Path $logFile -Parent)
+        [IO.File]::WriteAllText($plist, $xml)
+        & launchctl bootout "gui/$uid/$label" 2>$null
+        & launchctl bootstrap "gui/$uid" $plist
+        if ($LASTEXITCODE) { throw "launchctl bootstrap failed ($LASTEXITCODE)" }
+        "registered '$label': every $Every min and at logon"
+    }
+    if (!(Test-Path -LiteralPath $plist)) { "'$label' is not registered (./tools/schedule.ps1 -Install)"; return }
+    $info = (& launchctl print "gui/$uid/$label" 2>&1) -join "`n"
+    [pscustomobject]@{
+        TaskName = $label
+        State = if ($info -match '(?m)^\s*state = (.+)$') { $Matches[1] } else { 'not loaded' }
+        LastResult = if ($info -match '(?m)^\s*last exit code = (.+)$') { $Matches[1] } else { '' }
+        Plist = $plist
+    }
+    return
+}
+
+$pwsh =Join-Path $env:LOCALAPPDATA 'Microsoft\WindowsApps\pwsh.exe'
 if (!(Test-Path -LiteralPath $pwsh)) { $pwsh = (Get-Command pwsh -ErrorAction Stop).Source }
 $heartbeat = Join-Path $PSScriptRoot 'heartbeat.ps1'
 

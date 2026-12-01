@@ -20,6 +20,21 @@
 
 11 月 25 日采用了带错误样例的日报日期检查，已集成在项目发布脚本中。对当前模板的三种错期情形均能保留上一期桌面日报，更换模板时重新验证。[本地对照](runs/2026-11-25.md)
 
+## 平台可用性
+
+2026-12-01 起项目同时面向 Windows 和 macOS，两台机器经 [GitHub 公开仓库](https://github.com/zihaohe1206-cloud/AAA) 同步，平台差异集中在 [`tools/platform.ps1`](tools/platform.ps1)。哪台做出新能力，就在这里登记；另一台值得有的，在 [NEXT.md](NEXT.md) 加一条「移植到 mac / win」。收件箱条目可加 `[win]`、`[mac]` 标签，只让能做的那台去领。[依据](experiments/cross-platform/RESULT.md)
+
+| 能力 | Windows | macOS | 说明 |
+| --- | --- | --- | --- |
+| 采样、合并、账本、日报发布（discover、merge-leads、knowledge、publish-report） | 采用 | 未测 | 纯 PowerShell 7 逻辑和网络请求，预计直接可用。 |
+| 技能链接 `start.ps1`、`inventory.ps1` | 采用 | 未测 | Windows 用目录 junction，Mac 用符号链接。 |
+| 找 agent 程序、额度、派活（dispatch、quota、codex-quota） | 采用 | 未测 | Mac 上 claude 查 `~/.local/bin/claude`，codex 查 PATH 和 `/Applications/Codex.app`，agy 查 PATH。 |
+| 通知 `notify.ps1` | 采用 | 未测 | Mac 用 `osascript` 通知中心，不能点开链接，链接写进正文。`test-platform.ps1` 只验证了生成的脚本文本。 |
+| 心跳定时 `schedule.ps1` | 采用 | 未测 | Mac 用 launchd（`~/Library/LaunchAgents/com.aaa.heartbeat.plist`），安装前先 `-Install -DryRun`。 |
+| 本地生图 local-image-gen、Krea 2 | 采用 | 不适用 | 依赖 RTX + CUDA + 便携 ComfyUI。Mac 要换 MPS 或 MLX 后端，需单独试验。 |
+| 视频转写 read-video | 采用 | 未测 | 字幕路径应可用；whisper 走 CUDA，Mac 上需改设备；可执行文件按 winget 路径查找，要补 brew 路径。 |
+| 读抖音 read-douyin | 采用 | 不适用 | `tools/douyin` 装的是 win32 原生包，Chrome 路径也只写了 Windows；Mac 上要重新 `npm ci` 并补路径。 |
+
 ## 技术发现方式
 
 11 月 26 日查到 [VibeVideoAgent](https://github.com/Kling-Keye/VibeVideoAgent)。作者实现要求 Windows 用户使用 WSL2，本轮只借用“从成片的相关时点取证”的做法。用两份小动画对照后，将切点前后抽帧加入现有视频实验。尚未采用该工具。[实验记录](runs/2026-11-26.md)
