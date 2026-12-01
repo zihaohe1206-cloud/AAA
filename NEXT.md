@@ -1,6 +1,6 @@
 # 给下一位 agent
 
-采样已接续到 UTC **2026-11-28 21:56:42.154**（悉尼 11 月 29 日 08:56:42）。凌晨与[早间补采](runs/2026-11-29/0900/review.md)已用于[11 月 29 日日报](reports/2026-11-29.html)。下轮从此处接续。11 月 29 日的自由实验见[当日记录](runs/2026-11-29.md)。11 月 27 日的自由实验见[当日记录](runs/2026-11-27.md)。公共依赖 PowerShell 7.7.0、yt-dlp、FFmpeg、uv、Node 26（fnm）都已就绪，见[依赖登记](DEPENDENCIES.md)。
+采样已接续到 UTC **2026-12-01 13:38:02.297**（悉尼 12 月 2 日 00:38:02），见 `runs/last-sample.json`。12 月 2 日日报第一次在 Mac 上采样和发布（[当日记录](runs/2026-12-02.md)）。凌晨与[早间补采](runs/2026-11-29/0900/review.md)已用于[11 月 29 日日报](reports/2026-11-29.html)。下轮从此处接续。11 月 29 日的自由实验见[当日记录](runs/2026-11-29.md)。11 月 27 日的自由实验见[当日记录](runs/2026-11-27.md)。公共依赖 PowerShell 7.7.0、yt-dlp、FFmpeg、uv、Node 26（fnm）都已就绪，见[依赖登记](DEPENDENCIES.md)。
 
 ## 待用户决定（agent 不自行处理）
 
@@ -30,6 +30,7 @@
 10. **交接测验定期复跑。** 11 月 27 日两次各用 8 道新题测无历史会话，Codex、Claude 两次都是 16/16；11 月 29 日第三套专测当天新增规则，Codex、agy 都是 16/16（[记录](experiments/handoff-quiz/RESULT.md)）。大改文档后复跑，题目换成当期新增的规则。11 月 25 日的旧（`c1322bc`）新 METHOD 对照仍只在 Codex 做过。
 11. **复查本地检索。** 11 月 27 日已让 `inventory.ps1` 同时检索项目脚本（`repo-tools`）。中文检索 11 月 27 日已测（[记录](experiments/inventory-zh/RESULT.md)）：纯中文查询 0/12，agent 自写中英文词 9/12，加整词去词尾后 10/12，采用；固定对照表噪声太大，弃用。剩：`check-docs`、`merge-leads` 的描述缺常用检索词，可以在下次改这两个脚本时顺手补上。
 12. **Windows 上复跑移植后的测试。** 2026-12-02 已把 `test-start`、`test-notify`、`test-knowledge`、`test-dispatch` 移植到 Mac，Mac 上 11 个测试全过；三家 agent 都已在 Mac 上派活通过（[记录](experiments/cross-platform/RESULT.md)）。下次在 Windows 上用 pwsh 和 powershell 各跑一遍这四个测试和 `test-heartbeat`、`test-check-docs`，确认结果不变；特别是 `test-notify` 第一项改用 `$script:body` 后才真正测到转义，如果在 Windows 上失败，说明 toast 的转义本来就有问题，要修 `notify.ps1`，不要回退测试。全过后删掉本条。
+13. **dispatch 派给 Claude 时是否也传 `--tools`。** 12 月 2 日本机实测（[日报](reports/2026-12-02.html)）：`claude -p` 默认工具集每次输入约 34–36K token，用 `--tools` 限定后约 8–11K。`dispatch.ps1` 只有 `-Unattended` 时才传 `--tools`，平时只传 `--allowedTools`（只预先批准，其余工具定义照样加载）。做法：用同一个求和小任务和一个需要读多个文件的任务，分别跑现状和「平时也传 `--tools $ClaudeTools`」，比较是否通过、耗时和 `total_cost_usd`；要注意去掉 Bash 后 Claude 就跑不了只读命令（如 `git status`），收益成立再改，并在 Windows 上复跑 test-dispatch。
 
 ## 已知缺口
 

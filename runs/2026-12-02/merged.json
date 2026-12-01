@@ -1,0 +1,1128 @@
+{
+  "mergedUtc": "2026-12-01T13:40:30.0257940+00:00",
+  "shards": [
+    {
+      "shard": "discover-github-trending.json",
+      "source": "GitHub Trending",
+      "fetchedUtc": "2026-12-01T13:40:27.4703980+00:00",
+      "leads": 12
+    },
+    {
+      "shard": "discover-hf-daily-papers.json",
+      "source": "HF Daily Papers",
+      "fetchedUtc": "2026-12-01T13:39:17.6939470+00:00",
+      "leads": 0
+    },
+    {
+      "shard": "discover-hn.json",
+      "source": "HN",
+      "fetchedUtc": "2026-12-01T13:39:20.1294020+00:00",
+      "leads": 12
+    },
+    {
+      "shard": "discover-reddit.json",
+      "source": "Reddit",
+      "fetchedUtc": "2026-12-01T13:39:35.2132190+00:00",
+      "leads": 12
+    },
+    {
+      "shard": "discover-show-hn.json",
+      "source": "Show HN",
+      "fetchedUtc": "2026-12-01T13:39:17.3502360+00:00",
+      "leads": 12
+    },
+    {
+      "shard": "discover-skills-sh-trending.json",
+      "source": "skills.sh Trending",
+      "fetchedUtc": "2026-12-01T13:40:27.5825070+00:00",
+      "leads": 12
+    },
+    {
+      "shard": "discover-trendshift.json",
+      "source": "Trendshift",
+      "fetchedUtc": "2026-12-01T13:40:29.9402390+00:00",
+      "leads": 12
+    },
+    {
+      "shard": "discover-v2ex.json",
+      "source": "V2EX",
+      "fetchedUtc": "2026-12-01T13:39:17.7656650+00:00",
+      "leads": 10
+    },
+    {
+      "shard": "discover-youtube.json",
+      "source": "YouTube",
+      "fetchedUtc": "2026-12-01T13:40:27.2000210+00:00",
+      "leads": 1
+    }
+  ],
+  "leads": [
+    {
+      "Key": "gh:alphacrack/devtoli",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:31:58Z",
+      "Title": "Show HN: Devtoli – one front desk for Claude Code agents across all my repos",
+      "Url": "https://news.ycombinator.com/item?id=50714770",
+      "Project": "https://github.com/alphacrack/devtoli",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 6
+    },
+    {
+      "Key": "gh:getrunbase/gtm-skills",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:01:33Z",
+      "Title": "Show HN: GTM Skills – open-source go-to-market skills for Claude Code",
+      "Url": "https://news.ycombinator.com/item?id=50714430",
+      "Project": "https://github.com/getrunbase/gtm-skills",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 6
+    },
+    {
+      "Key": "gh:dpro-at/girru",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "Dpro-at/Girru: Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required. [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/314367",
+      "Project": "https://github.com/Dpro-at/Girru",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:ebony-vinyl/dsh-our-free-model",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "Ebony-Vinyl/dsh-our-free-model: 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap. [+40507 stars this month]",
+      "Url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "Project": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:bex-co/bex",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "bex-co/bex: The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users. [Trendshift #5]",
+      "Url": "https://trendshift.io/repositories/123197",
+      "Project": "https://github.com/bex-co/bex",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:privatebyte-com/mcp",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:08:04Z",
+      "Title": "Show HN: PrivateByte MCP – Cloud infrastructure management for AI agents",
+      "Url": "https://news.ycombinator.com/item?id=50714503",
+      "Project": "https://github.com/privatebyte-com/mcp",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:dhruvil-codes/airgap",
+      "Known": false,
+      "TimeUtc": "2026-12-01T10:26:13Z",
+      "Title": "Show HN: Airgap, run coding agents in disposable microVMs (Rust/MCP)",
+      "Url": "https://news.ycombinator.com/item?id=50713090",
+      "Project": "https://github.com/dhruvil-codes/airgap",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:grfdsasdvef/awesome-ai-agent-infrastructure",
+      "Known": false,
+      "TimeUtc": "2026-12-01T08:16:25Z",
+      "Title": "Show HN: AI Agent Infrastructure and Memory Compaction Specifications",
+      "Url": "https://news.ycombinator.com/item?id=50712127",
+      "Project": "https://github.com/grfdsasdvef/awesome-ai-agent-infrastructure",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:tigerless-labs/autoharness",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "tigerless-labs/autoharness: Building the self-learning layer next-gen agents will ship with, learning skills from real work. [Trendshift #7]",
+      "Url": "https://trendshift.io/repositories/68941",
+      "Project": "https://github.com/tigerless-labs/autoharness",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "gh:cathrynlavery/diagram-design",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "cathrynlavery/diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. [+893 stars today]",
+      "Url": "https://github.com/cathrynlavery/diagram-design",
+      "Project": "https://github.com/cathrynlavery/diagram-design",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "gh:ai-agenticlife/canary",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:01:49Z",
+      "Title": "Giving an LLM agent 15 tools instead of 3 didn't degrade it (120 runs) [3]",
+      "Url": "https://news.ycombinator.com/item?id=50714432",
+      "Project": "https://github.com/ai-agenticlife/canary",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "draftmux.raine.dev",
+      "Known": false,
+      "TimeUtc": "2026-12-01T11:29:50Z",
+      "Title": "Show HN: A GUI for polishing the text your coding agent writes [58]",
+      "Url": "https://news.ycombinator.com/item?id=50713581",
+      "Project": "https://draftmux.raine.dev/",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "theelandor.github.io/posts/open-source",
+      "Known": false,
+      "TimeUtc": "2026-12-01T11:27:57Z",
+      "Title": "Agentic Coding Killed Open Source [5]",
+      "Url": "https://news.ycombinator.com/item?id=50713558",
+      "Project": "https://theelandor.github.io/posts/open-source/",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "noxterminal.app",
+      "Known": false,
+      "TimeUtc": "2026-12-01T10:56:10Z",
+      "Title": "Show HN: Nox – a native macOS terminal in Rust/GPUI that knows about AI agents",
+      "Url": "https://news.ycombinator.com/item?id=50713310",
+      "Project": "https://noxterminal.app/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "gh:orwa-mahmoud/nightshift",
+      "Known": false,
+      "TimeUtc": "2026-12-01T09:03:11Z",
+      "Title": "Nightshift: Plan, execute and review coding-agent work as files [4]",
+      "Url": "https://news.ycombinator.com/item?id=50712504",
+      "Project": "https://github.com/orwa-mahmoud/nightshift",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "notesupreme.com/blog/note-taking-app-mcp-servers",
+      "Known": false,
+      "TimeUtc": "2026-12-01T10:46:40Z",
+      "Title": "What note-taking app has the best MCP [3]",
+      "Url": "https://news.ycombinator.com/item?id=50713235",
+      "Project": "https://notesupreme.com/blog/note-taking-app-mcp-servers",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 3
+    },
+    {
+      "Key": "reddit:1ya2y9l",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:11:57Z",
+      "Title": "Why multi-step coding agents bleed 90% of their prompt cache—and the open-source PyPI proxy I built to fix it in <2ms [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ya2y9l/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": 2
+    },
+    {
+      "Key": "reddit:1ya2q33",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:01:37Z",
+      "Title": "Can using ChatGPT for coding reveal I used it? [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ya2q33/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": 2
+    },
+    {
+      "Key": "reddit:1ya10vg",
+      "Known": false,
+      "TimeUtc": "2026-12-01T11:31:37Z",
+      "Title": "I'm deliberately removing LLM calls from automated code review [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ya10vg/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": 2
+    },
+    {
+      "Key": "reddit:1y9yz3z",
+      "Known": false,
+      "TimeUtc": "2026-12-01T09:28:20Z",
+      "Title": "I spent 24 months on 2 products where every call said \"game changer\" but nobody bought, fixed it with Claude Code (not even joking) [r/ClaudeAI 6]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y9yz3z/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": 2
+    },
+    {
+      "Key": "reddit:1y9u61e",
+      "Known": false,
+      "TimeUtc": "2026-12-01T04:47:51Z",
+      "Title": "writer's intentbench says opus 5.5 silently changes your spec 42.8% of the time. same trait we like in code review? [r/ClaudeAI 8]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y9u61e/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": 2
+    },
+    {
+      "Key": "gh:scottsturrock/open-suite",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "scottsturrock/open-suite: A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing suite with Repeater, Intruder, Collaborator and a built-in OWASP ZAP scanner. Linux, AGPL-3.0. [Trendshift #6]",
+      "Url": "https://trendshift.io/repositories/312848",
+      "Project": "https://github.com/scottsturrock/open-suite",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 1
+    },
+    {
+      "Key": "gh:thatreaguy/maslow",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:37:12Z",
+      "Title": "Show HN: Maslow– from scratch Rust transformer that refuses on conflicting facts",
+      "Url": "https://news.ycombinator.com/item?id=50714821",
+      "Project": "https://github.com/thatREAguy/Maslow",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 1
+    },
+    {
+      "Key": "gh:nanxstats/automata-mono",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:27:45Z",
+      "Title": "Show HN: Automata Mono, a fork of Roboto Mono with redrawn glyphs",
+      "Url": "https://news.ycombinator.com/item?id=50714734",
+      "Project": "https://github.com/nanxstats/automata-mono",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 1
+    },
+    {
+      "Key": "v2ex.com/t/1261361",
+      "Known": false,
+      "TimeUtc": "2026-12-01T11:57:25Z",
+      "Title": "做了个 Token 年鉴：一看才发现，今年和 AI 聊掉了 225.56 亿 Token",
+      "Url": "https://www.v2ex.com/t/1261361",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Feedback": 0,
+      "Score": 1
+    },
+    {
+      "Key": "reddit:1ya0mr4",
+      "Known": false,
+      "TimeUtc": "2026-12-01T11:08:37Z",
+      "Title": "Rant: Opus 5.5 - what the heck? [r/ClaudeCode 51]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ya0mr4/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": 1
+    },
+    {
+      "Key": "roadiecalling.com",
+      "Known": false,
+      "TimeUtc": "2026-12-01T10:47:44Z",
+      "Title": "Show HN: I made a game. It's about rockstars and ferrets [4]",
+      "Url": "https://news.ycombinator.com/item?id=50713246",
+      "Project": "https://roadiecalling.com/",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 1
+    },
+    {
+      "Key": "reddit:1y9zqfq",
+      "Known": false,
+      "TimeUtc": "2026-12-01T10:15:18Z",
+      "Title": "Local AI isn't a cost to amortize. It's a declaration of independence. [r/LocalLLaMA 81]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9zqfq/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": 1
+    },
+    {
+      "Key": "v2ex.com/t/1261334",
+      "Known": false,
+      "TimeUtc": "2026-12-01T09:43:09Z",
+      "Title": "Win7 / Server 2008 R2 跑不了 Codex，我做了个 MCP，让本机 AI 远程执行命令",
+      "Url": "https://www.v2ex.com/t/1261334",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Feedback": 0,
+      "Score": 1
+    },
+    {
+      "Key": "v2ex.com/t/1261331",
+      "Known": false,
+      "TimeUtc": "2026-12-01T09:34:23Z",
+      "Title": "做了一套 AI 邮件自动化系统，从 Gmail 到 Slack 人工审批",
+      "Url": "https://www.v2ex.com/t/1261331",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Feedback": 0,
+      "Score": 1
+    },
+    {
+      "Key": "v2ex.com/t/1261314",
+      "Known": false,
+      "TimeUtc": "2026-12-01T08:56:27Z",
+      "Title": "开源了一个家庭记账本，NAS 上自部署，带 AI 记账",
+      "Url": "https://www.v2ex.com/t/1261314",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Feedback": 0,
+      "Score": 1
+    },
+    {
+      "Key": "news.ycombinator.com/item?id=50712094",
+      "Known": false,
+      "TimeUtc": "2026-12-01T08:10:22Z",
+      "Title": "Ask HN: Why are you (still) not running models locally? (Part N) [3]",
+      "Url": "https://news.ycombinator.com/item?id=50712094",
+      "Project": null,
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 1
+    },
+    {
+      "Key": "reddit:1y9tx4d",
+      "Known": false,
+      "TimeUtc": "2026-12-01T04:34:51Z",
+      "Title": "Use of the official agy CLI from Claude Code is now explicitly allowed [r/ClaudeCode 94]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y9tx4d/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": 1
+    },
+    {
+      "Key": "gh:quixiai/nvdriver",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "QuixiAI/nvdriver [Trendshift #1]",
+      "Url": "https://trendshift.io/repositories/382827",
+      "Project": "https://github.com/QuixiAI/nvdriver",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:remotion-dev/skills",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "remotion-best-practices (remotion-dev/skills) [10020 installs 24h, +13 more]",
+      "Url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+      "Project": "https://github.com/remotion-dev/skills",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:xanerix/guoapp",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "Xanerix/guoapp: Flutter 多端独立影视应用 [Trendshift #3]",
+      "Url": "https://trendshift.io/repositories/298317",
+      "Project": "https://github.com/Xanerix/guoapp",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:microsoft/azure-skills",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "microsoft-foundry (microsoft/azure-skills) [6726 installs 24h, +27 more]",
+      "Url": "https://www.skills.sh/microsoft/azure-skills/microsoft-foundry",
+      "Project": "https://github.com/microsoft/azure-skills",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:readmet3xt-lab/foxhound",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "readmet3xt-lab/foxhound: VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, Series X at native 1440p, fewer stalls. Bring your own copy of the title. [Trendshift #8]",
+      "Url": "https://trendshift.io/repositories/382464",
+      "Project": "https://github.com/readmet3xt-lab/foxhound",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:biolend83/tubehaus",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "biolend83/tubehaus: A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google. [Trendshift #9]",
+      "Url": "https://trendshift.io/repositories/316405",
+      "Project": "https://github.com/biolend83/tubehaus",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:ivory-73/cyberpunk-2077-modding-framework",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "Ivory-73/cyberpunk-2077-modding-framework: Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer console, mod tools and game customization. [Trendshift #10]",
+      "Url": "https://trendshift.io/repositories/388775",
+      "Project": "https://github.com/Ivory-73/cyberpunk-2077-modding-framework",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:indigo621/kerbal-mod-manager",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "indigo621/kerbal-mod-manager: Free Windows mod manager for Kerbal Space Program and KSP 2 with one-click installs, dependency management and updates. [Trendshift #11]",
+      "Url": "https://trendshift.io/repositories/389258",
+      "Project": "https://github.com/indigo621/kerbal-mod-manager",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:elkar116/windows-gamepad-xinput-emulator",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "elkar116/windows-gamepad-xinput-emulator: Free Windows gamepad emulator to map controllers, steering wheels and joysticks to Xbox 360 XInput. [Trendshift #12]",
+      "Url": "https://trendshift.io/repositories/389504",
+      "Project": "https://github.com/elkar116/windows-gamepad-xinput-emulator",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:xiaoyouchr/ghost-downloader-3",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "XiaoYouChR/Ghost-Downloader-3: The only downloader you need. 下载器的集大成者。 [+826 stars today]",
+      "Url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "Project": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:baidu/unlimited-svg",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "baidu/Unlimited-SVG: Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything [Trendshift #2]",
+      "Url": "https://trendshift.io/repositories/390540",
+      "Project": "https://github.com/baidu/Unlimited-SVG",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "snapbolt.dev/en",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:33:06Z",
+      "Title": "Show HN: SnapBolt – Native C#/WPF tool replacing Win+Shift+S via WH_KEYBOARD_LL",
+      "Url": "https://news.ycombinator.com/item?id=50714784",
+      "Project": "https://snapbolt.dev/en",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "mortmeter.rip",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:24:28Z",
+      "Title": "Show HN: Mortmeter – price everyday risks in micromorts",
+      "Url": "https://news.ycombinator.com/item?id=50714694",
+      "Project": "https://mortmeter.rip",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "danieledep.github.io/autofluid-docs",
+      "Known": false,
+      "TimeUtc": "2026-12-01T10:22:16Z",
+      "Title": "Show HN: Postcss-autofluid – fluid Tailwind styles via CSS @functions [3]",
+      "Url": "https://news.ycombinator.com/item?id=50713065",
+      "Project": "https://danieledep.github.io/autofluid-docs/",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "tohd.video",
+      "Known": false,
+      "TimeUtc": "2026-12-01T09:43:45Z",
+      "Title": "Show HN: ToHD – Free in-browser video upscaler running Real-ESRGAN on WebGPU",
+      "Url": "https://news.ycombinator.com/item?id=50712786",
+      "Project": "https://tohd.video/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "deepsense.ai/blog/openai-for-enterprise-agents-architecture-reliability-and-cost-in-2027",
+      "Known": false,
+      "TimeUtc": "2026-12-01T09:18:09Z",
+      "Title": "Benchmark results mean nothing, all that matters is the production harness [5]",
+      "Url": "https://news.ycombinator.com/item?id=50712594",
+      "Project": "https://deepsense.ai/blog/openai-for-enterprise-agents-architecture-reliability-and-cost-in-2027/",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "youtube:dem7bS68CJY",
+      "Known": false,
+      "TimeUtc": "2026-12-01T07:48:39Z",
+      "Title": "OpenAI Codex CLI Tutorial for Beginners: Install, AGENTS.md, Approvals, MCP and Skills (StackWhiz)",
+      "Url": "https://www.youtube.com/watch?v=dem7bS68CJY",
+      "Project": null,
+      "Sources": [
+        "YouTube"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "ironbee.ai/blog/nobody-reads-the-code-anymore-so-who-understands-it",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:10:09Z",
+      "Title": "Nobody reads the code anymore. So who understands it? [4]",
+      "Url": "https://news.ycombinator.com/item?id=50714526",
+      "Project": "https://ironbee.ai/blog/nobody-reads-the-code-anymore-so-who-understands-it",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": -1
+    },
+    {
+      "Key": "adventofcode.com/2026/about",
+      "Known": false,
+      "TimeUtc": "2026-12-01T08:10:33Z",
+      "Title": "Advent of Code (2026) [5]",
+      "Url": "https://news.ycombinator.com/item?id=50712095",
+      "Project": "https://adventofcode.com/2026/about",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": -1
+    },
+    {
+      "Key": "news.ycombinator.com/item?id=50713247",
+      "Known": false,
+      "TimeUtc": "2026-12-01T10:47:49Z",
+      "Title": "Ask HN: How do independent engineers make a living from open-source work? [10]",
+      "Url": "https://news.ycombinator.com/item?id=50713247",
+      "Project": null,
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": -2
+    },
+    {
+      "Key": "reddit:1y9zbj1",
+      "Known": false,
+      "TimeUtc": "2026-12-01T09:50:19Z",
+      "Title": "I built a realistic modern warfare RTS game for the browser and it went viral on Twitter! [r/ClaudeAI 7]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y9zbj1/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": -2
+    },
+    {
+      "Key": "v2ex.com/t/1261344",
+      "Known": false,
+      "TimeUtc": "2026-12-01T10:26:57Z",
+      "Title": "RemoHop：开源的点对点远程控制工具，远程桌面 / 终端 / 文件 / VPN 一个 Go 程序全包，可自建服务器，不需要账号",
+      "Url": "https://www.v2ex.com/t/1261344",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Feedback": 0,
+      "Score": -3
+    },
+    {
+      "Key": "v2ex.com/t/1261340",
+      "Known": false,
+      "TimeUtc": "2026-12-01T10:14:27Z",
+      "Title": "免费无限量收录大家独立开发者的产品，完全免费，做产品、聊产品、分享产品，都在产品派",
+      "Url": "https://www.v2ex.com/t/1261340",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Feedback": 0,
+      "Score": -3
+    },
+    {
+      "Key": "reddit:1y9z5x1",
+      "Known": false,
+      "TimeUtc": "2026-12-01T09:40:29Z",
+      "Title": "OpenBMB/MiniCPM5-15B-A2.5B-Midtrain on ModelScope [r/LocalLLaMA 54]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9z5x1/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": -3
+    },
+    {
+      "Key": "v2ex.com/t/1261320",
+      "Known": false,
+      "TimeUtc": "2026-12-01T09:10:17Z",
+      "Title": "做了个 iPhone Duo 截图生成器，可以装 x",
+      "Url": "https://www.v2ex.com/t/1261320",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Feedback": 0,
+      "Score": -3
+    },
+    {
+      "Key": "v2ex.com/t/1261313",
+      "Known": false,
+      "TimeUtc": "2026-12-01T08:48:28Z",
+      "Title": "最近用 workbuddy 控制威联通的 nas,感觉还挺好用的",
+      "Url": "https://www.v2ex.com/t/1261313",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Feedback": 0,
+      "Score": -3
+    },
+    {
+      "Key": "v2ex.com/t/1261309",
+      "Known": false,
+      "TimeUtc": "2026-12-01T08:37:51Z",
+      "Title": "VokeLine -- 一款可以语音输入、代替打字、解放双手的桌面工具，Typeless 的最强平替",
+      "Url": "https://www.v2ex.com/t/1261309",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Feedback": 0,
+      "Score": -3
+    },
+    {
+      "Key": "v2ex.com/t/1261308",
+      "Known": false,
+      "TimeUtc": "2026-12-01T08:30:50Z",
+      "Title": "基于开源项目改的淘宝客外卖 cps 优惠券系统",
+      "Url": "https://www.v2ex.com/t/1261308",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "Feedback": 0,
+      "Score": -3
+    },
+    {
+      "Key": "reddit:1y9xyy3",
+      "Known": false,
+      "TimeUtc": "2026-12-01T08:24:01Z",
+      "Title": "Why would they do that when google just got back to the race? [r/ClaudeCode 18]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y9xyy3/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": -3
+    },
+    {
+      "Key": "reddit:1y9w3kh",
+      "Known": false,
+      "TimeUtc": "2026-12-01T06:31:25Z",
+      "Title": "Neon needs to respect it's elders 😭 [r/LocalLLaMA 76]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9w3kh/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": -3
+    },
+    {
+      "Key": "gh:firecrawl/firecrawl",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. [+814 stars today]",
+      "Url": "https://github.com/firecrawl/firecrawl",
+      "Project": "https://github.com/firecrawl/firecrawl",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:mvanhorn/last30days-skill",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "mvanhorn/last30days-skill: AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary [+754 stars today]",
+      "Url": "https://github.com/mvanhorn/last30days-skill",
+      "Project": "https://github.com/mvanhorn/last30days-skill",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "gh:cloudflare/security-audit-skill",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "cloudflare/security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings [+26065 stars this month]",
+      "Url": "https://github.com/cloudflare/security-audit-skill",
+      "Project": "https://github.com/cloudflare/security-audit-skill",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "gh:obra/superpowers",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "obra/superpowers: An agentic skills framework & software development methodology that works. [+1020 stars today]",
+      "Url": "https://github.com/obra/superpowers",
+      "Project": "https://github.com/obra/superpowers",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "gh:elementalsouls/claude-bughunter",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. [+1590 stars today]",
+      "Url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "Project": "https://github.com/elementalsouls/Claude-BugHunter",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "gh:pbakaus/impeccable",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "pbakaus/impeccable: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. [+22149 stars this month]",
+      "Url": "https://github.com/pbakaus/impeccable",
+      "Project": "https://github.com/pbakaus/impeccable",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "gh:pingdotgg/t3code",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "pingdotgg/t3code: The best way to control Claude Code, Codex and more from any computer or phone [+51651 stars this month]",
+      "Url": "https://github.com/pingdotgg/t3code",
+      "Project": "https://github.com/pingdotgg/t3code",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "gh:hkuds/cli-anything",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "HKUDS/CLI-Anything: \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ [+617 stars today]",
+      "Url": "https://github.com/HKUDS/CLI-Anything",
+      "Project": "https://github.com/HKUDS/CLI-Anything",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "gh:nutlope/hallmark",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "Nutlope/hallmark: Anti-AI-slop design skill for Claude Code, Cursor, and Codex. [+20258 stars this month]",
+      "Url": "https://github.com/Nutlope/hallmark",
+      "Project": "https://github.com/Nutlope/hallmark",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "gh:designed-by-ai/skills",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "design-mobile-apps (designed-by-ai/skills) [22060 installs 24h]",
+      "Url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+      "Project": "https://github.com/designed-by-ai/skills",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:mattpocock/skills",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "grilling (mattpocock/skills) [6484 installs 24h, +39 more]",
+      "Url": "https://www.skills.sh/mattpocock/skills/grilling",
+      "Project": "https://github.com/mattpocock/skills",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:uxpilot-ai/frontend-design-skill",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "ui-design (uxpilot-ai/frontend-design-skill) [51034 installs 24h]",
+      "Url": "https://www.skills.sh/uxpilot-ai/frontend-design-skill/ui-design",
+      "Project": "https://github.com/uxpilot-ai/frontend-design-skill",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:qu-skills/superpowers",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "ai-avatar-video (qu-skills/superpowers) [8949 installs 24h, +19 more]",
+      "Url": "https://www.skills.sh/qu-skills/superpowers/ai-avatar-video",
+      "Project": "https://github.com/qu-skills/superpowers",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:beltsh/superpowers",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "ai-video-generation (beltsh/superpowers) [29367 installs 24h, +19 more]",
+      "Url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+      "Project": "https://github.com/beltsh/superpowers",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:gencraft-labs/skills",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "ai-music (gencraft-labs/skills) [14736 installs 24h, +4 more]",
+      "Url": "https://www.skills.sh/gencraft-labs/skills/ai-music",
+      "Project": "https://github.com/gencraft-labs/skills",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:flowkit-labs/skills",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "website-builder (flowkit-labs/skills) [15058 installs 24h, +1 more]",
+      "Url": "https://www.skills.sh/flowkit-labs/skills/website-builder",
+      "Project": "https://github.com/flowkit-labs/skills",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:vercel-labs/skills",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "find-skills (vercel-labs/skills) [16780 installs 24h]",
+      "Url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+      "Project": "https://github.com/vercel-labs/skills",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:vercel-labs/agent-browser",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "agent-browser (vercel-labs/agent-browser) [19834 installs 24h]",
+      "Url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+      "Project": "https://github.com/vercel-labs/agent-browser",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Feedback": 0,
+      "Score": 0
+    },
+    {
+      "Key": "gh:heygen-com/hyperframes",
+      "Known": true,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "hyperframes (heygen-com/hyperframes) [13819 installs 24h, +8 more]",
+      "Url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
+      "Project": "https://github.com/heygen-com/hyperframes",
+      "Sources": [
+        "skills.sh Trending"
+      ],
+      "Feedback": 0,
+      "Score": -4
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "source": "skills.sh Trending",
+  "since": "2026-12-01T03:28:57.0914129+00:00",
+  "until": "2026-12-01T13:38:02.2969540+00:00",
+  "fetchedUtc": "2026-12-01T13:40:27.5825070+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "ui-design (uxpilot-ai/frontend-design-skill) [51034 installs 24h]",
+      "Url": "https://www.skills.sh/uxpilot-ai/frontend-design-skill/ui-design",
+      "Project": "https://github.com/uxpilot-ai/frontend-design-skill"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "ai-video-generation (beltsh/superpowers) [29367 installs 24h, +19 more]",
+      "Url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+      "Project": "https://github.com/beltsh/superpowers"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "design-mobile-apps (designed-by-ai/skills) [22060 installs 24h]",
+      "Url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+      "Project": "https://github.com/designed-by-ai/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "agent-browser (vercel-labs/agent-browser) [19834 installs 24h]",
+      "Url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+      "Project": "https://github.com/vercel-labs/agent-browser"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "find-skills (vercel-labs/skills) [16780 installs 24h]",
+      "Url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+      "Project": "https://github.com/vercel-labs/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "website-builder (flowkit-labs/skills) [15058 installs 24h, +1 more]",
+      "Url": "https://www.skills.sh/flowkit-labs/skills/website-builder",
+      "Project": "https://github.com/flowkit-labs/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "ai-music (gencraft-labs/skills) [14736 installs 24h, +4 more]",
+      "Url": "https://www.skills.sh/gencraft-labs/skills/ai-music",
+      "Project": "https://github.com/gencraft-labs/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "hyperframes (heygen-com/hyperframes) [13819 installs 24h, +8 more]",
+      "Url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
+      "Project": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "remotion-best-practices (remotion-dev/skills) [10020 installs 24h, +13 more]",
+      "Url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+      "Project": "https://github.com/remotion-dev/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "ai-avatar-video (qu-skills/superpowers) [8949 installs 24h, +19 more]",
+      "Url": "https://www.skills.sh/qu-skills/superpowers/ai-avatar-video",
+      "Project": "https://github.com/qu-skills/superpowers"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "microsoft-foundry (microsoft/azure-skills) [6726 installs 24h, +27 more]",
+      "Url": "https://www.skills.sh/microsoft/azure-skills/microsoft-foundry",
+      "Project": "https://github.com/microsoft/azure-skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "grilling (mattpocock/skills) [6484 installs 24h, +39 more]",
+      "Url": "https://www.skills.sh/mattpocock/skills/grilling",
+      "Project": "https://github.com/mattpocock/skills"
+    }
+  ]
+}

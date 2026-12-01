@@ -1,0 +1,95 @@
+{
+  "source": "Show HN",
+  "since": "2026-12-01T03:28:57.0914129+00:00",
+  "until": "2026-12-01T13:38:02.2969540+00:00",
+  "fetchedUtc": "2026-12-01T13:39:17.3502360+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T13:37:12Z",
+      "Title": "Show HN: Maslow– from scratch Rust transformer that refuses on conflicting facts",
+      "Url": "https://news.ycombinator.com/item?id=50714821",
+      "Project": "https://github.com/thatREAguy/Maslow"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T13:33:06Z",
+      "Title": "Show HN: SnapBolt – Native C#/WPF tool replacing Win+Shift+S via WH_KEYBOARD_LL",
+      "Url": "https://news.ycombinator.com/item?id=50714784",
+      "Project": "https://snapbolt.dev/en"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T13:31:58Z",
+      "Title": "Show HN: Devtoli – one front desk for Claude Code agents across all my repos",
+      "Url": "https://news.ycombinator.com/item?id=50714770",
+      "Project": "https://github.com/alphacrack/devtoli"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T13:27:45Z",
+      "Title": "Show HN: Automata Mono, a fork of Roboto Mono with redrawn glyphs",
+      "Url": "https://news.ycombinator.com/item?id=50714734",
+      "Project": "https://github.com/nanxstats/automata-mono"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T13:24:28Z",
+      "Title": "Show HN: Mortmeter – price everyday risks in micromorts",
+      "Url": "https://news.ycombinator.com/item?id=50714694",
+      "Project": "https://mortmeter.rip"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T13:08:04Z",
+      "Title": "Show HN: PrivateByte MCP – Cloud infrastructure management for AI agents",
+      "Url": "https://news.ycombinator.com/item?id=50714503",
+      "Project": "https://github.com/privatebyte-com/mcp"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T13:01:33Z",
+      "Title": "Show HN: GTM Skills – open-source go-to-market skills for Claude Code",
+      "Url": "https://news.ycombinator.com/item?id=50714430",
+      "Project": "https://github.com/getrunbase/gtm-skills"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T11:29:50Z",
+      "Title": "Show HN: A GUI for polishing the text your coding agent writes",
+      "Url": "https://news.ycombinator.com/item?id=50713581",
+      "Project": "https://draftmux.raine.dev/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T10:56:10Z",
+      "Title": "Show HN: Nox – a native macOS terminal in Rust/GPUI that knows about AI agents",
+      "Url": "https://news.ycombinator.com/item?id=50713310",
+      "Project": "https://noxterminal.app/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T10:26:13Z",
+      "Title": "Show HN: Airgap, run coding agents in disposable microVMs (Rust/MCP)",
+      "Url": "https://news.ycombinator.com/item?id=50713090",
+      "Project": "https://github.com/dhruvil-codes/airgap"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T09:43:45Z",
+      "Title": "Show HN: ToHD – Free in-browser video upscaler running Real-ESRGAN on WebGPU",
+      "Url": "https://news.ycombinator.com/item?id=50712786",
+      "Project": "https://tohd.video/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T08:16:25Z",
+      "Title": "Show HN: AI Agent Infrastructure and Memory Compaction Specifications",
+      "Url": "https://news.ycombinator.com/item?id=50712127",
+      "Project": "https://github.com/grfdsasdvef/awesome-ai-agent-infrastructure"
+    }
+  ]
+}

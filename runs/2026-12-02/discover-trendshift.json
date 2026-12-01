@@ -1,0 +1,95 @@
+{
+  "source": "Trendshift",
+  "since": "2026-12-01T03:28:57.0914129+00:00",
+  "until": "2026-12-01T13:38:02.2969540+00:00",
+  "fetchedUtc": "2026-12-01T13:40:29.9402390+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "QuixiAI/nvdriver [Trendshift #1]",
+      "Url": "https://trendshift.io/repositories/382827",
+      "Project": "https://github.com/QuixiAI/nvdriver"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "baidu/Unlimited-SVG: Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything [Trendshift #2]",
+      "Url": "https://trendshift.io/repositories/390540",
+      "Project": "https://github.com/baidu/Unlimited-SVG"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "Xanerix/guoapp: Flutter 多端独立影视应用 [Trendshift #3]",
+      "Url": "https://trendshift.io/repositories/298317",
+      "Project": "https://github.com/Xanerix/guoapp"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "Dpro-at/Girru: Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required. [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/314367",
+      "Project": "https://github.com/Dpro-at/Girru"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "bex-co/bex: The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users. [Trendshift #5]",
+      "Url": "https://trendshift.io/repositories/123197",
+      "Project": "https://github.com/bex-co/bex"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "scottsturrock/open-suite: A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing suite with Repeater, Intruder, Collaborator and a built-in OWASP ZAP scanner. Linux, AGPL-3.0. [Trendshift #6]",
+      "Url": "https://trendshift.io/repositories/312848",
+      "Project": "https://github.com/scottsturrock/open-suite"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "tigerless-labs/autoharness: Building the self-learning layer next-gen agents will ship with, learning skills from real work. [Trendshift #7]",
+      "Url": "https://trendshift.io/repositories/68941",
+      "Project": "https://github.com/tigerless-labs/autoharness"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "readmet3xt-lab/foxhound: VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, Series X at native 1440p, fewer stalls. Bring your own copy of the title. [Trendshift #8]",
+      "Url": "https://trendshift.io/repositories/382464",
+      "Project": "https://github.com/readmet3xt-lab/foxhound"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "biolend83/tubehaus: A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google. [Trendshift #9]",
+      "Url": "https://trendshift.io/repositories/316405",
+      "Project": "https://github.com/biolend83/tubehaus"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "Ivory-73/cyberpunk-2077-modding-framework: Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer console, mod tools and game customization. [Trendshift #10]",
+      "Url": "https://trendshift.io/repositories/388775",
+      "Project": "https://github.com/Ivory-73/cyberpunk-2077-modding-framework"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "indigo621/kerbal-mod-manager: Free Windows mod manager for Kerbal Space Program and KSP 2 with one-click installs, dependency management and updates. [Trendshift #11]",
+      "Url": "https://trendshift.io/repositories/389258",
+      "Project": "https://github.com/indigo621/kerbal-mod-manager"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "elkar116/windows-gamepad-xinput-emulator: Free Windows gamepad emulator to map controllers, steering wheels and joysticks to Xbox 360 XInput. [Trendshift #12]",
+      "Url": "https://trendshift.io/repositories/389504",
+      "Project": "https://github.com/elkar116/windows-gamepad-xinput-emulator"
+    }
+  ]
+}

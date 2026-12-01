@@ -1,0 +1,95 @@
+{
+  "source": "Reddit",
+  "since": "2026-12-01T03:28:57.0914129+00:00",
+  "until": "2026-12-01T13:38:02.2969540+00:00",
+  "fetchedUtc": "2026-12-01T13:39:35.2132190+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T13:11:57Z",
+      "Title": "Why multi-step coding agents bleed 90% of their prompt cache—and the open-source PyPI proxy I built to fix it in <2ms [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ya2y9l/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T13:01:37Z",
+      "Title": "Can using ChatGPT for coding reveal I used it? [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ya2q33/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T11:31:37Z",
+      "Title": "I'm deliberately removing LLM calls from automated code review [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ya10vg/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T11:08:37Z",
+      "Title": "Rant: Opus 5.5 - what the heck? [r/ClaudeCode 51]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ya0mr4/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T10:15:18Z",
+      "Title": "Local AI isn't a cost to amortize. It's a declaration of independence. [r/LocalLLaMA 81]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9zqfq/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T09:50:19Z",
+      "Title": "I built a realistic modern warfare RTS game for the browser and it went viral on Twitter! [r/ClaudeAI 7]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y9zbj1/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T09:40:29Z",
+      "Title": "OpenBMB/MiniCPM5-15B-A2.5B-Midtrain on ModelScope [r/LocalLLaMA 54]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9z5x1/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T09:28:20Z",
+      "Title": "I spent 24 months on 2 products where every call said \"game changer\" but nobody bought, fixed it with Claude Code (not even joking) [r/ClaudeAI 6]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y9yz3z/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T08:24:01Z",
+      "Title": "Why would they do that when google just got back to the race? [r/ClaudeCode 18]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y9xyy3/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T06:31:25Z",
+      "Title": "Neon needs to respect it's elders 😭 [r/LocalLLaMA 76]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9w3kh/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T04:47:51Z",
+      "Title": "writer's intentbench says opus 5.5 silently changes your spec 42.8% of the time. same trait we like in code review? [r/ClaudeAI 8]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y9u61e/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T04:34:51Z",
+      "Title": "Use of the official agy CLI from Claude Code is now explicitly allowed [r/ClaudeCode 94]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y9tx4d/",
+      "Project": null
+    }
+  ]
+}

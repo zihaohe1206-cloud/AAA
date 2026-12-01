@@ -1,0 +1,81 @@
+{
+  "source": "V2EX",
+  "since": "2026-12-01T03:28:57.0914129+00:00",
+  "until": "2026-12-01T13:38:02.2969540+00:00",
+  "fetchedUtc": "2026-12-01T13:39:17.7656650+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T11:57:25Z",
+      "Title": "做了个 Token 年鉴：一看才发现，今年和 AI 聊掉了 225.56 亿 Token",
+      "Url": "https://www.v2ex.com/t/1261361",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T10:26:57Z",
+      "Title": "RemoHop：开源的点对点远程控制工具，远程桌面 / 终端 / 文件 / VPN 一个 Go 程序全包，可自建服务器，不需要账号",
+      "Url": "https://www.v2ex.com/t/1261344",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T10:14:27Z",
+      "Title": "免费无限量收录大家独立开发者的产品，完全免费，做产品、聊产品、分享产品，都在产品派",
+      "Url": "https://www.v2ex.com/t/1261340",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T09:43:09Z",
+      "Title": "Win7 / Server 2008 R2 跑不了 Codex，我做了个 MCP，让本机 AI 远程执行命令",
+      "Url": "https://www.v2ex.com/t/1261334",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T09:34:23Z",
+      "Title": "做了一套 AI 邮件自动化系统，从 Gmail 到 Slack 人工审批",
+      "Url": "https://www.v2ex.com/t/1261331",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T09:10:17Z",
+      "Title": "做了个 iPhone Duo 截图生成器，可以装 x",
+      "Url": "https://www.v2ex.com/t/1261320",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T08:56:27Z",
+      "Title": "开源了一个家庭记账本，NAS 上自部署，带 AI 记账",
+      "Url": "https://www.v2ex.com/t/1261314",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T08:48:28Z",
+      "Title": "最近用 workbuddy 控制威联通的 nas,感觉还挺好用的",
+      "Url": "https://www.v2ex.com/t/1261313",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T08:37:51Z",
+      "Title": "VokeLine -- 一款可以语音输入、代替打字、解放双手的桌面工具，Typeless 的最强平替",
+      "Url": "https://www.v2ex.com/t/1261309",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T08:30:50Z",
+      "Title": "基于开源项目改的淘宝客外卖 cps 优惠券系统",
+      "Url": "https://www.v2ex.com/t/1261308",
+      "Project": null
+    }
+  ]
+}

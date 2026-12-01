@@ -1,0 +1,95 @@
+{
+  "source": "HN",
+  "since": "2026-12-01T03:28:57.0914129+00:00",
+  "until": "2026-12-01T13:38:02.2969540+00:00",
+  "fetchedUtc": "2026-12-01T13:39:20.1294020+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T13:10:09Z",
+      "Title": "Nobody reads the code anymore. So who understands it? [4]",
+      "Url": "https://news.ycombinator.com/item?id=50714526",
+      "Project": "https://ironbee.ai/blog/nobody-reads-the-code-anymore-so-who-understands-it"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T13:01:49Z",
+      "Title": "Giving an LLM agent 15 tools instead of 3 didn't degrade it (120 runs) [3]",
+      "Url": "https://news.ycombinator.com/item?id=50714432",
+      "Project": "https://github.com/ai-agenticlife/canary"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T11:29:50Z",
+      "Title": "Show HN: A GUI for polishing the text your coding agent writes [58]",
+      "Url": "https://news.ycombinator.com/item?id=50713581",
+      "Project": "https://draftmux.raine.dev/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T11:27:57Z",
+      "Title": "Agentic Coding Killed Open Source [5]",
+      "Url": "https://news.ycombinator.com/item?id=50713558",
+      "Project": "https://theelandor.github.io/posts/open-source/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T10:47:49Z",
+      "Title": "Ask HN: How do independent engineers make a living from open-source work? [10]",
+      "Url": "https://news.ycombinator.com/item?id=50713247",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T10:47:44Z",
+      "Title": "Show HN: I made a game. It's about rockstars and ferrets [4]",
+      "Url": "https://news.ycombinator.com/item?id=50713246",
+      "Project": "https://roadiecalling.com/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T10:46:40Z",
+      "Title": "What note-taking app has the best MCP [3]",
+      "Url": "https://news.ycombinator.com/item?id=50713235",
+      "Project": "https://notesupreme.com/blog/note-taking-app-mcp-servers"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T10:22:16Z",
+      "Title": "Show HN: Postcss-autofluid – fluid Tailwind styles via CSS @functions [3]",
+      "Url": "https://news.ycombinator.com/item?id=50713065",
+      "Project": "https://danieledep.github.io/autofluid-docs/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T09:18:09Z",
+      "Title": "Benchmark results mean nothing, all that matters is the production harness [5]",
+      "Url": "https://news.ycombinator.com/item?id=50712594",
+      "Project": "https://deepsense.ai/blog/openai-for-enterprise-agents-architecture-reliability-and-cost-in-2027/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T09:03:11Z",
+      "Title": "Nightshift: Plan, execute and review coding-agent work as files [4]",
+      "Url": "https://news.ycombinator.com/item?id=50712504",
+      "Project": "https://github.com/orwa-mahmoud/nightshift"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T08:10:33Z",
+      "Title": "Advent of Code (2026) [5]",
+      "Url": "https://news.ycombinator.com/item?id=50712095",
+      "Project": "https://adventofcode.com/2026/about"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T08:10:22Z",
+      "Title": "Ask HN: Why are you (still) not running models locally? (Part N) [3]",
+      "Url": "https://news.ycombinator.com/item?id=50712094",
+      "Project": null
+    }
+  ]
+}
