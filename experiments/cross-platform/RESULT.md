@@ -29,6 +29,7 @@
   - `check-docs.ps1` 会核对 DEPENDENCIES.md 里的 `%LOCALAPPDATA%\…\x.exe`，Mac 上必然报找不到。改成只在 Windows 核对，`test-check-docs` 对应那条也只在 Windows 跑。
 - 只适用 Windows、本次没改的测试：`test-dispatch`（假 agy 是 `agy.cmd`）、`test-knowledge`（调用 `powershell.exe`）、`test-notify`（检查 toast XML）、`test-start`（断言 Junction，用反斜杠拼路径，`[IO.File]::WriteAllText` 在 Unix 上不会转换 `\`）。要让 Mac 也能跑全套测试，得把这几个移植过来，已记入 NEXT。
 - agent：这台 Mac 的 PATH 和预设位置都没有 claude、codex、agy，`quota.ps1` 显示三家都不可用，心跳在这台机器上派不出活。
+- 2026-12-02 补装三家（都在 `~/.local/bin`，见 DEPENDENCIES）。`quota.ps1` 和 `dispatch.ps1` 原来直接调用 `agy`，改为经 `Get-AaaAgentExe` 找（Mac 上只有 PATH 里没有 agy 时才用 `~/.local/bin/agy`，测试放进 PATH 的假 agy 仍然优先）。三家额度都可读。`dispatch.ps1 -Agent agy -Kind code -Check` 实跑一个求和小任务：low 档首轮通过，23 秒，`-Check` 在 Mac 上经 pwsh 正常执行。
 
 ## Mac 上第一次运行要做的
 
