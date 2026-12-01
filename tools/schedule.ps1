@@ -1,5 +1,5 @@
 # Register, inspect or remove the scheduled job that runs tools/heartbeat.ps1: a Windows scheduled task, or a launchd
-# agent on macOS (branch below, untested on a real Mac). Keep ASCII (5.1 and 7).
+# agent on macOS (branch below; -DryRun checked on a real Mac 2026-12-01, -Install not yet). Keep ASCII (5.1 and 7).
 #   ./tools/schedule.ps1                 status: is the task registered, last/next run, last result
 #   ./tools/schedule.ps1 -Install -DryRun   print what would be registered, change nothing
 #   ./tools/schedule.ps1 -Install        register (current user, only while logged on, no admin, no password)
@@ -26,7 +26,7 @@ if ((Get-AaaPlatform) -eq 'mac') {
     # macOS: a per-user launchd agent in ~/Library/LaunchAgents, the counterpart of the logged-on-only Windows task.
     # StartInterval ticks while logged in; a tick missed during sleep runs once on wake. RunAtLoad covers logon.
     # launchd hands jobs a bare PATH, so the PATH at install time is written into the plist (agy, git, brew tools).
-    # Written 2026-12-01 without a Mac; check with -Install -DryRun first and record the first real run in CATALOG.md.
+    # Written 2026-12-01 without a Mac; -DryRun verified on a Mac the same day. Record the first real -Install in CATALOG.md.
     $label = 'com.aaa.' + (($TaskName.ToLower() -replace '^aaa\s*', '') -replace '[^a-z0-9]+', '-').Trim('-')
     $plist = Join-Path $HOME "Library/LaunchAgents/$label.plist"
     $uid = if ($env:AAA_PLATFORM) { '501' } else { (& id -u).Trim() }   # forced platform = test on Windows, no id
@@ -40,7 +40,12 @@ if ((Get-AaaPlatform) -eq 'mac') {
         return
     }
     if ($Install) {
-        $pwshPath = (Get-Command pwsh -ErrorAction Stop).Source
+        # pwsh puts its own versioned dir ($PSHOME, e.g. /opt/homebrew/Cellar/powershell/7.7.0/libexec) first on PATH,
+        # so Get-Command finds that copy and the plist breaks on the next 'brew upgrade'. Prefer the stable brew symlink
+        # and drop $PSHOME from the saved PATH (first real Mac run, 2026-12-01).
+        $pwshPath = @('/opt/homebrew/bin/pwsh', '/usr/local/bin/pwsh') | Where-Object { Test-Path -LiteralPath $_ } | Select-Object -First 1
+        if (!$pwshPath) { $pwshPath = (Get-Command pwsh -ErrorAction Stop).Source }
+        $jobPath = (($env:PATH -split ':') | Where-Object { $_ -and $_.TrimEnd('/') -ne $PSHOME.TrimEnd('/') }) -join ':'
         $argsXml = (@($pwshPath, '-NoProfile', '-NonInteractive', '-File', (Join-Path $PSScriptRoot 'heartbeat.ps1')) |
             ForEach-Object { "    <string>$(ConvertTo-XmlText $_)</string>" }) -join "`n"
         $logFile = Join-Path $root '.tmp/heartbeat-launchd.log'
@@ -56,7 +61,7 @@ $argsXml
   </array>
   <key>WorkingDirectory</key><string>$(ConvertTo-XmlText $root)</string>
   <key>EnvironmentVariables</key>
-  <dict><key>PATH</key><string>$(ConvertTo-XmlText $env:PATH)</string></dict>
+  <dict><key>PATH</key><string>$(ConvertTo-XmlText $jobPath)</string></dict>
   <key>StartInterval</key><integer>$($Every * 60)</integer>
   <key>RunAtLoad</key><true/>
   <key>ProcessType</key><string>Background</string>

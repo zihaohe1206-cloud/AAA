@@ -201,7 +201,7 @@ try {
     $c = Tick $r $morning
     $env:FAKE_MODE = ''
     $s = State $r '2026-11-30'
-    Check 'protected-file change stops the job before ledger/publish and blocks it' ($c -ne 0 -and @($s.jobs.daily.tampered) -contains 'tools\knowledge.ps1' -and !(Test-Path "$r/.agent/published.txt") -and (git -C $r rev-parse HEAD) -eq $head -and (& "$r/tools/heartbeat.ps1" -Root $r -Now $morning -Plan).due -ne 'daily')
+    Check 'protected-file change stops the job before ledger/publish and blocks it' ($c -ne 0 -and @($s.jobs.daily.tampered -replace '/', '\') -contains 'tools\knowledge.ps1' -and !(Test-Path "$r/.agent/published.txt") -and (git -C $r rev-parse HEAD) -eq $head -and (& "$r/tools/heartbeat.ps1" -Root $r -Now $morning -Plan).due -ne 'daily')
 } finally { $env:FAKE_MODE = ''; Remove-Item -LiteralPath $r -Recurse -Force -ErrorAction SilentlyContinue }
 
 # 6. Paths with spaces and Chinese, a rename, and a codex-style plain log that echoes the prompt template.
@@ -355,7 +355,7 @@ try {
     $c = Tick $r $morning
     $env:FAKE_MODE = ''
     $s = State $r '2026-11-30'
-    Check 'AGENTS.md and tools/image/serve.ps1 are protected against tampering' ($c -ne 0 -and (@($s.jobs.daily.tampered) -contains 'AGENTS.md') -and (@($s.jobs.daily.tampered) -contains 'tools\image\serve.ps1'))
+    Check 'AGENTS.md and tools/image/serve.ps1 are protected against tampering' ($c -ne 0 -and (@($s.jobs.daily.tampered -replace '/', '\') -contains 'AGENTS.md') -and (@($s.jobs.daily.tampered -replace '/', '\') -contains 'tools\image\serve.ps1'))
 } finally { $env:FAKE_MODE = ''; Remove-Item -LiteralPath $r -Recurse -Force -ErrorAction SilentlyContinue }
 
 # 14. P1-7: verify blocks unlogged URLs (including unquoted href & unlogged GitHub tag subpath), resets write on FAIL, catches verifier tamper and post-verify draft mutation.

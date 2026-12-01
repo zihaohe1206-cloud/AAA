@@ -37,7 +37,7 @@ if ([string]::IsNullOrWhiteSpace($Title)) {
 . (Join-Path $PSScriptRoot 'platform.ps1')
 if ((Get-AaaPlatform) -ne 'windows') {
     # macOS: Notification Center through osascript (built in, no third-party tool). A banner cannot carry a click target,
-    # so the link goes into the text. Untested on a real Mac as of 2026-12-01.
+    # so the link goes into the text. Verified on a real Mac 2026-12-01 (banner shown, no extra permission prompt).
     function ConvertTo-AppleString([string] $s) { '"' + ($s -replace '\\', '\\' -replace '"', '\"' -replace "[`r`n]+", ' ') + '"' }
     $body = if ($Link) { "$Message ($Link)".Trim() } else { $Message }
     $script = "display notification $(ConvertTo-AppleString $body) with title $(ConvertTo-AppleString $Title)"

@@ -13,11 +13,26 @@
 
 - `tools/test-platform.ps1`：在 Windows 上 pwsh 7 和 5.1 都全部通过。用 `AAA_PLATFORM=mac` 走 Mac 分支：通知生成的 AppleScript 引号转义正确；launchd plist 能被解析为 XML，带齐 Label、ProgramArguments、StartInterval（1800）、RunAtLoad、EnvironmentVariables。
 - 原有的 `test-start`、`test-dispatch`、`test-notify`、`test-discover`、`test-check-docs` 在两个 shell 下重跑（结果见当日提交说明）。
-- **没在真 Mac 上跑过。**以上只证明脚本交给 macOS 的文本形状正确，不证明 macOS 接受它。
+- 以上只证明脚本交给 macOS 的文本形状正确；真 Mac 的结果见下一节。
+
+## 第一次 Mac 实测（2026-12-01）
+
+环境：Apple 芯片 Mac，macOS（Darwin 27.2），Xcode 命令行工具里的 git 2.54.0，Homebrew 7.0.18，`brew install powershell` 装的 PowerShell 7.7.0（依赖 dotnet 11.0.100）。
+
+- **装法变了**：Homebrew 已没有 `powershell` cask（只剩 `powershell@preview`），稳定版改成了 formula，要用 `brew install powershell`。git 来自 `xcode-select --install`，Homebrew 由用户自己装。
+- `start.ps1`：通过，pwsh 7.7.0，建了 3 个技能符号链接，无问题。
+- `test-platform.ps1`：13 项全过，本机识别为 `mac`。
+- `notify.ps1 -Title test -Message hi`：osascript 返回 0，第二次发送时用户确认看到通知，系统没有要求额外授权。
+- `schedule.ps1 -Install -DryRun`：生成的 plist 有效，但 `ProgramArguments` 和 PATH 用的是 `/opt/homebrew/Cellar/powershell/7.7.0/libexec/pwsh`。pwsh 启动时会把 `$PSHOME` 放到 PATH 最前面，所以 `Get-Command pwsh` 找到的是带版本号的副本，下次 `brew upgrade` 后心跳就会失效。**已修**：优先用 `/opt/homebrew/bin/pwsh`（或 `/usr/local/bin/pwsh`），写入 plist 的 PATH 去掉 `$PSHOME`。没有真装定时任务。
+- 其余测试：`test-discover`、`test-feedback`、`test-watch-releases`、`test-report-dates` 通过。另修两处在 Mac 上不成立的写法：
+  - `heartbeat.ps1` 跳过大目录（`.venv`、`.hf`、模型目录、`node_modules`）的通配用的是反斜杠，Mac 上匹配不到，这些目录也会被算哈希。改成先把路径统一成 `/` 再匹配，Windows 上结果相同。`test-heartbeat` 期望的路径改为不分分隔符比较，修后 40/40 通过。
+  - `check-docs.ps1` 会核对 DEPENDENCIES.md 里的 `%LOCALAPPDATA%\…\x.exe`，Mac 上必然报找不到。改成只在 Windows 核对，`test-check-docs` 对应那条也只在 Windows 跑。
+- 只适用 Windows、本次没改的测试：`test-dispatch`（假 agy 是 `agy.cmd`）、`test-knowledge`（调用 `powershell.exe`）、`test-notify`（检查 toast XML）、`test-start`（断言 Junction，用反斜杠拼路径，`[IO.File]::WriteAllText` 在 Unix 上不会转换 `\`）。要让 Mac 也能跑全套测试，得把这几个移植过来，已记入 NEXT。
+- agent：这台 Mac 的 PATH 和预设位置都没有 claude、codex、agy，`quota.ps1` 显示三家都不可用，心跳在这台机器上派不出活。
 
 ## Mac 上第一次运行要做的
 
-1. `brew install --cask powershell git`，`git clone https://github.com/zihaohe1206-cloud/AAA.git`。
+1. `xcode-select --install`（带 git），自装 Homebrew，`brew install powershell`（2026-12-01 起不再是 cask），`git clone https://github.com/zihaohe1206-cloud/AAA.git`。
 2. `pwsh -NoProfile -File tools/start.ps1`，再 `pwsh -NoProfile -File tools/test-platform.ps1`。
 3. `pwsh tools/notify.ps1 -Title test -Message hi`，看通知中心是否弹出（首次可能要在系统设置里允许「脚本编辑器」或终端发通知）。
 4. `pwsh tools/schedule.ps1 -Install -DryRun` 看 plist；用户同意后再 `-Install`。

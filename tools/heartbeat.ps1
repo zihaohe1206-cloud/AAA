@@ -88,7 +88,8 @@ function Get-ProtectedHash {
         if (Test-Path -LiteralPath $p) { $files += Get-Item -LiteralPath $p -Force }
     }
     foreach ($f in $files) {
-        if ($f.FullName -like '*\tools\video\.venv\*' -or $f.FullName -like '*\tools\video\.hf\*' -or $f.FullName -like '*\tools\image\base\*' -or $f.FullName -like '*\tools\image\out\*' -or $f.FullName -like '*\node_modules\*') { continue }
+        $fn = $f.FullName -replace '\\', '/'   # match on / so these skips also work on macOS (2026-12-01)
+        if ($fn -like '*/tools/video/.venv/*' -or $fn -like '*/tools/video/.hf/*' -or $fn -like '*/tools/image/base/*' -or $fn -like '*/tools/image/out/*' -or $fn -like '*/node_modules/*') { continue }
         $h[$f.FullName.Substring($Root.Length + 1)] = Get-FileSha256 $f.FullName
     }
     $h

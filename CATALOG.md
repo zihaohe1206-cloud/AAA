@@ -26,11 +26,11 @@
 
 | 能力 | Windows | macOS | 说明 |
 | --- | --- | --- | --- |
-| 采样、合并、账本、日报发布（discover、merge-leads、knowledge、publish-report） | 采用 | 未测 | 纯 PowerShell 7 逻辑和网络请求，预计直接可用。 |
-| 技能链接 `start.ps1`、`inventory.ps1` | 采用 | 未测 | Windows 用目录 junction，Mac 用符号链接。 |
-| 找 agent 程序、额度、派活（dispatch、quota、codex-quota） | 采用 | 未测 | Mac 上 claude 查 `~/.local/bin/claude`，codex 查 PATH 和 `/Applications/Codex.app`，agy 查 PATH。 |
-| 通知 `notify.ps1` | 采用 | 未测 | Mac 用 `osascript` 通知中心，不能点开链接，链接写进正文。`test-platform.ps1` 只验证了生成的脚本文本。 |
-| 心跳定时 `schedule.ps1` | 采用 | 未测 | Mac 用 launchd（`~/Library/LaunchAgents/com.aaa.heartbeat.plist`），安装前先 `-Install -DryRun`。 |
+| 采样、合并、账本、日报发布（discover、merge-leads、knowledge、publish-report） | 采用 | 测试通过，未实采 | 纯 PowerShell 7 逻辑和网络请求。2026-12-01 Mac（pwsh 7.7.0）：`test-discover`、`test-feedback`、`test-watch-releases`、`test-report-dates` 通过，`knowledge.ps1` 实跑读出账本 236 条；还没对网络实跑采样，也没跑 `publish-report`。`test-knowledge` 中途要调 `powershell.exe` 做 5.1 对照，Mac 上没有，属测试只适用 Windows。 |
+| 技能链接 `start.ps1`、`inventory.ps1` | 采用 | 可用 | Windows 用目录 junction，Mac 用符号链接。2026-12-01 Mac 实跑：`start.ps1` 建了 3 个符号链接，`inventory.ps1` 能列出。`test-start` 断言 Junction 且用反斜杠拼路径，Mac 上失败，属测试只适用 Windows。 |
+| 找 agent 程序、额度、派活（dispatch、quota、codex-quota） | 采用 | 本机无 agent | Mac 上 claude 查 `~/.local/bin/claude`，codex 查 PATH 和 `/Applications/Codex.app`，agy 查 PATH。2026-12-01 这台 Mac 三家 CLI 都没装，`quota.ps1` 正常运行、三家 usable 均为 False。Claude 桌面版自带的 CLI 在 `~/Library/Application Support/Claude/claude-code/<版本>/`，属私有运行时，不接。`test-dispatch` 的假 agy 是 `agy.cmd`，属测试只适用 Windows。 |
+| 通知 `notify.ps1` | 采用 | 可用 | Mac 用 `osascript` 通知中心，不能点开链接，链接写进正文。2026-12-01 Mac 实测：通知弹出，用户确认看到，不用另开权限。`test-notify` 检查的是 Windows toast XML，属测试只适用 Windows。 |
+| 心跳定时 `schedule.ps1` | 采用 | DryRun 通过，未安装 | Mac 用 launchd（`~/Library/LaunchAgents/com.aaa.heartbeat.plist`），安装前先 `-Install -DryRun`。2026-12-01 首次 Mac DryRun 发现 plist 写死带版本号的 `Cellar/powershell/7.7.0` 路径，已改用 `/opt/homebrew/bin/pwsh`；修复后 `test-heartbeat` 40/40 通过。用户同意前不装。 |
 | 本地生图 local-image-gen、Krea 2 | 采用 | 不适用 | 依赖 RTX + CUDA + 便携 ComfyUI。Mac 要换 MPS 或 MLX 后端，需单独试验。 |
 | 视频转写 read-video | 采用 | 未测 | 字幕路径应可用；whisper 走 CUDA，Mac 上需改设备；可执行文件按 winget 路径查找，要补 brew 路径。 |
 | 读抖音 read-douyin | 采用 | 不适用 | `tools/douyin` 装的是 win32 原生包，Chrome 路径也只写了 Windows；Mac 上要重新 `npm ci` 并补路径。 |
