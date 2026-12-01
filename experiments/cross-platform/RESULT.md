@@ -34,6 +34,7 @@
   - `start.ps1`：Mac 上技能改名后，旧符号链接成了失效链接，`Get-ChildItem -Directory` 列不出，永远删不掉。非 Windows 分支改为把符号链接也列出来，并按文件删除；Windows 分支不变。
   - `test-notify` 原有 bug：检查块里的 `$body` 实际取到的是 `Check` 函数自己的 `-Body` 参数（检查代码本身），Windows 上第一项其实是拿代码文本跟自己比，转义没测到。改成 `$script:body`，Mac 上单独验证了 XML 转义往返能还原原文，**Windows 上待实跑确认**。
   - 结果：Mac 上 11 个测试脚本全部退出码 0。
+- 2026-12-02 两台机器同写日报的冲突：Windows 心跳不拉取时，看不到 Mac 已推送的当天日报，会再写一份。`heartbeat.ps1` 改为每次加锁后先 `git fetch` 上游，工作区干净且能快进时 `merge --ff-only`；不能快进（有本地改动或未推送的心跳提交）时不动工作区，只用 `git cat-file -e <上游>:reports/<日>.html` 判断远端是否已有，有就不派日报。`-Plan` 不 fetch，只读已有的远端引用。`test-heartbeat` 加 3 项（裸仓库模拟 GitHub、另一个克隆模拟另一台），换回旧版时其中 2 项失败，新版 43/43 通过。
 
 ## Mac 上第一次运行要做的
 

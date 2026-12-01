@@ -5,6 +5,8 @@
 # Due work, in order, at most one job per tick:
 #   1. daily  - today's report (Sydney date) when reports/<date>.html is missing and the local hour is >= -ReportHour,
 #               or an unfinished daily job from an earlier tick today. Steps: sample, write, verify, ledger, publish, commit, notify.
+#               Each tick first fetches the upstream branch and fast-forwards a clean tree; a report already on the
+#               upstream branch (pushed by the other machine) also counts, so the two machines do not both write it.
 #   2. inbox  - the first unchecked "- [ ] ..." line in inbox.md. Steps: run, mark, commit, notify.
 # Steps are checkpointed in .agent/state/<date>.json (git-ignored): a failed or interrupted job resumes at its first
 # unfinished step on the next tick. A job gets at most -MaxAttempts agent runs per day, then waits for a human; the
@@ -218,7 +220,7 @@ function Resolve-Due([hashtable] $CurState) {
     $daily = $CurState.jobs['daily']
     if ($daily -and !$daily.complete) {
         if (!(Test-Blocked $daily)) { $d = @{ id = 'daily'; kind = 'daily' } }
-    } elseif (!$daily -and !(Test-Path -LiteralPath $reportFile) -and $local.Hour -ge $ReportHour) {
+    } elseif (!$daily -and !(Test-Path -LiteralPath $reportFile) -and !$script:upstreamReport -and $local.Hour -ge $ReportHour) {
         $d = @{ id = 'daily'; kind = 'daily' }
     }
     if (!$d) {
@@ -239,8 +241,39 @@ function Resolve-Due([hashtable] $CurState) {
     $d
 }
 
+# ---- two machines share origin (AGENTS "两台机器"): see what the other one pushed before deciding due work ----
+# Fetch, then fast-forward only when the tree is clean; never rebase, merge with conflicts or push. When a fast-forward
+# is impossible (local edits, unpushed heartbeat commits) the upstream branch is still checked for today's report, so a
+# report the other machine already pushed is not written twice (2026-12-02, user asked for a pull before the due check).
+function Get-Upstream {
+    $u = (& git @git rev-parse --abbrev-ref --symbolic-full-name '@{u}' 2>$null | Out-String).Trim()
+    if ($LASTEXITCODE -or !$u) { return $null }
+    $u
+}
+function Sync-Upstream {
+    $u = Get-Upstream
+    if (!$u) { return 'no-upstream' }
+    $env:GIT_TERMINAL_PROMPT = '0'; $env:GCM_INTERACTIVE = 'never'   # never wait on a login prompt nobody answers
+    & git @git fetch --quiet $u.Split('/')[0] 2>$null
+    if ($LASTEXITCODE) { return 'fetch-failed' }
+    $behind = (& git @git rev-list --count "HEAD..$u" 2>$null | Out-String).Trim()
+    if ($LASTEXITCODE -or $behind -eq '0') { return 'up-to-date' }
+    if (@(Get-Dirty).Count) { return 'dirty' }
+    & git @git merge --ff-only --quiet $u 2>$null
+    if ($LASTEXITCODE) { return 'not-ff' }
+    'pulled'
+}
+function Test-UpstreamReport {
+    $u = Get-Upstream
+    if (!$u) { return $false }
+    & git @git cat-file -e "${u}:reports/$date.html" 2>$null
+    $LASTEXITCODE -eq 0
+}
+
 $reportFile = Join-Path $Root "reports/$date.html"
+$script:upstreamReport = $false
 if ($Plan) {
+    $script:upstreamReport = Test-UpstreamReport   # no fetch: -Plan writes nothing, it only reads the last fetched refs
     $state = Read-State
     $due = Resolve-Due $state
     [pscustomobject]@{ date = $date; localTime = $local.ToString('HH:mm'); due = $(if ($due) { $due.kind } else { 'nothing' }); id = $due.id; task = $due.task }
@@ -260,6 +293,9 @@ try {
         Write-Log 'tampered-halt' @{ file = $tamperHalt }
         return
     }
+    $sync = Sync-Upstream
+    if ($sync -notin 'up-to-date', 'no-upstream') { Write-Log 'sync' @{ result = $sync } }
+    $script:upstreamReport = Test-UpstreamReport
     $state = Read-State
     $due = Resolve-Due $state
     if (!$due) { Write-Log 'idle'; return }

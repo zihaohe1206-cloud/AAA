@@ -496,6 +496,52 @@ try {
     Check 'ledger step fails atomically on invalid line (0 written) and retries idempotently without duplicates' ($cLedBad -ne 0 -and $sLedBad.jobs.daily.steps.ledger -eq 'failed' -and !$ledgerAfterBad -and $cLedOk -eq 0 -and $ledgerLines.Count -eq 2)
 } finally { Remove-Item -LiteralPath $r -Recurse -Force -ErrorAction SilentlyContinue }
 
+# Two machines share origin: before deciding due work a tick fetches, fast-forwards a clean tree, and counts a report
+# that is only on the upstream branch (2026-12-02). A bare repo plays GitHub, a second clone plays the other machine.
+function New-SharedPair {
+    $r = New-Repo
+    Set-Content "$r/inbox.md" "# inbox`n"   # nothing else due, so the only possible job is the daily
+    git -C $r -c user.name=t -c user.email=t@t commit -q -am 'empty inbox'
+    $br = (git -C $r branch --show-current).Trim()
+    $bare = "$r-origin.git"
+    git init -q --bare --initial-branch=$br $bare
+    git -C $r remote add origin $bare
+    git -C $r push -q -u origin $br 2>$null
+    $other = "$r-other"
+    git clone -q $bare $other 2>$null
+    @{ r = $r; bare = $bare; other = $other }
+}
+function Push-OtherReport($pair, [string] $Date) {
+    New-Item -ItemType Directory -Force "$($pair.other)/reports" | Out-Null   # empty dirs are not cloned
+    Set-Content "$($pair.other)/reports/$Date.html" "<meta name=`"aaa-daily-report`" content=`"$Date`">"
+    git -C $pair.other add -A
+    git -C $pair.other -c user.name=o -c user.email=o@o commit -q -m "other machine report $Date"
+    git -C $pair.other push -q 2>$null
+}
+$pair = New-SharedPair
+try {
+    Push-OtherReport $pair '2026-11-30'
+    $c = Tick $pair.r $morning
+    $log = Get-Content "$($pair.r)/.agent/heartbeat.jsonl" | ConvertFrom-Json
+    $sync = @($log | Where-Object event -eq 'sync')
+    Check 'clean tree: tick fast-forwards the other machine''s report and stays idle' ($c -eq 0 -and (Test-Path "$($pair.r)/reports/2026-11-30.html") -and $sync.Count -eq 1 -and $sync[0].result -eq 'pulled' -and $log[-1].event -eq 'idle' -and !(Test-Path "$($pair.r)/.agent/dispatch-calls.txt"))
+} finally { foreach ($d in $pair.r, $pair.bare, $pair.other) { Remove-Item -LiteralPath $d -Recurse -Force -ErrorAction SilentlyContinue } }
+$pair = New-SharedPair
+try {
+    Push-OtherReport $pair '2026-11-30'
+    Set-Content "$($pair.r)/scratch.txt" 'user is typing'   # dirty tree: no fast-forward
+    $head = git -C $pair.r rev-parse HEAD
+    $c = Tick $pair.r $morning
+    $log = Get-Content "$($pair.r)/.agent/heartbeat.jsonl" | ConvertFrom-Json
+    $plan = & "$($pair.r)/tools/heartbeat.ps1" -Root $pair.r -Now $morning -Plan
+    Check 'dirty tree: no merge, but the upstream report still stops a second daily' ($c -eq 0 -and (git -C $pair.r rev-parse HEAD) -eq $head -and !(Test-Path "$($pair.r)/reports/2026-11-30.html") -and (Get-Content -Raw "$($pair.r)/scratch.txt").Trim() -eq 'user is typing' -and @($log | Where-Object event -eq 'sync')[0].result -eq 'dirty' -and $log[-1].event -eq 'idle' -and !(Test-Path "$($pair.r)/.agent/dispatch-calls.txt") -and $plan.due -eq 'nothing')
+} finally { foreach ($d in $pair.r, $pair.bare, $pair.other) { Remove-Item -LiteralPath $d -Recurse -Force -ErrorAction SilentlyContinue } }
+$pair = New-SharedPair
+try {
+    $plan = & "$($pair.r)/tools/heartbeat.ps1" -Root $pair.r -Now $morning -Plan
+    Check 'no report anywhere: the daily is still due with an upstream configured' ($plan.due -eq 'daily')
+} finally { foreach ($d in $pair.r, $pair.bare, $pair.other) { Remove-Item -LiteralPath $d -Recurse -Force -ErrorAction SilentlyContinue } }
+
 Check 'heartbeat.ps1 parses' ($null -eq (& { $e = $null; [void][Management.Automation.Language.Parser]::ParseFile("$src/heartbeat.ps1", [ref]$null, [ref]$e); if ($e.Count) { $e } }))
 if ($script:failures) { throw "$script:failures of $script:total checks failed" }
 "all $script:total checks passed"
