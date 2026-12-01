@@ -16,4 +16,4 @@ python3 tools/feishu/obsidian_export.py --vault <Obsidian 仓库> --parent <父�
 
 ## 不进 Git
 
-`export/` 和 `obsidian_report.json` 是运行产物，`export/` 还是别人文档的原文，仓库公开，所以在 `.gitignore` 里。2026-12-02 移入时本机已有一份 25 篇的导出（AI Agent 面试八股与「四板斧」课程），重建方法是用原链接再跑一次 `export`。
+`export/` 和 `obsidian_report.json` 是运行产物，`export/` 还是别人文档的原文，仓库公开，所以在 `.gitignore` 里。移入时带来的那份 25 篇导出已按用户要求删除（2026-12-02），项目只保留流程；agent 用法见技能 [feishu-reader](../../.agents/skills/feishu-reader/SKILL.md)，默认把导出写到自己的临时目录。
