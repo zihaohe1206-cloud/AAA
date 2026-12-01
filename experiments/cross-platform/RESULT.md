@@ -27,9 +27,13 @@
 - 其余测试：`test-discover`、`test-feedback`、`test-watch-releases`、`test-report-dates` 通过。另修两处在 Mac 上不成立的写法：
   - `heartbeat.ps1` 跳过大目录（`.venv`、`.hf`、模型目录、`node_modules`）的通配用的是反斜杠，Mac 上匹配不到，这些目录也会被算哈希。改成先把路径统一成 `/` 再匹配，Windows 上结果相同。`test-heartbeat` 期望的路径改为不分分隔符比较，修后 40/40 通过。
   - `check-docs.ps1` 会核对 DEPENDENCIES.md 里的 `%LOCALAPPDATA%\…\x.exe`，Mac 上必然报找不到。改成只在 Windows 核对，`test-check-docs` 对应那条也只在 Windows 跑。
-- 只适用 Windows、本次没改的测试：`test-dispatch`（假 agy 是 `agy.cmd`）、`test-knowledge`（调用 `powershell.exe`）、`test-notify`（检查 toast XML）、`test-start`（断言 Junction，用反斜杠拼路径，`[IO.File]::WriteAllText` 在 Unix 上不会转换 `\`）。要让 Mac 也能跑全套测试，得把这几个移植过来，已记入 NEXT。
+- 当时只适用 Windows、没改的测试（2026-12-02 已移植，见下一条）：`test-dispatch`（假 agy 是 `agy.cmd`）、`test-knowledge`（调用 `powershell.exe`）、`test-notify`（检查 toast XML）、`test-start`（断言 Junction，用反斜杠拼路径，`[IO.File]::WriteAllText` 在 Unix 上不会转换 `\`）。要让 Mac 也能跑全套测试，得把这几个移植过来，已记入 NEXT。
 - agent：这台 Mac 的 PATH 和预设位置都没有 claude、codex、agy，`quota.ps1` 显示三家都不可用，心跳在这台机器上派不出活。
 - 2026-12-02 补装三家（都在 `~/.local/bin`，见 DEPENDENCIES）。`quota.ps1` 和 `dispatch.ps1` 原来直接调用 `agy`，改为经 `Get-AaaAgentExe` 找（Mac 上只有 PATH 里没有 agy 时才用 `~/.local/bin/agy`，测试放进 PATH 的假 agy 仍然优先）。三家额度都可读。`dispatch.ps1 -Agent agy -Kind code -Check` 实跑一个求和小任务：low 档首轮通过，23 秒，`-Check` 在 Mac 上经 pwsh 正常执行。同一任务派给 codex、claude 也都是 low 档首轮通过，各 12 秒。
+- 2026-12-02 把四个测试移植到 Mac，Windows 上的检查一条没删：`test-start` 路径改用 `/`，链接类型按平台断言（Junction / SymbolicLink）；`test-notify` 在 Mac 上换成检查 osascript 文本的 4 项；`test-knowledge` 跨进程检查在 Mac 上用另起的 pwsh；`test-dispatch` 在 Mac 上用 sh 写的假 agy，开跑前核对 `Get-AaaAgentExe agy` 指向假 agy，否则中止。顺带发现并修了两处：
+  - `start.ps1`：Mac 上技能改名后，旧符号链接成了失效链接，`Get-ChildItem -Directory` 列不出，永远删不掉。非 Windows 分支改为把符号链接也列出来，并按文件删除；Windows 分支不变。
+  - `test-notify` 原有 bug：检查块里的 `$body` 实际取到的是 `Check` 函数自己的 `-Body` 参数（检查代码本身），Windows 上第一项其实是拿代码文本跟自己比，转义没测到。改成 `$script:body`，Mac 上单独验证了 XML 转义往返能还原原文，**Windows 上待实跑确认**。
+  - 结果：Mac 上 11 个测试脚本全部退出码 0。
 
 ## Mac 上第一次运行要做的
 

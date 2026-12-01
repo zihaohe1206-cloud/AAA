@@ -27,12 +27,18 @@ $linked = 0
 
 # Drop only links we own (they point directly into sourceRoot) whose skill is gone.
 if (Test-Path -LiteralPath $linkRoot) {
-    foreach ($entry in Get-ChildItem -LiteralPath $linkRoot -Directory -Force) {
+    # On macOS a symlink whose skill was renamed away is no longer a directory, so -Directory would skip it forever;
+    # list links too there. Windows junctions stay directories, so Windows keeps the -Directory listing (2026-12-02).
+    $onWindows = (Get-AaaPlatform) -eq 'windows'
+    $entries = if ($onWindows) { Get-ChildItem -LiteralPath $linkRoot -Directory -Force }
+               else { Get-ChildItem -LiteralPath $linkRoot -Force | Where-Object { $_.PSIsContainer -or $_.LinkType -eq 'SymbolicLink' } }
+    foreach ($entry in $entries) {
         $target = Get-AaaLinkTarget $entry
         if (!$target) { continue }
         if ((Split-Path $target -Parent) -eq $sourceRoot -and
             !(Test-Path -LiteralPath (Join-Path $target 'SKILL.md'))) {
-            [IO.Directory]::Delete($entry.FullName)   # removes the link, never its target
+            # removes the link, never its target (a dangling symlink is unlinked like a file on Unix)
+            if ($onWindows) { [IO.Directory]::Delete($entry.FullName) } else { [IO.File]::Delete($entry.FullName) }
         }
     }
 }

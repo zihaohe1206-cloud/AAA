@@ -29,7 +29,7 @@
 9. **同类标记、日报从 merged.json 取候选、回滚演练。** 分片与合并已完成并有断源重跑测试；AGENTS 每日第 3 步已改为从 merged.json 前 12 取材；回滚演练 11 月 27 日已做（[记录](experiments/restore-drill/RESULT.md)）：手写恢复会把 `\u` 转义写坏，已在 AGENTS 规定按字节恢复并用哈希核对，复跑通过。剩同类关系标记（与采用决定分开记）和联网搜索 4 题预筛。原 09:00 Codex 调度已按上方决定暂停。
 10. **交接测验定期复跑。** 11 月 27 日两次各用 8 道新题测无历史会话，Codex、Claude 两次都是 16/16；11 月 29 日第三套专测当天新增规则，Codex、agy 都是 16/16（[记录](experiments/handoff-quiz/RESULT.md)）。大改文档后复跑，题目换成当期新增的规则。11 月 25 日的旧（`c1322bc`）新 METHOD 对照仍只在 Codex 做过。
 11. **复查本地检索。** 11 月 27 日已让 `inventory.ps1` 同时检索项目脚本（`repo-tools`）。中文检索 11 月 27 日已测（[记录](experiments/inventory-zh/RESULT.md)）：纯中文查询 0/12，agent 自写中英文词 9/12，加整词去词尾后 10/12，采用；固定对照表噪声太大，弃用。剩：`check-docs`、`merge-leads` 的描述缺常用检索词，可以在下次改这两个脚本时顺手补上。
-12. **移植到 mac：四个测试脚本。** 2026-12-01 第一次 Mac 实测（[记录](experiments/cross-platform/RESULT.md)）后，`test-dispatch`（假 agy 用 `agy.cmd`）、`test-knowledge`（调 `powershell.exe`）、`test-notify`（只查 toast XML）、`test-start`（断言 Junction、反斜杠路径）只能在 Windows 跑。改成按 `Get-AaaPlatform` 分支或跳过，在 Mac 上 pwsh 跑通、Windows 上 pwsh 和 5.1 结果不变即可。2026-12-02 Mac 已装 Codex、agy、Claude Code（都在 `~/.local/bin`，三家额度可读）；三家都已在 Mac 上派活通过（同一小任务，low 档首轮：agy 23 秒，codex、claude 各 12 秒）。移植 test-dispatch 时注意：Mac 上的真 agy 只在 PATH 没有 agy 时才被选中，假 agy 要放进 PATH。
+12. **Windows 上复跑移植后的测试。** 2026-12-02 已把 `test-start`、`test-notify`、`test-knowledge`、`test-dispatch` 移植到 Mac，Mac 上 11 个测试全过；三家 agent 都已在 Mac 上派活通过（[记录](experiments/cross-platform/RESULT.md)）。下次在 Windows 上用 pwsh 和 powershell 各跑一遍这四个测试和 `test-heartbeat`、`test-check-docs`，确认结果不变；特别是 `test-notify` 第一项改用 `$script:body` 后才真正测到转义，如果在 Windows 上失败，说明 toast 的转义本来就有问题，要修 `notify.ps1`，不要回退测试。全过后删掉本条。
 
 ## 已知缺口
 
