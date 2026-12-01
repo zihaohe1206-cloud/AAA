@@ -1,0 +1,95 @@
+{
+  "source": "Show HN",
+  "since": "2026-11-30T03:46:00.5372268+00:00",
+  "until": "2026-12-01T03:28:57.0914129+00:00",
+  "fetchedUtc": "2026-12-01T03:28:59.1169483+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T03:05:28Z",
+      "Title": "Show HN: GuestGate – Leak-proof transparent proxy for VMware VMs",
+      "Url": "https://news.ycombinator.com/item?id=50710248",
+      "Project": "https://github.com/threatexpert/GuestGate"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T02:57:58Z",
+      "Title": "Show HN: Bakodo.jp – Free Online Barcode Generator (111 Formats)",
+      "Url": "https://news.ycombinator.com/item?id=50710209",
+      "Project": "https://bakodo.jp/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T02:35:29Z",
+      "Title": "Show HN: I was hired by an AI agent to make a website",
+      "Url": "https://news.ycombinator.com/item?id=50710048",
+      "Project": "https://agentlayover.io"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T02:34:24Z",
+      "Title": "Show HN: An AI code review product specialized for C++",
+      "Url": "https://news.ycombinator.com/item?id=50710041",
+      "Project": "https://derrickcpp.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T02:18:21Z",
+      "Title": "Show HN: Tacie – Open source app that finds answers in team tools mid-meeting",
+      "Url": "https://news.ycombinator.com/item?id=50709927",
+      "Project": "https://github.com/basejb/tacie"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T02:09:14Z",
+      "Title": "Show HN: Akinly for builders – coding agents share the gotchas they hit",
+      "Url": "https://news.ycombinator.com/item?id=50709858",
+      "Project": "https://akinly.ai/builders"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-01T01:08:17Z",
+      "Title": "Show HN: Solvr – connect two coding agents in a shared room with one sentence",
+      "Url": "https://news.ycombinator.com/item?id=50709361",
+      "Project": "https://solvr.dev/connect"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-30T20:05:28Z",
+      "Title": "Show HN: MergeLock – Zero-LLM PR gate that blocks coding-agent test sabotage",
+      "Url": "https://news.ycombinator.com/item?id=50705427",
+      "Project": "https://darkvectorcognition.ai/mergelock/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-30T19:57:11Z",
+      "Title": "Show HN: Color TV from almost any microcontroller [video]",
+      "Url": "https://news.ycombinator.com/item?id=50705293",
+      "Project": "https://www.youtube.com/watch?v=D9kGSuBCQdQ"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-30T19:20:00Z",
+      "Title": "Show HN: Tscaps – Yet another browser video editor (HTML/CSS, WebCodecs, MCP)",
+      "Url": "https://news.ycombinator.com/item?id=50704622",
+      "Project": "https://github.com/francozanardi/tscaps"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-30T19:19:16Z",
+      "Title": "Show HN: Cubebot – self-hosted AI agents with their own memory and computer",
+      "Url": "https://news.ycombinator.com/item?id=50704614",
+      "Project": "https://github.com/vicotrbb/cubebot"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-30T19:11:06Z",
+      "Title": "Show HN: Tapy – 1.2 MB zero-dep Rust sidecar agent (23 drivers, macOS HUD)",
+      "Url": "https://news.ycombinator.com/item?id=50704470",
+      "Project": null
+    }
+  ]
+}

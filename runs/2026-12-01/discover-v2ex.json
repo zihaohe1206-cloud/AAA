@@ -1,0 +1,81 @@
+{
+  "source": "V2EX",
+  "since": "2026-11-30T03:46:00.5372268+00:00",
+  "until": "2026-12-01T03:28:57.0914129+00:00",
+  "fetchedUtc": "2026-12-01T03:28:59.9463870+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T03:26:06Z",
+      "Title": "做了一个 Mac 录屏软件，上架 App Store，不过国区现在乱七八糟的限制真是多啊",
+      "Url": "https://www.v2ex.com/t/1261197",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T03:23:50Z",
+      "Title": "独立开发｜写了个专注力训练小程序，求 V 友反馈",
+      "Url": "https://www.v2ex.com/t/1261196",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T03:11:00Z",
+      "Title": "rust 得学啊，在浏览器 10 秒将 html 生成 10000 页矢量 pdf",
+      "Url": "https://www.v2ex.com/t/1261192",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T02:52:23Z",
+      "Title": "做了一个点对点的数字作品价值传递平台",
+      "Url": "https://www.v2ex.com/t/1261180",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T02:40:14Z",
+      "Title": "分享在线 STL 转 STEP 工具，能把三角网格拟合回真实 CAD 曲面",
+      "Url": "https://www.v2ex.com/t/1261171",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T02:39:09Z",
+      "Title": "花了半年打磨了一款新的写作软件。可以当作 markdown 编辑器，写作软件，知识库。",
+      "Url": "https://www.v2ex.com/t/1261170",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T02:18:24Z",
+      "Title": "什么叫在 Tessoa 里面玩起了《杀戮尖塔》和 Everything？",
+      "Url": "https://www.v2ex.com/t/1261158",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T02:17:59Z",
+      "Title": "盐线 · 群岛 FPS 开放世界射击游戏————纯 WebGL2 打造的浏览器端 3D 开放世界战术射击游戏 [免安装]",
+      "Url": "https://www.v2ex.com/t/1261157",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T01:58:24Z",
+      "Title": "为了一碟醋包的饺子：我做了一个不一样的浏览器新标签页",
+      "Url": "https://www.v2ex.com/t/1261145",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-01T01:47:58Z",
+      "Title": "nnStream v0.2.3：一款开源 Windows -> Mac 局域网串流应用（免配置虚拟屏 / 原生鼠标手感 / 4K 120Hz HDR）",
+      "Url": "https://www.v2ex.com/t/1261141",
+      "Project": null
+    }
+  ]
+}

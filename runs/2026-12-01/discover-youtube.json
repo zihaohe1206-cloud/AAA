@@ -1,0 +1,81 @@
+{
+  "source": "YouTube",
+  "since": "2026-11-30T03:46:00.5372268+00:00",
+  "until": "2026-12-01T03:28:57.0914129+00:00",
+  "fetchedUtc": "2026-12-01T03:30:20.8804870+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-30T23:00:14Z",
+      "Title": "The 5 Best MCP Servers for Designers (Claude Code) (Griffin Wooldridge)",
+      "Url": "https://www.youtube.com/watch?v=SmH53h0IJr0",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-30T22:45:22Z",
+      "Title": "Claude doesn��t sabotage AI work �� it��s just bad at code (Pivot to AI)",
+      "Url": "https://www.youtube.com/watch?v=UYSFCTVdxjA",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-30T22:03:28Z",
+      "Title": "I Let Claude Run My Subscription Business (Cleeng MCP Server) (Derek Cheung | AI Agents Automation)",
+      "Url": "https://www.youtube.com/watch?v=h4C6WfK3vhg",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-30T18:00:31Z",
+      "Title": "Do Agent Skills Actually Help? A Repeatable Test, With Cost (AI Made Simple)",
+      "Url": "https://www.youtube.com/watch?v=xUQVVedIro4",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-30T16:42:09Z",
+      "Title": "What 1,000 Hours of Claude Code Taught Me (15 Lessons) (Eric Tech)",
+      "Url": "https://www.youtube.com/watch?v=1WPump3Eob8",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-30T15:43:08Z",
+      "Title": "Anthropic Stopped Building AI Agents (Here's What They Build Instead) (The AI Workforce)",
+      "Url": "https://www.youtube.com/watch?v=nrZLddFBkgM",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-30T15:21:45Z",
+      "Title": "20 Mind-Blowing Ways to Use Claude Code in Real Life (AI Master)",
+      "Url": "https://www.youtube.com/watch?v=G4lq_E3CFLM",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-30T14:45:14Z",
+      "Title": "7 Claude Skills, But They Get Increasingly More Powerful (Austin Marchese)",
+      "Url": "https://www.youtube.com/watch?v=qUApfGl0Xgk",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-30T13:34:32Z",
+      "Title": "MCP is Bad for Agentic AI (AI Anytime)",
+      "Url": "https://www.youtube.com/watch?v=C1otuo7N_hg",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-30T12:00:16Z",
+      "Title": "Why I Shifted to Herdr for My AI Agentic Workflows (Codetutor)",
+      "Url": "https://www.youtube.com/watch?v=_a1SxPUExp0",
+      "Project": null
+    }
+  ]
+}

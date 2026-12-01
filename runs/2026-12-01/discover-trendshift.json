@@ -1,0 +1,95 @@
+{
+  "source": "Trendshift",
+  "since": "2026-11-30T03:46:00.5372268+00:00",
+  "until": "2026-12-01T03:28:57.0914129+00:00",
+  "fetchedUtc": "2026-12-01T03:30:28.8525049+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "bex-co/bex: The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users. [Trendshift #1]",
+      "Url": "https://trendshift.io/repositories/123197",
+      "Project": "https://github.com/bex-co/bex"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "QuixiAI/nvdriver [Trendshift #2]",
+      "Url": "https://trendshift.io/repositories/382827",
+      "Project": "https://github.com/QuixiAI/nvdriver"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "Dpro-at/Girru: Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required. [Trendshift #3]",
+      "Url": "https://trendshift.io/repositories/314367",
+      "Project": "https://github.com/Dpro-at/Girru"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "voyager-so/vork: Headless 3D, VFX, and motion graphics engine for agents [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/341545",
+      "Project": "https://github.com/voyager-so/vork"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "0kzh/glisse: iOS 26 Liquid Glass for the web [Trendshift #5]",
+      "Url": "https://trendshift.io/repositories/327939",
+      "Project": "https://github.com/0kzh/glisse"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "anthropics/formal-math [Trendshift #6]",
+      "Url": "https://trendshift.io/repositories/128256",
+      "Project": "https://github.com/anthropics/formal-math"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "infinitary-labs/infinitary-apps: Infinitary desktop and phone apps [Trendshift #7]",
+      "Url": "https://trendshift.io/repositories/388602",
+      "Project": "https://github.com/infinitary-labs/infinitary-apps"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "scottsturrock/open-suite: A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing suite with Repeater, Intruder, Collaborator and a built-in OWASP ZAP scanner. Linux, AGPL-3.0. [Trendshift #8]",
+      "Url": "https://trendshift.io/repositories/312848",
+      "Project": "https://github.com/scottsturrock/open-suite"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "eikkapine/victory-amd: AMD Radeon (RDNA2/3/4)-tuned fork of the VIctory Xbox Series compatibility layer. GPL-3.0. No game content. [Trendshift #9]",
+      "Url": "https://trendshift.io/repositories/390011",
+      "Project": "https://github.com/eikkapine/victory-amd"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "Xanerix/guoapp: Flutter 多端独立影视应用 [Trendshift #10]",
+      "Url": "https://trendshift.io/repositories/298317",
+      "Project": "https://github.com/Xanerix/guoapp"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "ghost075364/luau-windows-runtime: Free standalone Luau runtime for Windows with async APIs, scripting tools, filesystem and networking support. [Trendshift #11]",
+      "Url": "https://trendshift.io/repositories/388019",
+      "Project": "https://github.com/ghost075364/luau-windows-runtime"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "Ivory153/path-of-exile-build-planner: Free offline Path of Exile build planner for skill trees, character stats, DPS calculations, items and theorycrafting on Windows. [Trendshift #18]",
+      "Url": "https://trendshift.io/repositories/389928",
+      "Project": "https://github.com/Ivory153/path-of-exile-build-planner"
+    }
+  ]
+}

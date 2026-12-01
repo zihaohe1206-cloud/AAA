@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="aaa-daily-report" content="2026-12-01">
+  <title>AI 技术日报 · 2026 年 12 月 1 日</title>
+  <style>
+    :root { color-scheme: light; font: 17px/1.8 "Microsoft YaHei", system-ui, sans-serif; color: #172e32; background: #f4f5f0; }
+    body { max-width: 44rem; margin: auto; padding: clamp(20px, 5vw, 72px) 24px; }
+    header { border-bottom: 2px solid #275b53; padding-bottom: 1rem; }
+    h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.2; margin: .25em 0; }
+    h2 { font-size: 1.25rem; margin: 1.6em 0 .45em; }
+    p { margin: .55em 0; }
+    time, footer { color: #4d625f; font-size: .86rem; }
+    blockquote { margin: 1rem 0; border-left: 3px solid #357569; padding: .7rem 1rem; background: #e5eeea; }
+    a { color: #185b50; text-underline-offset: .16em; }
+    a:focus-visible { outline: 2px solid #185b50; outline-offset: 3px; }
+    footer { border-top: 1px solid #bac7c0; margin-top: 2rem; padding-top: .7rem; }
+  </style>
+</head>
+<body>
+  <header><time datetime="2026-12-01">2026 年 12 月 1 日 · 悉尼</time><h1>AI 技术日报</h1></header>
+  <main>
+    <h2>12 月 11 日起，OpenAI API 将停用 gpt-5、gpt-5-mini 和 o3</h2>
+    <p>距今还剩 10 天。核对 OpenAI 官方 API 弃用文档：今年 6 月 11 日发出通知的一批快照——包括 <code>gpt-5</code>（<code>gpt-5-2025-08-07</code>）、<code>gpt-5-mini</code>（<code>gpt-5-mini-2025-08-07</code>）、<code>gpt-5-nano</code>、<code>gpt-5-pro</code> 以及 <code>o3</code>（<code>o3-2025-04-16</code>）、<code>o3-pro</code>——将在 2026 年 12 月 11 日正式下线，届时调用会直接报错。官方给出的替代型号为：<code>gpt-5</code> / <code>gpt-5-pro</code> / <code>o3</code> / <code>o3-pro</code> 迁往 <code>gpt-6.1-sol</code>（pro 档位在 Responses API 中配置 <code>reasoning.mode: pro</code>），<code>gpt-5-mini</code> 迁往 <code>gpt-6.1-terra</code>，<code>gpt-5-nano</code> 迁往 <code>gpt-6-luna</code>。</p>
+    <p>如果你有自己写的脚本、自动化工具或第三方插件直接调 OpenAI API 且写死了旧模型名，建议这几天先全盘搜一遍并替换：</p>
+    <blockquote><code>rg "gpt-5(-mini|-nano|-pro)?|o3(-pro)?" .</code></blockquote>
+    <p>适用边界：只影响直接调用 OpenAI API 并指定这些旧快照的脚本或配置；日常用 Codex CLI 或网页默认模型的不受影响（除非手动锁定了旧版本）。原线索来自 Reddit 上作者自荐的一个自动替换 GitHub Action（<code>TalMatalon/apifix</code>），但检索未核实到该仓库正文，本机也未安装；改几行模型 ID 没必要引入第三方 Action，自己搜索替换更稳妥。<a href="https://platform.openai.com/docs/deprecations">OpenAI 官方弃用文档</a></p>
+    <p><code>反馈：有用 / 不要 https://github.com/TalMatalon/apifix</code></p>
+
+    <h2>Google 搜索与地图历史新增独立开关：保留历史，但拒绝用于 AI 训练</h2>
+    <p>Google 在 11 月 30 日官方博客宣布，将「搜索服务历史记录」（Search Services History，覆盖 Google 搜索、地图、购物、翻译、新闻等）与「生成式 AI 模型训练」解耦。此前如果不想让搜索和地图记录用于模型训练，只能把整个历史记录彻底关闭；更新后可以继续开启历史与个性化推荐，同时单独关闭用于生成式 AI 训练的授权。</p>
+    <p>想保留历史但不想喂数据的用户，现在就可以去 Google 账号的「我的活动记录 / 搜索服务历史记录」（My Activity / Search Services History）页面检查是否已出现独立的模型训练开关，出现后直接关闭即可。</p>
+    <p>适用边界：以上依据 Google 官方博客公告。该选项从 11 月 30 日起在未来数月内分批向全球推送，当前账号未必立即可见；且只对关闭之后的未来活动生效，不影响此前已进入训练的数据。<a href="https://blog.google/products-and-platforms/products/search/search-services-history-controls/">Google 官方公告</a></p>
+    <p><code>反馈：有用 / 不要 https://blog.google/products-and-platforms/products/search/search-services-history-controls/</code></p>
+
+    <h2>Google Antigravity CLI 撤回自定义 Agent 的 4 倍额度消耗</h2>
+    <p>本机主力 CLI 之一是 Antigravity（<code>agy</code>）。此前从 1.5.17 版起，通过 <code>--agent</code> 或 <code>agy acp</code> 运行自定义 agent 时，每 token 消耗的 5 小时和周额度被调高到默认 agent 的 4 倍；GitHub issue #1890 一度被按「有意调整」关闭，引发社区强烈反对。最新进展是 Google 团队在原 issue 正式撤回这一变更，称最初是为防滥用而设，但用户反馈优先于后台数据，现已从服务端恢复标准扣费，本地无需升级客户端。</p>
+    <p>如果你最近因为怕 4 倍烧额度而刻意避开了 <code>agy --agent</code> 或 ACP 自定义 agent，现在可以恢复正常使用，不用更新本地程序。不过官方也表示会继续寻找其他防滥用方案，密集跑自定义 agent 时仍建议按惯例用 <code>quota.ps1</code> 留意余量。以上信息据 HN 讨论帖与 GitHub issue #1890 转述的官方回复，本机未做前后额度对照实测。<a href="https://news.ycombinator.com/item?id=50706920">HN 讨论帖</a></p>
+    <p><code>反馈：有用 / 不要 https://news.ycombinator.com/item?id=50706920</code></p>
+  </main>
+  <footer>截至悉尼 12 月 1 日 14:28（UTC 03:28）。九个来源合并 104 项候选。核实了前 12 条里的 7 条（其中排名第 1 的 <code>dsh-our-free-model</code> 上期已报道且无新证据，本期不重复），以及排在后面的 6 条，用到 OpenAI 官方文档、Google 官方博客、GitHub、Hacker News、Hugging Face 与产品官网。补充两件事：一是 Anthropic CEO Dario Amodei 11 月 30 日发文宣布下一代前沿模型预训练主动推迟至少 6 周，并试行新模型训练后 14 天不用于辅助下一代开发的冷静期（行业节奏变化，暂不改变当下用法）；二是 inclusionAI 开源了面向 agent 技能检索的 <code>Skill-Venus</code>（含基于 Qwen3-Embedding-0.6B 微调的检索模型与约 96 万条技能语料，本项目目前本地技能较少，先留档，日后 <code>inventory.ps1</code> 关键词检索不够用时再试）。</footer>
+</body>
+</html>

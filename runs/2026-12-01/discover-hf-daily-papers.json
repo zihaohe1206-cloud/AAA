@@ -1,0 +1,95 @@
+{
+  "source": "HF Daily Papers",
+  "since": "2026-11-30T03:46:00.5372268+00:00",
+  "until": "2026-12-01T03:28:57.0914129+00:00",
+  "fetchedUtc": "2026-12-01T03:28:59.7247569+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-01T00:00:00Z",
+      "Title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+      "Url": "https://huggingface.co/papers/2611.38132",
+      "Project": "https://github.com/inclusionAI/Skill-Venus"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-01T00:00:00Z",
+      "Title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+      "Url": "https://huggingface.co/papers/2611.37943",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-01T00:00:00Z",
+      "Title": "RoboRecast: Intent-Preserving Demonstration Augmentation via Diagnosis-Driven Optimization",
+      "Url": "https://huggingface.co/papers/2611.32622",
+      "Project": "https://github.com/zju3dv/RoboRecast"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-01T00:00:00Z",
+      "Title": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
+      "Url": "https://huggingface.co/papers/2611.38006",
+      "Project": "https://github.com/OceanMind-Lab/MarrBench"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-01T00:00:00Z",
+      "Title": "Mundo: Towards Customizable World Models",
+      "Url": "https://huggingface.co/papers/2611.37932",
+      "Project": "https://github.com/Luo-Yihang/Mundo"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-01T00:00:00Z",
+      "Title": "RxnPFN: Towards Universal Training-free Prediction of Reaction Properties from Enantioselectivity to Yield",
+      "Url": "https://huggingface.co/papers/2611.38505",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-01T00:00:00Z",
+      "Title": "Native Scalable Memory Models with Transformers",
+      "Url": "https://huggingface.co/papers/2611.37432",
+      "Project": "https://github.com/hustvl/MeT"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-01T00:00:00Z",
+      "Title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+      "Url": "https://huggingface.co/papers/2611.36517",
+      "Project": "https://github.com/OpenMOSS/MOSS-ZETA"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-01T00:00:00Z",
+      "Title": "Kiln: Asynchronous Flow for Artist Mesh Generation, Editing, and Refinement",
+      "Url": "https://huggingface.co/papers/2611.37349",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-01T00:00:00Z",
+      "Title": "Eidetic Code World Model",
+      "Url": "https://huggingface.co/papers/2611.28878",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-01T00:00:00Z",
+      "Title": "TERZI: Three-dimensional Garment Generation and Retargeting via Optimization-free Inference",
+      "Url": "https://huggingface.co/papers/2611.38028",
+      "Project": "https://github.com/emirhanbilgic/TERZI"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-12-01T00:00:00Z",
+      "Title": "Privileged Teachers Were Never About Teaching Knowledge:They Were Thinking Switches All Along",
+      "Url": "https://huggingface.co/papers/2611.38946",
+      "Project": "https://github.com/qiangqiang-he/thinking-switches"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "source": "HN",
+  "since": "2026-11-30T03:46:00.5372268+00:00",
+  "until": "2026-12-01T03:28:57.0914129+00:00",
+  "fetchedUtc": "2026-12-01T03:29:03.2071433+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T03:16:40Z",
+      "Title": "Claude silently prevents security camera code from describing ethnicity, age [4]",
+      "Url": "https://news.ycombinator.com/item?id=50710315",
+      "Project": "https://twitter.com/anorthwall/status/2127113022972088758"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T02:49:30Z",
+      "Title": "AgentGuard – Zero-dependency loop and spend guardrails for AI agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50710155",
+      "Project": "https://github.com/nemor1-bit/agentguard"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T01:28:57Z",
+      "Title": "Show HN: 4-way rotary polyglot QR codes [4]",
+      "Url": "https://news.ycombinator.com/item?id=50709543",
+      "Project": "https://doridian.github.io/QRDial/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T01:19:36Z",
+      "Title": "Advent of Code 2026 [4]",
+      "Url": "https://news.ycombinator.com/item?id=50709459",
+      "Project": "https://adventofcode.com/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T00:57:16Z",
+      "Title": "Google authenticator update version 5.2.2 crashes on iOS 27 [9]",
+      "Url": "https://news.ycombinator.com/item?id=50709262",
+      "Project": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-30T21:45:55Z",
+      "Title": "Update: Google Antigravity ACP \"custom-agent\" reverts 4x price increase [5]",
+      "Url": "https://news.ycombinator.com/item?id=50706920",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-30T20:38:06Z",
+      "Title": "An Illustrated Guide to AI Agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50705930",
+      "Project": "https://github.com/HandsOnLLM/An-Illustrated-Guide-To-AI-Agents/tree/2fbd07e593"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-30T17:57:12Z",
+      "Title": "AI Agent Swarm Startup Rival Exits Stealth with $10M in Funding [3]",
+      "Url": "https://news.ycombinator.com/item?id=50703345",
+      "Project": "https://www.forbes.com/sites/timkeary/2026/11/30/ai-agent-swarm-startup-rival-exits-stealth-with-10-million-in-funding/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-30T17:18:56Z",
+      "Title": "Cloudflare Turns Websites into Search Engines for AI Agents with a Switch Flip [3]",
+      "Url": "https://news.ycombinator.com/item?id=50702729",
+      "Project": "https://techstrong.ai/building-with-ai/cloudflare-turns-websites-into-search-engines-for-ai-agents-with-a-flip-of-a-switch/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-30T15:51:34Z",
+      "Title": "Inside Google's Plan to Turn Search into a Personal AI Agent [5]",
+      "Url": "https://news.ycombinator.com/item?id=50701422",
+      "Project": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-30T15:04:28Z",
+      "Title": "Google adds opt-out from training AI models on your Search and Maps activity [5]",
+      "Url": "https://news.ycombinator.com/item?id=50700744",
+      "Project": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-30T13:12:59Z",
+      "Title": "Show HN: Symphony – sandboxed coding agents you manage like tickets [42]",
+      "Url": "https://news.ycombinator.com/item?id=50699367",
+      "Project": "https://symphony.stavros.io"
+    }
+  ]
+}

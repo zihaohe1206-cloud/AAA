@@ -1,0 +1,95 @@
+{
+  "source": "Reddit",
+  "since": "2026-11-30T03:46:00.5372268+00:00",
+  "until": "2026-12-01T03:28:57.0914129+00:00",
+  "fetchedUtc": "2026-12-01T03:29:27.6293100+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T00:21:35Z",
+      "Title": "PSA: gpt-5, gpt-5-mini, o3 stop working on Dec 11. I made a free GitHub Action that finds and fixes them [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y9omk7/",
+      "Project": "https://github.com/TalMatalon/apifix"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-30T20:08:42Z",
+      "Title": "Anthropic to announce it has cracked advanced data protection encryption! [r/ClaudeAI 208]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y9ids4/",
+      "Project": "https://www.theguardian.com/technology/2026/nov/30/anthropic-to-announce-it-has-cracked-encryption-designed-to-protect-against-quantum-computers"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-30T19:53:32Z",
+      "Title": "Claude is hiding evidence in my ML research project [r/ClaudeCode 767]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y9hyt6/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-30T19:11:27Z",
+      "Title": "Creator of AI uncensoring tool Heretic, dound dead inside his Indian home. [r/LocalLLaMA 1487]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/",
+      "Project": "https://www.freepressjournal.in/bhopal/41-year-old-german-it-engineer-found-dead-inside-locked-room-in-bhopal-police-probe-circumstances-and-possible-marital-discord"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-30T19:08:42Z",
+      "Title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal. [r/LocalLLaMA 1474]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gsrf/",
+      "Project": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-30T18:21:54Z",
+      "Title": "Qwen4-4B, 27B and 35B-A3B spotted across multiple inference engines. A compilation of everything we know so far. [r/LocalLLaMA 478]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9fk0i/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-30T14:26:24Z",
+      "Title": "Anthropic delays its next AI model by six weeks to make it safer [r/ClaudeAI 890]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y99f6i/",
+      "Project": "https://madrobot.blog/2026/11/30/anthropic-delays-next-model-amodei-pace-frontier/"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-30T09:11:49Z",
+      "Title": "State of AI labs this week [r/ClaudeCode 869]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y93mxa/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-30T08:49:38Z",
+      "Title": "Built a project to check whether coding agents actually follow your repo's rules [r/ChatGPTCoding 3]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y93ae7/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-30T08:08:24Z",
+      "Title": "I wish Claude had a \"this is a terrible idea, and here's why\" mode. [r/ClaudeAI 420]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y92nft/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-30T07:55:25Z",
+      "Title": "Weekly Self Promotion Thread [r/ChatGPTCoding 5]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y92fp4/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-30T06:30:58Z",
+      "Title": "Opus 5.6 is imminent [r/ClaudeCode 625]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y911zs/",
+      "Project": null
+    }
+  ]
+}
