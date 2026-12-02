@@ -1,7 +1,8 @@
 # Read-only Xiaohongshu access for every agent on this machine (keep ASCII).
 # Talks to a local xiaohongshu-mcp server (github.com/xpzouying/xiaohongshu-mcp v2.8.0)
 # and only exposes search / note detail / login check. Publish, comment, like are not wrapped.
-#   pwsh experiments/travel-planner/xhs.ps1 -Start              # start server (headless) if not running
+#   (every query below starts the server on demand if it is not running)
+#   pwsh experiments/travel-planner/xhs.ps1 -Start              # start server (headless) ahead of time
 #   pwsh experiments/travel-planner/xhs.ps1 -Status             # check_login_status
 #   pwsh experiments/travel-planner/xhs.ps1 -Search 'keyword' [-Limit 10]
 #   pwsh experiments/travel-planner/xhs.ps1 -FeedId <id> -XsecToken <token>
@@ -31,11 +32,12 @@ function Get-Token {
 }
 
 function Test-Up {
-    try { $null = Invoke-WebRequest -Uri ($Endpoint -replace '/mcp$', '/health') -TimeoutSec 3; return $true } catch { return $false }
+    try { $null = Invoke-WebRequest -NoProxy -Uri ($Endpoint -replace '/mcp$', '/health') -TimeoutSec 3; return $true } catch { return $false }
 }
 
-if ($Start) {
-    if (Test-Up) { 'already running'; exit 0 }
+function Start-Server {
+    if (Test-Up) { return 'already running' }
+    if (-not (Test-Path (Join-Path $data 'cookies.json'))) { throw "no login yet: run upstream/xhs-mcp/xiaohongshu-login-darwin-arm64 with HOME/COOKIES_PATH as in RESULT.md" }
     if (-not (Test-Path $tokenFile)) {
         $t = -join ((1..32) | ForEach-Object { '{0:x}' -f (Get-Random -Maximum 16) })
         Set-Content -Path $tokenFile -Value $t -NoNewline
@@ -45,17 +47,23 @@ if ($Start) {
     $env:COOKIES_PATH = Join-Path $data 'cookies.json'
     $env:AUTH_TOKEN = Get-Token
     $log = Join-Path $data 'server.log'
-    # perl setsid detaches the server from the caller's process group, so it survives when the agent's shell exits.
-    $p = Start-Process -FilePath '/usr/bin/perl' -ArgumentList '-MPOSIX', '-e', 'POSIX::setsid();exec(@ARGV)', $bin, '-port', '127.0.0.1:18060' `
-        -WorkingDirectory $data -RedirectStandardOutput $log -RedirectStandardError (Join-Path $data 'server.err') -PassThru
+    # xhs-launch.sh redirects to files itself and setsid()s, so the server survives this pwsh exiting.
+    $env:XHS_LOG = $log
+    $env:XHS_ERR = Join-Path $data 'server.err'
+    $p = Start-Process -FilePath '/bin/sh' -ArgumentList (Join-Path $PSScriptRoot 'xhs-launch.sh'), $bin, '-port', '127.0.0.1:18060' `
+        -WorkingDirectory $data -PassThru
     Set-Content -Path (Join-Path $data 'server.pid') -Value $p.Id
-    foreach ($i in 1..60) { if (Test-Up) { "started pid $($p.Id)"; exit 0 }; Start-Sleep -Seconds 1 }
+    foreach ($i in 1..120) { if (Test-Up) { return "started pid $($p.Id)" }; Start-Sleep -Milliseconds 500 }
     throw "server did not come up; see $log"
 }
+
+if ($Start) { Start-Server; exit 0 }
 
 if ($Stop) {
     $pidFile = Join-Path $data 'server.pid'
     if (Test-Path $pidFile) { Stop-Process -Id ([int](Get-Content $pidFile)) -ErrorAction SilentlyContinue; Remove-Item $pidFile }
+    # Also catch a server started outside this script (e.g. by hand).
+    Get-Process -Name 'xiaohongshu-mcp-darwin-arm64' -ErrorAction SilentlyContinue | Stop-Process -ErrorAction SilentlyContinue
     'stopped'; exit 0
 }
 
@@ -67,13 +75,15 @@ function Invoke-Rpc([hashtable]$body, [string]$session) {
     $h = $headers.Clone()
     if ($session) { $h['Mcp-Session-Id'] = $session }
     $json = $body | ConvertTo-Json -Depth 10 -Compress
-    $r = Invoke-WebRequest -Uri $Endpoint -Method Post -Headers $h -ContentType 'application/json' -Body $json -TimeoutSec 180
+    $r = Invoke-WebRequest -NoProxy -Uri $Endpoint -Method Post -Headers $h -ContentType 'application/json' -Body $json -TimeoutSec 180
     $text = [string]$r.Content
     if ($text -match '(?m)^data:') { $text = (($text -split "`n") | Where-Object { $_ -like 'data:*' } | Select-Object -Last 1).Substring(5) }
     [pscustomobject]@{ Session = ($r.Headers['Mcp-Session-Id'] | Select-Object -First 1); Body = $(if ($text.Trim()) { $text | ConvertFrom-Json } else { $null }) }
 }
 
-if (-not (Test-Up)) { throw "xiaohongshu-mcp not running at $Endpoint; run: pwsh $PSCommandPath -Start" }
+# On-demand: start the server if it is not up. It keeps running afterwards where the caller's
+# environment allows (plain terminal, scheduled task); inside Claude Code's Bash tool it dies with the command.
+if (-not (Test-Up)) { [Console]::Error.WriteLine((Start-Server)) }
 $init = Invoke-Rpc @{ jsonrpc = '2.0'; id = 1; method = 'initialize'; params = @{ protocolVersion = '2025-03-26'; capabilities = @{}; clientInfo = @{ name = 'aaa-xhs'; version = '1' } } } $null
 $sid = $init.Session
 $null = Invoke-Rpc @{ jsonrpc = '2.0'; method = 'notifications/initialized' } $sid

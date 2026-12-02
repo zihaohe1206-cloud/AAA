@@ -49,9 +49,11 @@
 - 统一入口 [xhs.ps1](xhs.ps1)（ASCII）：`-Start` 用同样的 HOME/COOKIES_PATH 启动服务，生成随机 `AUTH_TOKEN` 存到 `upstream/xhs-data/auth-token.txt`，只绑 `127.0.0.1:18060`；`-Status`、`-Search`、`-FeedId`/`-XsecToken`、`-Stop`。只封装 `check_login_status`、`search_feeds`、`get_feed_detail`。注意服务本身还开着 `/api/v1` REST 接口，其中有发布、回复、点赞，靠 token 和只绑本机来挡。
 - 实测（Claude）：`-Status` 返回已登录；`-Search '成都三日游 交通'` 返回 20 条带标题、作者、点赞、收藏、xsec_token 的笔记；`-FeedId` 读到了正文（逐日路线和美食店名）。
 - 坑 1：返回里同时有 `nickname` 和 `nickName`，普通 `ConvertFrom-Json` 会报重复键，已改用 `-AsHashtable`。
-- 坑 2：在 Claude Code 的 Bash 工具里，`-Start` 拉起的服务会在命令结束时被一起杀掉，perl setsid 也没用。本会话改用后台任务常驻。普通终端或心跳里是否能常驻，未测。
-- 未测：Codex、agy 能否访问本机 18060（沙箱网络）；cookies 多久过期。
-- 要让三家和心跳随时可用，下一步是做一个 launchd LaunchAgent（写到 `~/Library/LaunchAgents`，在项目外，属于常驻配置，需要用户同意）。
+- 坑 2（已修）：最早用 `Start-Process -RedirectStandardOutput` 起服务，日志管道归 pwsh 所有，pwsh 一退出，服务下次写日志就收到 SIGPIPE 死掉。改成由 [xhs-launch.sh](xhs-launch.sh) 自己重定向到文件，再用 perl `setsid()` 脱离调用方。另外本机有 `HTTP_PROXY=127.0.0.1:1082`，本地请求一律加 `-NoProxy`。
+- 按需启动（用户问「调用时再起」）：任何查询发现服务没起，就自动启动再查；`-Start` 和 `-Stop` 保留。用户终端面板里连调三次 `-Status`：第 1 次冷启动 8.1 s，第 2、3 次复用同一进程，各 5.2 s，进程在命令结束后仍在。热调用的 5 s 主要是服务每次请求都要开一次内置浏览器。
+- Claude Code 的 Bash 工具里：服务在命令结束后进程还在，但下一条命令连不上它的端口（沙箱看起来按命令隔离网络），所以每条命令会各起一个服务，约 9 s。这不影响结果，只是慢一点，也会留下多余进程，可以用 `-Stop` 清掉。
+- 未测：Codex、agy 沙箱里能不能起它、连它；心跳（计划任务）里能不能复用；cookies 多久过期。
+- 按需启动已经够用，不需要 launchd 常驻；只有当三家的沙箱都起不了它时，再考虑常驻（写到项目外，需要用户同意）。
 
 ## 下一步
 
