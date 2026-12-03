@@ -1,6 +1,6 @@
 # 能力与推荐
 
-首轮核对 2026-11-24，最近更新 2026-12-02。磁盘库存可用 `./tools/inventory.ps1` 随时重建，下表追踪已做过取舍的项目。[首轮依据](runs/2026-11-24.md)
+首轮核对 2026-11-24，最近更新 2026-12-03。磁盘库存可用 `./tools/inventory.ps1` 随时重建，下表追踪已做过取舍的项目。[首轮依据](runs/2026-11-24.md)
 
 | 能力 | 当前决定 | 本地状态与理由 | 何时重审 |
 | --- | --- | --- | --- |
@@ -13,6 +13,8 @@
 | 读视频内容 · [read-video](tools/read-video.ps1) | 采用项目脚本 | 2026-11-27 实测：YouTube 有可用字幕直接取（5 秒；指定 `-Lang` 时只试该语言族、人工优先，不指定时依次试人工、`*-orig`、媒体语言），没有可用字幕就用本地 whisper large-v3-turbo 转写（830 秒中文 21 秒，术语常错），`-Frames` 抽帧能看到屏幕上的提示词。B 站媒体 HTTP 567、抖音要 cookie，均未绕过（2026-11-29 复测 yt-dlp 2026.11.23 仍报 `Fresh cookies ... are needed`；Claude 内置浏览器免登录能打开抖音作品页，读到标题、简介和平台 AI 生成的章节要点，页面性能记录（`performance.getEntriesByType('resource')`）里有 zjcdn 的分轨音频地址（含 `media-audio`）；用 PowerShell 带 `Referer: https://www.douyin.com/` 直接下载，无需 cookie，5 分 16 秒得 7.6 MB 完整 AAC，本地 whisper 转写 14 秒，中文基本准确、英文术语常错（cloud ops=Claude Opus）。该地址带签名，会过期，要现开页面现取。尚未写进 read-video.ps1）。Claude 冒烟通过；Codex 沙箱 11-27 修权限后在 5.1 下用 `powershell.exe -File` 冒烟通过，字幕和 CUDA 转写都走通。[实验记录](runs/2026-11-27.md) | 某平台持续失败、转写质量误导结论，或出现同等免登录且更全的方案。 |
 | 读抖音帖子 · [read-douyin](tools/read-douyin.ps1) | 采用项目脚本（2026-11-29） | 用本机 Chrome（无则 Edge）无头打开，agent-browser 0.45.0 驱动（`tools/douyin`，固定版本，`npm ci --prefix tools/douyin` 还原），每帖新建临时配置、用浏览器自己的 User-Agent、不导入 cookie、不登录。取标题、作者、正文、帖子图片地址。实测 9 次：图文、短链各次通过；`/video/` 直链会偶发被跳到精选页，第二次改走 `jingxuan?modal_id=` 后 3/3 通过；5–27 秒/条，5.1 和 7 都能跑。视频画面里的字和音频不在范围（画面用内置浏览器截帧；音频见上一行 read-video 的 11-29 复测）。图片地址带签名会过期。只在 Claude 的 shell 冒烟通过：Codex 和 agy 沙箱里 MSIX pwsh 起不来，Codex 沙箱起不动正常 Chrome，agy 沙箱的 shell 看不到工作目录外的脚本。Codex 曾冒充 Googlebot 拿到抖音给搜索引擎的版本，本项目不采用这条路。[记录](experiments/douyin-hotlist/RESULT.md) | 提取连续失败（抖音改版），或沙箱放开后补测 Codex/agy。 |
 | 读飞书文档 · [feishu-reader](.agents/skills/feishu-reader/SKILL.md) | 采用项目技能 + 脚本 `tools/feishu/`（2026-12-02，用户自带） | 用户在 Mac 桌面上用过后移入本项目，脚本按字节复制。飞书开放平台用户授权（只读权限：文档、知识库、画板、媒体下载），只用 Python 标准库。`feishu_export.py` 从一个链接起按 `--depth` 递归导出 docx 和指向 docx 的知识库节点为 Markdown（表格、高亮块、引用、待办都转写；电子表格、多维表格只记链接）；`obsidian_export.py` 按知识库原层级导出到 Obsidian 仓库，下载图片和画板，站内链接改成双链。桌面上那次运行：递归导出 25 篇；Obsidian 导出 29 页、48 张画板、134 条站内链接，无错误（`obsidian_report.json`）。用户不要保留旧导出，只要流程：桌面带来的 25 篇导出已删，技能让 agent 把导出写到临时目录（仓库公开，`tools/feishu/export/` 也在 .gitignore）。同日 Claude 冒烟：用已存令牌 `--depth 0` 导出 1 页，1.3 秒。Codex、agy 未测。 | 令牌失效、飞书 API 改版，或要导出电子表格、多维表格时。 |
+| 读小红书 · [xhs-reader](.agents/skills/xhs-reader/SKILL.md) | 待试项目技能 + 脚本 `tools/xhs/`（2026-12-03） | 本地只读 xiaohongshu-mcp v2.8.0 服务，用户扫码登录一次，三家共用；查询时按需启动（冷启动约 8 秒）。二进制、内置浏览器、cookies、token 都在 `tools/xhs/{bin,home,data}`，不进 Git。只封装登录检查、搜索、读正文；报错带代码（NETWORK_DOWN、NOT_LOGGED_IN 等）。同日深圳行程里实用：搜 11 次、读 19 篇正文。冒烟：Claude 交互会话和无头 Claude（64 秒）通过；Codex 经 `dispatch.ps1 -Web` 通过（130 秒）。agy、心跳未测。仅 macOS arm64。[记录](experiments/travel-planner/RESULT.md) | cookies 过期、上游大版本更新，或要在 Windows 用时。 |
+| 旅游规划 · [travel-planner](.agents/skills/travel-planner/SKILL.md) | 待试项目技能 + 脚本 `tools/travel/amap.mjs`（2026-12-03） | 流程参考 marco-polo.skill（无许可证，未复制原文，按自己的试跑重写）。高德助手无第三方依赖，节流 0.5 秒并重试 QPS 错误，`legs` 按直线距离自动选步行、公交、驾车。实跑：广州⇄深圳 3 日，查 21 段交通、核 16 家店（2 家同名错店被挡下）。冒烟：Claude 交互、无头 Claude、Codex 都通过 `check` 和 POI 查询。HTML 地图页这一步未做。[记录](experiments/travel-planner/RESULT.md) | 再排一次真实行程后定采用；或要做地图页时。 |
 | B 站公开搜索 · [Agent-Reach](https://github.com/Panniantong/Agent-Reach/tree/8d9ecc1f5521fe7d223cde782aaa4005695e2671) 1.6.1 | 试验件，不整体采用 | Codex 原件实操：B 站搜索和详情免登录可用（yt-dlp 搜索被 412），字幕要登录，音频 567；YouTube 字幕与 read-video 同源。固定副本在 `experiments/agent-reach/`（不进 Git，按提交号恢复）。[实测记录](experiments/agent-reach/RESULT.md) | 需要按关键词找 B 站视频时再用；或上游放开免登录字幕。 |
 | Agent 创作和渲染视频 · [Remotion](https://www.remotion.dev/docs/ai/skills) 4.0.547 | 首选（按需在项目里装） | 2026-11-27 同题实测通过：`create-video --blank --skills` 一条命令带 14 个官方技能；无头 Claude Code 读技能一次写对布局和 2 秒切点；改标题一行，二次渲染 3.5 秒；依赖 654 MB（含无头 Chrome）。技能只装在试验项目 `experiments/video-remotion/film/`，未装进本站加载目录。[实测记录](experiments/video-remotion/RESULT.md) | 要做视频时。已复测：无头 Claude 用 `PowerShell(npx remotion:*)` 规则全程自己改字、渲染、验收（32.6 秒）。 |
 | HTML 创作与 MP4 导出 · [HyperFrames](https://github.com/heygen-com/hyperframes) 0.9.96 | 备选 | Codex 同题实测通过：一个 HTML 用 `data-start`/`data-duration` 表达切点，改标题时画面标题与网页 `<title>` 各改一行，渲染约 8.5 秒；浏览器 284 MB + FFmpeg + 102 MB npm。Codex 沙箱里 Chrome GPU 进程崩溃，靠单进程启动参数才出片；Claude 在普通 shell 复测不加参数、硬件 GPU 出片（CLI 5.9 秒）。[实测记录](experiments/video-hyperframes/RESULT.md) | 需要纯 HTML 工作流时再比。 |
@@ -36,6 +38,8 @@
 | 视频转写 read-video | 采用 | 未测 | 字幕路径应可用；whisper 走 CUDA，Mac 上需改设备；可执行文件按 winget 路径查找，要补 brew 路径。 |
 | 读抖音 read-douyin | 采用 | 不适用 | `tools/douyin` 装的是 win32 原生包，Chrome 路径也只写了 Windows；Mac 上要重新 `npm ci` 并补路径。 |
 | 读飞书 feishu-reader | 未测 | 可用 | 纯 Python 标准库，应能在 Windows 跑，但凭据目录和 `localhost:8765` 回调未在 Windows 试过。2026-12-02 用户在 Mac 上实际导出过。 |
+| 读小红书 xhs-reader | 不适用（未装 Windows 版） | 待试 | 只下载了 darwin-arm64 二进制。Windows 要下 windows-amd64 版并在 `xhs.ps1` 补路径；同一账号两台机器同时登录会互相踢下线。 |
+| 旅游规划 travel-planner | 未测 | 待试 | 高德助手是纯 Node，应能跑；Windows 上 Key 要放环境变量（脚本只在 macOS 回退读 `~/.zshrc`）。依赖 xhs-reader，所以小红书那半目前只有 Mac。 |
 
 ## 技术发现方式
 

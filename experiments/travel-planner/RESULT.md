@@ -46,7 +46,7 @@
 ## 小红书共享服务跑通（2026-12-03，用户选「关在项目里」）
 
 - 登录：`HOME=upstream/xhs-home COOKIES_PATH=upstream/xhs-data/cookies.json xiaohongshu-login-darwin-arm64`。首次运行下载并解压内置浏览器，共 367 MB，全部落在 `upstream/xhs-home/Library/Caches/xiaohongshu-mcp/`；`~/Library/Caches/xiaohongshu-mcp` 不存在，说明确实没有写到项目外。用户扫码后约 8 分钟日志出现「登录成功」，cookies.json 13,757 字节，已 `chmod 600`。
-- 统一入口 [xhs.ps1](xhs.ps1)（ASCII）：`-Start` 用同样的 HOME/COOKIES_PATH 启动服务，生成随机 `AUTH_TOKEN` 存到 `upstream/xhs-data/auth-token.txt`，只绑 `127.0.0.1:18060`；`-Status`、`-Search`、`-FeedId`/`-XsecToken`、`-Stop`。只封装 `check_login_status`、`search_feeds`、`get_feed_detail`。注意服务本身还开着 `/api/v1` REST 接口，其中有发布、回复、点赞，靠 token 和只绑本机来挡。
+- 统一入口 [xhs.ps1](../../tools/xhs/xhs.ps1)（现址）（ASCII）：`-Start` 用同样的 HOME/COOKIES_PATH 启动服务，生成随机 `AUTH_TOKEN` 存到 `upstream/xhs-data/auth-token.txt`，只绑 `127.0.0.1:18060`；`-Status`、`-Search`、`-FeedId`/`-XsecToken`、`-Stop`。只封装 `check_login_status`、`search_feeds`、`get_feed_detail`。注意服务本身还开着 `/api/v1` REST 接口，其中有发布、回复、点赞，靠 token 和只绑本机来挡。
 - 实测（Claude）：`-Status` 返回已登录；`-Search '成都三日游 交通'` 返回 20 条带标题、作者、点赞、收藏、xsec_token 的笔记；`-FeedId` 读到了正文（逐日路线和美食店名）。
 - 坑 1：返回里同时有 `nickname` 和 `nickName`，普通 `ConvertFrom-Json` 会报重复键，已改用 `-AsHashtable`。
 - 坑 2（已修）：最早用 `Start-Process -RedirectStandardOutput` 起服务，日志管道归 pwsh 所有，pwsh 一退出，服务下次写日志就收到 SIGPIPE 死掉。改成由 [xhs-launch.sh](xhs-launch.sh) 自己重定向到文件，再用 perl `setsid()` 脱离调用方。另外本机有 `HTTP_PROXY=127.0.0.1:1082`，本地请求一律加 `-NoProxy`。
@@ -66,7 +66,7 @@
 
 ## 首次真实行程：广州 ⇄ 深圳 3 日（2026-12-03，进行中）
 
-- 产出在 `travel_plan/深圳-3日/`，已加入 .gitignore：这是用户的私人行程，仓库又是公开的。
+- 产出在 `travel_plan/深圳-3日/`（技能化后移到 `trips/深圳-3日/`），已加入 .gitignore：这是用户的私人行程，仓库又是公开的。
 - 按 marco-polo 流程走完了①大交通、②住宿和③景点的候选：小红书搜 4 组、读 8 篇正文，全部顺利；高德取 29 个 POI，查了 30 段公交（3 个住宿参考点 × 10 个目标）。
 - 坑：个人 Key 连续调用会大量返回空（疑似 QPS 限制），29 个 POI 里 21 个查不到。每次请求间隔 0.5 s 并重试 4 次后全部取到。正式排程的脚本要自带这种节流和重试。
 - 待用户：日期、人数、广州出发站、住宿片区（H1 后海 / H2 会展中心）、景点选择。
@@ -94,10 +94,21 @@
 - 小红书笔记的价值主要在「本地人的反向评价」：最火的潮汕牛肉火锅被深圳住了 20 年的人评为一般，蛇口住了 3 年的人给出了糖水店之间的取舍。只按点赞取店会漏掉这些。
 - 结论（对 skill 化）：美食这一步适合固定成「按每天片区各搜一次 → 读正文挑店 → 高德核门店 → 写进当天时段」，并在输出里标出没核到门店的店。
 
+## 做成两个技能（2026-12-03，用户说「开始做技能」）
+
+- **xhs-reader**：`xhs.ps1` 和启动器 `git mv` 到 `tools/xhs/`；二进制、浏览器、登录数据从 `upstream/` 移到 `tools/xhs/{bin,home,data}`（.gitignore）。移动后不用重新登录，`-Status`、`-Search` 照常。新增：`-Login`（让用户自己扫码）、非 macOS 直接报 `UNSUPPORTED_PLATFORM`、查询前先 HEAD 小红书首页，不通报 `NETWORK_DOWN`、把服务返回的 ERR_CONNECTION_* 翻成 `NETWORK_DOWN`，其余错误分 `NOT_LOGGED_IN`/`SERVER_FAILED`。
+- **travel-planner**：不再依赖 amap-lbs-skill，自写 `tools/travel/amap.mjs`（Node 自带 fetch，零依赖）：`check`、`poi`、`walk`、`transit`、`drive`、批量 `pois`/`legs`。每次请求间隔 0.5 秒、QPS 错误重试 5 次；Key 无效、额度用完、连不上分别报 `BAD_KEY`、`QUOTA`、`NETWORK_DOWN`；环境变量没有 Key 时在 macOS 从交互 zsh 读，不打印。复测南头古城→深圳湾：公交 65 分钟（与之前一致），驾车 15 分钟。技能正文按本次试跑用自己的话写（marco-polo 无许可证）。行程产出改放 `trips/`（.gitignore）。
+- 冒烟（同一任务：小红书登录检查 + 搜「广州 早茶」2 条 + 高德 check + 查广州塔）：
+  - Claude 本会话：两个技能都出现在可用技能列表里。
+  - 无头 Claude（`dispatch.ps1 -Agent claude -ClaudeTools Read,Write,Bash`）：low 档首轮通过，64 秒，无错误。
+  - Codex（`dispatch.ps1 -Agent codex -Web`）：第一次被 dispatch 的额度守卫拦下（quota-stop），随后单独跑 `codex-quota.ps1` 读到 5h 70%、周 95%，重试 low 档首轮通过，130 秒，无错误；它记下的第 2 条标题为空（搜索结果里那条笔记没有标题）。第一次 quota-stop 原因没查到，疑似额度读取偶发失败。
+  - agy、心跳：未测。
+- 两个都标「待试」：再排一次真实行程、agy 也冒烟后再定采用。
+
 ## 下一步
 
-拿到 Key 后：先用 `scripts/route-planning.js` 冒烟一段步行和一段公交；再按 marco-polo 流程排一天，抽查 3 段交通耗时与高德 App 是否一致，结论写回本文件。
+下一次真实行程直接用 travel-planner 技能，抽查 3 段交通耗时与高德 App 是否一致；agy 冒烟；需要时做 HTML 地图页（要另申请高德 JSAPI Key）。
 
 ## 清理
 
-`upstream/`（含 node_modules）不进 Git，可删；重建：按上面的提交号克隆，按上面的 URL 下载并核对 SHA-256，再 `npm install`。
+`upstream/`（marco-polo、amap-lbs-skill 含 node_modules、xhs-mcp-src）技能已不再用到，不进 Git，可删；小红书运行文件已移到 `tools/xhs/`，不要删。重建：按上面的提交号克隆，按上面的 URL 下载并核对 SHA-256，再 `npm install`。
