@@ -102,7 +102,10 @@
   - Claude 本会话：两个技能都出现在可用技能列表里。
   - 无头 Claude（`dispatch.ps1 -Agent claude -ClaudeTools Read,Write,Bash`）：low 档首轮通过，64 秒，无错误。
   - Codex（`dispatch.ps1 -Agent codex -Web`）：第一次被 dispatch 的额度守卫拦下（quota-stop），随后单独跑 `codex-quota.ps1` 读到 5h 70%、周 95%，重试 low 档首轮通过，130 秒，无错误；它记下的第 2 条标题为空（搜索结果里那条笔记没有标题）。第一次 quota-stop 原因没查到，疑似额度读取偶发失败。
-  - agy、心跳：未测。
+  - 复测（同日，用户要求）：
+    - agy（`dispatch.ps1 -Agent agy`，固定带 `--sandbox`）：106 秒跑完，四步全失败但如实报错。pwsh 在沙箱里建 XDG 目录失败（exit 70），所以 xhs.ps1 起不来；node 解析 restapi.amap.com 报 ENOTFOUND，说明沙箱无网络，amap.mjs 正确报 `NETWORK_DOWN`。结论：agy 在当前沙箱下用不了这两个技能（两者都要联网），本项目不放宽 agy 的沙箱；要用只能由用户在 agy 设置里给沙箱开网络。
+    - Codex：第二次又被额度守卫拦下，这次复现了。原因：`codex app-server` 向 chatgpt.com 拉用量时偶发失败，返回 `{"error":...}`，`codex-quota.ps1` 却报成「reply has no windows」（单独连跑 3 次失败 2 次）。修法：读到错误回复时最多重试 3 次，间隔 3 秒，都失败才报错并带上真实错误信息，仍然不放行。修后连跑 4 次都成功，`test-dispatch` 12 项全过；Codex 冒烟 100 秒通过，两条标题都有。撤回：`git revert` 本次提交里 `tools/codex-quota.ps1` 的改动。
+  - 心跳：未测。
 - 两个都标「待试」：再排一次真实行程、agy 也冒烟后再定采用。
 
 ## 下一步
