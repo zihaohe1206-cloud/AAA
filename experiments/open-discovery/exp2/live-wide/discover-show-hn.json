@@ -1,0 +1,219 @@
+{
+  "source": "Show HN",
+  "since": "2026-12-01T14:35:00.0000000+00:00",
+  "until": "2026-12-03T14:35:00.0000000+00:00",
+  "fetchedUtc": "2026-12-03T14:38:01.8873650+00:00",
+  "interest": [],
+  "leads": [
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T14:33:24Z",
+      "Title": "Show HN: AG-UI, An open protocol for connecting AI agents to front ends",
+      "Url": "https://news.ycombinator.com/item?id=50746304",
+      "Project": "https://github.com/akshaypalekar15/ag-ui-inspector"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T14:30:00Z",
+      "Title": "Show HN: CloudSlash Horizon – Local-First Infra Graph and FinOps TUI in Go",
+      "Url": "https://news.ycombinator.com/item?id=50746244",
+      "Project": "https://github.com/wearedevilabs/CloudSlash-Core"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T14:25:08Z",
+      "Title": "Show HN: RawTrail, what Claude Code ran on my Mac, as seen by OS",
+      "Url": "https://news.ycombinator.com/item?id=50746166",
+      "Project": "https://github.com/RawTrail/RawTrail"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T14:23:51Z",
+      "Title": "Show HN",
+      "Url": "https://news.ycombinator.com/item?id=50746143",
+      "Project": "https://cheyx.net/how-it-works/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T14:22:26Z",
+      "Title": "Show HN: Find a song's key and tempo locally, nothing uploaded",
+      "Url": "https://news.ycombinator.com/item?id=50746119",
+      "Project": "https://pocketjam.app/key-bpm-finder/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T14:19:21Z",
+      "Title": "Show HN: Pqprobe – test any TLS server for post-quantum key exchange",
+      "Url": "https://news.ycombinator.com/item?id=50746071",
+      "Project": "https://github.com/ArunSiddardha/pqc-probe"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T14:17:12Z",
+      "Title": "Show HN: Locally – a local cloud emulator for Azure and Microsoft Entra",
+      "Url": "https://news.ycombinator.com/item?id=50746036",
+      "Project": "https://locally.build/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T14:16:30Z",
+      "Title": "Show HN: Sprite32 – Open-source diffusion model for 32×32 sprites, from scratch",
+      "Url": "https://news.ycombinator.com/item?id=50746026",
+      "Project": "https://sprite32.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T14:15:12Z",
+      "Title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+      "Url": "https://news.ycombinator.com/item?id=50746009",
+      "Project": "https://github.com/giovantenne/nixorium"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T14:14:23Z",
+      "Title": "Show HN: AI Keyboard",
+      "Url": "https://news.ycombinator.com/item?id=50745995",
+      "Project": "https://www.aikeyboard.in/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T14:12:46Z",
+      "Title": "Show HN: Smart AI Keyboard: Translate",
+      "Url": "https://news.ycombinator.com/item?id=50745968",
+      "Project": "https://play.google.com/store/apps/details?id=smart.ai.keyboard&hl=en_US"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T14:03:54Z",
+      "Title": "Show HN: Cardgine – a tabletop game engine for making online games quickly",
+      "Url": "https://news.ycombinator.com/item?id=50745832",
+      "Project": "https://cardgine.com/how-it-works"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T13:59:54Z",
+      "Title": "Show HN: No-Mo open source Mosyle Detector",
+      "Url": "https://news.ycombinator.com/item?id=50745772",
+      "Project": "https://no-mo.org/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T13:50:53Z",
+      "Title": "Show HN: Modern Tk with iOS/Android/Web/Wayland/X11 Support",
+      "Url": "https://news.ycombinator.com/item?id=50745653",
+      "Project": "https://beetlebug.org/ztk/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T13:41:03Z",
+      "Title": "Show HN: HotTakeChart – 2x2 quadrant chart and client-side WebCodecs MP4 maker",
+      "Url": "https://news.ycombinator.com/item?id=50745498",
+      "Project": "https://hottakechart.com/gallery/en-indie-hackers/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T13:38:21Z",
+      "Title": "Show HN: Mochi runs on-device grammar correction in an iOS keyboard extension",
+      "Url": "https://news.ycombinator.com/item?id=50745461",
+      "Project": "https://apps.apple.com/us/app/grammar-check-keyboard-mochi/id6838114791"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T13:36:26Z",
+      "Title": "Show HN: Stuck Hunt – Rex session cleanup game",
+      "Url": "https://news.ycombinator.com/item?id=50745432",
+      "Project": "https://github.com/dshaw/stuckhunt"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T13:31:32Z",
+      "Title": "Show HN: ProTracker 2 Clone Android Port",
+      "Url": "https://news.ycombinator.com/item?id=50745371",
+      "Project": "https://vegnus.itch.io/protracker-2-clone-port"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T13:30:02Z",
+      "Title": "Show HN: Advent of Networks '26",
+      "Url": "https://news.ycombinator.com/item?id=50745342",
+      "Project": "https://advent-of-networks.pages.dev/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T13:29:40Z",
+      "Title": "Show HN: Pqc-Audit – Audit OpenSSH ML-KEM, TLS 1.3 PQ, and WireGuard PSKs",
+      "Url": "https://news.ycombinator.com/item?id=50745332",
+      "Project": "https://github.com/privatebyte-com/pqc-audit"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T13:26:21Z",
+      "Title": "Show HN: MonkQL – A typed query language LLMs write to scan 13k stocks in 130ms",
+      "Url": "https://news.ycombinator.com/item?id=50745288",
+      "Project": "https://monk.trade/blog/introducing-monkql"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T13:21:02Z",
+      "Title": "Show HN: Faro – an open-source desktop SSH and SFTP client",
+      "Url": "https://news.ycombinator.com/item?id=50745213",
+      "Project": "https://github.com/jhd3197/Faro"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T13:17:17Z",
+      "Title": "Show HN: Nova – coding agents that switch subscriptions when one hits its limit",
+      "Url": "https://news.ycombinator.com/item?id=50745169",
+      "Project": "https://novaagents.com"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T13:12:19Z",
+      "Title": "Show HN: Tiny 330KB ONNX face detector (humans+pets) and zero-GPL raster-to-SVG",
+      "Url": "https://news.ycombinator.com/item?id=50745105",
+      "Project": "https://vectrari.com/oem/playground"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T13:09:53Z",
+      "Title": "Show HN: Ribbonwash – animated mesh gradients from Bézier curves, 19 KB runtime",
+      "Url": "https://news.ycombinator.com/item?id=50745075",
+      "Project": "https://ribbonwash.somestuff.app/app/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T13:08:42Z",
+      "Title": "Show HN: Dispatchmail – Native iOS client and dashboard for Resend",
+      "Url": "https://news.ycombinator.com/item?id=50745061",
+      "Project": "https://apps.apple.com/us/app/dispatchmail-email-dashboard/id6839307909"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T13:02:35Z",
+      "Title": "Show HN: We let our AI chief of staff give our product tour",
+      "Url": "https://news.ycombinator.com/item?id=50744989",
+      "Project": "https://www.youtube.com/watch?v=wNTBftKVHtY"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T12:53:55Z",
+      "Title": "Show HN: Three Rust CLIs for Oracle Cloud's Always Free ARM Server",
+      "Url": "https://news.ycombinator.com/item?id=50744907",
+      "Project": "https://deeplab.tools/blog/oracle-always-free-toolkit/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T12:47:23Z",
+      "Title": "Show HN: SentraShield Security – a free, open-source cybersecurity template",
+      "Url": "https://news.ycombinator.com/item?id=50744830",
+      "Project": "https://alpha.webuilder.me/site/sentrashield-security"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T12:47:08Z",
+      "Title": "Show HN: Even – another opinionated agent workspace",
+      "Url": "https://news.ycombinator.com/item?id=50744825",
+      "Project": "https://even.dev/"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "source": "V2EX",
+  "since": "2026-12-01T14:35:00.0000000+00:00",
+  "until": "2026-12-03T14:35:00.0000000+00:00",
+  "fetchedUtc": "2026-12-03T14:35:36.8289580+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T14:29:36Z",
+      "Title": "把闲置的 iPhone 改成了盯着 Claude Code / Codex 干活的桌宠：看额度、算省钱、手机上批准，开源免费",
+      "Url": "https://www.v2ex.com/t/1262011",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T11:07:23Z",
+      "Title": "既想免费，又说 CLI 命令行麻烦，那你就直接用 MoleClis",
+      "Url": "https://www.v2ex.com/t/1261980",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T10:54:41Z",
+      "Title": "[开源] 智轩（ThinkHome）智能家居倒闭 2 年，逆向了协议写了个纯本地 HA 集成插件",
+      "Url": "https://www.v2ex.com/t/1261978",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T10:18:04Z",
+      "Title": "ChatGPT 说我这是一个好创意，我今天注册了域名，但现在后悔了，有人接盘吗？",
+      "Url": "https://www.v2ex.com/t/1261973",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T09:57:04Z",
+      "Title": "圣诞快到了,分享一个圣诞主题的小游戏, 快来挑战吧!",
+      "Url": "https://www.v2ex.com/t/1261968",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T08:27:23Z",
+      "Title": "蹭了一下 Spotify Wrapped 的热点，做了个寻找音乐双胞胎的网站 AudioTwin",
+      "Url": "https://www.v2ex.com/t/1261939",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T07:45:46Z",
+      "Title": "开源 Weaver：自托管的 Agent 控制面，跑在轻量 Pi runtime 上（求反馈）",
+      "Url": "https://www.v2ex.com/t/1261921",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T07:41:03Z",
+      "Title": "拉了三周本地使用数据：Antigravity 的 5h 和周额度到底砍了多少？",
+      "Url": "https://www.v2ex.com/t/1261917",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T07:25:46Z",
+      "Title": "独立开发了一款文字修仙自走棋小游戏《万道棋局》，终于上线了，欢迎大家试玩",
+      "Url": "https://www.v2ex.com/t/1261908",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T07:24:02Z",
+      "Title": "[开源自荐] Peek：原生 Swift 写的免费 macOS 菜单栏工具，系统监控、磁盘占用分析、还能截图标注、系统 tab 切换增强",
+      "Url": "https://www.v2ex.com/t/1261905",
+      "Project": null
+    }
+  ]
+}

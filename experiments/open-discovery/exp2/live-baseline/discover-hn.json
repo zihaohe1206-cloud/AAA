@@ -1,0 +1,179 @@
+{
+  "source": "HN",
+  "since": "2026-12-01T14:35:00.0000000+00:00",
+  "until": "2026-12-03T14:35:00.0000000+00:00",
+  "fetchedUtc": "2026-12-03T14:36:20.9664450+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T11:15:34Z",
+      "Title": "Why Slack needed a different retrieval approach when building AI assistant [4]",
+      "Url": "https://news.ycombinator.com/item?id=50743994",
+      "Project": "https://deepsense.ai/blog/from-classic-rag-to-agentic-rag-how-retrieval-architectures-evolve-in-production/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T11:00:14Z",
+      "Title": "Show HN: Cactorial, a Mac app that lets your AI agent make updatable tutorials [3]",
+      "Url": "https://news.ycombinator.com/item?id=50743848",
+      "Project": "https://cactorial.com/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T22:22:50Z",
+      "Title": "Show HN: AgentKit – Sandboxing AI agents with Linux namespaces [3]",
+      "Url": "https://news.ycombinator.com/item?id=50737296",
+      "Project": "https://github.com/Zivora-Logic-Ventures/agentkit-cli"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T20:16:27Z",
+      "Title": "Show HN: Cubicle – A pixel-art office where AI agents work on your repo [3]",
+      "Url": "https://news.ycombinator.com/item?id=50735356",
+      "Project": "https://github.com/JustVugg/cubicle"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T19:08:54Z",
+      "Title": "Meta's Muse Charm will cost $299 as company tests if consumers want AI hardware [3]",
+      "Url": "https://news.ycombinator.com/item?id=50734161",
+      "Project": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T18:36:13Z",
+      "Title": "Apple's FileMaker Pro Gaining Support for AI Coding Agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50733497",
+      "Project": "https://www.macrumors.com/2026/12/02/filemaker-pro-ai-coding-agents/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T18:12:40Z",
+      "Title": "Show HN: Pump Up – Build agentic workflows to grow your startup [19]",
+      "Url": "https://news.ycombinator.com/item?id=50733032",
+      "Project": "https://pumpup.com"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T18:03:35Z",
+      "Title": "Show HN: Resident – another Local LLM app (that tries not to suck) [3]",
+      "Url": "https://news.ycombinator.com/item?id=50732905",
+      "Project": "https://getresident.app"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T14:55:22Z",
+      "Title": "Show HN: Ippon – run decision models on Mac GPUs and Neural Accelerators [3]",
+      "Url": "https://news.ycombinator.com/item?id=50729761",
+      "Project": "https://github.com/sqwishai/ippon/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T13:49:26Z",
+      "Title": "AWS Greenlight: Using automated reasoning to verify AI agent safety policies [6]",
+      "Url": "https://news.ycombinator.com/item?id=50728995",
+      "Project": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T09:40:37Z",
+      "Title": "Who Used A.I. Agents to Shop over Black Friday? Hardly Anyone [5]",
+      "Url": "https://news.ycombinator.com/item?id=50727081",
+      "Project": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T04:47:02Z",
+      "Title": "AWS presents a new way to rein in rogue agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50725134",
+      "Project": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T04:39:06Z",
+      "Title": "Guardrails Between Agents: Enforcing Rules in a Simulated Society of AI Agents [4]",
+      "Url": "https://news.ycombinator.com/item?id=50725085",
+      "Project": "https://arxiv.org/abs/2611.35642"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T01:49:45Z",
+      "Title": "Ask HN: Why is coding \"solved\", but AI hasn't conquered the software world yet? [5]",
+      "Url": "https://news.ycombinator.com/item?id=50723971",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T00:06:23Z",
+      "Title": "HarnessBoard: A living tracker of AI coding agent and model prices [3]",
+      "Url": "https://news.ycombinator.com/item?id=50723077",
+      "Project": "https://harnessboard.dev/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T22:38:36Z",
+      "Title": "Show HN: Dial AI Coding Agent [4]",
+      "Url": "https://news.ycombinator.com/item?id=50722072",
+      "Project": "https://dial.rootatlas.dev/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T22:09:50Z",
+      "Title": "Empathy – This is a skill that helps AI agents talk to humans [4]",
+      "Url": "https://news.ycombinator.com/item?id=50721740",
+      "Project": "https://github.com/danielroe/empathy"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T20:57:22Z",
+      "Title": "Google's plan to turn Search into a 'personal knowledge agent' [6]",
+      "Url": "https://news.ycombinator.com/item?id=50720923",
+      "Project": "https://www.businessinsider.com/google-search-ai-personal-knowledge-agent-vision-2026-11"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T19:43:03Z",
+      "Title": "Harness optimization for AI agents in Strands Evals [3]",
+      "Url": "https://news.ycombinator.com/item?id=50719985",
+      "Project": "https://strandsagents.com/blog/introducing-harness-optimization-strands-evals/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T19:14:00Z",
+      "Title": "Muse Charm: Meta's $299 AI agent pendant [3]",
+      "Url": "https://news.ycombinator.com/item?id=50719588",
+      "Project": "https://www.meta.com/ca/muse-charm/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T18:43:04Z",
+      "Title": "Show HN: Sandprobe – what can a hijacked AI agent reach from its sandbox? [10]",
+      "Url": "https://news.ycombinator.com/item?id=50719147",
+      "Project": "https://github.com/summationai/sandprobe"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T18:21:08Z",
+      "Title": "AWS Greenlight creates proven rules and boundaries that agents can't work around [8]",
+      "Url": "https://news.ycombinator.com/item?id=50718823",
+      "Project": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T18:18:37Z",
+      "Title": "Nvidia and AWS Bring Vera Rubin to General Availability on Amazon EC2 [3]",
+      "Url": "https://news.ycombinator.com/item?id=50718781",
+      "Project": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-01T18:12:45Z",
+      "Title": "One: Let AI agents use your apps without handing over credentials [4]",
+      "Url": "https://news.ycombinator.com/item?id=50718707",
+      "Project": "https://www.withone.ai/blog/introducing-one-trust-layer-for-ai-agents"
+    }
+  ]
+}

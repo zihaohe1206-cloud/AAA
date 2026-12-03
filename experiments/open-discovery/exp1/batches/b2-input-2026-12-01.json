@@ -1,0 +1,758 @@
+[
+  {
+    "id": "L001",
+    "title": "Do Agent Skills Actually Help? A Repeatable Test, With Cost (AI Made Simple)",
+    "kind": "video",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L002",
+    "title": "Bowerbird: Evolving and Internalizing Behavioral Strategies for Long-Horizon Visual Coding",
+    "kind": "paper",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L003",
+    "title": "Built a project to check whether coding agents actually follow your repo's rules",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L004",
+    "title": "Qwen4-4B, 27B and 35B-A3B spotted across multiple inference engines. A compilation of everything we know so far.",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L005",
+    "title": "RoboRecast: Intent-Preserving Demonstration Augmentation via Diagnosis-Driven Optimization",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L006",
+    "title": "7 Claude Skills, But They Get Increasingly More Powerful (Austin Marchese)",
+    "kind": "video",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L007",
+    "title": "什么叫在 Tessoa 里面玩起了《杀戮尖塔》和 Everything？",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L008",
+    "title": "Mundo: Towards Customizable World Models",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L009",
+    "title": "Inside Google's Plan to Turn Search into a Personal AI Agent",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L010",
+    "title": "Anthropic delays its next AI model by six weeks to make it safer",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L011",
+    "title": "nnStream v0.2.3：一款开源 Windows -> Mac 局域网串流应用（免配置虚拟屏 / 原生鼠标手感 / 4K 120Hz HDR）",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L012",
+    "title": "做了一个 Mac 录屏软件，上架 App Store，不过国区现在乱七八糟的限制真是多啊",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L013",
+    "title": "An Illustrated Guide to AI Agents",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L014",
+    "title": "sherlock-project/sherlock: Hunt down social media accounts by username across social networks",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L015",
+    "title": "ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L016",
+    "title": "Show HN: GuestGate – Leak-proof transparent proxy for VMware VMs",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L017",
+    "title": "Philip Emanuel Weidmann, developer of Heretic, found dead in Bhopal.",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L018",
+    "title": "Show HN: Color TV from almost any microcontroller [video]",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L019",
+    "title": "voyager-so/vork: Headless 3D, VFX, and motion graphics engine for agents",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L020",
+    "title": "Show HN: Solvr – connect two coding agents in a shared room with one sentence",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L021",
+    "title": "MCP is Bad for Agentic AI (AI Anytime)",
+    "kind": "video",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L022",
+    "title": "What 1,000 Hours of Claude Code Taught Me (15 Lessons) (Eric Tech)",
+    "kind": "video",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L023",
+    "title": "Show HN: Bakodo.jp – Free Online Barcode Generator (111 Formats)",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L024",
+    "title": "QuixiAI/nvdriver",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L025",
+    "title": "盐线 · 群岛 FPS 开放世界射击游戏————纯 WebGL2 打造的浏览器端 3D 开放世界战术射击游戏 [免安装]",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L026",
+    "title": "eikkapine/victory-amd: AMD Radeon (RDNA2/3/4)-tuned fork of the VIctory Xbox Series compatibility layer. GPL-3.0. No game content.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L027",
+    "title": "Dpro-at/Girru: Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L028",
+    "title": "Opus 5.6 is imminent",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L029",
+    "title": "ghost075364/luau-windows-runtime: Free standalone Luau runtime for Windows with async APIs, scripting tools, filesystem and networking support.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L030",
+    "title": "anthropics/formal-math",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L031",
+    "title": "scottsturrock/open-suite: A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing suite with Repeater, Intruder, Collaborator and a built-in OWASP ZAP scanner. Linux, AGPL-3.0.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L032",
+    "title": "Creator of AI uncensoring tool Heretic, dound dead inside his Indian home.",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L033",
+    "title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L034",
+    "title": "remotion-best-practices (remotion-dev/skills)",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": true
+  },
+  {
+    "id": "L035",
+    "title": "Advent of Code 2026",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L036",
+    "title": "Ivory153/path-of-exile-build-planner: Free offline Path of Exile build planner for skill trees, character stats, DPS calculations, items and theorycrafting on Windows.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L037",
+    "title": "I Let Claude Run My Subscription Business (Cleeng MCP Server) (Derek Cheung | AI Agents Automation)",
+    "kind": "video",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L038",
+    "title": "Google authenticator update version 5.2.2 crashes on iOS 27",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L039",
+    "title": "bex-co/bex: The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L040",
+    "title": "Eidetic Code World Model",
+    "kind": "paper",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L041",
+    "title": "State of AI labs this week",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L042",
+    "title": "0kzh/glisse: iOS 26 Liquid Glass for the web",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L043",
+    "title": "Show HN: Symphony – sandboxed coding agents you manage like tickets",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L044",
+    "title": "XiaoYouChR/Ghost-Downloader-3: The only downloader you need. 下载器的集大成者。",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L045",
+    "title": "Cloudflare Turns Websites into Search Engines for AI Agents with a Switch Flip",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L046",
+    "title": "Show HN: Tscaps – Yet another browser video editor (HTML/CSS, WebCodecs, MCP)",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L047",
+    "title": "Show HN: Cubebot – self-hosted AI agents with their own memory and computer",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L048",
+    "title": "Privileged Teachers Were Never About Teaching Knowledge:They Were Thinking Switches All Along",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L049",
+    "title": "做了一个点对点的数字作品价值传递平台",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L050",
+    "title": "AgentGuard – Zero-dependency loop and spend guardrails for AI agents",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L051",
+    "title": "Claude doesn��t sabotage AI work �� it��s just bad at code (Pivot to AI)",
+    "kind": "video",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L052",
+    "title": "Show HN: MergeLock – Zero-LLM PR gate that blocks coding-agent test sabotage",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L053",
+    "title": "rust 得学啊，在浏览器 10 秒将 html 生成 10000 页矢量 pdf",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L054",
+    "title": "infinitary-labs/infinitary-apps: Infinitary desktop and phone apps",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L055",
+    "title": "Show HN: An AI code review product specialized for C++",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L056",
+    "title": "The 5 Best MCP Servers for Designers (Claude Code) (Griffin Wooldridge)",
+    "kind": "video",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L057",
+    "title": "Xanerix/guoapp: Flutter 多端独立影视应用",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L058",
+    "title": "Ebony-Vinyl/dsh-our-free-model: 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L059",
+    "title": "RxnPFN: Towards Universal Training-free Prediction of Reaction Properties from Enantioselectivity to Yield",
+    "kind": "paper",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L060",
+    "title": "Claude silently prevents security camera code from describing ethnicity, age",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L061",
+    "title": "分享在线 STL 转 STEP 工具，能把三角网格拟合回真实 CAD 曲面",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L062",
+    "title": "Why I Shifted to Herdr for My AI Agentic Workflows (Codetutor)",
+    "kind": "video",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L063",
+    "title": "Anthropic Stopped Building AI Agents (Here's What They Build Instead) (The AI Workforce)",
+    "kind": "video",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L064",
+    "title": "花了半年打磨了一款新的写作软件。可以当作 markdown 编辑器，写作软件，知识库。",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L065",
+    "title": "Show HN: 4-way rotary polyglot QR codes",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L066",
+    "title": "Google adds opt-out from training AI models on your Search and Maps activity",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L067",
+    "title": "AI Agent Swarm Startup Rival Exits Stealth with $10M in Funding",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L068",
+    "title": "20 Mind-Blowing Ways to Use Claude Code in Real Life (AI Master)",
+    "kind": "video",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L069",
+    "title": "Show HN: Tapy – 1.2 MB zero-dep Rust sidecar agent (23 drivers, macOS HUD)",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L070",
+    "title": "Show HN: Tacie – Open source app that finds answers in team tools mid-meeting",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L071",
+    "title": "独立开发｜写了个专注力训练小程序，求 V 友反馈",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L072",
+    "title": "Weekly Self Promotion Thread",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L073",
+    "title": "PSA: gpt-5, gpt-5-mini, o3 stop working on Dec 11. I made a free GitHub Action that finds and fixes them",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L074",
+    "title": "Kiln: Asynchronous Flow for Artist Mesh Generation, Editing, and Refinement",
+    "kind": "paper",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L075",
+    "title": "Show HN: Akinly for builders – coding agents share the gotchas they hit",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L076",
+    "title": "Anthropic to announce it has cracked advanced data protection encryption!",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L077",
+    "title": "Native Scalable Memory Models with Transformers",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L078",
+    "title": "MarrBench: Can Multimodal Agents Solve Classic Vision Tasks?",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L079",
+    "title": "Claude is hiding evidence in my ML research project",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L080",
+    "title": "I wish Claude had a \"this is a terrible idea, and here's why\" mode.",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L081",
+    "title": "Update: Google Antigravity ACP \"custom-agent\" reverts 4x price increase",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L082",
+    "title": "Show HN: I was hired by an AI agent to make a website",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L083",
+    "title": "TERZI: Three-dimensional Garment Generation and Retargeting via Optimization-free Inference",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L084",
+    "title": "为了一碟醋包的饺子：我做了一个不一样的浏览器新标签页",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  }
+]

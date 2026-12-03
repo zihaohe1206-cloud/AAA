@@ -1,0 +1,351 @@
+{
+  "top12_a": [
+    {
+      "Key": "gh:alphacrack/devtoli",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:31:58Z",
+      "Title": "Show HN: Devtoli – one front desk for Claude Code agents across all my repos",
+      "Url": "https://news.ycombinator.com/item?id=50714770",
+      "Project": "https://github.com/alphacrack/devtoli",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 6
+    },
+    {
+      "Key": "gh:getrunbase/gtm-skills",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:01:33Z",
+      "Title": "Show HN: GTM Skills – open-source go-to-market skills for Claude Code",
+      "Url": "https://news.ycombinator.com/item?id=50714430",
+      "Project": "https://github.com/getrunbase/gtm-skills",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 6
+    },
+    {
+      "Key": "gh:dpro-at/girru",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "Dpro-at/Girru: Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required. [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/314367",
+      "Project": "https://github.com/Dpro-at/Girru",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:ebony-vinyl/dsh-our-free-model",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "Ebony-Vinyl/dsh-our-free-model: 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap. [+40507 stars this month]",
+      "Url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "Project": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:bex-co/bex",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "bex-co/bex: The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users. [Trendshift #5]",
+      "Url": "https://trendshift.io/repositories/123197",
+      "Project": "https://github.com/bex-co/bex",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:privatebyte-com/mcp",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:08:04Z",
+      "Title": "Show HN: PrivateByte MCP – Cloud infrastructure management for AI agents",
+      "Url": "https://news.ycombinator.com/item?id=50714503",
+      "Project": "https://github.com/privatebyte-com/mcp",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:dhruvil-codes/airgap",
+      "Known": false,
+      "TimeUtc": "2026-12-01T10:26:13Z",
+      "Title": "Show HN: Airgap, run coding agents in disposable microVMs (Rust/MCP)",
+      "Url": "https://news.ycombinator.com/item?id=50713090",
+      "Project": "https://github.com/dhruvil-codes/airgap",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:grfdsasdvef/awesome-ai-agent-infrastructure",
+      "Known": false,
+      "TimeUtc": "2026-12-01T08:16:25Z",
+      "Title": "Show HN: AI Agent Infrastructure and Memory Compaction Specifications",
+      "Url": "https://news.ycombinator.com/item?id=50712127",
+      "Project": "https://github.com/grfdsasdvef/awesome-ai-agent-infrastructure",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:tigerless-labs/autoharness",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "tigerless-labs/autoharness: Building the self-learning layer next-gen agents will ship with, learning skills from real work. [Trendshift #7]",
+      "Url": "https://trendshift.io/repositories/68941",
+      "Project": "https://github.com/tigerless-labs/autoharness",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "gh:cathrynlavery/diagram-design",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "cathrynlavery/diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. [+893 stars today]",
+      "Url": "https://github.com/cathrynlavery/diagram-design",
+      "Project": "https://github.com/cathrynlavery/diagram-design",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "gh:ai-agenticlife/canary",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:01:49Z",
+      "Title": "Giving an LLM agent 15 tools instead of 3 didn't degrade it (120 runs) [3]",
+      "Url": "https://news.ycombinator.com/item?id=50714432",
+      "Project": "https://github.com/ai-agenticlife/canary",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "draftmux.raine.dev",
+      "Known": false,
+      "TimeUtc": "2026-12-01T11:29:50Z",
+      "Title": "Show HN: A GUI for polishing the text your coding agent writes [58]",
+      "Url": "https://news.ycombinator.com/item?id=50713581",
+      "Project": "https://draftmux.raine.dev/",
+      "Sources": [
+        "HN",
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    }
+  ],
+  "top12_b1": [
+    {
+      "Key": "gh:alphacrack/devtoli",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:31:58Z",
+      "Title": "Show HN: Devtoli – one front desk for Claude Code agents across all my repos",
+      "Url": "https://news.ycombinator.com/item?id=50714770",
+      "Project": "https://github.com/alphacrack/devtoli",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 6
+    },
+    {
+      "Key": "gh:getrunbase/gtm-skills",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:01:33Z",
+      "Title": "Show HN: GTM Skills – open-source go-to-market skills for Claude Code",
+      "Url": "https://news.ycombinator.com/item?id=50714430",
+      "Project": "https://github.com/getrunbase/gtm-skills",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 6
+    },
+    {
+      "Key": "gh:dpro-at/girru",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "Dpro-at/Girru: Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required. [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/314367",
+      "Project": "https://github.com/Dpro-at/Girru",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:ebony-vinyl/dsh-our-free-model",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "Ebony-Vinyl/dsh-our-free-model: 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap. [+40507 stars this month]",
+      "Url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "Project": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "theelandor.github.io/posts/open-source",
+      "Known": false,
+      "TimeUtc": "2026-12-01T11:27:57Z",
+      "Title": "Agentic Coding Killed Open Source [5]",
+      "Url": "https://news.ycombinator.com/item?id=50713558",
+      "Project": "https://theelandor.github.io/posts/open-source/",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "notesupreme.com/blog/note-taking-app-mcp-servers",
+      "Known": false,
+      "TimeUtc": "2026-12-01T10:46:40Z",
+      "Title": "What note-taking app has the best MCP [3]",
+      "Url": "https://news.ycombinator.com/item?id=50713235",
+      "Project": "https://notesupreme.com/blog/note-taking-app-mcp-servers",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 3
+    },
+    {
+      "Key": "reddit:1ya2y9l",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:11:57Z",
+      "Title": "Why multi-step coding agents bleed 90% of their prompt cache—and the open-source PyPI proxy I built to fix it in <2ms [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ya2y9l/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": 2
+    },
+    {
+      "Key": "reddit:1ya2q33",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:01:37Z",
+      "Title": "Can using ChatGPT for coding reveal I used it? [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ya2q33/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": 2
+    },
+    {
+      "Key": "reddit:1ya10vg",
+      "Known": false,
+      "TimeUtc": "2026-12-01T11:31:37Z",
+      "Title": "I'm deliberately removing LLM calls from automated code review [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ya10vg/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": 2
+    },
+    {
+      "Key": "reddit:1y9yz3z",
+      "Known": false,
+      "TimeUtc": "2026-12-01T09:28:20Z",
+      "Title": "I spent 24 months on 2 products where every call said \"game changer\" but nobody bought, fixed it with Claude Code (not even joking) [r/ClaudeAI 6]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y9yz3z/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": 2
+    },
+    {
+      "Key": "gh:bex-co/bex",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:38:02Z",
+      "Title": "bex-co/bex: The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users. [Trendshift #5]",
+      "Url": "https://trendshift.io/repositories/123197",
+      "Project": "https://github.com/bex-co/bex",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:privatebyte-com/mcp",
+      "Known": false,
+      "TimeUtc": "2026-12-01T13:08:04Z",
+      "Title": "Show HN: PrivateByte MCP – Cloud infrastructure management for AI agents",
+      "Url": "https://news.ycombinator.com/item?id=50714503",
+      "Project": "https://github.com/privatebyte-com/mcp",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    }
+  ],
+  "gold": [
+    {
+      "gid": "G05",
+      "cat": "experience",
+      "key": "gh:ai-agenticlife/canary",
+      "rank_a": 11,
+      "score_a": 4,
+      "in_a": true,
+      "in_b1": false,
+      "title": "Giving an LLM agent 15 tools instead of 3 didn't degrade it (120 runs) [3]"
+    },
+    {
+      "gid": "G06",
+      "cat": "official",
+      "key": "reddit:1y9tx4d",
+      "rank_a": 33,
+      "score_a": 1,
+      "in_a": false,
+      "in_b1": false,
+      "title": "Use of the official agy CLI from Claude Code is now explicitly allowed [r/ClaudeCode 94]"
+    },
+    {
+      "gid": "G07",
+      "cat": "experience",
+      "key": "reddit:1ya2y9l",
+      "rank_a": 17,
+      "score_a": 2,
+      "in_a": false,
+      "in_b1": true,
+      "title": "Why multi-step coding agents bleed 90% of their prompt cache—and the open-source PyPI prox"
+    }
+  ]
+}

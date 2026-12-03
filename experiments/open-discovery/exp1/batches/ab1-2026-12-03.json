@@ -1,0 +1,390 @@
+{
+  "top12_a": [
+    {
+      "Key": "gh:luka0x12/lyra",
+      "Known": false,
+      "TimeUtc": "2026-12-02T21:30:41Z",
+      "Title": "Show HN: I trained a 326M language model from scratch on one RTX 3060 Ti [3]",
+      "Url": "https://news.ycombinator.com/item?id=50736541",
+      "Project": "https://github.com/luka0x12/Lyra",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 6
+    },
+    {
+      "Key": "gh:kevrojo/dulus",
+      "Known": false,
+      "TimeUtc": "2026-12-03T08:31:35Z",
+      "Title": "KevRojo/Dulus: Dulus Ai — Agentic AI, 100% cache hit rate, Dulus is made to save you money [Gui, Web, Cli, Telegram, 2,000 MCP, 100K Skills . LiteLLM (100+ providers), local models via Ollama, /lang in 34 languages, Mesa Redonda, I create the first utility coin that can be used 100% as AI quota or Fuel, is called $Dulus [Trendshift #2]",
+      "Url": "https://trendshift.io/repositories/28401",
+      "Project": "https://github.com/KevRojo/Dulus",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:ebony-vinyl/dsh-our-free-model",
+      "Known": false,
+      "TimeUtc": "2026-12-03T08:31:35Z",
+      "Title": "Ebony-Vinyl/dsh-our-free-model: 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap. [+38831 stars this month]",
+      "Url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "Project": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:n8n-io/nod",
+      "Known": false,
+      "TimeUtc": "2026-12-03T08:31:35Z",
+      "Title": "n8n-io/nod: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. [+2709 stars this week]",
+      "Url": "https://github.com/n8n-io/nod",
+      "Project": "https://github.com/n8n-io/nod",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:xbox/cli",
+      "Known": false,
+      "TimeUtc": "2026-12-03T08:31:35Z",
+      "Title": "xbox/cli: Build, release, and operate XBOX games from your terminal, scripts, and AI agents. [Trendshift #25]",
+      "Url": "https://trendshift.io/repositories/394056",
+      "Project": "https://github.com/xbox/cli",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:zhouxiaoka/autoclip",
+      "Known": false,
+      "TimeUtc": "2026-12-03T08:31:35Z",
+      "Title": "zhouxiaoka/autoclip: AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 [+790 stars today]",
+      "Url": "https://github.com/zhouxiaoka/autoclip",
+      "Project": "https://github.com/zhouxiaoka/autoclip",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:billion-token-one-task/deepgraph",
+      "Known": false,
+      "TimeUtc": "2026-12-03T07:11:02Z",
+      "Title": "billion-token-one-task/Deepgraph: Token-scale scientific discovery engine — autonomous hypothesis generation, experiment execution, and knowledge graph synthesis [Trendshift #24]",
+      "Url": "https://trendshift.io/repositories/308497",
+      "Project": "https://github.com/billion-token-one-task/Deepgraph",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:nayan-kunwar/lekhan-pdf-skill",
+      "Known": false,
+      "TimeUtc": "2026-12-03T06:57:34Z",
+      "Title": "Show HN: Lekhan – an agent skill that makes print-ready PDFs",
+      "Url": "https://news.ycombinator.com/item?id=50741778",
+      "Project": "https://github.com/nayan-kunwar/lekhan-pdf-skill",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "yesman.drake.dev",
+      "Known": false,
+      "TimeUtc": "2026-12-03T01:50:53Z",
+      "Title": "Show HN: I automated saying yes to Claude Code [5]",
+      "Url": "https://news.ycombinator.com/item?id=50739577",
+      "Project": "https://yesman.drake.dev/",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:abhineet-pandey/akshauhini",
+      "Known": false,
+      "TimeUtc": "2026-12-03T01:23:55Z",
+      "Title": "Show HN: Akshauhini – Watch your AI agents work and see why they fail",
+      "Url": "https://news.ycombinator.com/item?id=50739332",
+      "Project": "https://github.com/abhineet-pandey/Akshauhini",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:abhishekray07/agentic-coding-workflows",
+      "Known": false,
+      "TimeUtc": "2026-12-03T00:36:05Z",
+      "Title": "Show HN: A curated list of agentic coding workflows",
+      "Url": "https://news.ycombinator.com/item?id=50738925",
+      "Project": "https://github.com/abhishekray07/agentic-coding-workflows/tree/main",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "paper:2612.03065",
+      "Known": false,
+      "TimeUtc": "2026-12-03T00:00:00Z",
+      "Title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+      "Url": "https://huggingface.co/papers/2612.03065",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    }
+  ],
+  "top12_b1": [
+    {
+      "Key": "gh:luka0x12/lyra",
+      "Known": false,
+      "TimeUtc": "2026-12-02T21:30:41Z",
+      "Title": "Show HN: I trained a 326M language model from scratch on one RTX 3060 Ti [3]",
+      "Url": "https://news.ycombinator.com/item?id=50736541",
+      "Project": "https://github.com/luka0x12/Lyra",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 6
+    },
+    {
+      "Key": "gh:kevrojo/dulus",
+      "Known": false,
+      "TimeUtc": "2026-12-03T08:31:35Z",
+      "Title": "KevRojo/Dulus: Dulus Ai — Agentic AI, 100% cache hit rate, Dulus is made to save you money [Gui, Web, Cli, Telegram, 2,000 MCP, 100K Skills . LiteLLM (100+ providers), local models via Ollama, /lang in 34 languages, Mesa Redonda, I create the first utility coin that can be used 100% as AI quota or Fuel, is called $Dulus [Trendshift #2]",
+      "Url": "https://trendshift.io/repositories/28401",
+      "Project": "https://github.com/KevRojo/Dulus",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:ebony-vinyl/dsh-our-free-model",
+      "Known": false,
+      "TimeUtc": "2026-12-03T08:31:35Z",
+      "Title": "Ebony-Vinyl/dsh-our-free-model: 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap. [+38831 stars this month]",
+      "Url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "Project": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:n8n-io/nod",
+      "Known": false,
+      "TimeUtc": "2026-12-03T08:31:35Z",
+      "Title": "n8n-io/nod: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. [+2709 stars this week]",
+      "Url": "https://github.com/n8n-io/nod",
+      "Project": "https://github.com/n8n-io/nod",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "yesman.drake.dev",
+      "Known": false,
+      "TimeUtc": "2026-12-03T01:50:53Z",
+      "Title": "Show HN: I automated saying yes to Claude Code [5]",
+      "Url": "https://news.ycombinator.com/item?id=50739577",
+      "Project": "https://yesman.drake.dev/",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "paper:2612.03065",
+      "Known": false,
+      "TimeUtc": "2026-12-03T00:00:00Z",
+      "Title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+      "Url": "https://huggingface.co/papers/2612.03065",
+      "Project": null,
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:opendcai/gamefactory-3a",
+      "Known": false,
+      "TimeUtc": "2026-12-03T00:00:00Z",
+      "Title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+      "Url": "https://huggingface.co/papers/2612.01413",
+      "Project": "https://github.com/OpenDCAI/GameFactory-3A",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "codefloe.com/yeikoff/pipiti",
+      "Known": false,
+      "TimeUtc": "2026-12-02T18:42:39Z",
+      "Title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane [6]",
+      "Url": "https://news.ycombinator.com/item?id=50733633",
+      "Project": "https://codefloe.com/yeikoff/pipiti",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "pumpup.com",
+      "Known": false,
+      "TimeUtc": "2026-12-02T18:12:40Z",
+      "Title": "Show HN: Pump Up – Build agentic workflows to grow your startup [18]",
+      "Url": "https://news.ycombinator.com/item?id=50733032",
+      "Project": "https://pumpup.com",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "research.sideofmydesk.com/edition-2",
+      "Known": false,
+      "TimeUtc": "2026-12-02T13:40:02Z",
+      "Title": "Three Claude Code multi-agent tools vs. one plain session on Web-Bench [4]",
+      "Url": "https://news.ycombinator.com/item?id=50728900",
+      "Project": "https://research.sideofmydesk.com/edition-2/",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "strata-lang.dev",
+      "Known": false,
+      "TimeUtc": "2026-12-02T11:42:18Z",
+      "Title": "Show HN: Strata, a Proved Language for Agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50727862",
+      "Project": "https://strata-lang.dev/",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "jikol1906.github.io/Synergex",
+      "Known": false,
+      "TimeUtc": "2026-12-01T14:07:01Z",
+      "Title": "Inspired by my last idea of creating a marketing website that slowly becomes more and more creepy. I told Claude to, for comedic purposes, generate a marketing website full of clichés and marketing buzzwords with ridiculously exaggerated animations. I present to you: Synergex [r/ClaudeAI 1101]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ya46wz/",
+      "Project": "https://jikol1906.github.io/Synergex/",
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    }
+  ],
+  "gold": [
+    {
+      "gid": "G08",
+      "cat": "experience",
+      "key": "v2ex.com/t/1261917",
+      "rank_a": 78,
+      "score_a": 1,
+      "in_a": false,
+      "in_b1": false,
+      "title": "拉了三周本地使用数据：Antigravity 的 5h 和周额度到底砍了多少？"
+    },
+    {
+      "gid": "G09",
+      "cat": "experience",
+      "key": "reddit:1ybhmvf",
+      "rank_a": 68,
+      "score_a": 2,
+      "in_a": false,
+      "in_b1": false,
+      "title": "I measured cost per finished coding task instead of per token. Cheap models still won, but"
+    },
+    {
+      "gid": "G10",
+      "cat": "experience",
+      "key": "research.sideofmydesk.com/edition-2",
+      "rank_a": 53,
+      "score_a": 4,
+      "in_a": false,
+      "in_b1": true,
+      "title": "Three Claude Code multi-agent tools vs. one plain session on Web-Bench [4]"
+    },
+    {
+      "gid": "G11",
+      "cat": "official",
+      "key": "salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
+      "rank_a": 62,
+      "score_a": 3,
+      "in_a": false,
+      "in_b1": false,
+      "title": "A common flaw in MCP server authentication may allow account takeovers [3]"
+    },
+    {
+      "gid": "G12",
+      "cat": "tool",
+      "key": "gh:google-labs-code/stitch-skills",
+      "rank_a": 18,
+      "score_a": 4,
+      "in_a": false,
+      "in_b1": false,
+      "title": "google-labs-code/stitch-skills: A library of Agent Skills designed to work with the Stitch"
+    },
+    {
+      "gid": "G13",
+      "cat": "tool",
+      "key": "v2ex.com/t/1261834",
+      "rank_a": 83,
+      "score_a": 1,
+      "in_a": false,
+      "in_b1": false,
+      "title": "Linger：我们做了一个比 Grok Bot 还好用的本地个人 Agent，已开源（附早鸟福利）"
+    },
+    {
+      "gid": "G14",
+      "cat": "tool",
+      "key": "codefloe.com/yeikoff/pipiti",
+      "rank_a": 51,
+      "score_a": 4,
+      "in_a": false,
+      "in_b1": true,
+      "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane [6]"
+    }
+  ]
+}

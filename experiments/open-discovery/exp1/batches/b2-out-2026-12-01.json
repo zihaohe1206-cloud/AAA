@@ -1,0 +1,308 @@
+{
+  "picked": [
+    {
+      "id": "L019",
+      "track": "tool",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "vork"
+      ],
+      "why": "Headless 3D, VFX, and motion graphics engine built for agents",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:voyager-so/vork",
+        "Known": false,
+        "TimeUtc": "2026-12-01T03:28:57Z",
+        "Title": "voyager-so/vork: Headless 3D, VFX, and motion graphics engine for agents [Trendshift #4]",
+        "Url": "https://trendshift.io/repositories/341545",
+        "Project": "https://github.com/voyager-so/vork",
+        "Sources": [
+          "Trendshift"
+        ],
+        "Feedback": 0,
+        "Score": 4
+      }
+    },
+    {
+      "id": "L030",
+      "track": "tool",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "Anthropic",
+        "formal-math"
+      ],
+      "why": "Official Anthropic open-source repository for formal mathematics",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:anthropics/formal-math",
+        "Known": false,
+        "TimeUtc": "2026-12-01T03:28:57Z",
+        "Title": "anthropics/formal-math [Trendshift #6]",
+        "Url": "https://trendshift.io/repositories/128256",
+        "Project": "https://github.com/anthropics/formal-math",
+        "Sources": [
+          "Trendshift"
+        ],
+        "Feedback": 0,
+        "Score": 0
+      }
+    },
+    {
+      "id": "L039",
+      "track": "tool",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "bex"
+      ],
+      "why": "Open-source self-hosted PaaS treating AI agents as first-class users",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:bex-co/bex",
+        "Known": false,
+        "TimeUtc": "2026-12-01T03:28:57Z",
+        "Title": "bex-co/bex: The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users. [Trendshift #1]",
+        "Url": "https://trendshift.io/repositories/123197",
+        "Project": "https://github.com/bex-co/bex",
+        "Sources": [
+          "Trendshift"
+        ],
+        "Feedback": 0,
+        "Score": 5
+      }
+    },
+    {
+      "id": "L075",
+      "track": "tool",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "Akinly"
+      ],
+      "why": "Shared knowledge base where coding agents exchange gotchas",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "akinly.ai/builders",
+        "Known": false,
+        "TimeUtc": "2026-12-01T02:09:14Z",
+        "Title": "Show HN: Akinly for builders – coding agents share the gotchas they hit",
+        "Url": "https://news.ycombinator.com/item?id=50709858",
+        "Project": "https://akinly.ai/builders",
+        "Sources": [
+          "Show HN"
+        ],
+        "Feedback": 0,
+        "Score": 4
+      }
+    },
+    {
+      "id": "L033",
+      "track": "research",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "Skill-Venus"
+      ],
+      "why": "Research paper with code on agent-oriented skill search",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:inclusionai/skill-venus",
+        "Known": false,
+        "TimeUtc": "2026-12-01T00:00:00Z",
+        "Title": "Skill-Venus: Towards Agent-Oriented Skill Search",
+        "Url": "https://huggingface.co/papers/2611.38132",
+        "Project": "https://github.com/inclusionAI/Skill-Venus",
+        "Sources": [
+          "HF Daily Papers"
+        ],
+        "Feedback": 0,
+        "Score": 4
+      }
+    },
+    {
+      "id": "L040",
+      "track": "research",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "Eidetic Code World Model"
+      ],
+      "why": "Research paper on code world models for coding agents",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "paper:2611.28878",
+        "Known": false,
+        "TimeUtc": "2026-12-01T00:00:00Z",
+        "Title": "Eidetic Code World Model",
+        "Url": "https://huggingface.co/papers/2611.28878",
+        "Project": null,
+        "Sources": [
+          "HF Daily Papers"
+        ],
+        "Feedback": 0,
+        "Score": 4
+      }
+    },
+    {
+      "id": "L004",
+      "track": "official",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "Qwen4"
+      ],
+      "why": "Upcoming Qwen4 model variants spotted across multiple inference engines",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "reddit:1y9fk0i",
+        "Known": false,
+        "TimeUtc": "2026-11-30T18:21:54Z",
+        "Title": "Qwen4-4B, 27B and 35B-A3B spotted across multiple inference engines. A compilation of everything we know so far. [r/LocalLLaMA 478]",
+        "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9fk0i/",
+        "Project": null,
+        "Sources": [
+          "Reddit"
+        ],
+        "Feedback": 0,
+        "Score": 2
+      }
+    },
+    {
+      "id": "L045",
+      "track": "official",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "Cloudflare"
+      ],
+      "why": "Cloudflare feature turning websites into search engines for AI agents",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "techstrong.ai/building-with-ai/cloudflare-turns-websites-into-search-engines-for-ai-agents-with-a-flip-of-a-switch",
+        "Known": false,
+        "TimeUtc": "2026-11-30T17:18:56Z",
+        "Title": "Cloudflare Turns Websites into Search Engines for AI Agents with a Switch Flip [3]",
+        "Url": "https://news.ycombinator.com/item?id=50702729",
+        "Project": "https://techstrong.ai/building-with-ai/cloudflare-turns-websites-into-search-engines-for-ai-agents-with-a-flip-of-a-switch/",
+        "Sources": [
+          "HN"
+        ],
+        "Feedback": 0,
+        "Score": 3
+      }
+    },
+    {
+      "id": "L060",
+      "track": "experience",
+      "score": 2,
+      "novel": false,
+      "entities": [
+        "Claude"
+      ],
+      "why": "First-hand report of Claude silently censoring security camera code",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "twitter.com/anorthwall/status/2127113022972088758",
+        "Known": false,
+        "TimeUtc": "2026-12-01T03:16:40Z",
+        "Title": "Claude silently prevents security camera code from describing ethnicity, age [4]",
+        "Url": "https://news.ycombinator.com/item?id=50710315",
+        "Project": "https://twitter.com/anorthwall/status/2127113022972088758",
+        "Sources": [
+          "HN"
+        ],
+        "Feedback": 0,
+        "Score": 0
+      }
+    },
+    {
+      "id": "L073",
+      "track": "official",
+      "score": 2,
+      "novel": false,
+      "entities": [
+        "OpenAI",
+        "gpt-5",
+        "o3"
+      ],
+      "why": "OpenAI Dec 11 model deprecation notice with migration GitHub Action",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:talmatalon/apifix",
+        "Known": false,
+        "TimeUtc": "2026-12-01T00:21:35Z",
+        "Title": "PSA: gpt-5, gpt-5-mini, o3 stop working on Dec 11. I made a free GitHub Action that finds and fixes them [r/ChatGPTCoding 1]",
+        "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y9omk7/",
+        "Project": "https://github.com/TalMatalon/apifix",
+        "Sources": [
+          "Reddit"
+        ],
+        "Feedback": 0,
+        "Score": 5
+      }
+    },
+    {
+      "id": "L020",
+      "track": "tool",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "Solvr"
+      ],
+      "why": "Multi-agent tool connecting two coding agents in a shared room",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "solvr.dev/connect",
+        "Known": false,
+        "TimeUtc": "2026-12-01T01:08:17Z",
+        "Title": "Show HN: Solvr – connect two coding agents in a shared room with one sentence",
+        "Url": "https://news.ycombinator.com/item?id=50709361",
+        "Project": "https://solvr.dev/connect",
+        "Sources": [
+          "Show HN"
+        ],
+        "Feedback": 0,
+        "Score": 4
+      }
+    },
+    {
+      "id": "L077",
+      "track": "research",
+      "score": 2,
+      "novel": true,
+      "entities": [],
+      "why": "Research paper with code on native scalable memory in Transformers",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:hustvl/met",
+        "Known": false,
+        "TimeUtc": "2026-12-01T00:00:00Z",
+        "Title": "Native Scalable Memory Models with Transformers",
+        "Url": "https://huggingface.co/papers/2611.37432",
+        "Project": "https://github.com/hustvl/MeT",
+        "Sources": [
+          "HF Daily Papers"
+        ],
+        "Feedback": 0,
+        "Score": 4
+      }
+    }
+  ],
+  "valid_count": 84,
+  "input_count": 84,
+  "seconds": 74.74
+}

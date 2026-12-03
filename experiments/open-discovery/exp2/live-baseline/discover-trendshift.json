@@ -1,0 +1,179 @@
+{
+  "source": "Trendshift",
+  "since": "2026-12-01T14:35:00.0000000+00:00",
+  "until": "2026-12-03T14:35:00.0000000+00:00",
+  "fetchedUtc": "2026-12-03T14:37:39.1850400+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server [Trendshift #1]",
+      "Url": "https://trendshift.io/repositories/394093",
+      "Project": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "dmtrKovalenko/fframes: programmatic video rendering framework that is actually fast [Trendshift #2]",
+      "Url": "https://trendshift.io/repositories/266160",
+      "Project": "https://github.com/dmtrKovalenko/fframes"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "mxhm11cr/WSM: Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. [Trendshift #3]",
+      "Url": "https://trendshift.io/repositories/392740",
+      "Project": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "KevRojo/Dulus: Dulus Ai — Agentic AI, 100% cache hit rate, Dulus is made to save you money [Gui, Web, Cli, Telegram, 2,000 MCP, 100K Skills . LiteLLM (100+ providers), local models via Ollama, /lang in 34 languages, Mesa Redonda, I create the first utility coin that can be used 100% as AI quota or Fuel, is called $Dulus [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/28401",
+      "Project": "https://github.com/KevRojo/Dulus"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "microsoft/FreeHand [Trendshift #5]",
+      "Url": "https://trendshift.io/repositories/392718",
+      "Project": "https://github.com/microsoft/FreeHand"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "laravel/go: Laravel Go is a full-stack web framework for ambitious applications. [Trendshift #6]",
+      "Url": "https://trendshift.io/repositories/393905",
+      "Project": "https://github.com/laravel/go"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "janestreet/agent_skills: Agent skills [Trendshift #7]",
+      "Url": "https://trendshift.io/repositories/340099",
+      "Project": "https://github.com/janestreet/agent_skills"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "VoltAgent/awesome-design-md: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. [Trendshift #8]",
+      "Url": "https://trendshift.io/repositories/25016",
+      "Project": "https://github.com/VoltAgent/awesome-design-md"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. [Trendshift #9]",
+      "Url": "https://trendshift.io/repositories/26256",
+      "Project": "https://github.com/stablyai/orca"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "isaac-btw/AmericasLauncher: A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in. [Trendshift #10]",
+      "Url": "https://trendshift.io/repositories/380102",
+      "Project": "https://github.com/isaac-btw/AmericasLauncher"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "Nutlope/hallmark: Anti-AI-slop design skill for Claude Code, Cursor, and Codex. [Trendshift #11]",
+      "Url": "https://trendshift.io/repositories/33587",
+      "Project": "https://github.com/Nutlope/hallmark"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "margbug01/MyDouyin: 开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client [Trendshift #12]",
+      "Url": "https://trendshift.io/repositories/381502",
+      "Project": "https://github.com/margbug01/MyDouyin"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "l0ng-ai/openidea: The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages. [Trendshift #13]",
+      "Url": "https://trendshift.io/repositories/316988",
+      "Project": "https://github.com/l0ng-ai/openidea"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "Edge0-AI/Edge0: Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows. [Trendshift #14]",
+      "Url": "https://trendshift.io/repositories/225605",
+      "Project": "https://github.com/Edge0-AI/Edge0"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "dickwu/apple-design-skill: Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex. [Trendshift #15]",
+      "Url": "https://trendshift.io/repositories/226806",
+      "Project": "https://github.com/dickwu/apple-design-skill"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "VUILabsAI/Luna-Translator: Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API. [Trendshift #16]",
+      "Url": "https://trendshift.io/repositories/379533",
+      "Project": "https://github.com/VUILabsAI/Luna-Translator"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "Futureppo/fuck_baidunetdisk: 去你妈的限速，百度网盘不限速下载！ [Trendshift #17]",
+      "Url": "https://trendshift.io/repositories/392561",
+      "Project": "https://github.com/Futureppo/fuck_baidunetdisk"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "tyr0nsur/Darner: Darner: an emulator for Xbox Series X|S games on Windows PCs. Unofficial mirror synced hourly. Please report issues and submit PRs to the official repository. [Trendshift #18]",
+      "Url": "https://trendshift.io/repositories/393147",
+      "Project": "https://github.com/tyr0nsur/Darner"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "ossu/computer-science: 🎓 Path to a free self-taught education in Computer Science! [Trendshift #19]",
+      "Url": "https://trendshift.io/repositories/1009",
+      "Project": "https://github.com/ossu/computer-science"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "firecrawl/firecrawl: Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. [Trendshift #20]",
+      "Url": "https://trendshift.io/repositories/14644",
+      "Project": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "Hut-hzf/ung220z-tool: ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。 [Trendshift #21]",
+      "Url": "https://trendshift.io/repositories/372498",
+      "Project": "https://github.com/Hut-hzf/ung220z-tool"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "XiaoYouChR/Ghost-Downloader-3: The only downloader you need. 下载器的集大成者。 [Trendshift #22]",
+      "Url": "https://trendshift.io/repositories/13847",
+      "Project": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "AIP-PUB/ACPs-community: 本项目作为智能体互联生态的一部分，由北京邮电大学牵头，依托中国电子技术标准化研究院开发，于2025年发布第一版。 [Trendshift #23]",
+      "Url": "https://trendshift.io/repositories/377741",
+      "Project": "https://github.com/AIP-PUB/ACPs-community"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-03T14:34:59Z",
+      "Title": "baidu/Unlimited-SVG: Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything [Trendshift #24]",
+      "Url": "https://trendshift.io/repositories/390540",
+      "Project": "https://github.com/baidu/Unlimited-SVG"
+    }
+  ]
+}

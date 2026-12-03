@@ -1,0 +1,89 @@
+{
+  "source": "Feeds",
+  "since": "2026-12-01T14:35:00.0000000+00:00",
+  "until": "2026-12-03T14:35:00.0000000+00:00",
+  "fetchedUtc": "2026-12-03T14:37:59.2145280+00:00",
+  "leads": [
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-03T05:06:41Z",
+      "Title": "[Simon Willison Weblog] Quoting Matthew Prince",
+      "Url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "Project": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "Snippet": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Clou...",
+      "Engagement": "kind=eng_blog"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-02T23:59:03Z",
+      "Title": "[Simon Willison Weblog] Datasette Charts: Datasette Advent Day 2",
+      "Url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "Project": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "Snippet": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualizati...",
+      "Engagement": "kind=eng_blog"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-02T20:09:05Z",
+      "Title": "[Simon Willison Weblog] datasette 1.0a47",
+      "Url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "Project": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "Snippet": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content...",
+      "Engagement": "kind=eng_blog"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-01T23:59:01Z",
+      "Title": "[Simon Willison Weblog] Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "Url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "Project": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "Snippet": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Da...",
+      "Engagement": "kind=eng_blog"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-01T23:08:10Z",
+      "Title": "[Simon Willison Weblog] datasette 1.0a46",
+      "Url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "Project": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "Snippet": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the botto...",
+      "Engagement": "kind=eng_blog"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-01T21:53:09Z",
+      "Title": "[Simon Willison Weblog] ty 1.0",
+      "Url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "Project": "https://simonwillison.net/2026/Dec/1/ty/",
+      "Snippet": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It ha...",
+      "Engagement": "kind=eng_blog"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-01T20:48:54Z",
+      "Title": "[Simon Willison Weblog] AT Protocol: The Spaces Public Beta is Now Live",
+      "Url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "Project": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "Snippet": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands th...",
+      "Engagement": "kind=eng_blog"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-01T16:10:18Z",
+      "Title": "[Simon Willison Weblog] Quoting Josh Dunsterville",
+      "Url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "Project": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "Snippet": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
+      "Engagement": "kind=eng_blog"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-02T00:00:00Z",
+      "Title": "[Anthropic News (Mirror)] Joint statement on transition to post-quantum cryptography",
+      "Url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "Project": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "Snippet": "Joint statement on transition to post-quantum cryptography",
+      "Engagement": "kind=official_blog"
+    }
+  ]
+}

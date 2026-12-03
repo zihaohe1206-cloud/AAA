@@ -1,0 +1,186 @@
+{
+  "source": "HN",
+  "since": "2026-12-01T13:38:02.2969540+00:00",
+  "until": "2026-12-03T08:31:35.4780960+00:00",
+  "fetchedUtc": "2026-12-03T08:32:47.6618530+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T08:10:43Z",
+      "Title": "A common flaw in MCP server authentication may allow account takeovers [3]",
+      "Url": "https://news.ycombinator.com/item?id=50742411",
+      "Project": "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T04:48:30Z",
+      "Title": "Building z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA [8]",
+      "Url": "https://news.ycombinator.com/item?id=50740863",
+      "Project": "https://nand2mario.github.io/posts/2026/z86/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T04:04:18Z",
+      "Title": "Top Republican alleges larger Nvidia China scandal [5]",
+      "Url": "https://news.ycombinator.com/item?id=50740600",
+      "Project": "https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T03:12:53Z",
+      "Title": "Use H.264 to decide which tokens of video diffusion condition can skip [4]",
+      "Url": "https://news.ycombinator.com/item?id=50740236",
+      "Project": "https://github.com/Kiteretsu77/CodecOPSD"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T02:52:19Z",
+      "Title": "Google delaying to share Android kernel code under GPLv2 [10]",
+      "Url": "https://news.ycombinator.com/item?id=50740092",
+      "Project": "https://grapheneos.social/@GrapheneOS/117718998797502202"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T01:50:53Z",
+      "Title": "Show HN: I automated saying yes to Claude Code [5]",
+      "Url": "https://news.ycombinator.com/item?id=50739577",
+      "Project": "https://yesman.drake.dev/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T22:22:50Z",
+      "Title": "Show HN: AgentKit – Sandboxing AI agents with Linux namespaces [3]",
+      "Url": "https://news.ycombinator.com/item?id=50737296",
+      "Project": "https://github.com/Zivora-Logic-Ventures/agentkit-cli"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T21:49:43Z",
+      "Title": "New map of the Milky Way reveals billions of stars in unprecedented detail [3]",
+      "Url": "https://news.ycombinator.com/item?id=50736817",
+      "Project": "https://www.msn.com/en-us/science/astronomy/ar-AA2iJeL8"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T21:30:41Z",
+      "Title": "Show HN: I trained a 326M language model from scratch on one RTX 3060 Ti [3]",
+      "Url": "https://news.ycombinator.com/item?id=50736541",
+      "Project": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T21:26:00Z",
+      "Title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth [736]",
+      "Url": "https://news.ycombinator.com/item?id=50736464",
+      "Project": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T20:54:24Z",
+      "Title": "Show HN: My Claude searched Gaia's DR4 blind and matched its black-hole picks [3]",
+      "Url": "https://news.ycombinator.com/item?id=50736008",
+      "Project": "https://claude.ai/artifact/RAKy5sXP9HeKv79A45XRfY"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T20:16:27Z",
+      "Title": "Show HN: Cubicle – A pixel-art office where AI agents work on your repo [3]",
+      "Url": "https://news.ycombinator.com/item?id=50735356",
+      "Project": "https://github.com/JustVugg/cubicle"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T19:26:07Z",
+      "Title": "Ask HN: Should kids today learn programming or jump to directing agents [31]",
+      "Url": "https://news.ycombinator.com/item?id=50734479",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T18:42:39Z",
+      "Title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane [6]",
+      "Url": "https://news.ycombinator.com/item?id=50733633",
+      "Project": "https://codefloe.com/yeikoff/pipiti"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T18:36:13Z",
+      "Title": "Apple's FileMaker Pro Gaining Support for AI Coding Agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50733497",
+      "Project": "https://www.macrumors.com/2026/12/02/filemaker-pro-ai-coding-agents/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T18:12:40Z",
+      "Title": "Show HN: Pump Up – Build agentic workflows to grow your startup [18]",
+      "Url": "https://news.ycombinator.com/item?id=50733032",
+      "Project": "https://pumpup.com"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T15:12:34Z",
+      "Title": "A Breadth-First Search for Industry Problems Worth Solving (Retail Edition) [4]",
+      "Url": "https://news.ycombinator.com/item?id=50730078",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T13:49:26Z",
+      "Title": "AWS Greenlight: Using automated reasoning to verify AI agent safety policies [6]",
+      "Url": "https://news.ycombinator.com/item?id=50728995",
+      "Project": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T13:41:42Z",
+      "Title": "Friends don't let friends build search on object stores [25]",
+      "Url": "https://news.ycombinator.com/item?id=50728913",
+      "Project": "https://www.unum.cloud/blog/usearch-v3-for-cpus-gpus-ssds"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T13:40:02Z",
+      "Title": "Three Claude Code multi-agent tools vs. one plain session on Web-Bench [4]",
+      "Url": "https://news.ycombinator.com/item?id=50728900",
+      "Project": "https://research.sideofmydesk.com/edition-2/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T11:42:18Z",
+      "Title": "Show HN: Strata, a Proved Language for Agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50727862",
+      "Project": "https://strata-lang.dev/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T10:07:30Z",
+      "Title": "The local-first safety and cost layer for your autonomous agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50727241",
+      "Project": "https://github.com/aisona-lab/tucana-code"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T09:40:37Z",
+      "Title": "Who Used A.I. Agents to Shop over Black Friday? Hardly Anyone [5]",
+      "Url": "https://news.ycombinator.com/item?id=50727081",
+      "Project": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T09:14:30Z",
+      "Title": "Neckbeard – New coding/review agent with some fun tricks [3]",
+      "Url": "https://news.ycombinator.com/item?id=50726909",
+      "Project": "https://neckbeard.tech/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T20:52:01Z",
+      "Title": "Gaia unveils two-billion-star map of our galaxy and beyond [7]",
+      "Url": "https://news.ycombinator.com/item?id=50735973",
+      "Project": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond"
+    }
+  ]
+}

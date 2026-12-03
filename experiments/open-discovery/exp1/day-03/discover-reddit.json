@@ -1,0 +1,193 @@
+{
+  "source": "Reddit",
+  "since": "2026-12-01T13:38:02.2969540+00:00",
+  "until": "2026-12-03T08:31:35.4780960+00:00",
+  "fetchedUtc": "2026-12-03T08:33:47.2829900+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-03T02:00:55Z",
+      "Title": "I measured cost per finished coding task instead of per token. Cheap models still won, but not the way I expected [r/ChatGPTCoding 5]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ybhmvf/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-02T20:14:47Z",
+      "Title": "🚨 BREAKING: An internal Claude model at Anthropic solved the 1930sInvariant Subspace Problem on Hilbert space I2, constructing a counterexample operator formalized inLean 4. [r/ClaudeAI 1095]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yb9bwo/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-02T19:54:25Z",
+      "Title": "Evaluating coding agents from merged PRs: leaks, picky tests, and noise [r/ChatGPTCoding 7]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yb8s9x/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-02T17:13:12Z",
+      "Title": "GLM 5.5 incoming? [r/LocalLLaMA 530]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yb4d32/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-02T16:06:40Z",
+      "Title": "Claude code can't read reddit, so i built an MCP that passes bot checks, without a browser (~200MB peak RAM) [r/ClaudeCode 976]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yb2j3z/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-02T16:02:58Z",
+      "Title": "Thrilled to announce a successful exit from my Anthropic position - long-term investing was always my strategy. [r/ClaudeCode 562]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yb2fi6/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-02T14:00:45Z",
+      "Title": "\"Context Window\" [r/ClaudeCode 356]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yazaxg/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-02T12:25:08Z",
+      "Title": "Claude diagnosed a problem with my car from a 2 minute sound recording. [r/ClaudeAI 1267]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yax9xv/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-02T09:10:36Z",
+      "Title": "Has anyone actually built something with Claude that now earns them a nice bit of extra cash every month? [r/ClaudeAI 559]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yatz7v/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-02T09:00:49Z",
+      "Title": "I trained a 1.51M parameter Transformer from scratch inside Ring-0 TempleOS V5.03 in pure HolyC (1,241 tok/s), plus a live browser TempleOS VM & SFT trainer [r/LocalLLaMA 678]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yatthf/",
+      "Project": "https://veriepicc.github.io/Elijah/"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-02T06:25:30Z",
+      "Title": "My Claude message history accidentally mapped my sleep cycle [r/ClaudeAI 1556]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yarahn/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T22:52:38Z",
+      "Title": "uh... an LLM just figured out how to get my attention [r/ClaudeCode 293]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yahsb4/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T22:51:47Z",
+      "Title": "uh... Codex just figured out how to get my attention [r/ChatGPTCoding 24]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yahrny/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T21:34:33Z",
+      "Title": "Flip it back [r/ClaudeCode 553]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yafwak/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T21:05:41Z",
+      "Title": "Amazon Ergo Uncensored [r/LocalLLaMA 1019]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaf5kk/",
+      "Project": "https://huggingface.co/OpenUncensored/Ergo-Uncensored"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T20:18:44Z",
+      "Title": "Favorite AI developer tool combinations for coding workflows right now? [r/ChatGPTCoding 5]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yady9k/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T19:50:51Z",
+      "Title": "How do you handle understanding and reviewing AI-written code, both in new stacks and familiar ones? [r/ChatGPTCoding 20]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yad7f3/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T18:47:03Z",
+      "Title": "Never seen the contrast so extreme [r/LocalLLaMA 792]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yabilu/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T17:51:38Z",
+      "Title": "Introducing Amazon Ergo [r/LocalLLaMA 1154]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaa0d8/",
+      "Project": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T17:31:25Z",
+      "Title": "If you're doing game dev, I highly suggest you try this [r/ClaudeCode 253]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ya9h30/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T15:17:38Z",
+      "Title": "Tibo's global reset is around 4pm pst on 1 dec, which is 8am sgt on 2 dec [r/ChatGPTCoding 5]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ya5xjt/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T15:10:16Z",
+      "Title": "BEN3: State of the Art MIT Background Removal Model [r/LocalLLaMA 1087]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ya5r2v/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T14:29:44Z",
+      "Title": "I haven't lost a single Stripe dispute since I started using Claude Code [r/ClaudeAI 754]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ya4qt0/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T14:07:01Z",
+      "Title": "Inspired by my last idea of creating a marketing website that slowly becomes more and more creepy. I told Claude to, for comedic purposes, generate a marketing website full of clichés and marketing buzzwords with ridiculously exaggerated animations. I present to you: Synergex [r/ClaudeAI 1101]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ya46wz/",
+      "Project": "https://jikol1906.github.io/Synergex/"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-01T19:35:30Z",
+      "Title": "Claude or GPT or Gemini atm? [r/ChatGPTCoding 3]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yactj0/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-12-02T22:46:15Z",
+      "Title": "Data point: Moderna says it doesn't trust cloud and is going local [r/LocalLLaMA 487]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybd6vd/",
+      "Project": null
+    }
+  ]
+}

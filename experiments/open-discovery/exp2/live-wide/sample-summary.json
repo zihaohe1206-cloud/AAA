@@ -1,0 +1,18 @@
+{
+  "since": "2026-12-01T14:35:00.0000000+00:00",
+  "until": "2026-12-03T14:35:00.0000000+00:00",
+  "fetchedUtc": "2026-12-03T14:39:09.0896900+00:00",
+  "interest": [],
+  "succeeded": [
+    "Show HN"
+  ],
+  "partial": [
+    "HF Daily Papers",
+    "GitHub Trending"
+  ],
+  "failed": [
+    "Trendshift"
+  ],
+  "targeted": true,
+  "complete": false
+}

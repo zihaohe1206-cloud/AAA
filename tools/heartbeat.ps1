@@ -688,9 +688,18 @@ try {
                 # P1-11: shared checkpoint from runs/last-sample.json + recursive complete runs/**/discover-hn.json (excluding today).
                 $last = Get-LastSampleCheckpoint $runDir
                 $since = if ($last) { [DateTimeOffset] $last.until } else { $Now.AddDays(-1) }
+                # Cap lookback at 5 days so prolonged partial failures never exceed YouTube's 7-day filter limit and permanently freeze checkpoints.
+                if (($Now - $since).TotalDays -gt 5) { $since = $Now.AddDays(-5) }
                 $interest = if ($last -and $last.interest) { @($last.interest) } else { @('agent', 'skill', 'claude', 'codex', 'mcp') }
-                Invoke-Tool 'discover.ps1' @{ Since = $since; Until = $Now; Interest = $interest; HNStories = $true; Reddit = $true; YouTube = $true; GitHubTrending = $true; SkillsTrending = $true; Trendshift = $true; OutDir = $runDir }
+                Remove-Item -LiteralPath (Join-Path $runDir 'triaged.json') -Force -ErrorAction SilentlyContinue
+                Invoke-Tool 'discover.ps1' @{ Since = $since; Until = $Now; Interest = $interest; HNStories = $true; HNBroad = $true; Lobsters = $true; Feeds = $true; V2EXWide = $true; RedditWide = $true; YouTube = $true; GitHubTrending = $true; SkillsTrending = $true; Trendshift = $true; OutDir = $runDir }
                 Invoke-Tool 'merge-leads.ps1' @{ Dir = $runDir }
+                if (Test-Path -LiteralPath (Join-Path $Root 'tools/triage-leads.ps1') -PathType Leaf) {
+                    $triageArgs = @{ Dir = $runDir; TimeoutSec = 120 }
+                    if ($Agent) { $triageArgs.Agent = $Agent }
+                    try { Invoke-Tool 'triage-leads.ps1' $triageArgs }
+                    catch { Write-Warning "triage-leads.ps1 failed, daily will fall back to merged.json: $($_.Exception.Message)" }
+                }
                 $job.since = Format-Utc $since; $job.until = Format-Utc $Now
                 $ranSample = $true
                 $sampleFiles = @(Get-Dirty | Where-Object { ($beforeSample -notcontains $_) -and (($_ -replace '\\', '/') -like "runs/$date/*") })

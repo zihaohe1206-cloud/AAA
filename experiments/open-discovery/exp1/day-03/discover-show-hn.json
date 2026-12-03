@@ -1,0 +1,214 @@
+{
+  "source": "Show HN",
+  "since": "2026-12-01T13:38:02.2969540+00:00",
+  "until": "2026-12-03T08:31:35.4780960+00:00",
+  "fetchedUtc": "2026-12-03T08:31:42.1759370+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T08:16:28Z",
+      "Title": "Show HN: Production eBPF and XDP Tracing Toolkit for Linux Kernel Performance",
+      "Url": "https://news.ycombinator.com/item?id=50742460",
+      "Project": "https://github.com/grfdsasdvef/awesome-ebpf-linux-tracing"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T08:07:51Z",
+      "Title": "Show HN: misa77 – zstd but with up to 3x faster decompression",
+      "Url": "https://news.ycombinator.com/item?id=50742379",
+      "Project": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T08:00:59Z",
+      "Title": "Show HN: Screen Size Comparison – Will two monitors fit on my desk?",
+      "Url": "https://news.ycombinator.com/item?id=50742319",
+      "Project": "https://screensizecomparison.org/tools/monitor-desk-layout/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T07:57:58Z",
+      "Title": "Show HN: Free Short Interest API",
+      "Url": "https://news.ycombinator.com/item?id=50742291",
+      "Project": "https://www.quotelinks.com/api/short-interest/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T07:22:28Z",
+      "Title": "Show HN: Advent Calendar filled by your friends",
+      "Url": "https://news.ycombinator.com/item?id=50742004",
+      "Project": "https://adventcalendars.io/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T06:59:36Z",
+      "Title": "Show HN: A free advent calendar your friends fill with notes",
+      "Url": "https://news.ycombinator.com/item?id=50741794",
+      "Project": "https://adventmyfriend.org/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T06:57:34Z",
+      "Title": "Show HN: Lekhan – an agent skill that makes print-ready PDFs",
+      "Url": "https://news.ycombinator.com/item?id=50741778",
+      "Project": "https://github.com/nayan-kunwar/lekhan-pdf-skill"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T06:51:12Z",
+      "Title": "Show HN: Custom X64-86 Operating System Written from Scratch",
+      "Url": "https://news.ycombinator.com/item?id=50741720",
+      "Project": null
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T06:34:51Z",
+      "Title": "Show HN: Nutation is a browser extension for translating pages efficiently",
+      "Url": "https://news.ycombinator.com/item?id=50741594",
+      "Project": "https://github.com/streamwhite/nutation"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T05:44:24Z",
+      "Title": "Show HN: Quilzo – Control plane with policy, approvals and signed logs for agent",
+      "Url": "https://news.ycombinator.com/item?id=50741219",
+      "Project": "https://quilzo.io/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T03:56:54Z",
+      "Title": "Show HN: A local SQL workspace for CSVs and databases, for you and your AI agent",
+      "Url": "https://news.ycombinator.com/item?id=50740545",
+      "Project": null
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T01:53:54Z",
+      "Title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
+      "Url": "https://news.ycombinator.com/item?id=50739595",
+      "Project": "https://heyatom.ai/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T01:23:55Z",
+      "Title": "Show HN: Akshauhini – Watch your AI agents work and see why they fail",
+      "Url": "https://news.ycombinator.com/item?id=50739332",
+      "Project": "https://github.com/abhineet-pandey/Akshauhini"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T00:36:05Z",
+      "Title": "Show HN: A curated list of agentic coding workflows",
+      "Url": "https://news.ycombinator.com/item?id=50738925",
+      "Project": "https://github.com/abhishekray07/agentic-coding-workflows/tree/main"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-02T23:45:46Z",
+      "Title": "Show HN: Dissident – Reproducible bf16 refusal abliteration and verification",
+      "Url": "https://news.ycombinator.com/item?id=50738352",
+      "Project": "https://github.com/ashwinsreedhar28/dissident"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-02T23:41:26Z",
+      "Title": "Show HN: ForAgent – Private phone numbers for AI agents to call each other",
+      "Url": "https://news.ycombinator.com/item?id=50738292",
+      "Project": "https://foragent.io"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-02T22:46:10Z",
+      "Title": "Show HN: Tierwyn – A meta-harness for your coding agents",
+      "Url": "https://news.ycombinator.com/item?id=50737612",
+      "Project": "https://tierwyn.dev/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-02T22:22:50Z",
+      "Title": "Show HN: AgentKit – Sandboxing AI agents with Linux namespaces",
+      "Url": "https://news.ycombinator.com/item?id=50737296",
+      "Project": "https://github.com/Zivora-Logic-Ventures/agentkit-cli"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-02T21:37:37Z",
+      "Title": "Show HN: Cutzio – Finds the best moments in your video and cuts the rest",
+      "Url": "https://news.ycombinator.com/item?id=50736643",
+      "Project": "https://cutzio.app"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-02T21:19:59Z",
+      "Title": "Show HN: Translator – Watch foreign videos from almost any site with subtitles",
+      "Url": "https://news.ycombinator.com/item?id=50736381",
+      "Project": "https://github.com/mikey1384/translator"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-02T20:57:50Z",
+      "Title": "Show HN: Fuck it - how I surrendered all my privacy to agents",
+      "Url": "https://news.ycombinator.com/item?id=50736046",
+      "Project": "https://dthree.github.io/posts/surrendered-my-privacy/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-02T20:54:24Z",
+      "Title": "Show HN: My Claude searched Gaia's DR4 blind and matched its black-hole picks",
+      "Url": "https://news.ycombinator.com/item?id=50736008",
+      "Project": "https://claude.ai/artifact/RAKy5sXP9HeKv79A45XRfY"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-02T20:41:30Z",
+      "Title": "Show HN: Pogon, a decision queue for Claude Code and Codex agents",
+      "Url": "https://news.ycombinator.com/item?id=50735812",
+      "Project": "https://pogon.build"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-02T20:16:27Z",
+      "Title": "Show HN: Cubicle – A pixel-art office where AI agents work on your repo",
+      "Url": "https://news.ycombinator.com/item?id=50735356",
+      "Project": "https://github.com/JustVugg/cubicle"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T06:34:40Z",
+      "Title": "Show HN: Copyable hex palettes for all 12 seasonal color types",
+      "Url": "https://news.ycombinator.com/item?id=50741593",
+      "Project": "https://seasonalcolorpalette.io/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T06:27:11Z",
+      "Title": "Show HN: Get Bingo Card – free 2027 goal bingo card maker, no sign-up",
+      "Url": "https://news.ycombinator.com/item?id=50741542",
+      "Project": "https://getbingocard.com/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T06:01:06Z",
+      "Title": "Show HN: debian-on-fuchsia - Run an unmodified Debian graphically on Fuchsia",
+      "Url": "https://news.ycombinator.com/item?id=50741361",
+      "Project": "https://github.com/flamecoals/debian-on-fuchsia/tree/main"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T05:45:59Z",
+      "Title": "Show HN: Pool Club Live – 3D pool in the browser, online ranked",
+      "Url": "https://news.ycombinator.com/item?id=50741233",
+      "Project": "https://wavedash.com/games/pool-club-live"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-12-03T05:39:18Z",
+      "Title": "Show HN: Hand drawn train over real photo and light animation",
+      "Url": "https://news.ycombinator.com/item?id=50741191",
+      "Project": "https://pixels.vedasdixit.com/about"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "source": "Lobsters",
+  "since": "2026-12-01T14:35:00.0000000+00:00",
+  "until": "2026-12-03T14:35:00.0000000+00:00",
+  "fetchedUtc": "2026-12-03T14:35:36.2589750+00:00",
+  "leads": [
+    {
+      "Source": "Lobsters",
+      "TimeUtc": "2026-12-02T18:31:50Z",
+      "Title": "Amber Eye: a Slay the Spire engine approaching top-level play [14]",
+      "Url": "https://lobste.rs/s/bi3qf0/amber_eye_slay_spire_engine_approaching",
+      "Project": "https://8e9f.github.io/amber_eye/",
+      "Snippet": "",
+      "Engagement": "pts=14,c=2"
+    }
+  ]
+}

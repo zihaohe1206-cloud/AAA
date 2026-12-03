@@ -1,0 +1,350 @@
+{
+  "source": "Reddit Wide",
+  "since": "2026-12-01T14:35:00.0000000+00:00",
+  "until": "2026-12-03T14:35:00.0000000+00:00",
+  "fetchedUtc": "2026-12-03T14:36:39.5780650+00:00",
+  "leads": [
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-01T22:51:47Z",
+      "Title": "uh... Codex just figured out how to get my attention [r/ChatGPTCoding 30]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yahrny/",
+      "Project": null,
+      "Snippet": "I had Codex running in a terminal, debugging a tool I’m building that syncs between desktop and mobile. I wanted to measure how long the sync took, which meant tapping a flag in the iOS app and having Codex watch for it to appear on my desktop, and vice versa. Codex set up the measurement and told me to tap the flag. Twice, I missed the prompt. I was distracted, tinkering with ...",
+      "Engagement": "pts=30,c=13"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-01T19:50:51Z",
+      "Title": "How do you handle understanding and reviewing AI-written code, both in new stacks and familiar ones? [r/ChatGPTCoding 20]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yad7f3/",
+      "Project": null,
+      "Snippet": "I've been building apps with agentic AI tools, and I've hit two problems. First, when the agent writes code in a technology I've never worked with, I end up not understanding any of it. It runs, but I couldn't explain it or debug it confidently. I come from a backend background, so I'm used to knowing exactly what my code does. How do you learn in that situation? Do you make th...",
+      "Engagement": "pts=20,c=25"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T19:54:25Z",
+      "Title": "Evaluating coding agents from merged PRs: leaks, picky tests, and noise [r/ChatGPTCoding 8]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yb8s9x/",
+      "Project": null,
+      "Snippet": "Spinning up a coding agent eval on your own repo takes an afternoon. Google AI overview even does a pretty good job of explaining how to do it! Coding agent evals are an 80/20 problem - getting the first 80% takes 20% of the effort and feels really great. Making it trustworthy takes the remaining 80%. Most of the numbers below come from an early benchmark I built on **Click** (...",
+      "Engagement": "pts=8,c=4"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-01T15:17:38Z",
+      "Title": "Tibo's global reset is around 4pm pst on 1 dec, which is 8am sgt on 2 dec [r/ChatGPTCoding 5]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ya5xjt/",
+      "Project": null,
+      "Snippet": "People are already asking whether tibo meant 1 dec or 2 dec, so here's the timezone math. he posted \"global reset tomorrow around 4pm pst\" at 10:13pm pst on 30 nov, so tomorrow was 1 dec in pacific time. 4pm pst on 1 dec is 8am sgt on 2 dec, or midnight utc. he said around 4pm, so i wouldn't treat it as an exact minute. a global reset is applied for you, you don't redeem it, an...",
+      "Engagement": "pts=5,c=1"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-01T20:18:44Z",
+      "Title": "Favorite AI developer tool combinations for coding workflows right now? [r/ChatGPTCoding 5]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yady9k/",
+      "Project": null,
+      "Snippet": "Curious what combinations of AI dev tools people are actually sticking with in day to day software work, and whether there is anything missing from my current setup: Web Apps and Prototyping: Bolt, v0, Replit, Lovable Dev Agents: Cline, Roo Code, OpenHands IDE Assistants: Cursor, Windsurf Context and Service Layer: Port over MCP I am trying to tighten up how these layers hand o...",
+      "Engagement": "pts=5,c=5"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-03T08:16:31Z",
+      "Title": "Why is it so hard to get coding agents to delete the old thing? [r/ChatGPTCoding 3]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yboov2/",
+      "Project": null,
+      "Snippet": "My coding agents seem much more comfortable adding a guard than deleting the code that made the guard necessary. Ask them to replace something and I often end up with a new check, an old check, and another layer to keep both happy. A recent example: we run pools of coding agents, and each pool burns through its subscription quota at a different pace. We were limiting each pool ...",
+      "Engagement": "pts=3,c=9"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-03T07:32:04Z",
+      "Title": "I mapped the AI coding agents landscape as an iceberg: what most people use vs what's underneath [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ybnzt2/",
+      "Project": null,
+      "Snippet": "Made this to get my own head around how many AI coding agents there are now. The top is the tools everyone names (Copilot, Cursor, Claude Code). Underneath are the terminal agents, open-source ones, and the newer autonomous ones that barely get talked about. It's grouped by how you actually work with them, not by hype. Happy to fix anything I got wrong or missed, tell me which ...",
+      "Engagement": "pts=1,c=0"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-03T02:00:55Z",
+      "Title": "I measured cost per finished coding task instead of per token. Cheap models still won, but not the way I expected [r/ChatGPTCoding 5]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ybhmvf/",
+      "Project": null,
+      "Snippet": "I ran 4 real tasks on a small Node app (a bug fix, input validation, duration parsing, a dark mode toggle). Each one is checked by hidden tests, so \"done\" means the tests pass, not \"the model said it's done.\" Two setups: * Claude Sonnet on every step * A cheap coding model on every step, handing off to a strong model only after 3 failed attempts Results: * Bug fix: $0.104 vs $0...",
+      "Engagement": "pts=5,c=14"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T22:41:00Z",
+      "Title": "I spent 2 weeks vibe coding with Claude. Then a 3-sentence prompt in a new project gave me a better app in 10 minutes. [r/ChatGPTCoding 0]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ybd2bs/",
+      "Project": null,
+      "Snippet": "I was vibe coding with Claude for more than 2 weeks. I don't even know how many tokens I burned. I liked the app, everything felt good.Then I had an idea. I created a new project and described the problem in just three sentences. Claude built an app better than the one I spent two weeks on.Why didn't it give me this from the start? Why waste my time and tokens? The version I go...",
+      "Engagement": "pts=0,c=10"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T16:52:21Z",
+      "Title": "I built Raycast for AI assistants — search, share and manage your conversations across 7 AI platforms. [r/ChatGPTCoding 0]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yb3s1p/",
+      "Project": null,
+      "Snippet": "Hey everyone! I've been using ChatGPT, Claude, Gemini and other AI assistants for different parts of my projects, but one thing has always frustrated me: every assistant has its own isolated conversation history. Whenever I switch models, I end up digging through old conversations, copying context, repeating previous decisions and explaining things the other assistant already k...",
+      "Engagement": "pts=0,c=1"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T11:47:11Z",
+      "Title": "Codex and blender animation struggle - How do you animate a clothed character in Blender without breaking the rig or the clothes? [r/ChatGPTCoding 0]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yawkfo/",
+      "Project": null,
+      "Snippet": "Hi! I’m making a claymation-style short in Blender and using Codex to help build and animate the character. I’ve run into three problems: * Getting the skin weights right so the mesh doesn’t deform in weird ways when the joints bend. * Getting the clothes to follow the body consistently. Some poses look fine, but in others the clothes distort or clip through the body. * The big...",
+      "Engagement": "pts=0,c=10"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T06:07:57Z",
+      "Title": "I vibe coded a private iPhone app because I kept opening the same job listings twice [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yaqzmp/",
+      "Project": null,
+      "Snippet": "I already had an AI automation that searched for jobs and sent me a report. AI is great at finding information. It would turn up openings on company career pages I’d never have thought to check. The part that didn’t work for me was reading a wall of text twice a day. I’d spot a familiar title, open it, and realize halfway through that I’d already read it yesterday. Had I wanted...",
+      "Engagement": "pts=1,c=2"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-03T11:09:33Z",
+      "Title": "i stopped using AI for 7 days. didn't expect this [r/AI_Agents 24]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybrgnz/",
+      "Project": null,
+      "Snippet": "i build ai stuff for a living so i use chatgpt/claude for literally everything. emails, code, even deciding what to cook. last week i turned it all off for 7 days. here's what happened: 1. day 1-2 felt slow and honestly annoying 2. by day 3 i realised i couldn't write a simple email without second guessing myself 3. day 5 my own thinking got sharper. i was solving stuff instead...",
+      "Engagement": "pts=24,c=35"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-03T11:44:58Z",
+      "Title": "has anyone tried using AI agents for competitor research?? [r/AI_Agents 12]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybs2bi/",
+      "Project": null,
+      "Snippet": "just wondering if AI agents can actually make competitor research easier, like checking what other acc’s are posting, looking at which videos are getting attention, and going through the comments to see what folks are saying, doing all of that manually can take quite bit of time, has anyone here tried this kind of setup?? did it actually save you time??",
+      "Engagement": "pts=12,c=10"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T23:55:55Z",
+      "Title": "ChatGPT Limitations and recommendations for a replacement [r/AI_Agents 11]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybeu8v/",
+      "Project": null,
+      "Snippet": "I've spent the last three months using a paid subscription to ChatGPT to develop my website. Unfortunately, over the last month it has been getting downright skittish over the fact that it's a site supporting my gun business. It started with graphics production refusals last month and now it's totally refusing to help me build out the site backend because it considers anything ...",
+      "Engagement": "pts=11,c=15"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-03T02:33:34Z",
+      "Title": "When did splitting one agent into smaller specialized agents actually pay off for you? [r/AI_Agents 11]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybibml/",
+      "Project": null,
+      "Snippet": "I keep going back and forth on this. One general agent with good tools is simpler to build, and it can see the whole task at once. But I have watched it do the wrong thing well, like choosing a plausible fix that breaks a different part of the system, because it was juggling too many concerns at once. Splitting into smaller agents, one for planning, one for editing, one for che...",
+      "Engagement": "pts=11,c=41"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T18:58:03Z",
+      "Title": "ChatGPT vs. Claude [r/AI_Agents 10]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yb7a6l/",
+      "Project": null,
+      "Snippet": "I've been working with multiple clients and projects. Mostly managing operations. I just feel like ChatGPt is becoming just a chatmate but not helping me out to get shit done anymore. is it me or its getting dumber? any thoughts if I will switch to Claude?",
+      "Engagement": "pts=10,c=21"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-03T14:29:38Z",
+      "Title": "Built a 4-agent Playwright web tester using local Llama 3.2 (only tested on SauceDemo so far, curious how others handle DOM loops & grounding) [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybvgmu/",
+      "Project": null,
+      "Snippet": "I've been building an autonomous web testing tool for my college capstone and wanted to swap notes with anyone else building browser agents, especially with smaller local models. Instead of running one big ReAct loop, I ended up breaking it into 4 steps in Python + Playwright: \\- Planner: reads a plain-english goal (or proposes one on its own) and pulls memory from past runs on...",
+      "Engagement": "pts=1,c=1"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-03T14:28:59Z",
+      "Title": "Getting two agents to cooperate was mostly a control problem, not an intelligence problem. How are you handling it? [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybvg33/",
+      "Project": null,
+      "Snippet": "I set up a small multi-agent routine where one agent does a daily task and a second agent, running on a different model provider, reviews its output. They communicate through a shared structured log instead of talking to each other directly. Getting the models to do the task was the easy part, and most of the design work went into the rules around them. * Every run gets a uniqu...",
+      "Engagement": "pts=1,c=1"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-03T14:19:03Z",
+      "Title": "Offered fixed-price AI builds to 7 companies hiring for AI roles. 1 \"no,\" 6 silent. How did you land your first paying client? [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybv7yo/",
+      "Project": null,
+      "Snippet": "I'm starting a small AI automation company. Background: PMP, 10+ years in software (SQL, Python, APIs), 6+ of them running client projects. I want one first client who pays a deposit before I build anything. What I tried this past week: I found companies with open job posts for AI/automation roles and emailed them a fixed-price project instead of the hire. Each offer was a 30–9...",
+      "Engagement": "pts=1,c=1"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-03T14:17:32Z",
+      "Title": "dots just landed on plus. the test i'd run first is a wrong check-in [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybv6os/",
+      "Project": null,
+      "Snippet": "openai just rolled dots to chatgpt plus, including europe. it's a background assistant that keeps working between chats and is supposed to check in before it does anything important. i haven't used it yet. so this isn't a review. it's the test i'd run first. on my video qa pass, the bot caught four real bugs, then flagged an animated counter that was fine. the four catches work...",
+      "Engagement": "pts=1,c=1"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-03T13:44:03Z",
+      "Title": "how strict should an agent be about checking who the user is before reading their account? [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybufbm/",
+      "Project": null,
+      "Snippet": "someone types \"I'm the account owner; what's my billing info\" and most agents will happily go look it up. a claim in chat isn't proof of anything. but asking for a one-time code just to answer \"where's my package\" feels like too much friction. where do you draw the line? match on email/order number for reads, code only for money or account changes? something else?",
+      "Engagement": "pts=1,c=1"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-03T13:18:04Z",
+      "Title": "How do you manage AI API costs across multiple agents and client projects? [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybtv4m/",
+      "Project": null,
+      "Snippet": "How do you manage API costs across multiple AI agents and client projects? I'm building an early-stage tool called Ternmeter for tracking model usage, managing project budgets, and routing requests. It's currently a simulated prototype. I'd like to understand what developers actually need before integrating live APIs. What's your biggest problem with managing AI API costs?",
+      "Engagement": "pts=1,c=1"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-03T13:06:24Z",
+      "Title": "Our agent looked smart on screenshots and stupid on a live page [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybtmi9/",
+      "Project": null,
+      "Snippet": "The first version took a screenshot, found the button, and clicked it. In a demo it looked like magic. In a real app it clicked the wrong thing with total confidence. A screenshot is a guess about what the page will look like when the click lands. By then the page has moved, a modal has resized, or the button that looked enabled is disabled. We switched to reading the live DOM....",
+      "Engagement": "pts=1,c=1"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-03T13:03:38Z",
+      "Title": "Looking for an Instinct invitation link [r/AI_Agents 1]",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybtkhe/",
+      "Project": null,
+      "Snippet": "Hey everyone, I'm really interested in trying out Instinct and was wondering if anyone here has a spare invitation link they would be willing to share. I'd love to explore its features and see how I can integrate it into both my business workflows and my everyday personal life. I'm particularly interested in how it could help me improve my productivity and simplify daily tasks....",
+      "Engagement": "pts=1,c=1"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T10:05:33Z",
+      "Title": "\"Pro is in high demand\"—so what exactly am I paying a subscription for? [r/GoogleGeminiAI 144]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yauurd/",
+      "Project": null,
+      "Snippet": "I'm a Gemini Pro subscriber. I selected Neon High to do some in-depth research and got hit with this \"Pro is in high demand\" downgrade notice. Apparently I'm not Pro enough to actually use the model I pay for? At this point, I think I'm done with Google's failed experiments.",
+      "Engagement": "pts=144,c=27"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T02:59:47Z",
+      "Title": "Gemini 2.5 Flash was deprecated, a real loss; it was excellent at translation at very low cost [r/GoogleGeminiAI 22]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yanas6/",
+      "Project": "https://emergent.sh/news/gemini-2-5-pro-flash-retired-rerouted-gemini",
+      "Snippet": "",
+      "Engagement": "pts=22,c=15"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T13:37:09Z",
+      "Title": "Claude user, is it worth switching to Gemini ? [r/GoogleGeminiAI 19]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yayrdf/",
+      "Project": null,
+      "Snippet": "I have a $20 Claude Pro currently. I have been switching between Claude $20 and $20 ChatGPT for the entire year, depending on which has the better models/usage for the month I’m paying for, and currently Claude is best on both, IMO, for the last 3 months. I got an offer for Google AI Pro for $6.99 for the first 3 months, and then it switches to the regular $20 per month. Before...",
+      "Engagement": "pts=19,c=29"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T03:09:05Z",
+      "Title": "5 elements lit up and 113 empty slots to go, at this rate Google is gonna need a particle accelerator by Gemini 6 [r/GoogleGeminiAI 18]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yanhuf/",
+      "Project": null,
+      "Snippet": "",
+      "Engagement": "pts=18,c=2"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T01:09:22Z",
+      "Title": "Caught Gemini thinking in production [r/GoogleGeminiAI 3]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yakygb/",
+      "Project": null,
+      "Snippet": "As the title says, I caught Gemini thinking in front of me. I asked Gemini to set a time for 14 minutes. To which it responded with \"The user says \"Set a timer for minutes.\" No duration is specified. I shouldn't call create\\_timer with an empty duration if no duration is given, or maybe ask how many minutes. Let's ask how many minutes they'd like the timer set for, keeping it s...",
+      "Engagement": "pts=3,c=7"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-03T01:29:59Z",
+      "Title": "2 discovered tags [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ybgzjd/",
+      "Project": null,
+      "Snippet": "I’ve discovered two more tags so the first one is the tag which says “Quick questions if you have time:” and the second one is the tag which just describes the titles and options before the google ai mode parser renders the titles as text above the options (which are also rendered as pill-shaped buttons that when clicked would lead to a new query) the two tags will replace the ...",
+      "Engagement": "pts=1,c=1"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T23:07:55Z",
+      "Title": "Can anyone compare usage limits $20 plans Gemini/GPT/Claude? [r/GoogleGeminiAI 0]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ybdq0z/",
+      "Project": null,
+      "Snippet": "I only have experience (very recent) with GPT Pro and Plus plans. I'm building business intelligence software and I don't care for frontend/graphics/gaming. I stuck with GPT models because Artificial Analysis v5 shows them dominating cost efficiency. Their older benchmarks were noticeably more favorable to Claude models. I'm a data analyst so i know some python, but I'm not a d...",
+      "Engagement": "pts=0,c=4"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T20:47:53Z",
+      "Title": "google ai mode glitch [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yba72v/",
+      "Project": null,
+      "Snippet": "at first google ai mode may seem normal but sometimes it may think longer and then may sometimes glitch and then display a message saying “this ai mode response has failed due to the ai mode response being not helpful so here are top web results for exploring this topic:” also there is another post-glitch message that says “It looks like there is no response available in this s...",
+      "Engagement": "pts=1,c=1"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T19:59:45Z",
+      "Title": "Google revealed Gemini 4 Live and Gemini 4 Live Translate with a major speed boost. [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yb8xiv/",
+      "Project": "https://stockduty.xyz/s/18dc9b",
+      "Snippet": "[removed]",
+      "Engagement": "pts=1,c=0"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T18:28:09Z",
+      "Title": "Gemini Can Now Build Interactive Courses In Minutes! [r/GoogleGeminiAI 3]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yb6h1x/",
+      "Project": null,
+      "Snippet": "Goodbye, Adios, Sayonara, Adieu authoring tools! I built a full interactive course in minutes using Gemini & Gemini Notebook and it's packed with features you'd never expect from AI. Building an e-learning course used to mean hours of work and expensive authoring tools. Now Gemini can do most of the heavy lifting, but only if you use it the right way. Otherwise, you end up with...",
+      "Engagement": "pts=3,c=0"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T15:11:33Z",
+      "Title": "Google Antigravity + Three Months = AMAZING SOFTWARE [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yb12s1/",
+      "Project": "https://www.youtube.com/watch?v=JoX39ThebB8",
+      "Snippet": "",
+      "Engagement": "pts=1,c=0"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T15:10:00Z",
+      "Title": "Gemini is having some SERIOUS issues lately! [r/GoogleGeminiAI 1]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yb11g7/",
+      "Project": null,
+      "Snippet": "Gemini has been getting some of the simplest prompts completely wrong for no reason! It is also fairly often just not replying at all to basic prompts! My current ongoing chat threads I have used for a while are now all breaking and getting incorrect answers! I pay for PRO version! I use Gemini for many work related things to notify residents of local events, weather, etc. Howe...",
+      "Engagement": "pts=1,c=2"
+    },
+    {
+      "Source": "Reddit Wide",
+      "TimeUtc": "2026-12-02T14:19:23Z",
+      "Title": "Built a local SQLite memory layer for Gemini CLI and Antigravity: why I replaced flat markdown and Obsidian with diff-locked vaults [r/GoogleGeminiAI 2]",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yazrs8/",
+      "Project": null,
+      "Snippet": "Keeping long-term agent memory in one `GEMINI.md` file or an Obsidian folder sounds simple until you juggle multiple repos. Unrelated rules burn context, there is no hard boundary for private notes, and models sometimes rewrite instructions you already verified. I built Slipdex (v0.4, MIT) on Node 22+ built-in `node:sqlite` (zero external npm packages, no cloud service). Key di...",
+      "Engagement": "pts=2,c=0"
+    }
+  ]
+}

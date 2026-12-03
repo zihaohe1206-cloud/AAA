@@ -1,0 +1,314 @@
+{
+  "picked": [
+    {
+      "id": "L057",
+      "track": "tool",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "AgentKit"
+      ],
+      "why": "Lightweight Linux namespace sandboxing for AI agents",
+      "cross_source": true,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:zivora-logic-ventures/agentkit-cli",
+        "Known": false,
+        "TimeUtc": "2026-12-02T22:22:50Z",
+        "Title": "Show HN: AgentKit – Sandboxing AI agents with Linux namespaces [3]",
+        "Url": "https://news.ycombinator.com/item?id=50737296",
+        "Project": "https://github.com/Zivora-Logic-Ventures/agentkit-cli",
+        "Sources": [
+          "HN",
+          "Show HN"
+        ],
+        "Feedback": 0,
+        "Score": 5
+      }
+    },
+    {
+      "id": "L114",
+      "track": "experience",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "Claude"
+      ],
+      "why": "First-hand scientific discovery workflow using Claude on Gaia DR4.",
+      "cross_source": true,
+      "skills_only": false,
+      "lead": {
+        "Key": "claude.ai/artifact/RAKy5sXP9HeKv79A45XRfY",
+        "Known": false,
+        "TimeUtc": "2026-12-02T20:54:24Z",
+        "Title": "Show HN: My Claude searched Gaia's DR4 blind and matched its black-hole picks [3]",
+        "Url": "https://news.ycombinator.com/item?id=50736008",
+        "Project": "https://claude.ai/artifact/RAKy5sXP9HeKv79A45XRfY",
+        "Sources": [
+          "HN",
+          "Show HN"
+        ],
+        "Feedback": 0,
+        "Score": 5
+      }
+    },
+    {
+      "id": "L014",
+      "track": "tool",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "ffmpeg-skill",
+        "FFmpeg",
+        "MCP"
+      ],
+      "why": "Local FFmpeg MCP server and skill for coding agents",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:kajisho5/ffmpeg-skill",
+        "Known": false,
+        "TimeUtc": "2026-12-03T08:31:35Z",
+        "Title": "kajisho5/ffmpeg-skill: Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. [+2675 stars this week]",
+        "Url": "https://github.com/kajisho5/ffmpeg-skill",
+        "Project": "https://github.com/kajisho5/ffmpeg-skill",
+        "Sources": [
+          "GitHub Trending"
+        ],
+        "Feedback": 0,
+        "Score": 4
+      }
+    },
+    {
+      "id": "L034",
+      "track": "tool",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "nod",
+        "n8n"
+      ],
+      "why": "Open-source local personal agent with browser/computer use",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:n8n-io/nod",
+        "Known": false,
+        "TimeUtc": "2026-12-03T08:31:35Z",
+        "Title": "n8n-io/nod: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. [+2709 stars this week]",
+        "Url": "https://github.com/n8n-io/nod",
+        "Project": "https://github.com/n8n-io/nod",
+        "Sources": [
+          "GitHub Trending"
+        ],
+        "Feedback": 0,
+        "Score": 5
+      }
+    },
+    {
+      "id": "L081",
+      "track": "tool",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "forma",
+        "MCP"
+      ],
+      "why": "Pure-Rust headless 3D engine and MCP server for agents",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:wrong-nebula/forma",
+        "Known": false,
+        "TimeUtc": "2026-12-03T08:31:35Z",
+        "Title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server [Trendshift #1]",
+        "Url": "https://trendshift.io/repositories/394093",
+        "Project": "https://github.com/wrong-nebula/forma",
+        "Sources": [
+          "Trendshift"
+        ],
+        "Feedback": 0,
+        "Score": 4
+      }
+    },
+    {
+      "id": "L037",
+      "track": "research",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "H.264"
+      ],
+      "why": "Novel H.264-guided token skipping for video diffusion",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:kiteretsu77/codecopsd",
+        "Known": false,
+        "TimeUtc": "2026-12-03T03:12:53Z",
+        "Title": "Use H.264 to decide which tokens of video diffusion condition can skip [4]",
+        "Url": "https://news.ycombinator.com/item?id=50740236",
+        "Project": "https://github.com/Kiteretsu77/CodecOPSD",
+        "Sources": [
+          "HN"
+        ],
+        "Feedback": 0,
+        "Score": 4
+      }
+    },
+    {
+      "id": "L029",
+      "track": "experience",
+      "score": 2,
+      "novel": true,
+      "entities": [],
+      "why": "Empirical cost-per-task benchmark across coding models",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "reddit:1ybhmvf",
+        "Known": false,
+        "TimeUtc": "2026-12-03T02:00:55Z",
+        "Title": "I measured cost per finished coding task instead of per token. Cheap models still won, but not the way I expected [r/ChatGPTCoding 5]",
+        "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ybhmvf/",
+        "Project": null,
+        "Sources": [
+          "Reddit"
+        ],
+        "Feedback": 0,
+        "Score": 2
+      }
+    },
+    {
+      "id": "L106",
+      "track": "research",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "WASP"
+      ],
+      "why": "Continual weight adaptation for streaming LLM personalization.",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:lafoucc/wasp",
+        "Known": false,
+        "TimeUtc": "2026-12-03T00:00:00Z",
+        "Title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
+        "Url": "https://huggingface.co/papers/2611.30134",
+        "Project": "https://github.com/LafouCC/WASP",
+        "Sources": [
+          "HF Daily Papers"
+        ],
+        "Feedback": 0,
+        "Score": 4
+      }
+    },
+    {
+      "id": "L049",
+      "track": "official",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "AWS Greenlight"
+      ],
+      "why": "AWS automated reasoning tool for agent safety verification",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+        "Known": false,
+        "TimeUtc": "2026-12-02T13:49:26Z",
+        "Title": "AWS Greenlight: Using automated reasoning to verify AI agent safety policies [6]",
+        "Url": "https://news.ycombinator.com/item?id=50728995",
+        "Project": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+        "Sources": [
+          "HN"
+        ],
+        "Feedback": 0,
+        "Score": 3
+      }
+    },
+    {
+      "id": "L019",
+      "track": "experience",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "Claude Code",
+        "Web-Bench"
+      ],
+      "why": "Empirical benchmark comparing multi-agent tools vs single session",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "research.sideofmydesk.com/edition-2",
+        "Known": false,
+        "TimeUtc": "2026-12-02T13:40:02Z",
+        "Title": "Three Claude Code multi-agent tools vs. one plain session on Web-Bench [4]",
+        "Url": "https://news.ycombinator.com/item?id=50728900",
+        "Project": "https://research.sideofmydesk.com/edition-2/",
+        "Sources": [
+          "HN"
+        ],
+        "Feedback": 0,
+        "Score": 4
+      }
+    },
+    {
+      "id": "L153",
+      "track": "tool",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "Edge0"
+      ],
+      "why": "Local 145B/35B inference via Latent MoE and SSD streaming.",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:edge0-ai/edge0",
+        "Known": false,
+        "TimeUtc": "2026-12-03T08:31:35Z",
+        "Title": "Edge0-AI/Edge0: Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows. [Trendshift #14]",
+        "Url": "https://trendshift.io/repositories/225605",
+        "Project": "https://github.com/Edge0-AI/Edge0",
+        "Sources": [
+          "Trendshift"
+        ],
+        "Feedback": 0,
+        "Score": 4
+      }
+    },
+    {
+      "id": "L159",
+      "track": "tool",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "Orca",
+        "Claude Code",
+        "Codex"
+      ],
+      "why": "Multi-agent fleet runner using existing CLI subscriptions.",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:stablyai/orca",
+        "Known": false,
+        "TimeUtc": "2026-12-03T08:31:35Z",
+        "Title": "stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. [Trendshift #9]",
+        "Url": "https://trendshift.io/repositories/26256",
+        "Project": "https://github.com/stablyai/orca",
+        "Sources": [
+          "Trendshift"
+        ],
+        "Feedback": 0,
+        "Score": 4
+      }
+    }
+  ],
+  "valid_count": 159,
+  "input_count": 159,
+  "seconds": 178.55
+}

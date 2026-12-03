@@ -458,7 +458,7 @@ try {
     Set-Content "$r/runs/2026-11-30/sub/discover-hn.json" '{"since":"2026-11-29T00:00:00+00:00","until":"2026-11-29T23:59:00+00:00","interest":["today-must-ignore"]}'
     Set-Content "$r/runs/2026-11-30/sub/sample-summary.json" '{"complete":false,"failed":["HN"],"partial":[]}'
     Set-Content "$r/tools/discover.ps1" -Encoding utf8 -Value @'
-param($Since, $Until, $Interest, $OutDir, [switch]$HNStories, [switch]$Reddit, [switch]$YouTube, [switch]$GitHubTrending, [switch]$SkillsTrending, [switch]$Trendshift)
+param($Since, $Until, $Interest, $OutDir, [switch]$HNStories, [switch]$HNBroad, [switch]$Lobsters, [switch]$Feeds, [switch]$V2EXWide, [switch]$Reddit, [switch]$RedditWide, [switch]$YouTube, [switch]$GitHubTrending, [switch]$SkillsTrending, [switch]$Trendshift)
 New-Item -ItemType Directory -Force $OutDir | Out-Null
 Set-Content (Join-Path $OutDir 'discover-hn.json') (@{ since = $Since.ToUniversalTime().ToString('o'); until = $Until.ToUniversalTime().ToString('o'); interest = @($Interest); leads = @() } | ConvertTo-Json -Compress)
 Set-Content (Join-Path $OutDir 'sample-summary.json') (@{ complete = $false; failed = @('Reddit'); partial = @() } | ConvertTo-Json -Compress)

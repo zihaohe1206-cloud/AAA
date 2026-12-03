@@ -1,0 +1,569 @@
+[
+  {
+    "id": "L001",
+    "title": "microsoft-foundry (microsoft/azure-skills)",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": true
+  },
+  {
+    "id": "L002",
+    "title": "scottsturrock/open-suite: A free, open-source alternative to Burp Suite: an intercepting proxy and web app security testing suite with Repeater, Intruder, Collaborator and a built-in OWASP ZAP scanner. Linux, AGPL-3.0.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L003",
+    "title": "elkar116/windows-gamepad-xinput-emulator: Free Windows gamepad emulator to map controllers, steering wheels and joysticks to Xbox 360 XInput.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L004",
+    "title": "QuixiAI/nvdriver",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L005",
+    "title": "I spent 24 months on 2 products where every call said \"game changer\" but nobody bought, fixed it with Claude Code (not even joking)",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L006",
+    "title": "Neon needs to respect it's elders 😭",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L007",
+    "title": "做了个 iPhone Duo 截图生成器，可以装 x",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L008",
+    "title": "Advent of Code (2026)",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L009",
+    "title": "Ivory-73/cyberpunk-2077-modding-framework: Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer console, mod tools and game customization.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L010",
+    "title": "开源了一个家庭记账本，NAS 上自部署，带 AI 记账",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L011",
+    "title": "Why would they do that when google just got back to the race?",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L012",
+    "title": "Ask HN: Why are you (still) not running models locally? (Part N)",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L013",
+    "title": "I'm deliberately removing LLM calls from automated code review",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L014",
+    "title": "Show HN: Automata Mono, a fork of Roboto Mono with redrawn glyphs",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L015",
+    "title": "cathrynlavery/diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L016",
+    "title": "Why multi-step coding agents bleed 90% of their prompt cache—and the open-source PyPI proxy I built to fix it in <2ms",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L017",
+    "title": "Show HN: A GUI for polishing the text your coding agent writes",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": true,
+    "skills_only": false
+  },
+  {
+    "id": "L018",
+    "title": "writer's intentbench says opus 5.5 silently changes your spec 42.8% of the time. same trait we like in code review?",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L019",
+    "title": "Benchmark results mean nothing, all that matters is the production harness",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L020",
+    "title": "Show HN: Postcss-autofluid – fluid Tailwind styles via CSS @functions",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L021",
+    "title": "Ebony-Vinyl/dsh-our-free-model: 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L022",
+    "title": "做了一套 AI 邮件自动化系统，从 Gmail 到 Slack 人工审批",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L023",
+    "title": "I built a realistic modern warfare RTS game for the browser and it went viral on Twitter!",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L024",
+    "title": "bex-co/bex: The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L025",
+    "title": "免费无限量收录大家独立开发者的产品，完全免费，做产品、聊产品、分享产品，都在产品派",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L026",
+    "title": "Giving an LLM agent 15 tools instead of 3 didn't degrade it (120 runs)",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L027",
+    "title": "Ask HN: How do independent engineers make a living from open-source work?",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L028",
+    "title": "Show HN: Maslow– from scratch Rust transformer that refuses on conflicting facts",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L029",
+    "title": "Show HN: SnapBolt – Native C#/WPF tool replacing Win+Shift+S via WH_KEYBOARD_LL",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L030",
+    "title": "Rant: Opus 5.5 - what the heck?",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L031",
+    "title": "做了个 Token 年鉴：一看才发现，今年和 AI 聊掉了 225.56 亿 Token",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L032",
+    "title": "Show HN: Devtoli – one front desk for Claude Code agents across all my repos",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L033",
+    "title": "最近用 workbuddy 控制威联通的 nas,感觉还挺好用的",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L034",
+    "title": "Win7 / Server 2008 R2 跑不了 Codex，我做了个 MCP，让本机 AI 远程执行命令",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L035",
+    "title": "XiaoYouChR/Ghost-Downloader-3: The only downloader you need. 下载器的集大成者。",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L036",
+    "title": "Show HN: I made a game. It's about rockstars and ferrets",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L037",
+    "title": "Nobody reads the code anymore. So who understands it?",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L038",
+    "title": "Agentic Coding Killed Open Source",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L039",
+    "title": "Xanerix/guoapp: Flutter 多端独立影视应用",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L040",
+    "title": "Show HN: Mortmeter – price everyday risks in micromorts",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L041",
+    "title": "biolend83/tubehaus: A private YouTube client: self-hosted web version (one docker compose) and native apps for Android, Windows, macOS, Linux and iPad/iPhone. No Google account, no tracking. Not affiliated with YouTube or Google.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L042",
+    "title": "Use of the official agy CLI from Claude Code is now explicitly allowed",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L043",
+    "title": "OpenBMB/MiniCPM5-15B-A2.5B-Midtrain on ModelScope",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L044",
+    "title": "Show HN: Nox – a native macOS terminal in Rust/GPUI that knows about AI agents",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L045",
+    "title": "OpenAI Codex CLI Tutorial for Beginners: Install, AGENTS.md, Approvals, MCP and Skills (StackWhiz)",
+    "kind": "video",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L046",
+    "title": "基于开源项目改的淘宝客外卖 cps 优惠券系统",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L047",
+    "title": "Dpro-at/Girru: Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L048",
+    "title": "Local AI isn't a cost to amortize. It's a declaration of independence.",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L049",
+    "title": "readmet3xt-lab/foxhound: VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, Series X at native 1440p, fewer stalls. Bring your own copy of the title.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L050",
+    "title": "Show HN: PrivateByte MCP – Cloud infrastructure management for AI agents",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L051",
+    "title": "remotion-best-practices (remotion-dev/skills)",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": true
+  },
+  {
+    "id": "L052",
+    "title": "RemoHop：开源的点对点远程控制工具，远程桌面 / 终端 / 文件 / VPN 一个 Go 程序全包，可自建服务器，不需要账号",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L053",
+    "title": "baidu/Unlimited-SVG: Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L054",
+    "title": "Show HN: Airgap, run coding agents in disposable microVMs (Rust/MCP)",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L055",
+    "title": "VokeLine -- 一款可以语音输入、代替打字、解放双手的桌面工具，Typeless 的最强平替",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L056",
+    "title": "tigerless-labs/autoharness: Building the self-learning layer next-gen agents will ship with, learning skills from real work.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L057",
+    "title": "Nightshift: Plan, execute and review coding-agent work as files",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L058",
+    "title": "What note-taking app has the best MCP",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L059",
+    "title": "Can using ChatGPT for coding reveal I used it?",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L060",
+    "title": "Show HN: ToHD – Free in-browser video upscaler running Real-ESRGAN on WebGPU",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L061",
+    "title": "Show HN: GTM Skills – open-source go-to-market skills for Claude Code",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L062",
+    "title": "Show HN: AI Agent Infrastructure and Memory Compaction Specifications",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L063",
+    "title": "indigo621/kerbal-mod-manager: Free Windows mod manager for Kerbal Space Program and KSP 2 with one-click installs, dependency management and updates.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  }
+]

@@ -1,0 +1,2074 @@
+{
+  "L001": {
+    "Key": "salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:10:43Z",
+    "Title": "A common flaw in MCP server authentication may allow account takeovers [3]",
+    "Url": "https://news.ycombinator.com/item?id=50742411",
+    "Project": "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": 3
+  },
+  "L002": {
+    "Key": "reddit:1yb2fi6",
+    "Known": false,
+    "TimeUtc": "2026-12-02T16:02:58Z",
+    "Title": "Thrilled to announce a successful exit from my Anthropic position - long-term investing was always my strategy. [r/ClaudeCode 562]",
+    "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yb2fi6/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L003": {
+    "Key": "seasonalcolorpalette.io",
+    "Known": false,
+    "TimeUtc": "2026-12-03T06:34:40Z",
+    "Title": "Show HN: Copyable hex palettes for all 12 seasonal color types",
+    "Url": "https://news.ycombinator.com/item?id=50741593",
+    "Project": "https://seasonalcolorpalette.io/",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L004": {
+    "Key": "gh:molinx-ai/neso",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+    "Url": "https://huggingface.co/papers/2612.02557",
+    "Project": "https://github.com/molinx-ai/Neso",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L005": {
+    "Key": "v2ex.com/t/1261868",
+    "Known": false,
+    "TimeUtc": "2026-12-03T04:32:07Z",
+    "Title": "又一个漫画服务端：MangaAlpha（针对网络/本地的超大型库设计，离线数据库高速刮削）",
+    "Url": "https://www.v2ex.com/t/1261868",
+    "Project": null,
+    "Sources": [
+      "V2EX"
+    ],
+    "Feedback": 0,
+    "Score": -3
+  },
+  "L006": {
+    "Key": "gh:mikey1384/translator",
+    "Known": false,
+    "TimeUtc": "2026-12-02T21:19:59Z",
+    "Title": "Show HN: Translator – Watch foreign videos from almost any site with subtitles",
+    "Url": "https://news.ycombinator.com/item?id=50736381",
+    "Project": "https://github.com/mikey1384/translator",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L007": {
+    "Key": "grapheneos.social/@GrapheneOS/117718998797502202",
+    "Known": false,
+    "TimeUtc": "2026-12-03T02:52:19Z",
+    "Title": "Google delaying to share Android kernel code under GPLv2 [10]",
+    "Url": "https://news.ycombinator.com/item?id=50740092",
+    "Project": "https://grapheneos.social/@GrapheneOS/117718998797502202",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": -1
+  },
+  "L008": {
+    "Key": "gh:suhzhang/jevlm",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "JeVLM: System 1.5 Made Easy for VLMs",
+    "Url": "https://huggingface.co/papers/2612.04177",
+    "Project": "https://github.com/SuhZhang/JeVLM",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L009": {
+    "Key": "news.ycombinator.com/item?id=50741720",
+    "Known": false,
+    "TimeUtc": "2026-12-03T06:51:12Z",
+    "Title": "Show HN: Custom X64-86 Operating System Written from Scratch",
+    "Url": "https://news.ycombinator.com/item?id=50741720",
+    "Project": null,
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": -2
+  },
+  "L010": {
+    "Key": "news.ycombinator.com/item?id=50740545",
+    "Known": false,
+    "TimeUtc": "2026-12-03T03:56:54Z",
+    "Title": "Show HN: A local SQL workspace for CSVs and databases, for you and your AI agent",
+    "Url": "https://news.ycombinator.com/item?id=50740545",
+    "Project": null,
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 2
+  },
+  "L011": {
+    "Key": "gh:flyhero/antumi",
+    "Known": false,
+    "TimeUtc": "2026-12-03T07:45:07Z",
+    "Title": "flyhero/antumi: 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate. [Trendshift #25]",
+    "Url": "https://trendshift.io/repositories/323488",
+    "Project": "https://github.com/flyhero/antumi",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L012": {
+    "Key": "nand2mario.github.io/posts/2026/z86",
+    "Known": false,
+    "TimeUtc": "2026-12-03T04:48:30Z",
+    "Title": "Building z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA [8]",
+    "Url": "https://news.ycombinator.com/item?id=50740863",
+    "Project": "https://nand2mario.github.io/posts/2026/z86/",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L013": {
+    "Key": "reddit:1yazaxg",
+    "Known": false,
+    "TimeUtc": "2026-12-02T14:00:45Z",
+    "Title": "\"Context Window\" [r/ClaudeCode 356]",
+    "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yazaxg/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": -3
+  },
+  "L014": {
+    "Key": "gh:kajisho5/ffmpeg-skill",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "kajisho5/ffmpeg-skill: Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. [+2675 stars this week]",
+    "Url": "https://github.com/kajisho5/ffmpeg-skill",
+    "Project": "https://github.com/kajisho5/ffmpeg-skill",
+    "Sources": [
+      "GitHub Trending"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L015": {
+    "Key": "gh:bankai-skills/superpowers",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "ai-video-generation (bankai-skills/superpowers) [2926 installs 24h, +4 more]",
+    "Url": "https://www.skills.sh/bankai-skills/superpowers/ai-video-generation",
+    "Project": "https://github.com/bankai-skills/superpowers",
+    "Sources": [
+      "skills.sh Trending"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L016": {
+    "Key": "getbingocard.com",
+    "Known": false,
+    "TimeUtc": "2026-12-03T06:27:11Z",
+    "Title": "Show HN: Get Bingo Card – free 2027 goal bingo card maker, no sign-up",
+    "Url": "https://news.ycombinator.com/item?id=50741542",
+    "Project": "https://getbingocard.com/",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L017": {
+    "Key": "gh:luka0x12/lyra",
+    "Known": false,
+    "TimeUtc": "2026-12-02T21:30:41Z",
+    "Title": "Show HN: I trained a 326M language model from scratch on one RTX 3060 Ti [3]",
+    "Url": "https://news.ycombinator.com/item?id=50736541",
+    "Project": "https://github.com/luka0x12/Lyra",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": 6
+  },
+  "L018": {
+    "Key": "gh:google-labs-code/stitch-skills",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "google-labs-code/stitch-skills: A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. [+400 stars today]",
+    "Url": "https://github.com/google-labs-code/stitch-skills",
+    "Project": "https://github.com/google-labs-code/stitch-skills",
+    "Sources": [
+      "GitHub Trending"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L019": {
+    "Key": "research.sideofmydesk.com/edition-2",
+    "Known": false,
+    "TimeUtc": "2026-12-02T13:40:02Z",
+    "Title": "Three Claude Code multi-agent tools vs. one plain session on Web-Bench [4]",
+    "Url": "https://news.ycombinator.com/item?id=50728900",
+    "Project": "https://research.sideofmydesk.com/edition-2/",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L020": {
+    "Key": "pixels.vedasdixit.com/about",
+    "Known": false,
+    "TimeUtc": "2026-12-03T05:39:18Z",
+    "Title": "Show HN: Hand drawn train over real photo and light animation",
+    "Url": "https://news.ycombinator.com/item?id=50741191",
+    "Project": "https://pixels.vedasdixit.com/about",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L021": {
+    "Key": "gh:open-omnicoach/omnicoach",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents",
+    "Url": "https://huggingface.co/papers/2611.31891",
+    "Project": "https://github.com/Open-OmniCoach/omnicoach",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L022": {
+    "Key": "reddit:1yahrny",
+    "Known": false,
+    "TimeUtc": "2026-12-01T22:51:47Z",
+    "Title": "uh... Codex just figured out how to get my attention [r/ChatGPTCoding 24]",
+    "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yahrny/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": 2
+  },
+  "L023": {
+    "Key": "huggingface.co/OpenUncensored/Ergo-Uncensored",
+    "Known": false,
+    "TimeUtc": "2026-12-01T21:05:41Z",
+    "Title": "Amazon Ergo Uncensored [r/LocalLLaMA 1019]",
+    "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaf5kk/",
+    "Project": "https://huggingface.co/OpenUncensored/Ergo-Uncensored",
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L024": {
+    "Key": "reddit:1yactj0",
+    "Known": false,
+    "TimeUtc": "2026-12-01T19:35:30Z",
+    "Title": "Claude or GPT or Gemini atm? [r/ChatGPTCoding 3]",
+    "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yactj0/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L025": {
+    "Key": "gh:ebony-vinyl/dsh-our-free-model",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "Ebony-Vinyl/dsh-our-free-model: 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap. [+38831 stars this month]",
+    "Url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+    "Project": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+    "Sources": [
+      "GitHub Trending"
+    ],
+    "Feedback": 0,
+    "Score": 5
+  },
+  "L026": {
+    "Key": "gh:jingyaogong/minimind",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "jingyaogong/minimind: 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. [+557 stars today]",
+    "Url": "https://github.com/jingyaogong/minimind",
+    "Project": "https://github.com/jingyaogong/minimind",
+    "Sources": [
+      "GitHub Trending"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L027": {
+    "Key": "screensizecomparison.org/tools/monitor-desk-layout",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:00:59Z",
+    "Title": "Show HN: Screen Size Comparison – Will two monitors fit on my desk?",
+    "Url": "https://news.ycombinator.com/item?id=50742319",
+    "Project": "https://screensizecomparison.org/tools/monitor-desk-layout/",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L028": {
+    "Key": "v2ex.com/t/1261880",
+    "Known": false,
+    "TimeUtc": "2026-12-03T05:43:57Z",
+    "Title": "不想用表格记咖啡豆，自己写了个纯离线的 iOS 豆架 App「豆架 · Beans」，开放 TestFlight 公测（送永久 Pro 码）",
+    "Url": "https://www.v2ex.com/t/1261880",
+    "Project": null,
+    "Sources": [
+      "V2EX"
+    ],
+    "Feedback": 0,
+    "Score": -3
+  },
+  "L029": {
+    "Key": "reddit:1ybhmvf",
+    "Known": false,
+    "TimeUtc": "2026-12-03T02:00:55Z",
+    "Title": "I measured cost per finished coding task instead of per token. Cheap models still won, but not the way I expected [r/ChatGPTCoding 5]",
+    "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ybhmvf/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": 2
+  },
+  "L030": {
+    "Key": "axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger",
+    "Known": false,
+    "TimeUtc": "2026-12-03T04:04:18Z",
+    "Title": "Top Republican alleges larger Nvidia China scandal [5]",
+    "Url": "https://news.ycombinator.com/item?id=50740600",
+    "Project": "https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": -4
+  },
+  "L031": {
+    "Key": "gh:whytryharder/superpowers",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "twitter-automation (whytryharder/superpowers) [3372 installs 24h, +4 more]",
+    "Url": "https://www.skills.sh/whytryharder/superpowers/twitter-automation",
+    "Project": "https://github.com/whytryharder/superpowers",
+    "Sources": [
+      "skills.sh Trending"
+    ],
+    "Feedback": 0,
+    "Score": -4
+  },
+  "L032": {
+    "Key": "v2ex.com/t/1261870",
+    "Known": false,
+    "TimeUtc": "2026-12-03T05:14:52Z",
+    "Title": "TaroBird 安卓版已上架 Google Play",
+    "Url": "https://www.v2ex.com/t/1261870",
+    "Project": null,
+    "Sources": [
+      "V2EX"
+    ],
+    "Feedback": 0,
+    "Score": -3
+  },
+  "L033": {
+    "Key": "gh:mxhm11cr/wsm",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "mxhm11cr/WSM: Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. [Trendshift #4]",
+    "Url": "https://trendshift.io/repositories/392740",
+    "Project": "https://github.com/mxhm11cr/WSM",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L034": {
+    "Key": "gh:n8n-io/nod",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "n8n-io/nod: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. [+2709 stars this week]",
+    "Url": "https://github.com/n8n-io/nod",
+    "Project": "https://github.com/n8n-io/nod",
+    "Sources": [
+      "GitHub Trending"
+    ],
+    "Feedback": 0,
+    "Score": 5
+  },
+  "L035": {
+    "Key": "gh:futureppo/fuck_baidunetdisk",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "Futureppo/fuck_baidunetdisk: 去你妈的限速，百度网盘不限速下载！ [Trendshift #16]",
+    "Url": "https://trendshift.io/repositories/392561",
+    "Project": "https://github.com/Futureppo/fuck_baidunetdisk",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L036": {
+    "Key": "gh:aisona-lab/tucana-code",
+    "Known": false,
+    "TimeUtc": "2026-12-02T10:07:30Z",
+    "Title": "The local-first safety and cost layer for your autonomous agents [3]",
+    "Url": "https://news.ycombinator.com/item?id=50727241",
+    "Project": "https://github.com/aisona-lab/tucana-code",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L037": {
+    "Key": "gh:kiteretsu77/codecopsd",
+    "Known": false,
+    "TimeUtc": "2026-12-03T03:12:53Z",
+    "Title": "Use H.264 to decide which tokens of video diffusion condition can skip [4]",
+    "Url": "https://news.ycombinator.com/item?id=50740236",
+    "Project": "https://github.com/Kiteretsu77/CodecOPSD",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L038": {
+    "Key": "gh:welcome-to-the-sunny-side/misa77",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:07:51Z",
+    "Title": "Show HN: misa77 – zstd but with up to 3x faster decompression",
+    "Url": "https://news.ycombinator.com/item?id=50742379",
+    "Project": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L039": {
+    "Key": "dthree.github.io/posts/surrendered-my-privacy",
+    "Known": false,
+    "TimeUtc": "2026-12-02T20:57:50Z",
+    "Title": "Show HN: Fuck it - how I surrendered all my privacy to agents",
+    "Url": "https://news.ycombinator.com/item?id=50736046",
+    "Project": "https://dthree.github.io/posts/surrendered-my-privacy/",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 5
+  },
+  "L040": {
+    "Key": "v2ex.com/t/1261836",
+    "Known": false,
+    "TimeUtc": "2026-12-03T03:09:57Z",
+    "Title": "总是忘记喝水，写了个小工具提醒自己（安卓 / Windows）",
+    "Url": "https://www.v2ex.com/t/1261836",
+    "Project": null,
+    "Sources": [
+      "V2EX"
+    ],
+    "Feedback": 0,
+    "Score": -3
+  },
+  "L041": {
+    "Key": "strata-lang.dev",
+    "Known": false,
+    "TimeUtc": "2026-12-02T11:42:18Z",
+    "Title": "Show HN: Strata, a Proved Language for Agents [3]",
+    "Url": "https://news.ycombinator.com/item?id=50727862",
+    "Project": "https://strata-lang.dev/",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L042": {
+    "Key": "gh:minseop-kwak/driveblox",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+    "Url": "https://huggingface.co/papers/2612.04169",
+    "Project": "https://github.com/minseop-kwak/DriveBlox",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L043": {
+    "Key": "macrumors.com/2026/12/02/filemaker-pro-ai-coding-agents",
+    "Known": false,
+    "TimeUtc": "2026-12-02T18:36:13Z",
+    "Title": "Apple's FileMaker Pro Gaining Support for AI Coding Agents [3]",
+    "Url": "https://news.ycombinator.com/item?id=50733497",
+    "Project": "https://www.macrumors.com/2026/12/02/filemaker-pro-ai-coding-agents/",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": 3
+  },
+  "L044": {
+    "Key": "gh:emilkowalski/skills",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "emil-design-eng (emilkowalski/skills) [3236 installs 24h, +20 more]",
+    "Url": "https://www.skills.sh/emilkowalski/skills/emil-design-eng",
+    "Project": "https://github.com/emilkowalski/skills",
+    "Sources": [
+      "skills.sh Trending"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L045": {
+    "Key": "pogon.build",
+    "Known": false,
+    "TimeUtc": "2026-12-02T20:41:30Z",
+    "Title": "Show HN: Pogon, a decision queue for Claude Code and Codex agents",
+    "Url": "https://news.ycombinator.com/item?id=50735812",
+    "Project": "https://pogon.build",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L046": {
+    "Key": "neckbeard.tech",
+    "Known": false,
+    "TimeUtc": "2026-12-02T09:14:30Z",
+    "Title": "Neckbeard – New coding/review agent with some fun tricks [3]",
+    "Url": "https://news.ycombinator.com/item?id=50726909",
+    "Project": "https://neckbeard.tech/",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": 3
+  },
+  "L047": {
+    "Key": "reddit:1yady9k",
+    "Known": false,
+    "TimeUtc": "2026-12-01T20:18:44Z",
+    "Title": "Favorite AI developer tool combinations for coding workflows right now? [r/ChatGPTCoding 5]",
+    "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yady9k/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L048": {
+    "Key": "quotelinks.com/api/short-interest",
+    "Known": false,
+    "TimeUtc": "2026-12-03T07:57:58Z",
+    "Title": "Show HN: Free Short Interest API",
+    "Url": "https://news.ycombinator.com/item?id=50742291",
+    "Project": "https://www.quotelinks.com/api/short-interest/",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L049": {
+    "Key": "aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+    "Known": false,
+    "TimeUtc": "2026-12-02T13:49:26Z",
+    "Title": "AWS Greenlight: Using automated reasoning to verify AI agent safety policies [6]",
+    "Url": "https://news.ycombinator.com/item?id=50728995",
+    "Project": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": 3
+  },
+  "L050": {
+    "Key": "gh:justvugg/cubicle",
+    "Known": false,
+    "TimeUtc": "2026-12-02T20:16:27Z",
+    "Title": "Show HN: Cubicle – A pixel-art office where AI agents work on your repo [3]",
+    "Url": "https://news.ycombinator.com/item?id=50735356",
+    "Project": "https://github.com/JustVugg/cubicle",
+    "Sources": [
+      "HN",
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 5
+  },
+  "L051": {
+    "Key": "gh:vjwq/repin",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video",
+    "Url": "https://huggingface.co/papers/2612.01173",
+    "Project": "https://github.com/VJWQ/RePin",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L052": {
+    "Key": "reddit:1yax9xv",
+    "Known": false,
+    "TimeUtc": "2026-12-02T12:25:08Z",
+    "Title": "Claude diagnosed a problem with my car from a 2 minute sound recording. [r/ClaudeAI 1267]",
+    "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yax9xv/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": 2
+  },
+  "L053": {
+    "Key": "v2ex.com/t/1261858",
+    "Known": false,
+    "TimeUtc": "2026-12-03T03:58:37Z",
+    "Title": "玩了小丑牌之后我用 WebGPU 写了一个开卡开盲盒网站",
+    "Url": "https://www.v2ex.com/t/1261858",
+    "Project": null,
+    "Sources": [
+      "V2EX"
+    ],
+    "Feedback": 0,
+    "Score": -3
+  },
+  "L054": {
+    "Key": "gh:l0ng-ai/openidea",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "l0ng-ai/openidea: The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages. [Trendshift #15]",
+    "Url": "https://trendshift.io/repositories/316988",
+    "Project": "https://github.com/l0ng-ai/openidea",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L055": {
+    "Key": "gh:streamwhite/nutation",
+    "Known": false,
+    "TimeUtc": "2026-12-03T06:34:51Z",
+    "Title": "Show HN: Nutation is a browser extension for translating pages efficiently",
+    "Url": "https://news.ycombinator.com/item?id=50741594",
+    "Project": "https://github.com/streamwhite/nutation",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L056": {
+    "Key": "gh:microsoft/freehand",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "microsoft/FreeHand [Trendshift #6]",
+    "Url": "https://trendshift.io/repositories/392718",
+    "Project": "https://github.com/microsoft/FreeHand",
+    "Sources": [
+      "HF Daily Papers",
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L057": {
+    "Key": "gh:zivora-logic-ventures/agentkit-cli",
+    "Known": false,
+    "TimeUtc": "2026-12-02T22:22:50Z",
+    "Title": "Show HN: AgentKit – Sandboxing AI agents with Linux namespaces [3]",
+    "Url": "https://news.ycombinator.com/item?id=50737296",
+    "Project": "https://github.com/Zivora-Logic-Ventures/agentkit-cli",
+    "Sources": [
+      "HN",
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 5
+  },
+  "L058": {
+    "Key": "gh:remotion-dev/skills",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "remotion-best-practices (remotion-dev/skills) [10388 installs 24h, +13 more]",
+    "Url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+    "Project": "https://github.com/remotion-dev/skills",
+    "Sources": [
+      "skills.sh Trending"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L059": {
+    "Key": "esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "Known": false,
+    "TimeUtc": "2026-12-02T20:52:01Z",
+    "Title": "Gaia unveils two-billion-star map of our galaxy and beyond [7]",
+    "Url": "https://news.ycombinator.com/item?id=50735973",
+    "Project": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L060": {
+    "Key": "v2ex.com/t/1261908",
+    "Known": false,
+    "TimeUtc": "2026-12-03T07:25:46Z",
+    "Title": "独立开发了一款文字修仙自走棋小游戏《万道棋局》，终于上线了，欢迎大家试玩",
+    "Url": "https://www.v2ex.com/t/1261908",
+    "Project": null,
+    "Sources": [
+      "V2EX"
+    ],
+    "Feedback": 0,
+    "Score": -3
+  },
+  "L061": {
+    "Key": "gh:taco-group/videobanana",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "VideoBanana: Agentic Multi-Turn Conversational Video Editing",
+    "Url": "https://huggingface.co/papers/2611.35928",
+    "Project": "https://github.com/taco-group/VideoBanana",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L062": {
+    "Key": "jikol1906.github.io/Synergex",
+    "Known": false,
+    "TimeUtc": "2026-12-01T14:07:01Z",
+    "Title": "Inspired by my last idea of creating a marketing website that slowly becomes more and more creepy. I told Claude to, for comedic purposes, generate a marketing website full of clichés and marketing buzzwords with ridiculously exaggerated animations. I present to you: Synergex [r/ClaudeAI 1101]",
+    "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ya46wz/",
+    "Project": "https://jikol1906.github.io/Synergex/",
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L063": {
+    "Key": "reddit:1yatz7v",
+    "Known": false,
+    "TimeUtc": "2026-12-02T09:10:36Z",
+    "Title": "Has anyone actually built something with Claude that now earns them a nice bit of extra cash every month? [r/ClaudeAI 559]",
+    "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yatz7v/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L064": {
+    "Key": "gh:janestreet/agent_skills",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "janestreet/agent_skills: Agent skills [Trendshift #8]",
+    "Url": "https://trendshift.io/repositories/340099",
+    "Project": "https://github.com/janestreet/agent_skills",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L065": {
+    "Key": "gh:sherlock-project/sherlock",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "sherlock-project/sherlock: Hunt down social media accounts by username across social networks [+25298 stars this month]",
+    "Url": "https://github.com/sherlock-project/sherlock",
+    "Project": "https://github.com/sherlock-project/sherlock",
+    "Sources": [
+      "GitHub Trending"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L066": {
+    "Key": "gh:grfdsasdvef/awesome-ebpf-linux-tracing",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:16:28Z",
+    "Title": "Show HN: Production eBPF and XDP Tracing Toolkit for Linux Kernel Performance",
+    "Url": "https://news.ycombinator.com/item?id=50742460",
+    "Project": "https://github.com/grfdsasdvef/awesome-ebpf-linux-tracing",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L067": {
+    "Key": "pumpup.com",
+    "Known": false,
+    "TimeUtc": "2026-12-02T18:12:40Z",
+    "Title": "Show HN: Pump Up – Build agentic workflows to grow your startup [18]",
+    "Url": "https://news.ycombinator.com/item?id=50733032",
+    "Project": "https://pumpup.com",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L068": {
+    "Key": "unum.cloud/blog/usearch-v3-for-cpus-gpus-ssds",
+    "Known": false,
+    "TimeUtc": "2026-12-02T13:41:42Z",
+    "Title": "Friends don't let friends build search on object stores [25]",
+    "Url": "https://news.ycombinator.com/item?id=50728913",
+    "Project": "https://www.unum.cloud/blog/usearch-v3-for-cpus-gpus-ssds",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": -1
+  },
+  "L069": {
+    "Key": "gh:xbox/cli",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "xbox/cli: Build, release, and operate XBOX games from your terminal, scripts, and AI agents. [Trendshift #25]",
+    "Url": "https://trendshift.io/repositories/394056",
+    "Project": "https://github.com/xbox/cli",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 5
+  },
+  "L070": {
+    "Key": "reddit:1ya5r2v",
+    "Known": false,
+    "TimeUtc": "2026-12-01T15:10:16Z",
+    "Title": "BEN3: State of the Art MIT Background Removal Model [r/LocalLLaMA 1087]",
+    "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ya5r2v/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L071": {
+    "Key": "reddit:1ybd6vd",
+    "Known": false,
+    "TimeUtc": "2026-12-02T22:46:15Z",
+    "Title": "Data point: Moderna says it doesn't trust cloud and is going local [r/LocalLLaMA 487]",
+    "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybd6vd/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": -3
+  },
+  "L072": {
+    "Key": "gh:cvlab-kaist/wamderer",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+    "Url": "https://huggingface.co/papers/2612.04359",
+    "Project": "https://github.com/cvlab-kaist/WAMderer",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L073": {
+    "Key": "skills.sh/proseify.xyz/anti-prose-slop",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "anti-prose-slop (proseify.xyz) [4445 installs 24h]",
+    "Url": "https://www.skills.sh/proseify.xyz/anti-prose-slop",
+    "Project": null,
+    "Sources": [
+      "skills.sh Trending"
+    ],
+    "Feedback": 0,
+    "Score": -5
+  },
+  "L074": {
+    "Key": "gh:isaac-btw/americaslauncher",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "isaac-btw/AmericasLauncher: A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in. [Trendshift #7]",
+    "Url": "https://trendshift.io/repositories/380102",
+    "Project": "https://github.com/isaac-btw/AmericasLauncher",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": -1
+  },
+  "L075": {
+    "Key": "gh:margbug01/mydouyin",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "margbug01/MyDouyin: 开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client [Trendshift #20]",
+    "Url": "https://trendshift.io/repositories/381502",
+    "Project": "https://github.com/margbug01/MyDouyin",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L076": {
+    "Key": "gh:skills-shell/superpowers",
+    "Known": false,
+    "TimeUtc": "2026-12-03T07:11:02Z",
+    "Title": "ai-image-generation (skills-shell/superpowers) [2560 installs 24h, +4 more]",
+    "Url": "https://www.skills.sh/skills-shell/superpowers/ai-image-generation",
+    "Project": "https://github.com/skills-shell/superpowers",
+    "Sources": [
+      "skills.sh Trending"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L077": {
+    "Key": "v2ex.com/t/1261847",
+    "Known": false,
+    "TimeUtc": "2026-12-03T03:27:57Z",
+    "Title": "为了填一个「阅读原文」链接，我做了个小清新博客",
+    "Url": "https://www.v2ex.com/t/1261847",
+    "Project": null,
+    "Sources": [
+      "V2EX"
+    ],
+    "Feedback": 0,
+    "Score": -3
+  },
+  "L078": {
+    "Key": "news.ycombinator.com/item?id=50734479",
+    "Known": false,
+    "TimeUtc": "2026-12-02T19:26:07Z",
+    "Title": "Ask HN: Should kids today learn programming or jump to directing agents [31]",
+    "Url": "https://news.ycombinator.com/item?id=50734479",
+    "Project": null,
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L079": {
+    "Key": "quilzo.io",
+    "Known": false,
+    "TimeUtc": "2026-12-03T05:44:24Z",
+    "Title": "Show HN: Quilzo – Control plane with policy, approvals and signed logs for agent",
+    "Url": "https://news.ycombinator.com/item?id=50741219",
+    "Project": "https://quilzo.io/",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L080": {
+    "Key": "reddit:1ya9h30",
+    "Known": false,
+    "TimeUtc": "2026-12-01T17:31:25Z",
+    "Title": "If you're doing game dev, I highly suggest you try this [r/ClaudeCode 253]",
+    "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ya9h30/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": -2
+  },
+  "L081": {
+    "Key": "gh:wrong-nebula/forma",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server [Trendshift #1]",
+    "Url": "https://trendshift.io/repositories/394093",
+    "Project": "https://github.com/wrong-nebula/forma",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L082": {
+    "Key": "wavedash.com/games/pool-club-live",
+    "Known": false,
+    "TimeUtc": "2026-12-03T05:45:59Z",
+    "Title": "Show HN: Pool Club Live – 3D pool in the browser, online ranked",
+    "Url": "https://news.ycombinator.com/item?id=50741233",
+    "Project": "https://wavedash.com/games/pool-club-live",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L083": {
+    "Key": "gh:abhineet-pandey/akshauhini",
+    "Known": false,
+    "TimeUtc": "2026-12-03T01:23:55Z",
+    "Title": "Show HN: Akshauhini – Watch your AI agents work and see why they fail",
+    "Url": "https://news.ycombinator.com/item?id=50739332",
+    "Project": "https://github.com/abhineet-pandey/Akshauhini",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 5
+  },
+  "L084": {
+    "Key": "v2ex.com/t/1261834",
+    "Known": false,
+    "TimeUtc": "2026-12-03T03:09:26Z",
+    "Title": "Linger：我们做了一个比 Grok Bot 还好用的本地个人 Agent，已开源（附早鸟福利）",
+    "Url": "https://www.v2ex.com/t/1261834",
+    "Project": null,
+    "Sources": [
+      "V2EX"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L085": {
+    "Key": "paper:2612.03471",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics",
+    "Url": "https://huggingface.co/papers/2612.03471",
+    "Project": null,
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L086": {
+    "Key": "cutzio.app",
+    "Known": false,
+    "TimeUtc": "2026-12-02T21:37:37Z",
+    "Title": "Show HN: Cutzio – Finds the best moments in your video and cuts the rest",
+    "Url": "https://news.ycombinator.com/item?id=50736643",
+    "Project": "https://cutzio.app",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L087": {
+    "Key": "gh:nv-tlabs/rover",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "Rover: Interaction-Preserving Video Reshooting",
+    "Url": "https://huggingface.co/papers/2612.04354",
+    "Project": "https://github.com/nv-tlabs/Rover",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L088": {
+    "Key": "foragent.io",
+    "Known": false,
+    "TimeUtc": "2026-12-02T23:41:26Z",
+    "Title": "Show HN: ForAgent – Private phone numbers for AI agents to call each other",
+    "Url": "https://news.ycombinator.com/item?id=50738292",
+    "Project": "https://foragent.io",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L089": {
+    "Key": "gh:voltagent/awesome-design-md",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "VoltAgent/awesome-design-md: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. [Trendshift #10]",
+    "Url": "https://trendshift.io/repositories/25016",
+    "Project": "https://github.com/VoltAgent/awesome-design-md",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L090": {
+    "Key": "gh:vuilabsai/luna-translator",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "VUILabsAI/Luna-Translator: Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API. [Trendshift #13]",
+    "Url": "https://trendshift.io/repositories/379533",
+    "Project": "https://github.com/VUILabsAI/Luna-Translator",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L091": {
+    "Key": "v2ex.com/t/1261874",
+    "Known": false,
+    "TimeUtc": "2026-12-03T05:30:58Z",
+    "Title": "vibe coding 了一个查看贵金属行情的小程序——观金序，支持各种贵金属及历史价格查询 欢迎各位使用",
+    "Url": "https://www.v2ex.com/t/1261874",
+    "Project": null,
+    "Sources": [
+      "V2EX"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L092": {
+    "Key": "adventcalendars.io",
+    "Known": false,
+    "TimeUtc": "2026-12-03T07:22:28Z",
+    "Title": "Show HN: Advent Calendar filled by your friends",
+    "Url": "https://news.ycombinator.com/item?id=50742004",
+    "Project": "https://adventcalendars.io/",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L093": {
+    "Key": "reddit:1ya5xjt",
+    "Known": false,
+    "TimeUtc": "2026-12-01T15:17:38Z",
+    "Title": "Tibo's global reset is around 4pm pst on 1 dec, which is 8am sgt on 2 dec [r/ChatGPTCoding 5]",
+    "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ya5xjt/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": -3
+  },
+  "L094": {
+    "Key": "gh:dmtrkovalenko/fframes",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "dmtrKovalenko/fframes: programmatic video rendering framework that is actually fast [Trendshift #3]",
+    "Url": "https://trendshift.io/repositories/266160",
+    "Project": "https://github.com/dmtrKovalenko/fframes",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L095": {
+    "Key": "gh:cvlab-kaist/quartet4d",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+    "Url": "https://huggingface.co/papers/2612.04349",
+    "Project": "https://github.com/cvlab-kaist/Quartet4D",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L096": {
+    "Key": "gh:laravel/go",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "laravel/go: Laravel Go is a full-stack web framework for ambitious applications. [Trendshift #5]",
+    "Url": "https://trendshift.io/repositories/393905",
+    "Project": "https://github.com/laravel/go",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L097": {
+    "Key": "gh:nihildigit/piko",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "NihilDigit/piko: 优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client [Trendshift #22]",
+    "Url": "https://trendshift.io/repositories/263280",
+    "Project": "https://github.com/NihilDigit/piko",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L098": {
+    "Key": "gh:leonxlnx/taste-skill",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "design-taste-frontend (leonxlnx/taste-skill) [4718 installs 24h]",
+    "Url": "https://www.skills.sh/leonxlnx/taste-skill/design-taste-frontend",
+    "Project": "https://github.com/leonxlnx/taste-skill",
+    "Sources": [
+      "skills.sh Trending"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L099": {
+    "Key": "gh:deeplethe/sandstorm",
+    "Known": false,
+    "TimeUtc": "2026-12-03T07:45:07Z",
+    "Title": "deeplethe/sandstorm: Run thousands of AI agent sandboxes on the cheapest machines. [Trendshift #24]",
+    "Url": "https://trendshift.io/repositories/28565",
+    "Project": "https://github.com/deeplethe/sandstorm",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L100": {
+    "Key": "gh:ashwinsreedhar28/dissident",
+    "Known": false,
+    "TimeUtc": "2026-12-02T23:45:46Z",
+    "Title": "Show HN: Dissident – Reproducible bf16 refusal abliteration and verification",
+    "Url": "https://news.ycombinator.com/item?id=50738352",
+    "Project": "https://github.com/ashwinsreedhar28/dissident",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L101": {
+    "Key": "adventmyfriend.org",
+    "Known": false,
+    "TimeUtc": "2026-12-03T06:59:36Z",
+    "Title": "Show HN: A free advent calendar your friends fill with notes",
+    "Url": "https://news.ycombinator.com/item?id=50741794",
+    "Project": "https://adventmyfriend.org/",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L102": {
+    "Key": "reddit:1yb4d32",
+    "Known": false,
+    "TimeUtc": "2026-12-02T17:13:12Z",
+    "Title": "GLM 5.5 incoming? [r/LocalLLaMA 530]",
+    "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yb4d32/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": -3
+  },
+  "L103": {
+    "Key": "nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+    "Known": false,
+    "TimeUtc": "2026-12-02T09:40:37Z",
+    "Title": "Who Used A.I. Agents to Shop over Black Friday? Hardly Anyone [5]",
+    "Url": "https://news.ycombinator.com/item?id=50727081",
+    "Project": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L104": {
+    "Key": "gh:dickwu/apple-design-skill",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "dickwu/apple-design-skill: Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex. [Trendshift #17]",
+    "Url": "https://trendshift.io/repositories/226806",
+    "Project": "https://github.com/dickwu/apple-design-skill",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L105": {
+    "Key": "reddit:1ya4qt0",
+    "Known": false,
+    "TimeUtc": "2026-12-01T14:29:44Z",
+    "Title": "I haven't lost a single Stripe dispute since I started using Claude Code [r/ClaudeAI 754]",
+    "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ya4qt0/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": 2
+  },
+  "L106": {
+    "Key": "gh:lafoucc/wasp",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
+    "Url": "https://huggingface.co/papers/2611.30134",
+    "Project": "https://github.com/LafouCC/WASP",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L107": {
+    "Key": "v2ex.com/t/1261892",
+    "Known": false,
+    "TimeUtc": "2026-12-03T06:24:03Z",
+    "Title": "做了一个清爽无二次元的免费网页麻将（港/川/国标/美式），顺便聊聊我怎么用纯 JS 写牌效 AI 和 100 分静态站",
+    "Url": "https://www.v2ex.com/t/1261892",
+    "Project": null,
+    "Sources": [
+      "V2EX"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L108": {
+    "Key": "gh:flamecoals/debian-on-fuchsia",
+    "Known": false,
+    "TimeUtc": "2026-12-03T06:01:06Z",
+    "Title": "Show HN: debian-on-fuchsia - Run an unmodified Debian graphically on Fuchsia",
+    "Url": "https://news.ycombinator.com/item?id=50741361",
+    "Project": "https://github.com/flamecoals/debian-on-fuchsia/tree/main",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L109": {
+    "Key": "gh:ossu/computer-science",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "ossu/computer-science: 🎓 Path to a free self-taught education in Computer Science! [Trendshift #11]",
+    "Url": "https://trendshift.io/repositories/1009",
+    "Project": "https://github.com/ossu/computer-science",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L110": {
+    "Key": "gh:zihaowu25/motionttt",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos",
+    "Url": "https://huggingface.co/papers/2612.03722",
+    "Project": "https://github.com/zihaowu25/MotionTTT",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L111": {
+    "Key": "skills.sh/open.feishu.cn/lark-shared",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "lark-shared (open.feishu.cn) [3879 installs 24h, +27 more]",
+    "Url": "https://www.skills.sh/open.feishu.cn/lark-shared",
+    "Project": null,
+    "Sources": [
+      "skills.sh Trending"
+    ],
+    "Feedback": 0,
+    "Score": -5
+  },
+  "L112": {
+    "Key": "gh:abhishekray07/agentic-coding-workflows",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:36:05Z",
+    "Title": "Show HN: A curated list of agentic coding workflows",
+    "Url": "https://news.ycombinator.com/item?id=50738925",
+    "Project": "https://github.com/abhishekray07/agentic-coding-workflows/tree/main",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 5
+  },
+  "L113": {
+    "Key": "gh:explainableml/verve",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "VERVE: Verified Visual Search",
+    "Url": "https://huggingface.co/papers/2612.00589",
+    "Project": "https://github.com/ExplainableML/verve",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L114": {
+    "Key": "claude.ai/artifact/RAKy5sXP9HeKv79A45XRfY",
+    "Known": false,
+    "TimeUtc": "2026-12-02T20:54:24Z",
+    "Title": "Show HN: My Claude searched Gaia's DR4 blind and matched its black-hole picks [3]",
+    "Url": "https://news.ycombinator.com/item?id=50736008",
+    "Project": "https://claude.ai/artifact/RAKy5sXP9HeKv79A45XRfY",
+    "Sources": [
+      "HN",
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 5
+  },
+  "L115": {
+    "Key": "reddit:1yb2j3z",
+    "Known": false,
+    "TimeUtc": "2026-12-02T16:06:40Z",
+    "Title": "Claude code can't read reddit, so i built an MCP that passes bot checks, without a browser (~200MB peak RAM) [r/ClaudeCode 976]",
+    "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yb2j3z/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": 2
+  },
+  "L116": {
+    "Key": "gh:steller-chen/videorsi-code",
+    "Known": false,
+    "TimeUtc": "2026-12-02T00:00:00Z",
+    "Title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+    "Url": "https://huggingface.co/papers/2611.38151",
+    "Project": "https://github.com/Steller-Chen/VideoRSI-code",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L117": {
+    "Key": "reddit:1yad7f3",
+    "Known": false,
+    "TimeUtc": "2026-12-01T19:50:51Z",
+    "Title": "How do you handle understanding and reviewing AI-written code, both in new stacks and familiar ones? [r/ChatGPTCoding 20]",
+    "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yad7f3/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L118": {
+    "Key": "gh:zhouxiaoka/autoclip",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "zhouxiaoka/autoclip: AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 [+790 stars today]",
+    "Url": "https://github.com/zhouxiaoka/autoclip",
+    "Project": "https://github.com/zhouxiaoka/autoclip",
+    "Sources": [
+      "GitHub Trending"
+    ],
+    "Feedback": 0,
+    "Score": 5
+  },
+  "L119": {
+    "Key": "gh:microsoft/azure-skills",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "azure-ai (microsoft/azure-skills) [9223 installs 24h, +27 more]",
+    "Url": "https://www.skills.sh/microsoft/azure-skills/azure-ai",
+    "Project": "https://github.com/microsoft/azure-skills",
+    "Sources": [
+      "skills.sh Trending"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L120": {
+    "Key": "heyatom.ai",
+    "Known": false,
+    "TimeUtc": "2026-12-03T01:53:54Z",
+    "Title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
+    "Url": "https://news.ycombinator.com/item?id=50739595",
+    "Project": "https://heyatom.ai/",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L121": {
+    "Key": "v2ex.com/t/1261917",
+    "Known": false,
+    "TimeUtc": "2026-12-03T07:41:03Z",
+    "Title": "拉了三周本地使用数据：Antigravity 的 5h 和周额度到底砍了多少？",
+    "Url": "https://www.v2ex.com/t/1261917",
+    "Project": null,
+    "Sources": [
+      "V2EX"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L122": {
+    "Key": "gh:alayalab/agentassemble",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+    "Url": "https://huggingface.co/papers/2611.40798",
+    "Project": "https://github.com/AlayaLab/AgentAssemble",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L123": {
+    "Key": "msn.com/en-us/science/astronomy/ar-AA2iJeL8",
+    "Known": false,
+    "TimeUtc": "2026-12-02T21:49:43Z",
+    "Title": "New map of the Milky Way reveals billions of stars in unprecedented detail [3]",
+    "Url": "https://news.ycombinator.com/item?id=50736817",
+    "Project": "https://www.msn.com/en-us/science/astronomy/ar-AA2iJeL8",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": -1
+  },
+  "L124": {
+    "Key": "paper:2611.36706",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+    "Url": "https://huggingface.co/papers/2611.36706",
+    "Project": null,
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L125": {
+    "Key": "gh:opendcai/gamefactory-3a",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+    "Url": "https://huggingface.co/papers/2612.01413",
+    "Project": "https://github.com/OpenDCAI/GameFactory-3A",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 5
+  },
+  "L126": {
+    "Key": "tierwyn.dev",
+    "Known": false,
+    "TimeUtc": "2026-12-02T22:46:10Z",
+    "Title": "Show HN: Tierwyn – A meta-harness for your coding agents",
+    "Url": "https://news.ycombinator.com/item?id=50737612",
+    "Project": "https://tierwyn.dev/",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L127": {
+    "Key": "paper:2612.03065",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+    "Url": "https://huggingface.co/papers/2612.03065",
+    "Project": null,
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 5
+  },
+  "L128": {
+    "Key": "reddit:1yabilu",
+    "Known": false,
+    "TimeUtc": "2026-12-01T18:47:03Z",
+    "Title": "Never seen the contrast so extreme [r/LocalLLaMA 792]",
+    "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yabilu/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": -3
+  },
+  "L129": {
+    "Key": "reddit:1yb9bwo",
+    "Known": false,
+    "TimeUtc": "2026-12-02T20:14:47Z",
+    "Title": "🚨 BREAKING: An internal Claude model at Anthropic solved the 1930sInvariant Subspace Problem on Hilbert space I2, constructing a counterexample operator formalized inLean 4. [r/ClaudeAI 1095]",
+    "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yb9bwo/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L130": {
+    "Key": "v2ex.com/t/1261841",
+    "Known": false,
+    "TimeUtc": "2026-12-03T03:19:42Z",
+    "Title": "LANrurugi：用 Rust 重写 LANraragi，一个自托管漫画库",
+    "Url": "https://www.v2ex.com/t/1261841",
+    "Project": null,
+    "Sources": [
+      "V2EX"
+    ],
+    "Feedback": 0,
+    "Score": -3
+  },
+  "L131": {
+    "Key": "gh:ernie-research/beers",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+    "Url": "https://huggingface.co/papers/2612.03216",
+    "Project": "https://github.com/ernie-research/Beers",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L132": {
+    "Key": "aboutamazon.com/amazon-ergo",
+    "Known": false,
+    "TimeUtc": "2026-12-01T17:51:38Z",
+    "Title": "Introducing Amazon Ergo [r/LocalLLaMA 1154]",
+    "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaa0d8/",
+    "Project": "https://www.aboutamazon.com/amazon-ergo",
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": -2
+  },
+  "L133": {
+    "Key": "reddit:1yb8s9x",
+    "Known": false,
+    "TimeUtc": "2026-12-02T19:54:25Z",
+    "Title": "Evaluating coding agents from merged PRs: leaks, picky tests, and noise [r/ChatGPTCoding 7]",
+    "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yb8s9x/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": 1
+  },
+  "L134": {
+    "Key": "news.ycombinator.com/item?id=50730078",
+    "Known": false,
+    "TimeUtc": "2026-12-02T15:12:34Z",
+    "Title": "A Breadth-First Search for Industry Problems Worth Solving (Retail Edition) [4]",
+    "Url": "https://news.ycombinator.com/item?id=50730078",
+    "Project": null,
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": -3
+  },
+  "L135": {
+    "Key": "gh:tencent-texch/diffusionpond",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+    "Url": "https://huggingface.co/papers/2612.03900",
+    "Project": "https://github.com/Tencent-TEXCH/DiffusionPOND",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L136": {
+    "Key": "gh:kevrojo/dulus",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "KevRojo/Dulus: Dulus Ai — Agentic AI, 100% cache hit rate, Dulus is made to save you money [Gui, Web, Cli, Telegram, 2,000 MCP, 100K Skills . LiteLLM (100+ providers), local models via Ollama, /lang in 34 languages, Mesa Redonda, I create the first utility coin that can be used 100% as AI quota or Fuel, is called $Dulus [Trendshift #2]",
+    "Url": "https://trendshift.io/repositories/28401",
+    "Project": "https://github.com/KevRojo/Dulus",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 5
+  },
+  "L137": {
+    "Key": "reddit:1yahsb4",
+    "Known": false,
+    "TimeUtc": "2026-12-01T22:52:38Z",
+    "Title": "uh... an LLM just figured out how to get my attention [r/ClaudeCode 293]",
+    "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yahsb4/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": 2
+  },
+  "L138": {
+    "Key": "gh:hut-hzf/ung220z-tool",
+    "Known": false,
+    "TimeUtc": "2026-12-03T07:45:07Z",
+    "Title": "Hut-hzf/ung220z-tool: ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。 [Trendshift #22]",
+    "Url": "https://trendshift.io/repositories/372498",
+    "Project": "https://github.com/Hut-hzf/ung220z-tool",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L139": {
+    "Key": "gh:genrender-hub/awesome-generative-renderers",
+    "Known": false,
+    "TimeUtc": "2026-12-02T00:00:00Z",
+    "Title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+    "Url": "https://huggingface.co/papers/2612.02428",
+    "Project": "https://github.com/GenRender-Hub/Awesome-Generative-Renderers",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L140": {
+    "Key": "gh:vercel-labs/agent-skills",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "web-design-guidelines (vercel-labs/agent-skills) [4974 installs 24h, +8 more]",
+    "Url": "https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines",
+    "Project": "https://github.com/vercel-labs/agent-skills",
+    "Sources": [
+      "skills.sh Trending"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L141": {
+    "Key": "reddit:1yafwak",
+    "Known": false,
+    "TimeUtc": "2026-12-01T21:34:33Z",
+    "Title": "Flip it back [r/ClaudeCode 553]",
+    "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yafwak/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": -3
+  },
+  "L142": {
+    "Key": "codefloe.com/yeikoff/pipiti",
+    "Known": false,
+    "TimeUtc": "2026-12-02T18:42:39Z",
+    "Title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane [6]",
+    "Url": "https://news.ycombinator.com/item?id=50733633",
+    "Project": "https://codefloe.com/yeikoff/pipiti",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L143": {
+    "Key": "skills.sh/thinkui.xyz/thinkui",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "thinkui (thinkui.xyz) [4319 installs 24h]",
+    "Url": "https://www.skills.sh/thinkui.xyz/thinkui",
+    "Project": null,
+    "Sources": [
+      "skills.sh Trending"
+    ],
+    "Feedback": 0,
+    "Score": -5
+  },
+  "L144": {
+    "Key": "veriepicc.github.io/Elijah",
+    "Known": false,
+    "TimeUtc": "2026-12-02T09:00:49Z",
+    "Title": "I trained a 1.51M parameter Transformer from scratch inside Ring-0 TempleOS V5.03 in pure HolyC (1,241 tok/s), plus a live browser TempleOS VM & SFT trainer [r/LocalLLaMA 678]",
+    "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yatthf/",
+    "Project": "https://veriepicc.github.io/Elijah/",
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L145": {
+    "Key": "gh:uni-medical/sage-med-harness",
+    "Known": false,
+    "TimeUtc": "2026-12-02T00:00:00Z",
+    "Title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+    "Url": "https://huggingface.co/papers/2612.02356",
+    "Project": "https://github.com/uni-medical/Sage-Med-Harness",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L146": {
+    "Key": "gh:microsoft/envopt",
+    "Known": false,
+    "TimeUtc": "2026-12-02T00:00:00Z",
+    "Title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+    "Url": "https://huggingface.co/papers/2611.41901",
+    "Project": "https://github.com/microsoft/EnvOpt",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L147": {
+    "Key": "gh:paipiange/uncensored-nsfw-ai-zh",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "paipiange/uncensored-nsfw-ai-zh: 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+） [Trendshift #18]",
+    "Url": "https://trendshift.io/repositories/392308",
+    "Project": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L148": {
+    "Key": "gh:nayan-kunwar/lekhan-pdf-skill",
+    "Known": false,
+    "TimeUtc": "2026-12-03T06:57:34Z",
+    "Title": "Show HN: Lekhan – an agent skill that makes print-ready PDFs",
+    "Url": "https://news.ycombinator.com/item?id=50741778",
+    "Project": "https://github.com/nayan-kunwar/lekhan-pdf-skill",
+    "Sources": [
+      "Show HN"
+    ],
+    "Feedback": 0,
+    "Score": 5
+  },
+  "L149": {
+    "Key": "yesman.drake.dev",
+    "Known": false,
+    "TimeUtc": "2026-12-03T01:50:53Z",
+    "Title": "Show HN: I automated saying yes to Claude Code [5]",
+    "Url": "https://news.ycombinator.com/item?id=50739577",
+    "Project": "https://yesman.drake.dev/",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": 5
+  },
+  "L150": {
+    "Key": "gh:xiaoyouchr/ghost-downloader-3",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "XiaoYouChR/Ghost-Downloader-3: The only downloader you need. 下载器的集大成者。 [+771 stars today]",
+    "Url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+    "Project": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+    "Sources": [
+      "GitHub Trending",
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 0
+  },
+  "L151": {
+    "Key": "gh:gameautoresearch/gameautoresearch.github.io",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "gameautoresearch/gameautoresearch.github.io: Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget. [Trendshift #19]",
+    "Url": "https://trendshift.io/repositories/379125",
+    "Project": "https://github.com/gameautoresearch/gameautoresearch.github.io",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L152": {
+    "Key": "v2ex.com/t/1261905",
+    "Known": false,
+    "TimeUtc": "2026-12-03T07:24:02Z",
+    "Title": "[开源自荐] Peek：原生 Swift 写的免费 macOS 菜单栏工具，系统监控、磁盘占用分析、还能截图标注、系统 tab 切换增强",
+    "Url": "https://www.v2ex.com/t/1261905",
+    "Project": null,
+    "Sources": [
+      "V2EX"
+    ],
+    "Feedback": 0,
+    "Score": -3
+  },
+  "L153": {
+    "Key": "gh:edge0-ai/edge0",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "Edge0-AI/Edge0: Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows. [Trendshift #14]",
+    "Url": "https://trendshift.io/repositories/225605",
+    "Project": "https://github.com/Edge0-AI/Edge0",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L154": {
+    "Key": "paper:2612.02421",
+    "Known": false,
+    "TimeUtc": "2026-12-03T00:00:00Z",
+    "Title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+    "Url": "https://huggingface.co/papers/2612.02421",
+    "Project": null,
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L155": {
+    "Key": "gh:internlm/sage-interaction",
+    "Known": false,
+    "TimeUtc": "2026-12-02T00:00:00Z",
+    "Title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+    "Url": "https://huggingface.co/papers/2612.02084",
+    "Project": "https://github.com/InternLM/Sage-Interaction",
+    "Sources": [
+      "HF Daily Papers"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  },
+  "L156": {
+    "Key": "lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "Known": false,
+    "TimeUtc": "2026-12-02T21:26:00Z",
+    "Title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth [736]",
+    "Url": "https://news.ycombinator.com/item?id=50736464",
+    "Project": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "Sources": [
+      "HN"
+    ],
+    "Feedback": 0,
+    "Score": 3
+  },
+  "L157": {
+    "Key": "reddit:1yarahn",
+    "Known": false,
+    "TimeUtc": "2026-12-02T06:25:30Z",
+    "Title": "My Claude message history accidentally mapped my sleep cycle [r/ClaudeAI 1556]",
+    "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yarahn/",
+    "Project": null,
+    "Sources": [
+      "Reddit"
+    ],
+    "Feedback": 0,
+    "Score": 2
+  },
+  "L158": {
+    "Key": "gh:billion-token-one-task/deepgraph",
+    "Known": false,
+    "TimeUtc": "2026-12-03T07:11:02Z",
+    "Title": "billion-token-one-task/Deepgraph: Token-scale scientific discovery engine — autonomous hypothesis generation, experiment execution, and knowledge graph synthesis [Trendshift #24]",
+    "Url": "https://trendshift.io/repositories/308497",
+    "Project": "https://github.com/billion-token-one-task/Deepgraph",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 5
+  },
+  "L159": {
+    "Key": "gh:stablyai/orca",
+    "Known": false,
+    "TimeUtc": "2026-12-03T08:31:35Z",
+    "Title": "stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. [Trendshift #9]",
+    "Url": "https://trendshift.io/repositories/26256",
+    "Project": "https://github.com/stablyai/orca",
+    "Sources": [
+      "Trendshift"
+    ],
+    "Feedback": 0,
+    "Score": 4
+  }
+}

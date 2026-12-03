@@ -1,0 +1,4623 @@
+{
+  "picked": [
+    {
+      "id": "W158",
+      "track": "official",
+      "score": 5,
+      "entities": [
+        "MCP"
+      ],
+      "why": "Critical MCP server authentication flaw enabling account takeovers.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T08:10:43Z",
+        "Title": "A common flaw in MCP server authentication may allow account takeovers [5]",
+        "Url": "https://news.ycombinator.com/item?id=50742411",
+        "Project": "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
+        "Snippet": "",
+        "Engagement": "pts=5,c=0",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W115",
+      "track": "experience",
+      "score": 5,
+      "entities": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "why": "三周实测数据量化 Antigravity 5h 及周额度缩水 20-29%。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261917",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T07:41:03Z",
+        "Title": "拉了三周本地使用数据：Antigravity 的 5h 和周额度到底砍了多少？",
+        "Url": "https://www.v2ex.com/t/1261917",
+        "Project": null,
+        "Snippet": "最近都在说 Antigravity 额度砍了，我拉了自己近三周的本地使用数据，拿 **Ultra 5X** 主号和备用 **Pro** 号对了一遍账。 ## 核心结论 1. **每周额度（Gemini）**：确实少了约 **20%～29%**。至少在主力用 Neon / Hydrogen 的情况下，最晚在 `11-26` 新周期开始时就已经砍了，并不是 12 月 1 日才突然砍。（不少人觉得 12 月后变少，除了 `12-01` 集中重置才感知到之外，Carbon / Argon 的官方推广半价正好在 `11-30` 到期、12 月起单价直接翻倍也是重要原因。） 2. **12 月 1 日的异...",
+        "Engagement": "replies=2",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W069",
+      "track": "tool",
+      "score": 5,
+      "entities": [
+        "RawTrail",
+        "Claude Code"
+      ],
+      "why": "OS-level macOS tracer auditing everything Claude Code actually executed.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "news.ycombinator.com/item?id=50746166",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:25:08Z",
+        "Title": "Show HN: RawTrail, what Claude Code ran on my Mac, as seen by OS",
+        "Url": "https://news.ycombinator.com/item?id=50746166",
+        "Project": "https://github.com/RawTrail/RawTrail",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W071",
+      "track": "research",
+      "score": 2,
+      "entities": [
+        "Qwen"
+      ],
+      "why": "Intriguing Qwen research/experiment title, but lacks snippet or artifact details.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "ruxytrace.com/research/thought-transfer",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:20:42Z",
+        "Title": "Transferring Human Thoughts into Qwen [25]",
+        "Url": "https://news.ycombinator.com/item?id=50745210",
+        "Project": "https://ruxytrace.com/research/thought-transfer/",
+        "Snippet": "",
+        "Engagement": "pts=25,c=5",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W105",
+      "track": "official",
+      "score": 4,
+      "entities": [
+        "Antigravity"
+      ],
+      "why": "Antigravity 新增香港与澳门账号支持及汉化动态。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261955",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T09:07:15Z",
+        "Title": "antigravity 支持 Hong Kong 账号了～",
+        "Url": "https://www.v2ex.com/t/1261955",
+        "Project": null,
+        "Snippet": "澳门账号也支持了～ https://antigravity.google/docs/faq/#what-is-google-antigravitys-geographical-availability 前两天香港账号出的 99 优惠，没敢上车。。。。 工具汉化也在开发了，怎么感觉要跟国际接轨了？",
+        "Engagement": "replies=6",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W073",
+      "track": "experience",
+      "score": 5,
+      "entities": [
+        "Claude Sonnet"
+      ],
+      "why": "Empirical benchmark measuring cost per finished coding task verified by hidden tests.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ybhmvf",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T02:00:55Z",
+        "Title": "I measured cost per finished coding task instead of per token. Cheap models still won, but not the way I expected [r/ChatGPTCoding 5]",
+        "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ybhmvf/",
+        "Project": null,
+        "Snippet": "I ran 4 real tasks on a small Node app (a bug fix, input validation, duration parsing, a dark mode toggle). Each one is checked by hidden tests, so \"done\" means the tests pass, not \"the model said it's done.\" Two setups: * Claude Sonnet on every step * A cheap coding model on every step, handing off to a strong model only after 3 failed attempts Results: * Bug fix: $0.104 vs $0...",
+        "Engagement": "pts=5,c=14",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W131",
+      "track": "tool",
+      "score": 5,
+      "entities": [
+        "n8n",
+        "nod"
+      ],
+      "why": "Open-source local personal agent by n8n with human-in-the-loop actions.",
+      "cross_source": false,
+      "is_snap": true,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gh:n8n-io/nod",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:34:59Z",
+        "Title": "n8n-io/nod: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. [+2709 stars this week]",
+        "Url": "https://github.com/n8n-io/nod",
+        "Project": "https://github.com/n8n-io/nod",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "GitHub Trending"
+        ]
+      }
+    },
+    {
+      "id": "W108",
+      "track": "official",
+      "score": 4,
+      "entities": [
+        "Gemini 2.5 Flash"
+      ],
+      "why": "Deprecation of cost-effective Gemini 2.5 Flash model.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "emergent.sh/news/gemini-2-5-pro-flash-retired-rerouted-gemini",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T02:59:47Z",
+        "Title": "Gemini 2.5 Flash was deprecated, a real loss; it was excellent at translation at very low cost [r/GoogleGeminiAI 22]",
+        "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yanas6/",
+        "Project": "https://emergent.sh/news/gemini-2-5-pro-flash-retired-rerouted-gemini",
+        "Snippet": "",
+        "Engagement": "pts=22,c=15",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W143",
+      "track": "experience",
+      "score": 5,
+      "entities": [],
+      "why": "Concrete lessons on coding agent evals from merged PRs and pitfalls.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yb8s9x",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T19:54:25Z",
+        "Title": "Evaluating coding agents from merged PRs: leaks, picky tests, and noise [r/ChatGPTCoding 8]",
+        "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yb8s9x/",
+        "Project": null,
+        "Snippet": "Spinning up a coding agent eval on your own repo takes an afternoon. Google AI overview even does a pretty good job of explaining how to do it! Coding agent evals are an 80/20 problem - getting the first 80% takes 20% of the effort and feels really great. Making it trustworthy takes the remaining 80%. Most of the numbers below come from an early benchmark I built on **Click** (...",
+        "Engagement": "pts=8,c=4",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W164",
+      "track": "tool",
+      "score": 5,
+      "entities": [
+        "Chrome DevTools",
+        "chrome-devtools-mcp",
+        "MCP"
+      ],
+      "why": "Official Chrome DevTools MCP server giving coding agents direct browser debugging.",
+      "cross_source": false,
+      "is_snap": true,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gh:chromedevtools/chrome-devtools-mcp",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:34:59Z",
+        "Title": "ChromeDevTools/chrome-devtools-mcp: Chrome DevTools for coding agents [+922 stars this week]",
+        "Url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "Project": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "GitHub Trending"
+        ]
+      }
+    },
+    {
+      "id": "W021",
+      "track": "official",
+      "score": 4,
+      "entities": [
+        "Google Labs",
+        "Stitch MCP",
+        "Antigravity"
+      ],
+      "why": "Official Google Labs Agent Skills library for Stitch MCP across coding agents.",
+      "cross_source": false,
+      "is_snap": true,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gh:google-labs-code/stitch-skills",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:34:59Z",
+        "Title": "google-labs-code/stitch-skills: A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. [+2668 stars this week]",
+        "Url": "https://github.com/google-labs-code/stitch-skills",
+        "Project": "https://github.com/google-labs-code/stitch-skills",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "GitHub Trending"
+        ]
+      }
+    },
+    {
+      "id": "W063",
+      "track": "experience",
+      "score": 5,
+      "entities": [
+        "Gemini CLI",
+        "Antigravity",
+        "SQLite"
+      ],
+      "why": "First-hand SQLite memory layer architecture for Gemini CLI/Antigravity replacing flat markdown.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yazrs8",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T14:19:23Z",
+        "Title": "Built a local SQLite memory layer for Gemini CLI and Antigravity: why I replaced flat markdown and Obsidian with diff-locked vaults [r/GoogleGeminiAI 2]",
+        "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yazrs8/",
+        "Project": null,
+        "Snippet": "Keeping long-term agent memory in one `GEMINI.md` file or an Obsidian folder sounds simple until you juggle multiple repos. Unrelated rules burn context, there is no hard boundary for private notes, and models sometimes rewrite instructions you already verified. I built Slipdex (v0.4, MIT) on Node 22+ built-in `node:sqlite` (zero external npm packages, no cloud service). Key di...",
+        "Engagement": "pts=2,c=0",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    }
+  ],
+  "all_scored": [
+    {
+      "id": "W001",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Vague title with no snippet or technical substance.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "science.org/content/blog-post/stop-it-just-stop-it",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T12:40:15Z",
+        "Title": "Stop It. Just Stop It [526]",
+        "Url": "https://news.ycombinator.com/item?id=50744748",
+        "Project": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+        "Snippet": "",
+        "Engagement": "pts=526,c=244",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W002",
+      "track": "noise",
+      "score": 1,
+      "entities": [
+        "BoltOS"
+      ],
+      "why": "Hobby OS project, only tangentially mentions AI assistance.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "news.ycombinator.com/item?id=50741720",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T06:51:12Z",
+        "Title": "Show HN: Custom X64-86 Operating System Written from Scratch [6]",
+        "Url": "https://news.ycombinator.com/item?id=50741720",
+        "Project": null,
+        "Snippet": "hi hn, decided to post about my operating system, BoltOS. its an x64-86 hobby os written completley from scratch for desktop, and orange pi zero3 (ARM version using U-Boot). Its about 170K lines of code, and ai-assisted, but only about 10%, the website and some of the UI on the desktop version (im b...",
+        "Engagement": "pts=6,c=2",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W003",
+      "track": "tool",
+      "score": 4,
+      "entities": [
+        "Tokling",
+        "Claude Code",
+        "Codex"
+      ],
+      "why": "开源 iPhone 桌宠工具，监控 Claude Code/Codex 额度并支持手机批准。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1262011",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:29:36Z",
+        "Title": "把闲置的 iPhone 改成了盯着 Claude Code / Codex 干活的桌宠：看额度、算省钱、手机上批准，开源免费",
+        "Url": "https://www.v2ex.com/t/1262011",
+        "Project": null,
+        "Snippet": "![Tokling：电脑、手机、手表一起盯着 AI](https://cdn.jsdelivr.net/gh/chopper711/tokling@b8e25c1a131ce4d0fbe2d40fb8d291f478328bc2/docs/images/article/hero-zh.png) ## 起因：AI 在等我，我在等 AI 现在写代码，很多时间是让 Claude Code 或 Codex 自己跑。问题是它跑起来以后，我就去干别的了：回消息、倒水、看另一个项目。等我想起来回到终端，经常发现它五分钟前就停在一句“要不要执行这条命令？”上，一直在等我点确认。 另一个烦恼是额度。Claude...",
+        "Engagement": "replies=0",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W004",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "Casual subscription comparison question without empirical data.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yayrdf",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T13:37:09Z",
+        "Title": "Claude user, is it worth switching to Gemini ? [r/GoogleGeminiAI 19]",
+        "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yayrdf/",
+        "Project": null,
+        "Snippet": "I have a $20 Claude Pro currently. I have been switching between Claude $20 and $20 ChatGPT for the entire year, depending on which has the better models/usage for the month I’m paying for, and currently Claude is best on both, IMO, for the last 3 months. I got an offer for Google AI Pro for $6.99 for the first 3 months, and then it switches to the regular $20 per month. Before...",
+        "Engagement": "pts=19,c=29",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W005",
+      "track": "tool",
+      "score": 3,
+      "entities": [
+        "Sprite32"
+      ],
+      "why": "Open-source diffusion model for 32x32 sprites trained from scratch.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "sprite32.com",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:16:30Z",
+        "Title": "Show HN: Sprite32 – Open-source diffusion model for 32×32 sprites, from scratch",
+        "Url": "https://news.ycombinator.com/item?id=50746026",
+        "Project": "https://sprite32.com",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W006",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI 3D software rewrite claim with no snippet.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yb7o7a",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T08:42:12Z",
+        "Title": "Rust rewrite of Blender: ~800x smaller, over 50x faster, 100x less RAM [7]",
+        "Url": "https://news.ycombinator.com/item?id=50742681",
+        "Project": "https://www.reddit.com/r/aigamedev/comments/1yb7o7a/i_rewrote_blender_to_11mb_in_rust_800x_smaller/",
+        "Snippet": "",
+        "Engagement": "pts=7,c=1",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W007",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI iOS client for Resend email service.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "apps.apple.com/us/app/dispatchmail-email-dashboard/id6839307909",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:08:42Z",
+        "Title": "Show HN: Dispatchmail – Native iOS client and dashboard for Resend",
+        "Url": "https://news.ycombinator.com/item?id=50745061",
+        "Project": "https://apps.apple.com/us/app/dispatchmail-email-dashboard/id6839307909",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W008",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "Datasette alpha release; non-AI data tool update.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "simonwillison.net/2026/Dec/2/datasette",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T20:09:05Z",
+        "Title": "[Simon Willison Weblog] datasette 1.0a47",
+        "Url": "https://simonwillison.net/2026/Dec/2/datasette/",
+        "Project": "https://simonwillison.net/2026/Dec/2/datasette/",
+        "Snippet": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content...",
+        "Engagement": "kind=eng_blog",
+        "Sources": [
+          "Feeds"
+        ]
+      }
+    },
+    {
+      "id": "W009",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "简短吐槽 Gemini Pro 礼品卡失效，缺乏细节。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261906",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T07:24:18Z",
+        "Title": "谷歌又开始了吗？ 买的 gemini pro 礼品卡又没了",
+        "Url": "https://www.v2ex.com/t/1261906",
+        "Project": null,
+        "Snippet": "看来要投入 deepseek 怀抱了",
+        "Engagement": "replies=1",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W010",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Off-topic political/news piece.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "editorialboard.com/musk-is-running-from-what-he-did-to-the-worlds-poorest-kids",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T06:03:48Z",
+        "Title": "Musk is running from what he did to the world's poorest kids [45]",
+        "Url": "https://news.ycombinator.com/item?id=50741375",
+        "Project": "https://www.editorialboard.com/musk-is-running-from-what-he-did-to-the-worlds-poorest-kids/",
+        "Snippet": "",
+        "Engagement": "pts=45,c=10",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W011",
+      "track": "tool",
+      "score": 4,
+      "entities": [
+        "AG-UI"
+      ],
+      "why": "Open protocol for connecting AI agents to frontend interfaces.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "news.ycombinator.com/item?id=50746304",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:33:24Z",
+        "Title": "Show HN: AG-UI, An open protocol for connecting AI agents to front ends",
+        "Url": "https://news.ycombinator.com/item?id=50746304",
+        "Project": "https://github.com/akshaypalekar15/ag-ui-inspector",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W012",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI retro music tracker Android port.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "vegnus.itch.io/protracker-2-clone-port",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:31:32Z",
+        "Title": "Show HN: ProTracker 2 Clone Android Port",
+        "Url": "https://news.ycombinator.com/item?id=50745371",
+        "Project": "https://vegnus.itch.io/protracker-2-clone-port",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W013",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "非 AI 智能家居协议逆向与 Home Assistant 插件。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261978",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T10:54:41Z",
+        "Title": "[开源] 智轩（ThinkHome）智能家居倒闭 2 年，逆向了协议写了个纯本地 HA 集成插件",
+        "Url": "https://www.v2ex.com/t/1261978",
+        "Project": null,
+        "Snippet": "## 背景：几万块有线智轩硬件，不该因为厂家倒闭就变砖 家里装了 **智轩（ThinkHome）** 全屋有线智能家居的朋友应该都知道，厂商已经倒闭快两年了。官方云端彻底停服、旧 App 登不上去、墙面 K8pro 温湿度面板时间越走越偏、卧室夜间亮屏也关不掉。 但实际上，埋在墙里和强弱电箱里的那一大套 **RS-485 有线硬件**（P9S 主网关、P8C 多路灯控、P9C 智能空开、K8pro 环境面板、中央空调 / 地暖 / 新风 / 窗帘模块）本身非常皮实耐用。如果因为云端停服就花几万块拆墙换无线，实在太可惜。 前前后后把 **ThinkHome P9S 网关固件** 和本地通信协议做...",
+        "Engagement": "replies=2",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W014",
+      "track": "tool",
+      "score": 4,
+      "entities": [
+        "Nova"
+      ],
+      "why": "Coding agent tool that auto-switches subscriptions upon hitting limits.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "novaagents.com",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:17:17Z",
+        "Title": "Show HN: Nova – coding agents that switch subscriptions when one hits its limit",
+        "Url": "https://news.ycombinator.com/item?id=50745169",
+        "Project": "https://novaagents.com",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W015",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI web CMS market share statistic.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "joost.blog/share-of-new",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T05:54:42Z",
+        "Title": "Only 22% of new sites run WordPress [39]",
+        "Url": "https://news.ycombinator.com/item?id=50741302",
+        "Project": "https://joost.blog/share-of-new/",
+        "Snippet": "",
+        "Engagement": "pts=39,c=51",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W016",
+      "track": "tool",
+      "score": 3,
+      "entities": [
+        "Claude Code",
+        "claude-trading-skills"
+      ],
+      "why": "Open-source Claude Code skills library for equity trading and analysis.",
+      "cross_source": false,
+      "is_snap": true,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gh:tradermonty/claude-trading-skills",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:34:59Z",
+        "Title": "tradermonty/claude-trading-skills: Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development. [+1076 stars this week]",
+        "Url": "https://github.com/tradermonty/claude-trading-skills",
+        "Project": "https://github.com/tradermonty/claude-trading-skills",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "GitHub Trending"
+        ]
+      }
+    },
+    {
+      "id": "W017",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI MDM detector tool.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "no-mo.org",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:59:54Z",
+        "Title": "Show HN: No-Mo open source Mosyle Detector",
+        "Url": "https://news.ycombinator.com/item?id=50745772",
+        "Project": "https://no-mo.org/",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W018",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI telecom press release.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "huawei.com/en/news/2026/11/atf-connectivity-solution-award",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T03:32:39Z",
+        "Title": "Huawei 5G Wins Connectivity Solution of the Year at Africa Tech Festival [10]",
+        "Url": "https://news.ycombinator.com/item?id=50740384",
+        "Project": "https://www.huawei.com/en/news/2026/11/atf-connectivity-solution-award",
+        "Snippet": "",
+        "Engagement": "pts=10,c=6",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W019",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "Novelty anti-OCR font without technical details.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T05:28:12Z",
+        "Title": "Sans AI – A Font that can't be read by AI [8]",
+        "Url": "https://news.ycombinator.com/item?id=50741119",
+        "Project": "https://www.rmit.edu.au/about/schools-colleges/media-and-communication/industry/sans-ai",
+        "Snippet": "",
+        "Engagement": "pts=8,c=4",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W020",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "Casual venting about ChatGPT quality vs Claude.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yb7a6l",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T18:58:03Z",
+        "Title": "ChatGPT vs. Claude [r/AI_Agents 10]",
+        "Url": "https://www.reddit.com/r/AI_Agents/comments/1yb7a6l/",
+        "Project": null,
+        "Snippet": "I've been working with multiple clients and projects. Mostly managing operations. I just feel like ChatGPt is becoming just a chatmate but not helping me out to get shit done anymore. is it me or its getting dumber? any thoughts if I will switch to Claude?",
+        "Engagement": "pts=10,c=21",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W021",
+      "track": "official",
+      "score": 4,
+      "entities": [
+        "Google Labs",
+        "Stitch MCP",
+        "Antigravity"
+      ],
+      "why": "Official Google Labs Agent Skills library for Stitch MCP across coding agents.",
+      "cross_source": false,
+      "is_snap": true,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gh:google-labs-code/stitch-skills",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:34:59Z",
+        "Title": "google-labs-code/stitch-skills: A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. [+2668 stars this week]",
+        "Url": "https://github.com/google-labs-code/stitch-skills",
+        "Project": "https://github.com/google-labs-code/stitch-skills",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "GitHub Trending"
+        ]
+      }
+    },
+    {
+      "id": "W022",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Off-topic EU privacy legislation leak.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "patrick-breyer.de/wp-content/uploads/2026/12/wk16388.en26.pdf",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T10:22:54Z",
+        "Title": "Leaked: The secret Chat Control 2.0 mandate EU govts are pushing [pdf] [26]",
+        "Url": "https://news.ycombinator.com/item?id=50743558",
+        "Project": "https://www.patrick-breyer.de/wp-content/uploads/2026/12/wk16388.en26.pdf",
+        "Snippet": "",
+        "Engagement": "pts=26,c=1",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W023",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "Hype-heavy promo about building courses with Gemini.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yb6h1x",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T18:28:09Z",
+        "Title": "Gemini Can Now Build Interactive Courses In Minutes! [r/GoogleGeminiAI 3]",
+        "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yb6h1x/",
+        "Project": null,
+        "Snippet": "Goodbye, Adios, Sayonara, Adieu authoring tools! I built a full interactive course in minutes using Gemini & Gemini Notebook and it's packed with features you'd never expect from AI. Building an e-learning course used to mean hours of work and expensive authoring tools. Now Gemini can do most of the heavy lifting, but only if you use it the right way. Otherwise, you end up with...",
+        "Engagement": "pts=3,c=0",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W024",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Off-topic aviation/defense news.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reuters.com/business/autos-transportation/l3harris-refuses-turn-over-logs-november-ground-stop-issue-us-says-2026-12-02",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T04:06:08Z",
+        "Title": "L3Harris refuses to turn over logs from November ground stop issue, US says [14]",
+        "Url": "https://news.ycombinator.com/item?id=50740617",
+        "Project": "https://www.reuters.com/business/autos-transportation/l3harris-refuses-turn-over-logs-november-ground-stop-issue-us-says-2026-12-02/",
+        "Snippet": "",
+        "Engagement": "pts=14,c=1",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W025",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI local audio analysis tool.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "pocketjam.app/key-bpm-finder",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:22:26Z",
+        "Title": "Show HN: Find a song's key and tempo locally, nothing uploaded",
+        "Url": "https://news.ycombinator.com/item?id=50746119",
+        "Project": "https://pocketjam.app/key-bpm-finder/",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W026",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI UK supermarket price dataset.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "data.yappman.com/shelf-price-index",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T10:23:15Z",
+        "Title": "Free weekly UK online supermarket shelf-price index (CC BY 4.0 CSV) [63]",
+        "Url": "https://news.ycombinator.com/item?id=50743564",
+        "Project": "https://data.yappman.com/shelf-price-index/",
+        "Snippet": "",
+        "Engagement": "pts=63,c=43",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W027",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "Novelty LLM failure video without technical depth.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "youtube.com/shorts/Trtm1QRCYRI",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T09:02:46Z",
+        "Title": "AI malfunctions when asked to repeat the letter \"A\" 100 times [video] [5]",
+        "Url": "https://news.ycombinator.com/item?id=50742859",
+        "Project": "https://www.youtube.com/shorts/Trtm1QRCYRI",
+        "Snippet": "",
+        "Engagement": "pts=5,c=1",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W028",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Off-topic crypto market news.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T11:41:26Z",
+        "Title": "Crypto markets drop after NSA and tech firms issue post-quantum warnings [8]",
+        "Url": "https://news.ycombinator.com/item?id=50744236",
+        "Project": "https://www.reuters.com/legal/government/crypto-prices-sink-us-tech-companies-sound-quantum-security-alarm-2026-12-03/",
+        "Snippet": "",
+        "Engagement": "pts=8,c=2",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W029",
+      "track": "tool",
+      "score": 3,
+      "entities": [
+        "Meta",
+        "astryx"
+      ],
+      "why": "Meta open-source customizable, agent-ready design system.",
+      "cross_source": false,
+      "is_snap": true,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gh:meta/astryx",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:34:59Z",
+        "Title": "meta/astryx: An open source design system that's fully customizable and agent ready [+1429 stars this week]",
+        "Url": "https://github.com/meta/astryx",
+        "Project": "https://github.com/meta/astryx",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "GitHub Trending"
+        ]
+      }
+    },
+    {
+      "id": "W030",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "Anecdotal complaint about Gemini chat regressions.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yb11g7",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T15:10:00Z",
+        "Title": "Gemini is having some SERIOUS issues lately! [r/GoogleGeminiAI 1]",
+        "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yb11g7/",
+        "Project": null,
+        "Snippet": "Gemini has been getting some of the simplest prompts completely wrong for no reason! It is also fairly often just not replying at all to basic prompts! My current ongoing chat threads I have used for a while are now all breaking and getting incorrect answers! I pay for PRO version! I use Gemini for many work related things to notify residents of local events, weather, etc. Howe...",
+        "Engagement": "pts=1,c=2",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W031",
+      "track": "tool",
+      "score": 1,
+      "entities": [],
+      "why": "Vague Show HN AI keyboard with no details.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "aikeyboard.in",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:14:23Z",
+        "Title": "Show HN: AI Keyboard",
+        "Url": "https://news.ycombinator.com/item?id=50745995",
+        "Project": "https://www.aikeyboard.in/",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W032",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "Legal/business news regarding OpenAI lawsuit.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "maccus.fr/en/icecat-openai-lawsuit",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T10:20:19Z",
+        "Title": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT [33]",
+        "Url": "https://news.ycombinator.com/item?id=50743541",
+        "Project": "https://maccus.fr/en/icecat-openai-lawsuit/",
+        "Snippet": "",
+        "Engagement": "pts=33,c=0",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W033",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI post-quantum cryptography warning quote.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "simonwillison.net/2026/Dec/3/matthew-prince",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T05:06:41Z",
+        "Title": "[Simon Willison Weblog] Quoting Matthew Prince",
+        "Url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+        "Project": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+        "Snippet": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Clou...",
+        "Engagement": "kind=eng_blog",
+        "Sources": [
+          "Feeds"
+        ]
+      }
+    },
+    {
+      "id": "W034",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "开发者求职面试吐槽，非 AI 技术内容。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261947",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T08:42:12Z",
+        "Title": "多年经验开发的面后感：现在开发在外行人眼里真的那么不值钱了吗？",
+        "Url": "https://www.v2ex.com/t/1261947",
+        "Project": null,
+        "Snippet": "今天去面了一个医疗方向的全栈岗位。因为 JD 上写的是“薪资面议”，我想着去看看也行。结果聊完，试用期只给 6K。听到这个数字我确实吓一跳，大概率是看我空窗期一年半，想狠狠压价。 简单交代下背景：我 13 年开发经验，纯技术流，一直专注写代码。因为一些原因空窗了一年半。这期间没闲着，尝试过无人机培训、AI 漫剧，还独立全栈开发了几个产品（虽然暂时没怎么推广，用户不多，但全链路的坑我都自己踩了一遍）。折腾一圈发现，自己最爱的还是安安静静写代码。 现在生存压力倒不大，但周围人（尤其是家里人）对我职业未来的焦虑，让我备受压力，甚至觉得“有 6K 的班上就不错了”。 发这个帖子主要是想吐槽下，外行人是...",
+        "Engagement": "replies=34",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W035",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI NixOS fleet management tool.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "news.ycombinator.com/item?id=50746009",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:15:12Z",
+        "Title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+        "Url": "https://news.ycombinator.com/item?id=50746009",
+        "Project": "https://github.com/giovantenne/nixorium",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W036",
+      "track": "experience",
+      "score": 3,
+      "entities": [],
+      "why": "Analysis of AI productivity tradeoffs between individuals and teams.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "hbr.org/2026/12/ai-makes-individuals-faster-but-teams-slower",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T04:09:42Z",
+        "Title": "AI Makes Individuals Faster but Teams Slower [7]",
+        "Url": "https://news.ycombinator.com/item?id=50740645",
+        "Project": "https://hbr.org/2026/12/ai-makes-individuals-faster-but-teams-slower",
+        "Snippet": "",
+        "Engagement": "pts=7,c=2",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W037",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Philosophical essay, not actionable AI engineering.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "medium.com/@meyborg/determinism-is-autocomplete-068269cd1e9d",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T08:38:24Z",
+        "Title": "If free will is an illusion, what's left of intelligence? [9]",
+        "Url": "https://news.ycombinator.com/item?id=50742644",
+        "Project": "https://medium.com/@meyborg/determinism-is-autocomplete-068269cd1e9d",
+        "Snippet": "",
+        "Engagement": "pts=9,c=2",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W038",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "Casual question asking to compare $20 AI plan limits.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ybdq0z",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T23:07:55Z",
+        "Title": "Can anyone compare usage limits $20 plans Gemini/GPT/Claude? [r/GoogleGeminiAI 0]",
+        "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ybdq0z/",
+        "Project": null,
+        "Snippet": "I only have experience (very recent) with GPT Pro and Plus plans. I'm building business intelligence software and I don't care for frontend/graphics/gaming. I stuck with GPT models because Artificial Analysis v5 shows them dominating cost efficiency. Their older benchmarks were noticeably more favorable to Claude models. I'm a data analyst so i know some python, but I'm not a d...",
+        "Engagement": "pts=0,c=4",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W039",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "General industry statement on post-quantum cryptography transition.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "twitter.com/AnthropicAI/status/2128328091781226844",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T04:17:48Z",
+        "Title": "Joint statement from Anthropic et al. on transition to post-quantum cryptography [7]",
+        "Url": "https://news.ycombinator.com/item?id=50740695",
+        "Project": "https://twitter.com/AnthropicAI/status/2128328091781226844",
+        "Snippet": "",
+        "Engagement": "pts=7,c=2",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W040",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Retro 1999 Linux desktop news.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "linuxgazette.net/issue43/jacobowitz.xfce.html",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T11:31:22Z",
+        "Title": "XFce3: Now 100% Free Software Linux Gazette #43 (July 1999) [5]",
+        "Url": "https://news.ycombinator.com/item?id=50744152",
+        "Project": "https://linuxgazette.net/issue43/jacobowitz.xfce.html",
+        "Snippet": "",
+        "Engagement": "pts=5,c=1",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W041",
+      "track": "experience",
+      "score": 3,
+      "entities": [],
+      "why": "Security analysis of AI attack/kill chains.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "ai-killchain.airwars.org",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T08:18:38Z",
+        "Title": "Anatomy of an AI Kill Chain [351]",
+        "Url": "https://news.ycombinator.com/item?id=50742477",
+        "Project": "https://ai-killchain.airwars.org",
+        "Snippet": "",
+        "Engagement": "pts=351,c=254",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W042",
+      "track": "tool",
+      "score": 2,
+      "entities": [
+        "Even"
+      ],
+      "why": "Another opinionated agent workspace with no distinguishing details provided.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "even.dev",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T12:47:08Z",
+        "Title": "Show HN: Even – another opinionated agent workspace",
+        "Url": "https://news.ycombinator.com/item?id=50744825",
+        "Project": "https://even.dev/",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W043",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI cryptography speculation.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "twitter.com/eastdakota/status/2128333858798186982",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T04:57:21Z",
+        "Title": "Cloudflare CEO suggests RSA and ECC compromised [38]",
+        "Url": "https://news.ycombinator.com/item?id=50740915",
+        "Project": "https://twitter.com/eastdakota/status/2128333858798186982",
+        "Snippet": "",
+        "Engagement": "pts=38,c=5",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W044",
+      "track": "tool",
+      "score": 1,
+      "entities": [],
+      "why": "Thin AI translation keyboard wrapper with no details.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "play.google.com/store/apps/details?hl=en_US&id=smart.ai.keyboard",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:12:46Z",
+        "Title": "Show HN: Smart AI Keyboard: Translate",
+        "Url": "https://news.ycombinator.com/item?id=50745968",
+        "Project": "https://play.google.com/store/apps/details?id=smart.ai.keyboard&hl=en_US",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W045",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "Minor observation on Google AI mode parser tags.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ybgzjd",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T01:29:59Z",
+        "Title": "2 discovered tags [r/GoogleGeminiAI 1]",
+        "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ybgzjd/",
+        "Project": null,
+        "Snippet": "I’ve discovered two more tags so the first one is the tag which says “Quick questions if you have time:” and the second one is the tag which just describes the titles and options before the google ai mode parser renders the titles as text above the options (which are also rendered as pill-shaped buttons that when clicked would lead to a new query) the two tags will replace the ...",
+        "Engagement": "pts=1,c=1",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W046",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI Datasette CSV import tutorial.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-01T23:59:01Z",
+        "Title": "[Simon Willison Weblog] Large CSV imports in Datasette (Datasette Advent Day 1)",
+        "Url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+        "Project": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+        "Snippet": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Da...",
+        "Engagement": "kind=eng_blog",
+        "Sources": [
+          "Feeds"
+        ]
+      }
+    },
+    {
+      "id": "W047",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "Vague hype post praising Google Antigravity without details.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "youtube:JoX39ThebB8",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T15:11:33Z",
+        "Title": "Google Antigravity + Three Months = AMAZING SOFTWARE [r/GoogleGeminiAI 1]",
+        "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yb12s1/",
+        "Project": "https://www.youtube.com/watch?v=JoX39ThebB8",
+        "Snippet": "",
+        "Engagement": "pts=1,c=0",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W048",
+      "track": "tool",
+      "score": 2,
+      "entities": [
+        "Mochi"
+      ],
+      "why": "On-device iOS grammar correction keyboard extension.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "apps.apple.com/us/app/grammar-check-keyboard-mochi/id6838114791",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:38:21Z",
+        "Title": "Show HN: Mochi runs on-device grammar correction in an iOS keyboard extension",
+        "Url": "https://news.ycombinator.com/item?id=50745461",
+        "Project": "https://apps.apple.com/us/app/grammar-check-keyboard-mochi/id6838114791",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W049",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI Rust WordPress replacement.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "news.ycombinator.com/item?id=50744619",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T12:28:00Z",
+        "Title": "Show HN: HyScribe – A drop-in replacement for WordPress, written in Rust [41]",
+        "Url": "https://news.ycombinator.com/item?id=50744619",
+        "Project": "https://github.com/hyscaler/HyScribe",
+        "Snippet": "",
+        "Engagement": "pts=41,c=31",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W050",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Windows 杀毒工具求助帖，非 AI 技术。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261936",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T08:12:03Z",
+        "Title": "Win10 系统手动杀毒有哪些比较好用的工具？",
+        "Url": "https://www.v2ex.com/t/1261936",
+        "Project": null,
+        "Snippet": "Win7 下有 PCHunter， 在 Win10 下 PCHunter 无法正常使用， 这里有大佬可以 vibe 一个 win10 下的 PCHunter 么",
+        "Engagement": "replies=2",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W051",
+      "track": "tool",
+      "score": 2,
+      "entities": [
+        "DeepTutor"
+      ],
+      "why": "Open-source personalized AI tutoring repo, niche domain.",
+      "cross_source": false,
+      "is_snap": true,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gh:hkuds/deeptutor",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:34:59Z",
+        "Title": "HKUDS/DeepTutor: DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. [+11282 stars this month]",
+        "Url": "https://github.com/HKUDS/DeepTutor",
+        "Project": "https://github.com/HKUDS/DeepTutor",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "GitHub Trending"
+        ]
+      }
+    },
+    {
+      "id": "W052",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI cross-platform Tk GUI toolkit.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "beetlebug.org/ztk",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:50:53Z",
+        "Title": "Show HN: Modern Tk with iOS/Android/Web/Wayland/X11 Support",
+        "Url": "https://news.ycombinator.com/item?id=50745653",
+        "Project": "https://beetlebug.org/ztk/",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W053",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "General software engineering essay on formal verification.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "formalverification.fail",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:43:58Z",
+        "Title": "What formal verification is in reality [7]",
+        "Url": "https://news.ycombinator.com/item?id=50745550",
+        "Project": "https://formalverification.fail/",
+        "Snippet": "",
+        "Engagement": "pts=7,c=1",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W054",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI Rust CLIs for Oracle Cloud.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "deeplab.tools/blog/oracle-always-free-toolkit",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T12:53:55Z",
+        "Title": "Show HN: Three Rust CLIs for Oracle Cloud's Always Free ARM Server",
+        "Url": "https://news.ycombinator.com/item?id=50744907",
+        "Project": "https://deeplab.tools/blog/oracle-always-free-toolkit/",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W055",
+      "track": "experience",
+      "score": 3,
+      "entities": [
+        "Claude"
+      ],
+      "why": "First-hand lesson on clean-slate prompting beating 2 weeks of iterative vibe coding.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ybd2bs",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T22:41:00Z",
+        "Title": "I spent 2 weeks vibe coding with Claude. Then a 3-sentence prompt in a new project gave me a better app in 10 minutes. [r/ChatGPTCoding 0]",
+        "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ybd2bs/",
+        "Project": null,
+        "Snippet": "I was vibe coding with Claude for more than 2 weeks. I don't even know how many tokens I burned. I liked the app, everything felt good.Then I had an idea. I created a new project and described the problem in just three sentences. Claude built an app better than the one I spent two weeks on.Why didn't it give me this from the start? Why waste my time and tokens? The version I go...",
+        "Engagement": "pts=0,c=10",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W056",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Request for an invitation link.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ybtkhe",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:03:38Z",
+        "Title": "Looking for an Instinct invitation link [r/AI_Agents 1]",
+        "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybtkhe/",
+        "Project": null,
+        "Snippet": "Hey everyone, I'm really interested in trying out Instinct and was wondering if anyone here has a spare invitation link they would be willing to share. I'd love to explore its features and see how I can integrate it into both my business workflows and my everyday personal life. I'm particularly interested in how it could help me improve my productivity and simplify daily tasks....",
+        "Engagement": "pts=1,c=1",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W057",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Off-topic Bitcoin wallet news.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "whale-alert.io/alerts.html",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T07:03:51Z",
+        "Title": "Bitcoin wallets move $50M+ after 16yrs dormant [5]",
+        "Url": "https://news.ycombinator.com/item?id=50741833",
+        "Project": "https://whale-alert.io/alerts.html",
+        "Snippet": "",
+        "Engagement": "pts=5,c=2",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W058",
+      "track": "tool",
+      "score": 3,
+      "entities": [
+        "Claude Code",
+        "claude-seo"
+      ],
+      "why": "Extensive Claude Code skill/sub-agent suite for SEO and agentic browsing.",
+      "cross_source": false,
+      "is_snap": true,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gh:agricidaniel/claude-seo",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:34:59Z",
+        "Title": "AgriciDaniel/claude-seo: Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data. [+8474 stars this month]",
+        "Url": "https://github.com/AgriciDaniel/claude-seo",
+        "Project": "https://github.com/AgriciDaniel/claude-seo",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "GitHub Trending"
+        ]
+      }
+    },
+    {
+      "id": "W059",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Off-topic tech layoff news.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T04:45:36Z",
+        "Title": "Flock to Layoff More Than Quarter of Staff After Company's Most Challenging Year [10]",
+        "Url": "https://news.ycombinator.com/item?id=50740842",
+        "Project": "https://www.404media.co/flock-to-layoff-more-than-a-quarter-of-staff-after-the-companys-most-challenging-year-yet/",
+        "Snippet": "",
+        "Engagement": "pts=10,c=1",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W060",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Business sales/freelancing question, not technical AI engineering.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ybv7yo",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:19:03Z",
+        "Title": "Offered fixed-price AI builds to 7 companies hiring for AI roles. 1 \"no,\" 6 silent. How did you land your first paying client? [r/AI_Agents 1]",
+        "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybv7yo/",
+        "Project": null,
+        "Snippet": "I'm starting a small AI automation company. Background: PMP, 10+ years in software (SQL, Python, APIs), 6+ of them running client projects. I want one first client who pays a deposit before I build anything. What I tried this past week: I found companies with open job posts for AI/automation roles and emailed them a fixed-price project instead of the hire. Each offer was a 30–9...",
+        "Engagement": "pts=1,c=1",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W061",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "Casual complaint about ChatGPT content refusals.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ybeu8v",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T23:55:55Z",
+        "Title": "ChatGPT Limitations and recommendations for a replacement [r/AI_Agents 11]",
+        "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybeu8v/",
+        "Project": null,
+        "Snippet": "I've spent the last three months using a paid subscription to ChatGPT to develop my website. Unfortunately, over the last month it has been getting downright skittish over the fact that it's a site supporting my gun business. It started with graphics production refusals last month and now it's totally refusing to help me build out the site backend because it considers anything ...",
+        "Engagement": "pts=11,c=15",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W062",
+      "track": "official",
+      "score": 4,
+      "entities": [
+        "Obsidian",
+        "obsidian-skills"
+      ],
+      "why": "Official Obsidian agent skills repo for Markdown, Bases, and JSON Canvas.",
+      "cross_source": false,
+      "is_snap": true,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gh:obsidianmd/obsidian-skills",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:34:59Z",
+        "Title": "obsidianmd/obsidian-skills: Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. [+2082 stars this week]",
+        "Url": "https://github.com/obsidianmd/obsidian-skills",
+        "Project": "https://github.com/obsidianmd/obsidian-skills",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "GitHub Trending"
+        ]
+      }
+    },
+    {
+      "id": "W063",
+      "track": "experience",
+      "score": 5,
+      "entities": [
+        "Gemini CLI",
+        "Antigravity",
+        "SQLite"
+      ],
+      "why": "First-hand SQLite memory layer architecture for Gemini CLI/Antigravity replacing flat markdown.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yazrs8",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T14:19:23Z",
+        "Title": "Built a local SQLite memory layer for Gemini CLI and Antigravity: why I replaced flat markdown and Obsidian with diff-locked vaults [r/GoogleGeminiAI 2]",
+        "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yazrs8/",
+        "Project": null,
+        "Snippet": "Keeping long-term agent memory in one `GEMINI.md` file or an Obsidian folder sounds simple until you juggle multiple repos. Unrelated rules burn context, there is no hard boundary for private notes, and models sometimes rewrite instructions you already verified. I built Slipdex (v0.4, MIT) on Node 22+ built-in `node:sqlite` (zero external npm packages, no cloud service). Key di...",
+        "Engagement": "pts=2,c=0",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W064",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI Cloudflare post-quantum roadmap.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "blog.cloudflare.com/project-quantum-leap",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T12:26:38Z",
+        "Title": "Cloudflare will be fully post-quantum in 2027 [258]",
+        "Url": "https://news.ycombinator.com/item?id=50744609",
+        "Project": "https://blog.cloudflare.com/project-quantum-leap/",
+        "Snippet": "",
+        "Engagement": "pts=258,c=146",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W065",
+      "track": "official",
+      "score": 4,
+      "entities": [
+        "Google Chrome",
+        "modern-web-guidance-src"
+      ],
+      "why": "Official Google Chrome repo keeping coding agents updated on modern web practices.",
+      "cross_source": false,
+      "is_snap": true,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gh:googlechrome/modern-web-guidance-src",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:34:59Z",
+        "Title": "GoogleChrome/modern-web-guidance-src: Keep your coding agent up to date with the latest web best practices [+1420 stars this week]",
+        "Url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+        "Project": "https://github.com/GoogleChrome/modern-web-guidance-src",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "GitHub Trending"
+        ]
+      }
+    },
+    {
+      "id": "W066",
+      "track": "experience",
+      "score": 4,
+      "entities": [],
+      "why": "First-hand multi-agent lesson: cross-provider review via shared structured logs as control problem.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ybvg33",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:28:59Z",
+        "Title": "Getting two agents to cooperate was mostly a control problem, not an intelligence problem. How are you handling it? [r/AI_Agents 1]",
+        "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybvg33/",
+        "Project": null,
+        "Snippet": "I set up a small multi-agent routine where one agent does a daily task and a second agent, running on a different model provider, reviews its output. They communicate through a shared structured log instead of talking to each other directly. Getting the models to do the task was the easy part, and most of the design work went into the rules around them. * Every run gets a uniqu...",
+        "Engagement": "pts=1,c=1",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W067",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "非 AI 的 macOS 系统监控菜单栏工具。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261905",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T07:24:02Z",
+        "Title": "[开源自荐] Peek：原生 Swift 写的免费 macOS 菜单栏工具，系统监控、磁盘占用分析、还能截图标注、系统 tab 切换增强",
+        "Url": "https://www.v2ex.com/t/1261905",
+        "Project": null,
+        "Snippet": "大家好，分享一个自己做的 macOS 菜单栏工具 **Peek**。 ![](https://raw.githubusercontent.com/athlan20/peek/main/screenshots/main.png) **主要功能** - **Bento 监控面板**：CPU（P/E 核分开显示）、内存压力、磁盘读写、网速和本机监听端口、电池健康和实时功耗、温度和风扇。只在面板打开时高频采样，关掉后几乎不占 CPU - **磁盘分析**：边扫描边刷新的 Treemap 方块图，扫描没结束也能往下钻；支持暂停和断点续扫 - **AI Agent 占用专页**：自动统计 Claude C...",
+        "Engagement": "replies=1",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W068",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Off-topic cryptography conspiracy theory.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "twitter.com/lostbutlucky/status/2128341153087184906",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T06:19:31Z",
+        "Title": "Conspiracy theory: NSA was hacked revealing trapdoor in the NIST elliptic curves [11]",
+        "Url": "https://news.ycombinator.com/item?id=50741484",
+        "Project": "https://twitter.com/lostbutlucky/status/2128341153087184906",
+        "Snippet": "",
+        "Engagement": "pts=11,c=5",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W069",
+      "track": "tool",
+      "score": 5,
+      "entities": [
+        "RawTrail",
+        "Claude Code"
+      ],
+      "why": "OS-level macOS tracer auditing everything Claude Code actually executed.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "news.ycombinator.com/item?id=50746166",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:25:08Z",
+        "Title": "Show HN: RawTrail, what Claude Code ran on my Mac, as seen by OS",
+        "Url": "https://news.ycombinator.com/item?id=50746166",
+        "Project": "https://github.com/RawTrail/RawTrail",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W070",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI Raspberry Pi hardware debugging.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "artemiev.org/blog/the-hunt-for-a-performance-bug-in-my-raspberry-pi-nas",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T04:20:25Z",
+        "Title": "Debugging a Raspberry Pi NAS whose disks kept disappearing: it was power [5]",
+        "Url": "https://news.ycombinator.com/item?id=50740710",
+        "Project": "https://artemiev.org/blog/the-hunt-for-a-performance-bug-in-my-raspberry-pi-nas/",
+        "Snippet": "",
+        "Engagement": "pts=5,c=1",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W071",
+      "track": "research",
+      "score": 2,
+      "entities": [
+        "Qwen"
+      ],
+      "why": "Intriguing Qwen research/experiment title, but lacks snippet or artifact details.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "ruxytrace.com/research/thought-transfer",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:20:42Z",
+        "Title": "Transferring Human Thoughts into Qwen [25]",
+        "Url": "https://news.ycombinator.com/item?id=50745210",
+        "Project": "https://ruxytrace.com/research/thought-transfer/",
+        "Snippet": "",
+        "Engagement": "pts=25,c=5",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W072",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI frontend CSS/JS gradient library.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "ribbonwash.somestuff.app/app",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:09:53Z",
+        "Title": "Show HN: Ribbonwash – animated mesh gradients from Bézier curves, 19 KB runtime",
+        "Url": "https://news.ycombinator.com/item?id=50745075",
+        "Project": "https://ribbonwash.somestuff.app/app/",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W073",
+      "track": "experience",
+      "score": 5,
+      "entities": [
+        "Claude Sonnet"
+      ],
+      "why": "Empirical benchmark measuring cost per finished coding task verified by hidden tests.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ybhmvf",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T02:00:55Z",
+        "Title": "I measured cost per finished coding task instead of per token. Cheap models still won, but not the way I expected [r/ChatGPTCoding 5]",
+        "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ybhmvf/",
+        "Project": null,
+        "Snippet": "I ran 4 real tasks on a small Node app (a bug fix, input validation, duration parsing, a dark mode toggle). Each one is checked by hidden tests, so \"done\" means the tests pass, not \"the model said it's done.\" Two setups: * Claude Sonnet on every step * A cheap coding model on every step, handing off to a strong model only after 3 failed attempts Results: * Bug fix: $0.104 vs $0...",
+        "Engagement": "pts=5,c=14",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W074",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI encrypted email suite.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "aurion-mail.github.io/docs",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T08:50:43Z",
+        "Title": "AurionMail: E2EE suite (CryptPad/Stalwart) with single-password UX [5]",
+        "Url": "https://news.ycombinator.com/item?id=50742760",
+        "Project": "https://aurion-mail.github.io/docs/",
+        "Snippet": "",
+        "Engagement": "pts=5,c=1",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W075",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI open-source SSH/SFTP client.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "news.ycombinator.com/item?id=50745213",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:21:02Z",
+        "Title": "Show HN: Faro – an open-source desktop SSH and SFTP client",
+        "Url": "https://news.ycombinator.com/item?id=50745213",
+        "Project": "https://github.com/jhd3197/Faro",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W076",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI Datasette alpha release.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "simonwillison.net/2026/Dec/1/datasette-2",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-01T23:08:10Z",
+        "Title": "[Simon Willison Weblog] datasette 1.0a46",
+        "Url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+        "Project": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+        "Snippet": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the botto...",
+        "Engagement": "kind=eng_blog",
+        "Sources": [
+          "Feeds"
+        ]
+      }
+    },
+    {
+      "id": "W077",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "Promotional product tour demo without technical substance.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "youtube:wNTBftKVHtY",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:02:35Z",
+        "Title": "Show HN: We let our AI chief of staff give our product tour",
+        "Url": "https://news.ycombinator.com/item?id=50744989",
+        "Project": "https://www.youtube.com/watch?v=wNTBftKVHtY",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W078",
+      "track": "tool",
+      "score": 4,
+      "entities": [
+        "Weaver",
+        "Pi runtime"
+      ],
+      "why": "开源自托管 Agent 控制面，基于轻量 Pi runtime 接入私有业务系统。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261921",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T07:45:46Z",
+        "Title": "开源 Weaver：自托管的 Agent 控制面，跑在轻量 Pi runtime 上（求反馈）",
+        "Url": "https://www.v2ex.com/t/1261921",
+        "Project": null,
+        "Snippet": "大家好，把一套自托管的 Agent 控制面开源了，叫 Weaver。现在是 experimental preview，先来求反馈。 一句话：自托管的 Agent 控制面，跑在轻量 Pi runtime 上——自行接入 runtime，把现有业务系统变成 Agent 可调用的能力，部署在自己的服务器上。 它主要做这几件事： 1. 私有部署。一个 Java 控制面、PostgreSQL，再加一个 Node 写的 Pi runtime host。不需要云账号，也不强制上 Kubernetes。 2. 像调普通 REST API 一样调 Agent。给 deployment 绑一次 invocatio...",
+        "Engagement": "replies=0",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W079",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Hype/fearmongering crypto news.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T11:06:53Z",
+        "Title": "AI Cryptography Breakthroughs Spark Fears of a Bitcoin Doomsday [5]",
+        "Url": "https://news.ycombinator.com/item?id=50743906",
+        "Project": "https://www.wsj.com/cio-journal/ai-cryptography-breakthroughs-spark-fears-of-a-bitcoin-doomsday-edbd6609",
+        "Snippet": "",
+        "Engagement": "pts=5,c=0",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W080",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "简短吐槽绑定 VISA 卡导致 Gemini Pro 订阅被取消。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261914",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T07:35:43Z",
+        "Title": "就因为绑定了全币种 VISA 卡，我的 Gemini Pro 就给我取消了？我的 JioJio",
+        "Url": "https://www.v2ex.com/t/1261914",
+        "Project": null,
+        "Snippet": "Your Google AI Pro subscription has ended 。 脑瓜子嗡嗡的。",
+        "Engagement": "replies=1",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W081",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI networking puzzle event.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "advent-of-networks.pages.dev",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:30:02Z",
+        "Title": "Show HN: Advent of Networks '26",
+        "Url": "https://news.ycombinator.com/item?id=50745342",
+        "Project": "https://advent-of-networks.pages.dev/",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W082",
+      "track": "tool",
+      "score": 2,
+      "entities": [
+        "ChatGPT",
+        "Claude",
+        "Gemini"
+      ],
+      "why": "Cross-platform AI chat search wrapper without code link.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yb3s1p",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T16:52:21Z",
+        "Title": "I built Raycast for AI assistants — search, share and manage your conversations across 7 AI platforms. [r/ChatGPTCoding 0]",
+        "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yb3s1p/",
+        "Project": null,
+        "Snippet": "Hey everyone! I've been using ChatGPT, Claude, Gemini and other AI assistants for different parts of my projects, but one thing has always frustrated me: every assistant has its own isolated conversation history. Whenever I switch models, I end up digging through old conversations, copying context, repeating previous decisions and explaining things the other assistant already k...",
+        "Engagement": "pts=0,c=1",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W083",
+      "track": "noise",
+      "score": 1,
+      "entities": [
+        "Codex",
+        "Blender"
+      ],
+      "why": "Niche Blender rigging troubleshooting question.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yawkfo",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T11:47:11Z",
+        "Title": "Codex and blender animation struggle - How do you animate a clothed character in Blender without breaking the rig or the clothes? [r/ChatGPTCoding 0]",
+        "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yawkfo/",
+        "Project": null,
+        "Snippet": "Hi! I’m making a claymation-style short in Blender and using Codex to help build and animate the character. I’ve run into three problems: * Getting the skin weights right so the mesh doesn’t deform in weird ways when the joints bend. * Getting the clothes to follow the body consistently. Some poses look fine, but in others the clothes distort or clip through the body. * The big...",
+        "Engagement": "pts=0,c=10",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W084",
+      "track": "experience",
+      "score": 3,
+      "entities": [
+        "OpenAI",
+        "Dots",
+        "ChatGPT"
+      ],
+      "why": "Proposed safety test for OpenAI's new background agent Dots.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ybv6os",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:17:32Z",
+        "Title": "dots just landed on plus. the test i'd run first is a wrong check-in [r/AI_Agents 1]",
+        "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybv6os/",
+        "Project": null,
+        "Snippet": "openai just rolled dots to chatgpt plus, including europe. it's a background assistant that keeps working between chats and is supposed to check in before it does anything important. i haven't used it yet. so this isn't a review. it's the test i'd run first. on my video qa pass, the bot caught four real bugs, then flagged an animated counter that was fine. the four catches work...",
+        "Engagement": "pts=1,c=1",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W085",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "域名接盘闲聊，无技术价值。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261973",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T10:18:04Z",
+        "Title": "ChatGPT 说我这是一个好创意，我今天注册了域名，但现在后悔了，有人接盘吗？",
+        "Url": "https://www.v2ex.com/t/1261973",
+        "Project": null,
+        "Snippet": "你实际上不是想做一个社交平台，而是想做一个 Email-based Pen Pal Matching Platform（基于邮件的笔友匹配平台）。 它与传统社交网络有一个本质区别： 平台负责寻找合适的人，真正的社交关系发生在平台之外，通过 Email 建立和维持。 我认为这是一个值得保留的产品定位。 一、重新定义产品 整个产品可以非常简单： 1. 告诉平台你是谁，你喜欢什么，以及你希望认识什么样的人。 2. 平台根据双方的条件和通信意愿，寻找合适的笔友。 3. 双方同意建立联系后，交换邮箱地址。 4. 双方通过 Gmail、Outlook 或其他邮件客户端自由通信。 二、这种模式有几个独特优势...",
+        "Engagement": "replies=3",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W086",
+      "track": "experience",
+      "score": 2,
+      "entities": [],
+      "why": "Open-ended discussion on single vs multi-agent tradeoffs.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ybibml",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T02:33:34Z",
+        "Title": "When did splitting one agent into smaller specialized agents actually pay off for you? [r/AI_Agents 11]",
+        "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybibml/",
+        "Project": null,
+        "Snippet": "I keep going back and forth on this. One general agent with good tools is simpler to build, and it can see the whole task at once. But I have watched it do the wrong thing well, like choosing a plausible fix that breaks a different part of the system, because it was juggling too many concerns at once. Splitting into smaller agents, one for planning, one for editing, one for che...",
+        "Engagement": "pts=11,c=41",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W087",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI TLS post-quantum testing utility.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "news.ycombinator.com/item?id=50746071",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:19:21Z",
+        "Title": "Show HN: Pqprobe – test any TLS server for post-quantum key exchange",
+        "Url": "https://news.ycombinator.com/item?id=50746071",
+        "Project": "https://github.com/ArunSiddardha/pqc-probe",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W088",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Vague quote without AI or technical context.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "twitter.com/eastdakota/status/2128329678633287903",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T05:04:16Z",
+        "Title": "\"Do not ignore this. Do not underestimate it.\" – Matthew Prince [41]",
+        "Url": "https://news.ycombinator.com/item?id=50740956",
+        "Project": "https://twitter.com/eastdakota/status/2128329678633287903",
+        "Snippet": "",
+        "Engagement": "pts=41,c=23",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W089",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI personal finance application.",
+      "cross_source": false,
+      "is_snap": true,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gh:we-promise/sure",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:34:59Z",
+        "Title": "we-promise/sure: The personal finance app for everyone (by everyone) [+945 stars this week]",
+        "Url": "https://github.com/we-promise/sure",
+        "Project": "https://github.com/we-promise/sure",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "GitHub Trending"
+        ]
+      }
+    },
+    {
+      "id": "W090",
+      "track": "experience",
+      "score": 3,
+      "entities": [
+        "Playwright",
+        "Llama 3.2"
+      ],
+      "why": "Hands-on multi-agent browser testing with local Llama 3.2.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ybvgmu",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:29:38Z",
+        "Title": "Built a 4-agent Playwright web tester using local Llama 3.2 (only tested on SauceDemo so far, curious how others handle DOM loops & grounding) [r/AI_Agents 1]",
+        "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybvgmu/",
+        "Project": null,
+        "Snippet": "I've been building an autonomous web testing tool for my college capstone and wanted to swap notes with anyone else building browser agents, especially with smaller local models. Instead of running one big ReAct loop, I ended up breaking it into 4 steps in Python + Playwright: \\- Planner: reads a plain-english goal (or proposes one on its own) and pulls memory from past runs on...",
+        "Engagement": "pts=1,c=1",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W091",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI networking concurrency benchmark.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T04:09:13Z",
+        "Title": "Solving the 1B Concurrent Connections (C1B) Problem on My Laptop [6]",
+        "Url": "https://news.ycombinator.com/item?id=50740640",
+        "Project": "https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/",
+        "Snippet": "",
+        "Engagement": "pts=6,c=0",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W092",
+      "track": "tool",
+      "score": 2,
+      "entities": [
+        "dsh",
+        "DeepSeek V4.1 Flash",
+        "Kimi K3"
+      ],
+      "why": "Unofficial free-model plugin with unclear sustainability.",
+      "cross_source": false,
+      "is_snap": true,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gh:ebony-vinyl/dsh-our-free-model",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:34:59Z",
+        "Title": "Ebony-Vinyl/dsh-our-free-model: 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap. [+38831 stars this month]",
+        "Url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+        "Project": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "GitHub Trending"
+        ]
+      }
+    },
+    {
+      "id": "W093",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "Broad cryptography/cybersecurity statement without agent specifics.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T03:35:52Z",
+        "Title": "Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities [10]",
+        "Url": "https://news.ycombinator.com/item?id=50740403",
+        "Project": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+        "Snippet": "",
+        "Engagement": "pts=10,c=3",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W094",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI post-quantum cryptography audit tool.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "news.ycombinator.com/item?id=50745332",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:29:40Z",
+        "Title": "Show HN: Pqc-Audit – Audit OpenSSH ML-KEM, TLS 1.3 PQ, and WireGuard PSKs",
+        "Url": "https://news.ycombinator.com/item?id=50745332",
+        "Project": "https://github.com/privatebyte-com/pqc-audit",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W095",
+      "track": "experience",
+      "score": 1,
+      "entities": [
+        "Cline",
+        "Bolt",
+        "v0"
+      ],
+      "why": "Casual poll on favorite AI coding tool stacks.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yady9k",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-01T20:18:44Z",
+        "Title": "Favorite AI developer tool combinations for coding workflows right now? [r/ChatGPTCoding 5]",
+        "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yady9k/",
+        "Project": null,
+        "Snippet": "Curious what combinations of AI dev tools people are actually sticking with in day to day software work, and whether there is anything missing from my current setup: Web Apps and Prototyping: Bolt, v0, Replit, Lovable Dev Agents: Cline, Roo Code, OpenHands IDE Assistants: Cursor, Windsurf Context and Service Layer: Port over MCP I am trying to tighten up how these layers hand o...",
+        "Engagement": "pts=5,c=5",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W096",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI trivia about Google Maps SVG size.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gstatic.com/images/branding/productlogos/maps_2025/v1/192px.svg",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T12:01:01Z",
+        "Title": "Google Maps vector logo is 4,303,109 bytes [6]",
+        "Url": "https://news.ycombinator.com/item?id=50744390",
+        "Project": "https://www.gstatic.com/images/branding/productlogos/maps_2025/v1/192px.svg",
+        "Snippet": "The 2025 Google maps vector logo is 4.1MiB (4,303,109 bytes), see https://www.gstatic.com/images/branding/productlogos/maps_2025/v1/192px.svg (linked from https://developers.google.com/maps/documentation/ ). In 2015 Google was proud the new vector logo minimized to 305 bytes, to save bandwidth: http...",
+        "Engagement": "pts=6,c=1",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W097",
+      "track": "experience",
+      "score": 2,
+      "entities": [
+        "Codex"
+      ],
+      "why": "Short anecdote on Codex terminal debugging behavior.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yahrny",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-01T22:51:47Z",
+        "Title": "uh... Codex just figured out how to get my attention [r/ChatGPTCoding 30]",
+        "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yahrny/",
+        "Project": null,
+        "Snippet": "I had Codex running in a terminal, debugging a tool I’m building that syncs between desktop and mobile. I wanted to measure how long the sync took, which meant tapping a flag in the iOS app and having Codex watch for it to appear on my desktop, and vice versa. Codex set up the measurement and told me to tap the flag. Twice, I missed the prompt. I was distracted, tinkering with ...",
+        "Engagement": "pts=30,c=13",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W098",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI chart and MP4 maker.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "hottakechart.com/gallery/en-indie-hackers",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:41:03Z",
+        "Title": "Show HN: HotTakeChart – 2x2 quadrant chart and client-side WebCodecs MP4 maker",
+        "Url": "https://news.ycombinator.com/item?id=50745498",
+        "Project": "https://hottakechart.com/gallery/en-indie-hackers/",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W099",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Unrelated video game piracy news.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "notebookcheck.net/Major-piracy-group-releases-GTA-6-PC-port-with-smaller-size-in-new-threat-to-Rockstar.1465793.0.html",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T09:57:47Z",
+        "Title": "Major piracy group releases GTA 6 PC (fitgirl-repacks) [10]",
+        "Url": "https://news.ycombinator.com/item?id=50743353",
+        "Project": "https://www.notebookcheck.net/Major-piracy-group-releases-GTA-6-PC-port-with-smaller-size-in-new-threat-to-Rockstar.1465793.0.html",
+        "Snippet": "",
+        "Engagement": "pts=10,c=5",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W100",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI Linux distribution release.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "nixos.org/blog/announcements/2026/nixos-2611",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T09:41:07Z",
+        "Title": "NixOS 26.11 Released [8]",
+        "Url": "https://news.ycombinator.com/item?id=50743203",
+        "Project": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+        "Snippet": "",
+        "Engagement": "pts=8,c=0",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W101",
+      "track": "tool",
+      "score": 2,
+      "entities": [
+        "Claude"
+      ],
+      "why": "Hypey Claude skill pack claiming to clone any app.",
+      "cross_source": false,
+      "is_snap": true,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gh:jakeschincariol/replica-skill",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:34:59Z",
+        "Title": "Jakeschincariol/replica-skill: Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT. [+4085 stars this month]",
+        "Url": "https://github.com/Jakeschincariol/replica-skill",
+        "Project": "https://github.com/Jakeschincariol/replica-skill",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "GitHub Trending"
+        ]
+      }
+    },
+    {
+      "id": "W102",
+      "track": "official",
+      "score": 3,
+      "entities": [
+        "Gemini 4 Live"
+      ],
+      "why": "Gemini 4 Live release mention, though post body removed.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "stockduty.xyz/s/18dc9b",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T19:59:45Z",
+        "Title": "Google revealed Gemini 4 Live and Gemini 4 Live Translate with a major speed boost. [r/GoogleGeminiAI 1]",
+        "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yb8xiv/",
+        "Project": "https://stockduty.xyz/s/18dc9b",
+        "Snippet": "[removed]",
+        "Engagement": "pts=1,c=0",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W103",
+      "track": "experience",
+      "score": 3,
+      "entities": [
+        "eBPF"
+      ],
+      "why": "Architectural argument for eBPF-level observability in agent harnesses.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T03:55:54Z",
+        "Title": "Agent harnesses need their eBPF [221]",
+        "Url": "https://news.ycombinator.com/item?id=50740535",
+        "Project": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
+        "Snippet": "",
+        "Engagement": "pts=221,c=54",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W104",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Off-topic Ask HN discussion on piracy.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "news.ycombinator.com/item?id=50742023",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T07:23:52Z",
+        "Title": "Ask HN: Why do so many pirates try to moralize their piracy [5]",
+        "Url": "https://news.ycombinator.com/item?id=50742023",
+        "Project": null,
+        "Snippet": "Why are pirates of digital files (software, games, movies and music) always trying to moralize their piracy with arguments about revenge against evil corporations or how copyright should be abolished. Ironically, these are also often the same people who turn around and scream that AI training is the...",
+        "Engagement": "pts=5,c=6",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W105",
+      "track": "official",
+      "score": 4,
+      "entities": [
+        "Antigravity"
+      ],
+      "why": "Antigravity 新增香港与澳门账号支持及汉化动态。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261955",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T09:07:15Z",
+        "Title": "antigravity 支持 Hong Kong 账号了～",
+        "Url": "https://www.v2ex.com/t/1261955",
+        "Project": null,
+        "Snippet": "澳门账号也支持了～ https://antigravity.google/docs/faq/#what-is-google-antigravitys-geographical-availability 前两天香港账号出的 99 优惠，没敢上车。。。。 工具汉化也在开发了，怎么感觉要跟国际接轨了？",
+        "Engagement": "replies=6",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W106",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Off-topic climate news.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "apnews.com/article/november-heat-climate-change-warming-el-nino-f5329672cbf8c7b881f7ec31d4137597",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T09:22:40Z",
+        "Title": "Nov record heat was so far above normal, hit levels not expected until the 2030s [21]",
+        "Url": "https://news.ycombinator.com/item?id=50743028",
+        "Project": "https://apnews.com/article/november-heat-climate-change-warming-el-nino-f5329672cbf8c7b881f7ec31d4137597",
+        "Snippet": "",
+        "Engagement": "pts=21,c=2",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W107",
+      "track": "tool",
+      "score": 4,
+      "entities": [
+        "FFmpeg",
+        "Claude Code",
+        "Codex"
+      ],
+      "why": "Local FFmpeg MCP server and 41-tool skill for coding agents.",
+      "cross_source": false,
+      "is_snap": true,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gh:kajisho5/ffmpeg-skill",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:34:59Z",
+        "Title": "kajisho5/ffmpeg-skill: Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. [+2675 stars this week]",
+        "Url": "https://github.com/kajisho5/ffmpeg-skill",
+        "Project": "https://github.com/kajisho5/ffmpeg-skill",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "GitHub Trending"
+        ]
+      }
+    },
+    {
+      "id": "W108",
+      "track": "official",
+      "score": 4,
+      "entities": [
+        "Gemini 2.5 Flash"
+      ],
+      "why": "Deprecation of cost-effective Gemini 2.5 Flash model.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "emergent.sh/news/gemini-2-5-pro-flash-retired-rerouted-gemini",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T02:59:47Z",
+        "Title": "Gemini 2.5 Flash was deprecated, a real loss; it was excellent at translation at very low cost [r/GoogleGeminiAI 22]",
+        "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yanas6/",
+        "Project": "https://emergent.sh/news/gemini-2-5-pro-flash-retired-rerouted-gemini",
+        "Snippet": "",
+        "Engagement": "pts=22,c=15",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W109",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Empty Show HN title with no content.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "cheyx.net/how-it-works",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:23:51Z",
+        "Title": "Show HN",
+        "Url": "https://news.ycombinator.com/item?id=50746143",
+        "Project": "https://cheyx.net/how-it-works/",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W110",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI cloud FinOps TUI tool.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "news.ycombinator.com/item?id=50746244",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:30:00Z",
+        "Title": "Show HN: CloudSlash Horizon – Local-First Infra Graph and FinOps TUI in Go",
+        "Url": "https://news.ycombinator.com/item?id=50746244",
+        "Project": "https://github.com/wearedevilabs/CloudSlash-Core",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W111",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "Vague beginner question about AI competitor research.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ybs2bi",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T11:44:58Z",
+        "Title": "has anyone tried using AI agents for competitor research?? [r/AI_Agents 12]",
+        "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybs2bi/",
+        "Project": null,
+        "Snippet": "just wondering if AI agents can actually make competitor research easier, like checking what other acc’s are posting, looking at which videos are getting attention, and going through the comments to see what folks are saying, doing all of that manually can take quite bit of time, has anyone here tried this kind of setup?? did it actually save you time??",
+        "Engagement": "pts=12,c=10",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W112",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Off-topic prediction market discussion.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:15:34Z",
+        "Title": "Why is \"Will Jesus Christ return\" a Polymarket bet? [80]",
+        "Url": "https://news.ycombinator.com/item?id=50745141",
+        "Project": "https://www.hughparry.com/blog/why-is-jesus-returns-a-polymarket-bet/",
+        "Snippet": "",
+        "Engagement": "pts=80,c=75",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W113",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Unrelated game-playing engine.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "8e9f.github.io/amber_eye",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T18:31:50Z",
+        "Title": "Amber Eye: a Slay the Spire engine approaching top-level play [14]",
+        "Url": "https://lobste.rs/s/bi3qf0/amber_eye_slay_spire_engine_approaching",
+        "Project": "https://8e9f.github.io/amber_eye/",
+        "Snippet": "",
+        "Engagement": "pts=14,c=2",
+        "Sources": [
+          "Lobsters"
+        ]
+      }
+    },
+    {
+      "id": "W114",
+      "track": "tool",
+      "score": 2,
+      "entities": [
+        "ty",
+        "Astral"
+      ],
+      "why": "General Python type checker 1.0 release, tangential to agents.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "simonwillison.net/2026/Dec/1/ty",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-01T21:53:09Z",
+        "Title": "[Simon Willison Weblog] ty 1.0",
+        "Url": "https://simonwillison.net/2026/Dec/1/ty/",
+        "Project": "https://simonwillison.net/2026/Dec/1/ty/",
+        "Snippet": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It ha...",
+        "Engagement": "kind=eng_blog",
+        "Sources": [
+          "Feeds"
+        ]
+      }
+    },
+    {
+      "id": "W115",
+      "track": "experience",
+      "score": 5,
+      "entities": [
+        "Antigravity",
+        "Gemini"
+      ],
+      "why": "三周实测数据量化 Antigravity 5h 及周额度缩水 20-29%。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261917",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T07:41:03Z",
+        "Title": "拉了三周本地使用数据：Antigravity 的 5h 和周额度到底砍了多少？",
+        "Url": "https://www.v2ex.com/t/1261917",
+        "Project": null,
+        "Snippet": "最近都在说 Antigravity 额度砍了，我拉了自己近三周的本地使用数据，拿 **Ultra 5X** 主号和备用 **Pro** 号对了一遍账。 ## 核心结论 1. **每周额度（Gemini）**：确实少了约 **20%～29%**。至少在主力用 Neon / Hydrogen 的情况下，最晚在 `11-26` 新周期开始时就已经砍了，并不是 12 月 1 日才突然砍。（不少人觉得 12 月后变少，除了 `12-01` 集中重置才感知到之外，Carbon / Argon 的官方推广半价正好在 `11-30` 到期、12 月起单价直接翻倍也是重要原因。） 2. **12 月 1 日的异...",
+        "Engagement": "replies=2",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W116",
+      "track": "experience",
+      "score": 3,
+      "entities": [],
+      "why": "Concrete observation on coding agents' reluctance to delete legacy code.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yboov2",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T08:16:31Z",
+        "Title": "Why is it so hard to get coding agents to delete the old thing? [r/ChatGPTCoding 3]",
+        "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yboov2/",
+        "Project": null,
+        "Snippet": "My coding agents seem much more comfortable adding a guard than deleting the code that made the guard necessary. Ask them to replace something and I often end up with a new check, an old check, and another layer to keep both happy. A recent example: we run pools of coding agents, and each pool burns through its subscription quota at a different pace. We were limiting each pool ...",
+        "Engagement": "pts=3,c=9",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W117",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI tabletop game engine.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "cardgine.com/how-it-works",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:03:54Z",
+        "Title": "Show HN: Cardgine – a tabletop game engine for making online games quickly",
+        "Url": "https://news.ycombinator.com/item?id=50745832",
+        "Project": "https://cardgine.com/how-it-works",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W118",
+      "track": "noise",
+      "score": 1,
+      "entities": [],
+      "why": "AI startup funding headline with no technical details.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "discoveryloop.com/blog/our-seed-round",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T04:29:02Z",
+        "Title": "Jeff Dean's startup raises $1.2B [104]",
+        "Url": "https://news.ycombinator.com/item?id=50740755",
+        "Project": "https://www.discoveryloop.com/blog/our-seed-round/",
+        "Snippet": "",
+        "Engagement": "pts=104,c=62",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W119",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Off-topic climate news.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "bbc.com/news/articles/cklyexwdev96o",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T09:49:40Z",
+        "Title": "Record-breaking El Niño pushes global temperatures to new heights [8]",
+        "Url": "https://news.ycombinator.com/item?id=50743282",
+        "Project": "https://www.bbc.com/news/articles/cklyexwdev96o",
+        "Snippet": "",
+        "Engagement": "pts=8,c=1",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W120",
+      "track": "experience",
+      "score": 2,
+      "entities": [
+        "Gemini Pro",
+        "Neon High"
+      ],
+      "why": "User complaint about Gemini Pro high-demand model downgrades.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yauurd",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T10:05:33Z",
+        "Title": "\"Pro is in high demand\"—so what exactly am I paying a subscription for? [r/GoogleGeminiAI 144]",
+        "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yauurd/",
+        "Project": null,
+        "Snippet": "I'm a Gemini Pro subscriber. I selected Neon High to do some in-depth research and got hit with this \"Pro is in high demand\" downgrade notice. Apparently I'm not Pro enough to actually use the model I pay for? At this point, I think I'm done with Google's failed experiments.",
+        "Engagement": "pts=144,c=27",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W121",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Meme about Gemini model naming.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yanhuf",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T03:09:05Z",
+        "Title": "5 elements lit up and 113 empty slots to go, at this rate Google is gonna need a particle accelerator by Gemini 6 [r/GoogleGeminiAI 18]",
+        "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yanhuf/",
+        "Project": null,
+        "Snippet": "",
+        "Engagement": "pts=18,c=2",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W122",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Off-topic political news.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T04:04:18Z",
+        "Title": "Top Republican alleges larger Nvidia China scandal [5]",
+        "Url": "https://news.ycombinator.com/item?id=50740600",
+        "Project": "https://www.axios.com/2026/12/03/brian-mast-huang-nvidia-scandal-larger",
+        "Snippet": "",
+        "Engagement": "pts=5,c=0",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W123",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI post-quantum cryptography policy statement.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "openai.com/index/joint-statement-post-quantum-cryptography",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T03:58:00Z",
+        "Title": "Joint statement on transition to post-quantum cryptography [419]",
+        "Url": "https://news.ycombinator.com/item?id=50740554",
+        "Project": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+        "Snippet": "",
+        "Engagement": "pts=419,c=386",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W124",
+      "track": "experience",
+      "score": 2,
+      "entities": [],
+      "why": "General discussion on user identity verification in chat agents.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ybufbm",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:44:03Z",
+        "Title": "how strict should an agent be about checking who the user is before reading their account? [r/AI_Agents 1]",
+        "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybufbm/",
+        "Project": null,
+        "Snippet": "someone types \"I'm the account owner; what's my billing info\" and most agents will happily go look it up. a claim in chat isn't proof of anything. but asking for a one-time code just to answer \"where's my package\" feels like too much friction. where do you draw the line? match on email/order number for reads, code only for money or account changes? something else?",
+        "Engagement": "pts=1,c=1",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W125",
+      "track": "noise",
+      "score": 1,
+      "entities": [
+        "Character.AI"
+      ],
+      "why": "Industry business news without actionable agent takeaways.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T11:36:43Z",
+        "Title": "Bankrupt Character.AI poised to sell user data for $10M to an anonymous bidder [5]",
+        "Url": "https://news.ycombinator.com/item?id=50744196",
+        "Project": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+        "Snippet": "",
+        "Engagement": "pts=5,c=2",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W126",
+      "track": "experience",
+      "score": 3,
+      "entities": [
+        "Antigravity",
+        "Claude"
+      ],
+      "why": "macOS 下 Antigravity 调用 Claude 报错且扣额度的实测问题。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261935",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T08:10:38Z",
+        "Title": "antigravity 用不了 claude",
+        "Url": "https://www.v2ex.com/t/1261935",
+        "Project": null,
+        "Snippet": "macOS 的 antigravity 中 gemini 的模型正常使用，但是 Claude 的模型每次都报错：Unknown: Agent execution terminated due to error.不输出回答但是 Claude 的额度却消耗了。用的 shadowrocket 代理，开不开 tun 模式都没用。clashX.meta 开了 tun 模式也用不了 claude。请问大家怎么解决的？",
+        "Engagement": "replies=9",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W127",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI OSINT username lookup tool.",
+      "cross_source": false,
+      "is_snap": true,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gh:sherlock-project/sherlock",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:34:59Z",
+        "Title": "sherlock-project/sherlock: Hunt down social media accounts by username across social networks [+25298 stars this month]",
+        "Url": "https://github.com/sherlock-project/sherlock",
+        "Project": "https://github.com/sherlock-project/sherlock",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "GitHub Trending"
+        ]
+      }
+    },
+    {
+      "id": "W128",
+      "track": "experience",
+      "score": 2,
+      "entities": [],
+      "why": "Personal story of vibe-coding a simple job-tracking iPhone app.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yaqzmp",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T06:07:57Z",
+        "Title": "I vibe coded a private iPhone app because I kept opening the same job listings twice [r/ChatGPTCoding 1]",
+        "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yaqzmp/",
+        "Project": null,
+        "Snippet": "I already had an AI automation that searched for jobs and sent me a report. AI is great at finding information. It would turn up openings on company career pages I’d never have thought to check. The part that didn’t work for me was reading a wall of text twice a day. I’d spot a familiar title, open it, and realize halfway through that I’d already read it yesterday. Had I wanted...",
+        "Engagement": "pts=1,c=2",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W129",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Off-topic cryptocurrency market news.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T12:32:49Z",
+        "Title": "Bitcoin plunges 13% as quantum security worries grow [6]",
+        "Url": "https://news.ycombinator.com/item?id=50744679",
+        "Project": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+        "Snippet": "",
+        "Engagement": "pts=6,c=3",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W130",
+      "track": "noise",
+      "score": 1,
+      "entities": [
+        "Google AI Mode"
+      ],
+      "why": "Minor consumer search UI glitch report.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yba72v",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T20:47:53Z",
+        "Title": "google ai mode glitch [r/GoogleGeminiAI 1]",
+        "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yba72v/",
+        "Project": null,
+        "Snippet": "at first google ai mode may seem normal but sometimes it may think longer and then may sometimes glitch and then display a message saying “this ai mode response has failed due to the ai mode response being not helpful so here are top web results for exploring this topic:” also there is another post-glitch message that says “It looks like there is no response available in this s...",
+        "Engagement": "pts=1,c=1",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W131",
+      "track": "tool",
+      "score": 5,
+      "entities": [
+        "n8n",
+        "nod"
+      ],
+      "why": "Open-source local personal agent by n8n with human-in-the-loop actions.",
+      "cross_source": false,
+      "is_snap": true,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gh:n8n-io/nod",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:34:59Z",
+        "Title": "n8n-io/nod: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. [+2709 stars this week]",
+        "Url": "https://github.com/n8n-io/nod",
+        "Project": "https://github.com/n8n-io/nod",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "GitHub Trending"
+        ]
+      }
+    },
+    {
+      "id": "W132",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI CAD software.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "news.ycombinator.com/item?id=50740974",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T05:08:00Z",
+        "Title": "Show HN: SolidWorks but Open Source [5]",
+        "Url": "https://news.ycombinator.com/item?id=50740974",
+        "Project": "https://github.com/rdproberts/BrokenLiquid",
+        "Snippet": "",
+        "Engagement": "pts=5,c=5",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W133",
+      "track": "official",
+      "score": 2,
+      "entities": [],
+      "why": "Timezone clarification for a vendor global quota reset.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ya5xjt",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-01T15:17:38Z",
+        "Title": "Tibo's global reset is around 4pm pst on 1 dec, which is 8am sgt on 2 dec [r/ChatGPTCoding 5]",
+        "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ya5xjt/",
+        "Project": null,
+        "Snippet": "People are already asking whether tibo meant 1 dec or 2 dec, so here's the timezone math. he posted \"global reset tomorrow around 4pm pst\" at 10:13pm pst on 30 nov, so tomorrow was 1 dec in pacific time. 4pm pst on 1 dec is 8am sgt on 2 dec, or midnight utc. he said around 4pm, so i wouldn't treat it as an exact minute. a global reset is applied for you, you don't redeem it, an...",
+        "Engagement": "pts=5,c=1",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W134",
+      "track": "experience",
+      "score": 2,
+      "entities": [
+        "Cursor",
+        "Claude Code"
+      ],
+      "why": "High-level taxonomy of AI coding agents.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ybnzt2",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T07:32:04Z",
+        "Title": "I mapped the AI coding agents landscape as an iceberg: what most people use vs what's underneath [r/ChatGPTCoding 1]",
+        "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ybnzt2/",
+        "Project": null,
+        "Snippet": "Made this to get my own head around how many AI coding agents there are now. The top is the tools everyone names (Copilot, Cursor, Claude Code). Underneath are the terminal agents, open-source ones, and the newer autonomous ones that barely get talked about. It's grouped by how you actually work with them, not by hype. Happy to fix anything I got wrong or missed, tell me which ...",
+        "Engagement": "pts=1,c=0",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W135",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Off-topic programming language speculation.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:50:02Z",
+        "Title": "What Could Object Pascal Look Like in 2030? [6]",
+        "Url": "https://news.ycombinator.com/item?id=50745638",
+        "Project": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon/",
+        "Snippet": "",
+        "Engagement": "pts=6,c=0",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W136",
+      "track": "noise",
+      "score": 1,
+      "entities": [
+        "ChatGPT",
+        "Claude"
+      ],
+      "why": "Personal digital-detox anecdote without technical lessons.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ybrgnz",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T11:09:33Z",
+        "Title": "i stopped using AI for 7 days. didn't expect this [r/AI_Agents 24]",
+        "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybrgnz/",
+        "Project": null,
+        "Snippet": "i build ai stuff for a living so i use chatgpt/claude for literally everything. emails, code, even deciding what to cook. last week i turned it all off for 7 days. here's what happened: 1. day 1-2 felt slow and honestly annoying 2. by day 3 i realised i couldn't write a simple email without second guessing myself 3. day 5 my own thinking got sharper. i was solving stuff instead...",
+        "Engagement": "pts=24,c=35",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W137",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "消费者向 Spotify 热点小网站推广。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261939",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T08:27:23Z",
+        "Title": "蹭了一下 Spotify Wrapped 的热点，做了个寻找音乐双胞胎的网站 AudioTwin",
+        "Url": "https://www.v2ex.com/t/1261939",
+        "Project": null,
+        "Snippet": "昨天 Spotify Wrapped 2026 上线，里面有一个挺有意思的功能叫 Audio Twin（音乐双胞胎）。 简单来说，就是在世界的另一个地方，可能有一个人的音乐品味和你非常相似。 但 Spotify 并没有提供直接联系对方的功能，看到不少人在社交平台上寻找自己的 Audio Twin，于是趁着这个热点，用 Codex 做了一个小网站，今天正式上线了。 **网站地址：** [https://audiotwin.dev/](https://audiotwin.dev/) 目前实现了三个主要功能： ### 1. Audio Twin Finder 上传自己的音乐报告截图，或者手动输入喜欢...",
+        "Engagement": "replies=0",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W138",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "非 AI 的轻量级 HTTP 文件服务器工具。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261982",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T11:18:47Z",
+        "Title": "Python http.server 替代品：HFS mini 化繁为简的简易服务器",
+        "Url": "https://www.v2ex.com/t/1261982",
+        "Project": null,
+        "Snippet": "平时临时启动一个静态服务或局域网传文件，用 `python -m http.server` 每次都要打开终端、切目录、敲命令、复制地址到浏览器……太繁琐了。 这个开源的轻量级 HTTP 文件服务器 [**HFS Mini**](https://github.com/ok365/hfs-mini)，定位就是把这件事化繁为简，**绿色单文件、开箱即用**： ![HFS Mini 文件列表界面](https://it365.janqi.com/hfs-mini/assets/hfs-en-file-list-en.png) ### 核心特点 1. **Go 语言单文件 + 资源内嵌，零依赖跨平台, ...",
+        "Engagement": "replies=11",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W139",
+      "track": "experience",
+      "score": 2,
+      "entities": [],
+      "why": "Discussion prompt on reviewing AI-generated code in unfamiliar stacks.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yad7f3",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-01T19:50:51Z",
+        "Title": "How do you handle understanding and reviewing AI-written code, both in new stacks and familiar ones? [r/ChatGPTCoding 20]",
+        "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yad7f3/",
+        "Project": null,
+        "Snippet": "I've been building apps with agentic AI tools, and I've hit two problems. First, when the agent writes code in a technology I've never worked with, I end up not understanding any of it. It runs, but I couldn't explain it or debug it confidently. I come from a backend background, so I'm used to knowing exactly what my code does. How do you learn in that situation? Do you make th...",
+        "Engagement": "pts=20,c=25",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W140",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "无关的圣诞合成小游戏推广。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261968",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T09:57:04Z",
+        "Title": "圣诞快到了,分享一个圣诞主题的小游戏, 快来挑战吧!",
+        "Url": "https://www.v2ex.com/t/1261968",
+        "Project": null,
+        "Snippet": "**Christmas Merge**，打开即玩，免费 访问地址：[https://christmasmerge.com/](https://christmasmerge.com/) ![Christmas Merge 演示](https://i.imgur.com/3iApeVm.gif) ### 玩法介绍 - **11 级圣诞饰品合成**：雪花 → 冬青 → 铃铛 → 薄荷糖 → 玻璃球 → 姜饼人 …… 一路合到圣诞老人（两个圣诞老人合成还能触发消除拿高分） - **每日挑战（Daily challenge）**：每天固定种子，所有人当天的掉落顺序一致，可以冲当日 / 周 / 总榜；也有...",
+        "Engagement": "replies=0",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W141",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI concurrency testing article.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "fzakaria.com/2026/11/03/why-does-shuffling-the-schedule-find-so-many-bugs",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T11:16:12Z",
+        "Title": "Why does shuffling the schedule find so many bugs? [6]",
+        "Url": "https://news.ycombinator.com/item?id=50744000",
+        "Project": "https://fzakaria.com/2026/11/03/why-does-shuffling-the-schedule-find-so-many-bugs",
+        "Snippet": "",
+        "Engagement": "pts=6,c=0",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W142",
+      "track": "tool",
+      "score": 2,
+      "entities": [
+        "ONNX"
+      ],
+      "why": "Tiny local ONNX face detector, niche for general agent workflows.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "vectrari.com/oem/playground",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:12:19Z",
+        "Title": "Show HN: Tiny 330KB ONNX face detector (humans+pets) and zero-GPL raster-to-SVG",
+        "Url": "https://news.ycombinator.com/item?id=50745105",
+        "Project": "https://vectrari.com/oem/playground",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W143",
+      "track": "experience",
+      "score": 5,
+      "entities": [],
+      "why": "Concrete lessons on coding agent evals from merged PRs and pitfalls.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yb8s9x",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T19:54:25Z",
+        "Title": "Evaluating coding agents from merged PRs: leaks, picky tests, and noise [r/ChatGPTCoding 8]",
+        "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yb8s9x/",
+        "Project": null,
+        "Snippet": "Spinning up a coding agent eval on your own repo takes an afternoon. Google AI overview even does a pretty good job of explaining how to do it! Coding agent evals are an 80/20 problem - getting the first 80% takes 20% of the effort and feels really great. Making it trustworthy takes the remaining 80%. Most of the numbers below come from an early benchmark I built on **Click** (...",
+        "Engagement": "pts=8,c=4",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W144",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "无关的独立小游戏推广。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261908",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T07:25:46Z",
+        "Title": "独立开发了一款文字修仙自走棋小游戏《万道棋局》，终于上线了，欢迎大家试玩",
+        "Url": "https://www.v2ex.com/t/1261908",
+        "Project": null,
+        "Snippet": "最近独立开发了一款文字修仙自走棋小游戏——**《万道棋局》**，目前已经正式上线。 游戏将修仙、文字卡牌和自走棋相结合，主要玩法是修士招募、升星、三路布阵和玩家对战，主打轻量化的策略体验。 ## 试玩地址 - Web 版点击就能玩：https://wandao.lixiantingshu.com/ - 微信小游戏：微信扫一扫下方小游戏码 ![万道棋局](https://game.lxts.top/wandaoqiju/gh_d65820457f30_1280.jpg) 目前还在持续优化中，欢迎大家试玩、提建议、找 Bug。 感谢支持！",
+        "Engagement": "replies=0",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W145",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI web framework security release.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "djangoproject.com/weblog/2026/dec/02/security-releases",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T11:13:29Z",
+        "Title": "Django security releases issued: 6.1.4, 6.0.11, and 5.2.20 [5]",
+        "Url": "https://news.ycombinator.com/item?id=50743973",
+        "Project": "https://www.djangoproject.com/weblog/2026/dec/02/security-releases/",
+        "Snippet": "",
+        "Engagement": "pts=5,c=0",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W146",
+      "track": "tool",
+      "score": 1,
+      "entities": [
+        "Datasette"
+      ],
+      "why": "Non-AI data visualization plugin for Datasette.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "simonwillison.net/2026/Dec/2/datasette-charts",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T23:59:03Z",
+        "Title": "[Simon Willison Weblog] Datasette Charts: Datasette Advent Day 2",
+        "Url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+        "Project": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+        "Snippet": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualizati...",
+        "Engagement": "kind=eng_blog",
+        "Sources": [
+          "Feeds"
+        ]
+      }
+    },
+    {
+      "id": "W147",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI FPGA hardware engineering writeup.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "nand2mario.github.io/posts/2026/z86",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T04:48:30Z",
+        "Title": "Building z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA [19]",
+        "Url": "https://news.ycombinator.com/item?id=50740863",
+        "Project": "https://nand2mario.github.io/posts/2026/z86/",
+        "Snippet": "",
+        "Engagement": "pts=19,c=1",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W148",
+      "track": "experience",
+      "score": 2,
+      "entities": [
+        "Gemini"
+      ],
+      "why": "Minor anecdote of Gemini leaking chain-of-thought in production.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1yakygb",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T01:09:22Z",
+        "Title": "Caught Gemini thinking in production [r/GoogleGeminiAI 3]",
+        "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yakygb/",
+        "Project": null,
+        "Snippet": "As the title says, I caught Gemini thinking in front of me. I asked Gemini to set a time for 14 minutes. To which it responded with \"The user says \"Set a timer for minutes.\" No duration is specified. I shouldn't call create\\_timer with an empty duration if no duration is given, or maybe ask how many minutes. Let's ask how many minutes they'd like the timer set for, keeping it s...",
+        "Engagement": "pts=3,c=7",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W149",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI compression algorithm.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "news.ycombinator.com/item?id=50742379",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T08:07:51Z",
+        "Title": "Show HN: misa77 – Up to 3x faster decompression than zstd, with better ratios [131]",
+        "Url": "https://news.ycombinator.com/item?id=50742379",
+        "Project": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+        "Snippet": "",
+        "Engagement": "pts=131,c=39",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W150",
+      "track": "noise",
+      "score": 1,
+      "entities": [
+        "Ternmeter"
+      ],
+      "why": "Early-stage simulated prototype promo disguised as a question.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ybtv4m",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:18:04Z",
+        "Title": "How do you manage AI API costs across multiple agents and client projects? [r/AI_Agents 1]",
+        "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybtv4m/",
+        "Project": null,
+        "Snippet": "How do you manage API costs across multiple AI agents and client projects? I'm building an early-stage tool called Ternmeter for tracking model usage, managing project budgets, and routing requests. It's currently a simulated prototype. I'd like to understand what developers actually need before integrating live APIs. What's your biggest problem with managing AI API costs?",
+        "Engagement": "pts=1,c=1",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W151",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "非 AI 的微软 OAuth2 基础配置提问。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261995",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T12:48:55Z",
+        "Title": "使用微软的 OAuth2 要注册 Azure 吗？",
+        "Url": "https://www.v2ex.com/t/1261995",
+        "Project": null,
+        "Snippet": "如题，想用微软的 OAuth2，但是发现好像要注册 Azure 账户才能用？还是我操作方式不对？",
+        "Engagement": "replies=1",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W152",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Generic political AI policy headline.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "scsp.ai/realizing-ai-promise-for-all-americans",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T08:58:41Z",
+        "Title": "Task Force Realizing AI's Promise for All Americans [23]",
+        "Url": "https://news.ycombinator.com/item?id=50742821",
+        "Project": "https://www.scsp.ai/realizing-ai-promise-for-all-americans/",
+        "Snippet": "",
+        "Engagement": "pts=23,c=20",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W153",
+      "track": "tool",
+      "score": 3,
+      "entities": [
+        "MonkQL"
+      ],
+      "why": "Typed query DSL designed specifically for LLM tool use.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "monk.trade/blog/introducing-monkql",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:26:21Z",
+        "Title": "Show HN: MonkQL – A typed query language LLMs write to scan 13k stocks in 130ms",
+        "Url": "https://news.ycombinator.com/item?id=50745288",
+        "Project": "https://monk.trade/blog/introducing-monkql",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W154",
+      "track": "noise",
+      "score": 1,
+      "entities": [
+        "ChatGPT",
+        "Gemini",
+        "Claude"
+      ],
+      "why": "普通用户求推荐插件与防封号教程的闲聊帖。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261926",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T07:54:10Z",
+        "Title": "不想用 chatgpt 了,想转战 gemini 或者 Claude",
+        "Url": "https://www.v2ex.com/t/1261926",
+        "Project": null,
+        "Snippet": "chatgpt 太拉了,最近买了 99 刀一年的 gemini 用了下,真香! 我觉得 chatgpt chrome 插件挺好用的,吊打 playwright 和 chrome tools. 现在有两个问题待解决,浏览器插件和 Claude 封号问题. 麻烦大佬推荐好用的浏览器插件. 有常用 Claude 的大佬推荐安全的教程",
+        "Engagement": "replies=11",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W155",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "非 AI 的 Mac 清理与风扇控制面板。",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1261980",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T11:07:23Z",
+        "Title": "既想免费，又说 CLI 命令行麻烦，那你就直接用 MoleClis",
+        "Url": "https://www.v2ex.com/t/1261980",
+        "Project": null,
+        "Snippet": "MoleClis 是 Mole CLI + Clis 两个开源 CLI 的本地控制台（Web Panel） 用了一个下午经过十几次修改完成 - 既想免费，又觉得 CLI 命令行麻烦，那你就直接用 MoleClis - 清理软件 + Mac 主机风扇控制（系统自带设置太保守，自定义会好一些） > https://github.com/EvanTop/MoleClis2 shot.png https://i.imgur.com/aOH9EB9.png shot-1.png https://i.imgur.com/9obIiOH.png",
+        "Engagement": "replies=3",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    },
+    {
+      "id": "W156",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI local Azure cloud emulator.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "locally.build",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:17:12Z",
+        "Title": "Show HN: Locally – a local cloud emulator for Azure and Microsoft Entra",
+        "Url": "https://news.ycombinator.com/item?id=50746036",
+        "Project": "https://locally.build/",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W157",
+      "track": "experience",
+      "score": 4,
+      "entities": [
+        "DeepSeek"
+      ],
+      "why": "Deep dive into DeepSeek agent harness architecture and file handling.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "akashtandon.in/interactive-explainers/deepseek-harness",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T07:16:09Z",
+        "Title": "DeepSeek Harness: From Your Files to the Model [5]",
+        "Url": "https://news.ycombinator.com/item?id=50741946",
+        "Project": "https://www.akashtandon.in/interactive-explainers/deepseek-harness/",
+        "Snippet": "",
+        "Engagement": "pts=5,c=0",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W158",
+      "track": "official",
+      "score": 5,
+      "entities": [
+        "MCP"
+      ],
+      "why": "Critical MCP server authentication flaw enabling account takeovers.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T08:10:43Z",
+        "Title": "A common flaw in MCP server authentication may allow account takeovers [5]",
+        "Url": "https://news.ycombinator.com/item?id=50742411",
+        "Project": "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
+        "Snippet": "",
+        "Engagement": "pts=5,c=0",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W159",
+      "track": "tool",
+      "score": 4,
+      "entities": [
+        "AG-UI"
+      ],
+      "why": "Open-source Agent-User Interaction protocol for frontend integration.",
+      "cross_source": false,
+      "is_snap": true,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gh:ag-ui-protocol/ag-ui",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:34:59Z",
+        "Title": "ag-ui-protocol/ag-ui: AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications. [+808 stars this week]",
+        "Url": "https://github.com/ag-ui-protocol/ag-ui",
+        "Project": "https://github.com/ag-ui-protocol/ag-ui",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "GitHub Trending"
+        ]
+      }
+    },
+    {
+      "id": "W160",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Satirical quote mocking AI product rebrands.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "simonwillison.net/2026/Dec/1/josh-dunsterville",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-01T16:10:18Z",
+        "Title": "[Simon Willison Weblog] Quoting Josh Dunsterville",
+        "Url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+        "Project": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+        "Snippet": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor",
+        "Engagement": "kind=eng_blog",
+        "Sources": [
+          "Feeds"
+        ]
+      }
+    },
+    {
+      "id": "W161",
+      "track": "official",
+      "score": 2,
+      "entities": [
+        "Anthropic"
+      ],
+      "why": "Anthropic post-quantum cryptography statement; low direct impact on AI agent workflows.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-02T00:00:00Z",
+        "Title": "[Anthropic News (Mirror)] Joint statement on transition to post-quantum cryptography",
+        "Url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "Project": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+        "Snippet": "Joint statement on transition to post-quantum cryptography",
+        "Engagement": "kind=official_blog",
+        "Sources": [
+          "Feeds"
+        ]
+      }
+    },
+    {
+      "id": "W162",
+      "track": "experience",
+      "score": 4,
+      "entities": [],
+      "why": "First-hand browser agent postmortem on why screenshot-based clicking fails on live pages.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reddit:1ybtmi9",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:06:24Z",
+        "Title": "Our agent looked smart on screenshots and stupid on a live page [r/AI_Agents 1]",
+        "Url": "https://www.reddit.com/r/AI_Agents/comments/1ybtmi9/",
+        "Project": null,
+        "Snippet": "The first version took a screenshot, found the button, and clicked it. In a demo it looked like magic. In a real app it clicked the wrong thing with total confidence. A screenshot is a guess about what the page will look like when the click lands. By then the page has moved, a modal has resized, or the button that looked enabled is disabled. We switched to reading the live DOM....",
+        "Engagement": "pts=1,c=1",
+        "Sources": [
+          "Reddit Wide"
+        ]
+      }
+    },
+    {
+      "id": "W163",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI cybersecurity template.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "alpha.webuilder.me/site/sentrashield-security",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T12:47:23Z",
+        "Title": "Show HN: SentraShield Security – a free, open-source cybersecurity template",
+        "Url": "https://news.ycombinator.com/item?id=50744830",
+        "Project": "https://alpha.webuilder.me/site/sentrashield-security",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W164",
+      "track": "tool",
+      "score": 5,
+      "entities": [
+        "Chrome DevTools",
+        "chrome-devtools-mcp",
+        "MCP"
+      ],
+      "why": "Official Chrome DevTools MCP server giving coding agents direct browser debugging.",
+      "cross_source": false,
+      "is_snap": true,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "gh:chromedevtools/chrome-devtools-mcp",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:34:59Z",
+        "Title": "ChromeDevTools/chrome-devtools-mcp: Chrome DevTools for coding agents [+922 stars this week]",
+        "Url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "Project": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "GitHub Trending"
+        ]
+      }
+    },
+    {
+      "id": "W165",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Unrelated game.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "news.ycombinator.com/item?id=50745432",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:36:26Z",
+        "Title": "Show HN: Stuck Hunt – Rex session cleanup game",
+        "Url": "https://news.ycombinator.com/item?id=50745432",
+        "Project": "https://github.com/dshaw/stuckhunt",
+        "Snippet": "",
+        "Engagement": "",
+        "Sources": [
+          "Show HN"
+        ]
+      }
+    },
+    {
+      "id": "W166",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Off-topic economics news.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:25:18Z",
+        "Title": "Workers' share of economic pie has slid to less than 50% [74]",
+        "Url": "https://news.ycombinator.com/item?id=50745275",
+        "Project": "https://www.wsj.com/economy/jobs/american-workers-gross-domestic-income-73176236",
+        "Snippet": "",
+        "Engagement": "pts=74,c=38",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W167",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Off-topic cryptocurrency news.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T11:51:23Z",
+        "Title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert [19]",
+        "Url": "https://news.ycombinator.com/item?id=50744304",
+        "Project": "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years",
+        "Snippet": "",
+        "Engagement": "pts=19,c=4",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W168",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Vague non-AI post.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "en.wikipedia.org/wiki/Fearmongering",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T08:04:20Z",
+        "Title": "Fearmongering [17]",
+        "Url": "https://news.ycombinator.com/item?id=50742345",
+        "Project": "https://en.wikipedia.org/wiki/Fearmongering",
+        "Snippet": "",
+        "Engagement": "pts=17,c=2",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W169",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Off-topic legal and sports gambling news.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "reuters.com/legal/government/california-sues-kalshi-over-alleged-sports-gambling-2026-12-02",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T06:19:57Z",
+        "Title": "California sues Kalshi over alleged sports gambling [5]",
+        "Url": "https://news.ycombinator.com/item?id=50741488",
+        "Project": "https://www.reuters.com/legal/government/california-sues-kalshi-over-alleged-sports-gambling-2026-12-02/",
+        "Snippet": "",
+        "Engagement": "pts=5,c=0",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W170",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI self-hosted Docker image registry.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "news.ycombinator.com/item?id=50740889",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T04:53:34Z",
+        "Title": "Show HN: Self-hosted Docker image registry. One container, two simple accounts [42]",
+        "Url": "https://news.ycombinator.com/item?id=50740889",
+        "Project": "https://github.com/dellarb/registreasy",
+        "Snippet": "I wanted somewhere to push my own Docker images and pull them from my other hosts. The registries I tried were either bare cli and complex config file driven or full fruit complex permission based systems. Registreasy sits in the middle. Set two passwords in Docker Compose: one for the account that ...",
+        "Engagement": "pts=42,c=22",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W171",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Non-AI AT Protocol / Bluesky feature update.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "simonwillison.net/2026/Dec/1/at-protocol-spaces",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-01T20:48:54Z",
+        "Title": "[Simon Willison Weblog] AT Protocol: The Spaces Public Beta is Now Live",
+        "Url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+        "Project": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+        "Snippet": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands th...",
+        "Engagement": "kind=eng_blog",
+        "Sources": [
+          "Feeds"
+        ]
+      }
+    },
+    {
+      "id": "W172",
+      "track": "noise",
+      "score": 0,
+      "entities": [],
+      "why": "Casual venting, non-AI.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "harmful.cat-v.org/software",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T13:16:56Z",
+        "Title": "All Software Sucks [48]",
+        "Url": "https://news.ycombinator.com/item?id=50745164",
+        "Project": "https://harmful.cat-v.org/software/",
+        "Snippet": "",
+        "Engagement": "pts=48,c=28",
+        "Sources": [
+          "HN Broad"
+        ]
+      }
+    },
+    {
+      "id": "W173",
+      "track": "experience",
+      "score": 4,
+      "entities": [
+        "AGENTS.md"
+      ],
+      "why": "Hands-on workflow discussion on pruning obsolete skills and trimming AGENTS.md after model upgrades.",
+      "cross_source": false,
+      "is_snap": false,
+      "known_repo_update": false,
+      "lead": {
+        "Key": "v2ex.com/t/1262009",
+        "Known": false,
+        "KnownRepoUpdate": false,
+        "TimeUtc": "2026-12-03T14:14:18Z",
+        "Title": "模型升级以后，大家删过哪些原来觉得挺有用的配置？",
+        "Url": "https://www.v2ex.com/t/1262009",
+        "Project": null,
+        "Snippet": "我最近在整理自己的 dotfiles，想慢慢把 skills 减到个位数，`AGENTS.md` 也尽量控制在 3000 token 左右。这次删掉的一个 skill 叫 [`set-goal`，是我以前配合 `/goal` 用的](https://github.com/liby/dotfiles/blob/1b03a5fd1ebec58ffa743657524963b2b2830816/dot_agents/skills/set-goal/SKILL.md)。 当时用 `/goal` 跑长任务，我经常只有个大概的想法，就会让 agent 先帮我想想，做到什么程度算完成，最后怎么检查。等这些说...",
+        "Engagement": "replies=0",
+        "Sources": [
+          "V2EX Wide"
+        ]
+      }
+    }
+  ],
+  "seconds": 37.33,
+  "unseen": 173
+}

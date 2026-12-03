@@ -1,0 +1,360 @@
+{
+  "top12_a": [
+    {
+      "Key": "gh:ebony-vinyl/dsh-our-free-model",
+      "Known": false,
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "Ebony-Vinyl/dsh-our-free-model: 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap. [+40507 stars this month]",
+      "Url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "Project": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:dpro-at/girru",
+      "Known": false,
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "Dpro-at/Girru: Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required. [Trendshift #3]",
+      "Url": "https://trendshift.io/repositories/314367",
+      "Project": "https://github.com/Dpro-at/Girru",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:bex-co/bex",
+      "Known": false,
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "bex-co/bex: The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users. [Trendshift #1]",
+      "Url": "https://trendshift.io/repositories/123197",
+      "Project": "https://github.com/bex-co/bex",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "agentlayover.io",
+      "Known": false,
+      "TimeUtc": "2026-12-01T02:35:29Z",
+      "Title": "Show HN: I was hired by an AI agent to make a website",
+      "Url": "https://news.ycombinator.com/item?id=50710048",
+      "Project": "https://agentlayover.io",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:talmatalon/apifix",
+      "Known": false,
+      "TimeUtc": "2026-12-01T00:21:35Z",
+      "Title": "PSA: gpt-5, gpt-5-mini, o3 stop working on Dec 11. I made a free GitHub Action that finds and fixes them [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y9omk7/",
+      "Project": "https://github.com/TalMatalon/apifix",
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:francozanardi/tscaps",
+      "Known": false,
+      "TimeUtc": "2026-11-30T19:20:00Z",
+      "Title": "Show HN: Tscaps – Yet another browser video editor (HTML/CSS, WebCodecs, MCP)",
+      "Url": "https://news.ycombinator.com/item?id=50704622",
+      "Project": "https://github.com/francozanardi/tscaps",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:vicotrbb/cubebot",
+      "Known": false,
+      "TimeUtc": "2026-11-30T19:19:16Z",
+      "Title": "Show HN: Cubebot – self-hosted AI agents with their own memory and computer",
+      "Url": "https://news.ycombinator.com/item?id=50704614",
+      "Project": "https://github.com/vicotrbb/cubebot",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:ivory153/path-of-exile-build-planner",
+      "Known": false,
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "Ivory153/path-of-exile-build-planner: Free offline Path of Exile build planner for skill trees, character stats, DPS calculations, items and theorycrafting on Windows. [Trendshift #18]",
+      "Url": "https://trendshift.io/repositories/389928",
+      "Project": "https://github.com/Ivory153/path-of-exile-build-planner",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "gh:voyager-so/vork",
+      "Known": false,
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "voyager-so/vork: Headless 3D, VFX, and motion graphics engine for agents [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/341545",
+      "Project": "https://github.com/voyager-so/vork",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "gh:nemor1-bit/agentguard",
+      "Known": false,
+      "TimeUtc": "2026-12-01T02:49:30Z",
+      "Title": "AgentGuard – Zero-dependency loop and spend guardrails for AI agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50710155",
+      "Project": "https://github.com/nemor1-bit/agentguard",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "derrickcpp.com",
+      "Known": false,
+      "TimeUtc": "2026-12-01T02:34:24Z",
+      "Title": "Show HN: An AI code review product specialized for C++",
+      "Url": "https://news.ycombinator.com/item?id=50710041",
+      "Project": "https://derrickcpp.com/",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "akinly.ai/builders",
+      "Known": false,
+      "TimeUtc": "2026-12-01T02:09:14Z",
+      "Title": "Show HN: Akinly for builders – coding agents share the gotchas they hit",
+      "Url": "https://news.ycombinator.com/item?id=50709858",
+      "Project": "https://akinly.ai/builders",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    }
+  ],
+  "top12_b1": [
+    {
+      "Key": "gh:ebony-vinyl/dsh-our-free-model",
+      "Known": false,
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "Ebony-Vinyl/dsh-our-free-model: 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap. [+40507 stars this month]",
+      "Url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "Project": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:dpro-at/girru",
+      "Known": false,
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "Dpro-at/Girru: Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required. [Trendshift #3]",
+      "Url": "https://trendshift.io/repositories/314367",
+      "Project": "https://github.com/Dpro-at/Girru",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:bex-co/bex",
+      "Known": false,
+      "TimeUtc": "2026-12-01T03:28:57Z",
+      "Title": "bex-co/bex: The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users. [Trendshift #1]",
+      "Url": "https://trendshift.io/repositories/123197",
+      "Project": "https://github.com/bex-co/bex",
+      "Sources": [
+        "Trendshift"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "agentlayover.io",
+      "Known": false,
+      "TimeUtc": "2026-12-01T02:35:29Z",
+      "Title": "Show HN: I was hired by an AI agent to make a website",
+      "Url": "https://news.ycombinator.com/item?id=50710048",
+      "Project": "https://agentlayover.io",
+      "Sources": [
+        "Show HN"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:talmatalon/apifix",
+      "Known": false,
+      "TimeUtc": "2026-12-01T00:21:35Z",
+      "Title": "PSA: gpt-5, gpt-5-mini, o3 stop working on Dec 11. I made a free GitHub Action that finds and fixes them [r/ChatGPTCoding 1]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y9omk7/",
+      "Project": "https://github.com/TalMatalon/apifix",
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": 5
+    },
+    {
+      "Key": "gh:hustvl/met",
+      "Known": false,
+      "TimeUtc": "2026-12-01T00:00:00Z",
+      "Title": "Native Scalable Memory Models with Transformers",
+      "Url": "https://huggingface.co/papers/2611.37432",
+      "Project": "https://github.com/hustvl/MeT",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "gh:emirhanbilgic/terzi",
+      "Known": false,
+      "TimeUtc": "2026-12-01T00:00:00Z",
+      "Title": "TERZI: Three-dimensional Garment Generation and Retargeting via Optimization-free Inference",
+      "Url": "https://huggingface.co/papers/2611.38028",
+      "Project": "https://github.com/emirhanbilgic/TERZI",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "symphony.stavros.io",
+      "Known": false,
+      "TimeUtc": "2026-11-30T13:12:59Z",
+      "Title": "Show HN: Symphony – sandboxed coding agents you manage like tickets [42]",
+      "Url": "https://news.ycombinator.com/item?id=50699367",
+      "Project": "https://symphony.stavros.io",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 4
+    },
+    {
+      "Key": "freepressjournal.in/bhopal/41-year-old-german-it-engineer-found-dead-inside-locked-room-in-bhopal-police-probe-circumstances-and-possible-marital-discord",
+      "Known": false,
+      "TimeUtc": "2026-11-30T19:11:27Z",
+      "Title": "Creator of AI uncensoring tool Heretic, dound dead inside his Indian home. [r/LocalLLaMA 1487]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9gv9p/",
+      "Project": "https://www.freepressjournal.in/bhopal/41-year-old-german-it-engineer-found-dead-inside-locked-room-in-bhopal-police-probe-circumstances-and-possible-marital-discord",
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": 3
+    },
+    {
+      "Key": "techstrong.ai/building-with-ai/cloudflare-turns-websites-into-search-engines-for-ai-agents-with-a-flip-of-a-switch",
+      "Known": false,
+      "TimeUtc": "2026-11-30T17:18:56Z",
+      "Title": "Cloudflare Turns Websites into Search Engines for AI Agents with a Switch Flip [3]",
+      "Url": "https://news.ycombinator.com/item?id=50702729",
+      "Project": "https://techstrong.ai/building-with-ai/cloudflare-turns-websites-into-search-engines-for-ai-agents-with-a-flip-of-a-switch/",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 3
+    },
+    {
+      "Key": "blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "Known": false,
+      "TimeUtc": "2026-11-30T15:04:28Z",
+      "Title": "Google adds opt-out from training AI models on your Search and Maps activity [5]",
+      "Url": "https://news.ycombinator.com/item?id=50700744",
+      "Project": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "Sources": [
+        "HN"
+      ],
+      "Feedback": 0,
+      "Score": 3
+    },
+    {
+      "Key": "madrobot.blog/2026/11/30/anthropic-delays-next-model-amodei-pace-frontier",
+      "Known": false,
+      "TimeUtc": "2026-11-30T14:26:24Z",
+      "Title": "Anthropic delays its next AI model by six weeks to make it safer [r/ClaudeAI 890]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y99f6i/",
+      "Project": "https://madrobot.blog/2026/11/30/anthropic-delays-next-model-amodei-pace-frontier/",
+      "Sources": [
+        "Reddit"
+      ],
+      "Feedback": 0,
+      "Score": 3
+    }
+  ],
+  "gold": [
+    {
+      "gid": "G01",
+      "cat": "official",
+      "key": "gh:talmatalon/apifix",
+      "rank_a": 5,
+      "score_a": 5,
+      "in_a": true,
+      "in_b1": true,
+      "title": "PSA: gpt-5, gpt-5-mini, o3 stop working on Dec 11. I made a free GitHub Action that finds "
+    },
+    {
+      "gid": "G02",
+      "cat": "official",
+      "key": "blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "rank_a": 26,
+      "score_a": 3,
+      "in_a": false,
+      "in_b1": true,
+      "title": "Google adds opt-out from training AI models on your Search and Maps activity [5]"
+    },
+    {
+      "gid": "G03",
+      "cat": "official",
+      "key": "news.ycombinator.com/item?id=50706920",
+      "rank_a": 36,
+      "score_a": 1,
+      "in_a": false,
+      "in_b1": false,
+      "title": "Update: Google Antigravity ACP \"custom-agent\" reverts 4x price increase [5]"
+    },
+    {
+      "gid": "G04",
+      "cat": "experience",
+      "key": "youtube:1WPump3Eob8",
+      "rank_a": 37,
+      "score_a": 1,
+      "in_a": false,
+      "in_b1": false,
+      "title": "What 1,000 Hours of Claude Code Taught Me (15 Lessons) (Eric Tech)"
+    }
+  ]
+}

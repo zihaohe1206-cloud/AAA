@@ -1,0 +1,140 @@
+{
+  "B01": {
+    "uid": "https://www.reddit.com/r/googlegeminiai/comments/1yazrs8",
+    "in_A": false,
+    "in_C": true,
+    "title": "Built a local SQLite memory layer for Gemini CLI and Antigravity: why I replaced flat markdown and Obsidian with diff-locked vaults [r/GoogleGeminiAI 2]"
+  },
+  "B02": {
+    "uid": "https://github.com/sqwishai/ippon",
+    "in_A": true,
+    "in_C": false,
+    "title": "Show HN: Ippon – run decision models on Mac GPUs and Neural Accelerators [3]"
+  },
+  "B03": {
+    "uid": "https://salt.security/blog/registered-is-not-trusted-one-click-account-takeovers-through-mcp-oauth",
+    "in_A": false,
+    "in_C": true,
+    "title": "A common flaw in MCP server authentication may allow account takeovers [5]"
+  },
+  "B04": {
+    "uid": "https://www.v2ex.com/t/1261955",
+    "in_A": false,
+    "in_C": true,
+    "title": "antigravity 支持 Hong Kong 账号了～"
+  },
+  "B05": {
+    "uid": "https://github.com/zivora-logic-ventures/agentkit-cli",
+    "in_A": true,
+    "in_C": false,
+    "title": "Show HN: AgentKit – Sandboxing AI agents with Linux namespaces [3]"
+  },
+  "B06": {
+    "uid": "https://www.v2ex.com/t/1261917",
+    "in_A": false,
+    "in_C": true,
+    "title": "拉了三周本地使用数据：Antigravity 的 5h 和周额度到底砍了多少？"
+  },
+  "B07": {
+    "uid": "https://github.com/previsworld/previsworld",
+    "in_A": true,
+    "in_C": false,
+    "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization"
+  },
+  "B08": {
+    "uid": "https://github.com/kevrojo/dulus",
+    "in_A": true,
+    "in_C": false,
+    "title": "KevRojo/Dulus: Dulus Ai — Agentic AI, 100% cache hit rate, Dulus is made to save you money [Gui, Web, Cli, Telegram, 2,000 MCP, 100K Skills . LiteLLM (100+ providers), local models via Ollama, /lang in 34 languages, Mesa Redonda, I create the first utility coin that can be used 100% as AI quota or Fuel, is called $Dulus [Trendshift #4]"
+  },
+  "B09": {
+    "uid": "https://github.com/chromedevtools/chrome-devtools-mcp",
+    "in_A": false,
+    "in_C": true,
+    "title": "ChromeDevTools/chrome-devtools-mcp: Chrome DevTools for coding agents [+922 stars this week]"
+  },
+  "B10": {
+    "uid": "https://github.com/google-labs-code/stitch-skills",
+    "in_A": false,
+    "in_C": true,
+    "title": "google-labs-code/stitch-skills: A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. [+2668 stars this week]"
+  },
+  "B11": {
+    "uid": "https://github.com/rawtrail/rawtrail",
+    "in_A": false,
+    "in_C": true,
+    "title": "Show HN: RawTrail, what Claude Code ran on my Mac, as seen by OS"
+  },
+  "B12": {
+    "uid": "https://github.com/summationai/sandprobe",
+    "in_A": true,
+    "in_C": false,
+    "title": "Show HN: Sandprobe – what can a hijacked AI agent reach from its sandbox? [10]"
+  },
+  "B13": {
+    "uid": "https://github.com/justvugg/cubicle",
+    "in_A": true,
+    "in_C": false,
+    "title": "Show HN: Cubicle – A pixel-art office where AI agents work on your repo [3]"
+  },
+  "B14": {
+    "uid": "https://www.reddit.com/r/chatgptcoding/comments/1yb8s9x",
+    "in_A": false,
+    "in_C": true,
+    "title": "Evaluating coding agents from merged PRs: leaks, picky tests, and noise [r/ChatGPTCoding 8]"
+  },
+  "B15": {
+    "uid": "https://www.reddit.com/r/chatgptcoding/comments/1ybhmvf",
+    "in_A": false,
+    "in_C": true,
+    "title": "I measured cost per finished coding task instead of per token. Cheap models still won, but not the way I expected [r/ChatGPTCoding 5]"
+  },
+  "B16": {
+    "uid": "https://emergent.sh/news/gemini-2-5-pro-flash-retired-rerouted-gemini",
+    "in_A": false,
+    "in_C": true,
+    "title": "Gemini 2.5 Flash was deprecated, a real loss; it was excellent at translation at very low cost [r/GoogleGeminiAI 22]"
+  },
+  "B17": {
+    "uid": "https://github.com/n8n-io/nod",
+    "in_A": true,
+    "in_C": true,
+    "title": "n8n-io/nod: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. [+2709 stars this week]"
+  },
+  "B18": {
+    "uid": "https://github.com/opendcai/gamefactory-3a",
+    "in_A": true,
+    "in_C": false,
+    "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities"
+  },
+  "B19": {
+    "uid": "https://huggingface.co/papers/2612.03065",
+    "in_A": true,
+    "in_C": false,
+    "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs"
+  },
+  "B20": {
+    "uid": "https://github.com/meta/astryx",
+    "in_A": true,
+    "in_C": false,
+    "title": "meta/astryx: An open source design system that's fully customizable and agent ready [+1429 stars this week]"
+  },
+  "B21": {
+    "uid": "https://github.com/agricidaniel/claude-seo",
+    "in_A": true,
+    "in_C": false,
+    "title": "AgriciDaniel/claude-seo: Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data. [+8474 stars this month]"
+  },
+  "B22": {
+    "uid": "https://github.com/ebony-vinyl/dsh-our-free-model",
+    "in_A": true,
+    "in_C": false,
+    "title": "Ebony-Vinyl/dsh-our-free-model: 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap. [+38831 stars this month]"
+  },
+  "B23": {
+    "uid": "https://ruxytrace.com/research/thought-transfer",
+    "in_A": false,
+    "in_C": true,
+    "title": "Transferring Human Thoughts into Qwen [25]"
+  }
+}

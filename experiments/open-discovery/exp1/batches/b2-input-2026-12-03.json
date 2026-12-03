@@ -1,0 +1,1433 @@
+[
+  {
+    "id": "L001",
+    "title": "A common flaw in MCP server authentication may allow account takeovers",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L002",
+    "title": "Thrilled to announce a successful exit from my Anthropic position - long-term investing was always my strategy.",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L003",
+    "title": "Show HN: Copyable hex palettes for all 12 seasonal color types",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L004",
+    "title": "Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L005",
+    "title": "又一个漫画服务端：MangaAlpha（针对网络/本地的超大型库设计，离线数据库高速刮削）",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L006",
+    "title": "Show HN: Translator – Watch foreign videos from almost any site with subtitles",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L007",
+    "title": "Google delaying to share Android kernel code under GPLv2",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L008",
+    "title": "JeVLM: System 1.5 Made Easy for VLMs",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L009",
+    "title": "Show HN: Custom X64-86 Operating System Written from Scratch",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L010",
+    "title": "Show HN: A local SQL workspace for CSVs and databases, for you and your AI agent",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L011",
+    "title": "flyhero/antumi: 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。| Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quota, keep working when it runs out, run tasks in parallel, let agents delegate.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L012",
+    "title": "Building z86: Lessons from Implementing an Out-of-Order x86 CPU on FPGA",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L013",
+    "title": "\"Context Window\"",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L014",
+    "title": "kajisho5/ffmpeg-skill: Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L015",
+    "title": "ai-video-generation (bankai-skills/superpowers)",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": true
+  },
+  {
+    "id": "L016",
+    "title": "Show HN: Get Bingo Card – free 2027 goal bingo card maker, no sign-up",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L017",
+    "title": "Show HN: I trained a 326M language model from scratch on one RTX 3060 Ti",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L018",
+    "title": "google-labs-code/stitch-skills: A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L019",
+    "title": "Three Claude Code multi-agent tools vs. one plain session on Web-Bench",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L020",
+    "title": "Show HN: Hand drawn train over real photo and light animation",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L021",
+    "title": "Open-OmniCoach: Evidence-Enhanced Trajectory Learning for Omni Video Agents",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L022",
+    "title": "uh... Codex just figured out how to get my attention",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L023",
+    "title": "Amazon Ergo Uncensored",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L024",
+    "title": "Claude or GPT or Gemini atm?",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L025",
+    "title": "Ebony-Vinyl/dsh-our-free-model: 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L026",
+    "title": "jingyaogong/minimind: 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L027",
+    "title": "Show HN: Screen Size Comparison – Will two monitors fit on my desk?",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L028",
+    "title": "不想用表格记咖啡豆，自己写了个纯离线的 iOS 豆架 App「豆架 · Beans」，开放 TestFlight 公测（送永久 Pro 码）",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L029",
+    "title": "I measured cost per finished coding task instead of per token. Cheap models still won, but not the way I expected",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L030",
+    "title": "Top Republican alleges larger Nvidia China scandal",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L031",
+    "title": "twitter-automation (whytryharder/superpowers)",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": true
+  },
+  {
+    "id": "L032",
+    "title": "TaroBird 安卓版已上架 Google Play",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L033",
+    "title": "mxhm11cr/WSM: Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L034",
+    "title": "n8n-io/nod: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L035",
+    "title": "Futureppo/fuck_baidunetdisk: 去你妈的限速，百度网盘不限速下载！",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L036",
+    "title": "The local-first safety and cost layer for your autonomous agents",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L037",
+    "title": "Use H.264 to decide which tokens of video diffusion condition can skip",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L038",
+    "title": "Show HN: misa77 – zstd but with up to 3x faster decompression",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L039",
+    "title": "Show HN: Fuck it - how I surrendered all my privacy to agents",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L040",
+    "title": "总是忘记喝水，写了个小工具提醒自己（安卓 / Windows）",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L041",
+    "title": "Show HN: Strata, a Proved Language for Agents",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L042",
+    "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L043",
+    "title": "Apple's FileMaker Pro Gaining Support for AI Coding Agents",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L044",
+    "title": "emil-design-eng (emilkowalski/skills)",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": true
+  },
+  {
+    "id": "L045",
+    "title": "Show HN: Pogon, a decision queue for Claude Code and Codex agents",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L046",
+    "title": "Neckbeard – New coding/review agent with some fun tricks",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L047",
+    "title": "Favorite AI developer tool combinations for coding workflows right now?",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L048",
+    "title": "Show HN: Free Short Interest API",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L049",
+    "title": "AWS Greenlight: Using automated reasoning to verify AI agent safety policies",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L050",
+    "title": "Show HN: Cubicle – A pixel-art office where AI agents work on your repo",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": true,
+    "skills_only": false
+  },
+  {
+    "id": "L051",
+    "title": "RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L052",
+    "title": "Claude diagnosed a problem with my car from a 2 minute sound recording.",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L053",
+    "title": "玩了小丑牌之后我用 WebGPU 写了一个开卡开盲盒网站",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L054",
+    "title": "l0ng-ai/openidea: The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L055",
+    "title": "Show HN: Nutation is a browser extension for translating pages efficiently",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L056",
+    "title": "microsoft/FreeHand",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": true,
+    "skills_only": false
+  },
+  {
+    "id": "L057",
+    "title": "Show HN: AgentKit – Sandboxing AI agents with Linux namespaces",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": true,
+    "skills_only": false
+  },
+  {
+    "id": "L058",
+    "title": "remotion-best-practices (remotion-dev/skills)",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": true
+  },
+  {
+    "id": "L059",
+    "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L060",
+    "title": "独立开发了一款文字修仙自走棋小游戏《万道棋局》，终于上线了，欢迎大家试玩",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L061",
+    "title": "VideoBanana: Agentic Multi-Turn Conversational Video Editing",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L062",
+    "title": "Inspired by my last idea of creating a marketing website that slowly becomes more and more creepy. I told Claude to, for comedic purposes, generate a marketing website full of clichés and marketing buzzwords with ridiculously exaggerated animations. I present to you: Synergex",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L063",
+    "title": "Has anyone actually built something with Claude that now earns them a nice bit of extra cash every month?",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L064",
+    "title": "janestreet/agent_skills: Agent skills",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L065",
+    "title": "sherlock-project/sherlock: Hunt down social media accounts by username across social networks",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L066",
+    "title": "Show HN: Production eBPF and XDP Tracing Toolkit for Linux Kernel Performance",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L067",
+    "title": "Show HN: Pump Up – Build agentic workflows to grow your startup",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L068",
+    "title": "Friends don't let friends build search on object stores",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L069",
+    "title": "xbox/cli: Build, release, and operate XBOX games from your terminal, scripts, and AI agents.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L070",
+    "title": "BEN3: State of the Art MIT Background Removal Model",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L071",
+    "title": "Data point: Moderna says it doesn't trust cloud and is going local",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L072",
+    "title": "WAMderer: Spatially Grounded World-Action Model for Coherent Traversals",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L073",
+    "title": "anti-prose-slop (proseify.xyz)",
+    "kind": "repo_chart",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": true
+  },
+  {
+    "id": "L074",
+    "title": "isaac-btw/AmericasLauncher: A modern Windows launcher that automatically sets up, updates, builds, and launches Xbox Series X|S (GDK) compatibility layers on Windows — with live port progress tracking built in.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L075",
+    "title": "margbug01/MyDouyin: 开源原生抖音桌面客户端 & 红果短剧电脑版（macOS / Windows）｜Go + MyGo 非 Electron、免安卓模拟器，支持引力场、原生硬解不写盘、流式解密与弹幕评论 · Native Douyin & Hongguo Short Drama desktop client",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L076",
+    "title": "ai-image-generation (skills-shell/superpowers)",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": true
+  },
+  {
+    "id": "L077",
+    "title": "为了填一个「阅读原文」链接，我做了个小清新博客",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L078",
+    "title": "Ask HN: Should kids today learn programming or jump to directing agents",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L079",
+    "title": "Show HN: Quilzo – Control plane with policy, approvals and signed logs for agent",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L080",
+    "title": "If you're doing game dev, I highly suggest you try this",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L081",
+    "title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L082",
+    "title": "Show HN: Pool Club Live – 3D pool in the browser, online ranked",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L083",
+    "title": "Show HN: Akshauhini – Watch your AI agents work and see why they fail",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L084",
+    "title": "Linger：我们做了一个比 Grok Bot 还好用的本地个人 Agent，已开源（附早鸟福利）",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L085",
+    "title": "Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics",
+    "kind": "paper",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L086",
+    "title": "Show HN: Cutzio – Finds the best moments in your video and cuts the rest",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L087",
+    "title": "Rover: Interaction-Preserving Video Reshooting",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L088",
+    "title": "Show HN: ForAgent – Private phone numbers for AI agents to call each other",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L089",
+    "title": "VoltAgent/awesome-design-md: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L090",
+    "title": "VUILabsAI/Luna-Translator: Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L091",
+    "title": "vibe coding 了一个查看贵金属行情的小程序——观金序，支持各种贵金属及历史价格查询 欢迎各位使用",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L092",
+    "title": "Show HN: Advent Calendar filled by your friends",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L093",
+    "title": "Tibo's global reset is around 4pm pst on 1 dec, which is 8am sgt on 2 dec",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L094",
+    "title": "dmtrKovalenko/fframes: programmatic video rendering framework that is actually fast",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L095",
+    "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L096",
+    "title": "laravel/go: Laravel Go is a full-stack web framework for ambitious applications.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L097",
+    "title": "NihilDigit/piko: 优雅、易用、高性能的 PikPak 客户端 | An elegant, easy-to-use, high-performance PikPak client",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L098",
+    "title": "design-taste-frontend (leonxlnx/taste-skill)",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": true
+  },
+  {
+    "id": "L099",
+    "title": "deeplethe/sandstorm: Run thousands of AI agent sandboxes on the cheapest machines.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L100",
+    "title": "Show HN: Dissident – Reproducible bf16 refusal abliteration and verification",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L101",
+    "title": "Show HN: A free advent calendar your friends fill with notes",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L102",
+    "title": "GLM 5.5 incoming?",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L103",
+    "title": "Who Used A.I. Agents to Shop over Black Friday? Hardly Anyone",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L104",
+    "title": "dickwu/apple-design-skill: Cross-platform UI/UX design reviewer based on Apple HIG. Works with Flutter, Tauri, Electron, React Native. Compatible with Claude Code, Cursor, Codex.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L105",
+    "title": "I haven't lost a single Stripe dispute since I started using Claude Code",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L106",
+    "title": "WASP: Continual Weight Adaptation for Streaming LLM Personalization",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L107",
+    "title": "做了一个清爽无二次元的免费网页麻将（港/川/国标/美式），顺便聊聊我怎么用纯 JS 写牌效 AI 和 100 分静态站",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L108",
+    "title": "Show HN: debian-on-fuchsia - Run an unmodified Debian graphically on Fuchsia",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L109",
+    "title": "ossu/computer-science: 🎓 Path to a free self-taught education in Computer Science!",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L110",
+    "title": "Test-Time Self-Supervised Learning for Motion Diffusion from Occluded Videos",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L111",
+    "title": "lark-shared (open.feishu.cn)",
+    "kind": "repo_chart",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": true
+  },
+  {
+    "id": "L112",
+    "title": "Show HN: A curated list of agentic coding workflows",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L113",
+    "title": "VERVE: Verified Visual Search",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L114",
+    "title": "Show HN: My Claude searched Gaia's DR4 blind and matched its black-hole picks",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": true,
+    "skills_only": false
+  },
+  {
+    "id": "L115",
+    "title": "Claude code can't read reddit, so i built an MCP that passes bot checks, without a browser (~200MB peak RAM)",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L116",
+    "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L117",
+    "title": "How do you handle understanding and reviewing AI-written code, both in new stacks and familiar ones?",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L118",
+    "title": "zhouxiaoka/autoclip: AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L119",
+    "title": "azure-ai (microsoft/azure-skills)",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": true
+  },
+  {
+    "id": "L120",
+    "title": "Show HN: HeyAtom turning coding agent into a voice AI Assistant",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L121",
+    "title": "拉了三周本地使用数据：Antigravity 的 5h 和周额度到底砍了多少？",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L122",
+    "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L123",
+    "title": "New map of the Milky Way reveals billions of stars in unprecedented detail",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L124",
+    "title": "MemRSI: Learning Self-Improving Memory Agents via Recursive Policy-Harness Evolution",
+    "kind": "paper",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L125",
+    "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L126",
+    "title": "Show HN: Tierwyn – A meta-harness for your coding agents",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L127",
+    "title": "AscendInfraBench: Benchmarking Coding Agents for Full-Lifecycle LLM Infrastructure Engineering on Ascend NPUs",
+    "kind": "paper",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L128",
+    "title": "Never seen the contrast so extreme",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L129",
+    "title": "🚨 BREAKING: An internal Claude model at Anthropic solved the 1930sInvariant Subspace Problem on Hilbert space I2, constructing a counterexample operator formalized inLean 4.",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L130",
+    "title": "LANrurugi：用 Rust 重写 LANraragi，一个自托管漫画库",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L131",
+    "title": "Beers: Unlocking Pixel-Space Generation in Pretrained Vision-Language Model",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L132",
+    "title": "Introducing Amazon Ergo",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L133",
+    "title": "Evaluating coding agents from merged PRs: leaks, picky tests, and noise",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L134",
+    "title": "A Breadth-First Search for Industry Problems Worth Solving (Retail Edition)",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L135",
+    "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L136",
+    "title": "KevRojo/Dulus: Dulus Ai — Agentic AI, 100% cache hit rate, Dulus is made to save you money [Gui, Web, Cli, Telegram, 2,000 MCP, 100K Skills . LiteLLM (100+ providers), local models via Ollama, /lang in 34 languages, Mesa Redonda, I create the first utility coin that can be used 100% as AI quota or Fuel, is called $Dulus",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L137",
+    "title": "uh... an LLM just figured out how to get my attention",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L138",
+    "title": "Hut-hzf/ung220z-tool: ung220z-tool 是一个针对 UNG220Z，另含中兴/烽火/华为/九联多厂商适配、固件指纹识别与分家族排障建议的一键凭据提取工具，仅限在你自己的设备上用于找回忘记的管理密码、迁移宽带配置或安全自查。",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L139",
+    "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L140",
+    "title": "web-design-guidelines (vercel-labs/agent-skills)",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": true
+  },
+  {
+    "id": "L141",
+    "title": "Flip it back",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L142",
+    "title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L143",
+    "title": "thinkui (thinkui.xyz)",
+    "kind": "repo_chart",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": true
+  },
+  {
+    "id": "L144",
+    "title": "I trained a 1.51M parameter Transformer from scratch inside Ring-0 TempleOS V5.03 in pure HolyC (1,241 tok/s), plus a live browser TempleOS VM & SFT trainer",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L145",
+    "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L146",
+    "title": "EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L147",
+    "title": "paipiange/uncensored-nsfw-ai-zh: 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L148",
+    "title": "Show HN: Lekhan – an agent skill that makes print-ready PDFs",
+    "kind": "community",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L149",
+    "title": "Show HN: I automated saying yes to Claude Code",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L150",
+    "title": "XiaoYouChR/Ghost-Downloader-3: The only downloader you need. 下载器的集大成者。",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "high",
+    "cross_source": true,
+    "skills_only": false
+  },
+  {
+    "id": "L151",
+    "title": "gameautoresearch/gameautoresearch.github.io: Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L152",
+    "title": "[开源自荐] Peek：原生 Swift 写的免费 macOS 菜单栏工具，系统监控、磁盘占用分析、还能截图标注、系统 tab 切换增强",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L153",
+    "title": "Edge0-AI/Edge0: Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L154",
+    "title": "Green CI, Swallowed Errors: LLM Agents Clear Warnings but Keep the Bug",
+    "kind": "paper",
+    "has_code_link": false,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L155",
+    "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+    "kind": "paper",
+    "has_code_link": true,
+    "engagement": "unknown",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L156",
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L157",
+    "title": "My Claude message history accidentally mapped my sleep cycle",
+    "kind": "community",
+    "has_code_link": false,
+    "engagement": "high",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L158",
+    "title": "billion-token-one-task/Deepgraph: Token-scale scientific discovery engine — autonomous hypothesis generation, experiment execution, and knowledge graph synthesis",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "low",
+    "cross_source": false,
+    "skills_only": false
+  },
+  {
+    "id": "L159",
+    "title": "stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+    "kind": "repo_chart",
+    "has_code_link": true,
+    "engagement": "med",
+    "cross_source": false,
+    "skills_only": false
+  }
+]

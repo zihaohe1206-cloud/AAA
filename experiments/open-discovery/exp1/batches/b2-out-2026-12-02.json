@@ -1,0 +1,316 @@
+{
+  "picked": [
+    {
+      "id": "L015",
+      "track": "tool",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "Claude Code",
+        "Codex",
+        "Cursor"
+      ],
+      "why": "Multi-agent HTML/SVG editorial diagram skill avoiding Mermaid",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:cathrynlavery/diagram-design",
+        "Known": false,
+        "TimeUtc": "2026-12-01T13:38:02Z",
+        "Title": "cathrynlavery/diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. [+893 stars today]",
+        "Url": "https://github.com/cathrynlavery/diagram-design",
+        "Project": "https://github.com/cathrynlavery/diagram-design",
+        "Sources": [
+          "GitHub Trending"
+        ],
+        "Feedback": 0,
+        "Score": 4
+      }
+    },
+    {
+      "id": "L024",
+      "track": "tool",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "bex",
+        "Render"
+      ],
+      "why": "Self-hosted AI-native PaaS treating agents as first-class users",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:bex-co/bex",
+        "Known": false,
+        "TimeUtc": "2026-12-01T13:38:02Z",
+        "Title": "bex-co/bex: The open-source Render alternative — AI-native. Git push → build → deploy on your own infrastructure; agents are first-class users. [Trendshift #5]",
+        "Url": "https://trendshift.io/repositories/123197",
+        "Project": "https://github.com/bex-co/bex",
+        "Sources": [
+          "Trendshift"
+        ],
+        "Feedback": 0,
+        "Score": 5
+      }
+    },
+    {
+      "id": "L053",
+      "track": "research",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "Unlimited-SVG",
+        "Baidu"
+      ],
+      "why": "Open-source multimodal visual-to-SVG generation model",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:baidu/unlimited-svg",
+        "Known": false,
+        "TimeUtc": "2026-12-01T13:38:02Z",
+        "Title": "baidu/Unlimited-SVG: Unlimited SVG Works: Trace On — Projection of Visual Worlds into SVG-Anything [Trendshift #2]",
+        "Url": "https://trendshift.io/repositories/390540",
+        "Project": "https://github.com/baidu/Unlimited-SVG",
+        "Sources": [
+          "Trendshift"
+        ],
+        "Feedback": 0,
+        "Score": 0
+      }
+    },
+    {
+      "id": "L056",
+      "track": "tool",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "autoharness"
+      ],
+      "why": "Self-learning agent harness that extracts skills from real work",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:tigerless-labs/autoharness",
+        "Known": false,
+        "TimeUtc": "2026-12-01T13:38:02Z",
+        "Title": "tigerless-labs/autoharness: Building the self-learning layer next-gen agents will ship with, learning skills from real work. [Trendshift #7]",
+        "Url": "https://trendshift.io/repositories/68941",
+        "Project": "https://github.com/tigerless-labs/autoharness",
+        "Sources": [
+          "Trendshift"
+        ],
+        "Feedback": 0,
+        "Score": 4
+      }
+    },
+    {
+      "id": "L028",
+      "track": "research",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "Maslow",
+        "Rust"
+      ],
+      "why": "From-scratch Rust transformer trained to refuse conflicting facts",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:thatreaguy/maslow",
+        "Known": false,
+        "TimeUtc": "2026-12-01T13:37:12Z",
+        "Title": "Show HN: Maslow– from scratch Rust transformer that refuses on conflicting facts",
+        "Url": "https://news.ycombinator.com/item?id=50714821",
+        "Project": "https://github.com/thatREAguy/Maslow",
+        "Sources": [
+          "Show HN"
+        ],
+        "Feedback": 0,
+        "Score": 1
+      }
+    },
+    {
+      "id": "L032",
+      "track": "tool",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "Devtoli",
+        "Claude Code"
+      ],
+      "why": "Unified front desk managing Claude Code agents across repos",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:alphacrack/devtoli",
+        "Known": false,
+        "TimeUtc": "2026-12-01T13:31:58Z",
+        "Title": "Show HN: Devtoli – one front desk for Claude Code agents across all my repos",
+        "Url": "https://news.ycombinator.com/item?id=50714770",
+        "Project": "https://github.com/alphacrack/devtoli",
+        "Sources": [
+          "Show HN"
+        ],
+        "Feedback": 0,
+        "Score": 6
+      }
+    },
+    {
+      "id": "L016",
+      "track": "experience",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "PyPI"
+      ],
+      "why": "Empirical prompt-cache loss analysis with <2ms open-source proxy fix",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "reddit:1ya2y9l",
+        "Known": false,
+        "TimeUtc": "2026-12-01T13:11:57Z",
+        "Title": "Why multi-step coding agents bleed 90% of their prompt cache—and the open-source PyPI proxy I built to fix it in <2ms [r/ChatGPTCoding 1]",
+        "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ya2y9l/",
+        "Project": null,
+        "Sources": [
+          "Reddit"
+        ],
+        "Feedback": 0,
+        "Score": 2
+      }
+    },
+    {
+      "id": "L026",
+      "track": "experience",
+      "score": 2,
+      "novel": true,
+      "entities": [],
+      "why": "120-run empirical test on LLM agent tool-count scaling",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:ai-agenticlife/canary",
+        "Known": false,
+        "TimeUtc": "2026-12-01T13:01:49Z",
+        "Title": "Giving an LLM agent 15 tools instead of 3 didn't degrade it (120 runs) [3]",
+        "Url": "https://news.ycombinator.com/item?id=50714432",
+        "Project": "https://github.com/ai-agenticlife/canary",
+        "Sources": [
+          "HN"
+        ],
+        "Feedback": 0,
+        "Score": 4
+      }
+    },
+    {
+      "id": "L043",
+      "track": "official",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "MiniCPM5",
+        "OpenBMB",
+        "ModelScope"
+      ],
+      "why": "New open-weight 15B-A2.5B MoE model release",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "reddit:1y9z5x1",
+        "Known": false,
+        "TimeUtc": "2026-12-01T09:40:29Z",
+        "Title": "OpenBMB/MiniCPM5-15B-A2.5B-Midtrain on ModelScope [r/LocalLLaMA 54]",
+        "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y9z5x1/",
+        "Project": null,
+        "Sources": [
+          "Reddit"
+        ],
+        "Feedback": 0,
+        "Score": -3
+      }
+    },
+    {
+      "id": "L018",
+      "track": "experience",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "Opus 5.5",
+        "IntentBench"
+      ],
+      "why": "Concrete benchmark data on Opus 5.5 silently altering specs",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "reddit:1y9u61e",
+        "Known": false,
+        "TimeUtc": "2026-12-01T04:47:51Z",
+        "Title": "writer's intentbench says opus 5.5 silently changes your spec 42.8% of the time. same trait we like in code review? [r/ClaudeAI 8]",
+        "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y9u61e/",
+        "Project": null,
+        "Sources": [
+          "Reddit"
+        ],
+        "Feedback": 0,
+        "Score": 2
+      }
+    },
+    {
+      "id": "L044",
+      "track": "tool",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "Nox",
+        "GPUI"
+      ],
+      "why": "Native Rust/GPUI macOS terminal with built-in AI agent awareness",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "noxterminal.app",
+        "Known": false,
+        "TimeUtc": "2026-12-01T10:56:10Z",
+        "Title": "Show HN: Nox – a native macOS terminal in Rust/GPUI that knows about AI agents",
+        "Url": "https://news.ycombinator.com/item?id=50713310",
+        "Project": "https://noxterminal.app/",
+        "Sources": [
+          "Show HN"
+        ],
+        "Feedback": 0,
+        "Score": 4
+      }
+    },
+    {
+      "id": "L054",
+      "track": "tool",
+      "score": 2,
+      "novel": true,
+      "entities": [
+        "Airgap",
+        "MCP"
+      ],
+      "why": "Rust/MCP tool running coding agents in disposable microVMs",
+      "cross_source": false,
+      "skills_only": false,
+      "lead": {
+        "Key": "gh:dhruvil-codes/airgap",
+        "Known": false,
+        "TimeUtc": "2026-12-01T10:26:13Z",
+        "Title": "Show HN: Airgap, run coding agents in disposable microVMs (Rust/MCP)",
+        "Url": "https://news.ycombinator.com/item?id=50713090",
+        "Project": "https://github.com/dhruvil-codes/airgap",
+        "Sources": [
+          "Show HN"
+        ],
+        "Feedback": 0,
+        "Score": 5
+      }
+    }
+  ],
+  "valid_count": 63,
+  "input_count": 63,
+  "seconds": 90.02
+}
