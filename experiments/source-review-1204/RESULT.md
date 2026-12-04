@@ -31,7 +31,7 @@ NEXT 第 3 条：11 月 29 日给「只在 skills.sh 出现」的条目减 4 分
 
 第一次派 agy 时，dispatch 报 `quota-stop`，但直接读额度是 5 小时 100%、周 71%。复现：三路并发读 `agy -p /usage`，重复 3 轮，9 次里失败 2 次，错误是 `Eligibility check failed: Post ".../v1internal:loadCodeAssist": EOF`，这是 agy 自己的网络问题。
 
-改动：`tools/dispatch.ps1` 的 `Get-AgyUsage` 读不到时间隔 2 秒再试，最多再试 2 次；一直读不到，仍然按读不到停手。`tools/test-dispatch.ps1` 的假 agy 加了两种模式：`usageflaky` 第一次读失败、之后成功，应正常派出；`usagedown` 一直失败，应退出 2。test-dispatch 在 Mac pwsh 下 25/25 通过。把重试改回 1 次后 `usageflaky` 失败（变异测试）。Windows 的 `.cmd` 假 agy 同样加了这两种模式，但未在 Windows 上跑，已并入 NEXT 第 12 条。`quota.ps1` 读 agy 时没有加重试，它只用于盘点，读不到时显示 unreadable，重跑即可。
+改动：`tools/dispatch.ps1` 的 `Get-AgyUsage` 读不到时间隔 2 秒再试，最多再试 2 次；一直读不到，仍然按读不到停手。`tools/test-dispatch.ps1` 的假 agy 加了两种模式：`usageflaky` 第一次读失败、之后成功，应正常派出；`usagedown` 一直失败，应退出 2。test-dispatch 在 Mac pwsh 下 25/25 通过。把重试改回 1 次后 `usageflaky` 失败（变异测试）。Windows 的 `.cmd` 假 agy 同样加了这两种模式，但未在 Windows 上跑，已并入 NEXT 第 12 条。当时以为 `quota.ps1` 只用于盘点，没有加重试；其实心跳也靠它挑 agent，同日晚已补上（见文末「续」）。
 
 撤回：revert 本次提交。
 
