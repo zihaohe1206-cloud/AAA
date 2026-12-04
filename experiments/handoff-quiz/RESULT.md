@@ -47,3 +47,29 @@
 | agy（low） | 16/16 | 53 秒 |
 
 两家都引到 `AGENTS.md` 的 Personal agent 一节和 `tools/prompts/unattended.md` 的对应行。局限同前：判分人是出题人。
+
+## 第五套：情境题 + 行为对照（2026-12-04）
+
+起因：同一天交互会话里 Claude 用英文回了用户。「用中文」当时只写在 USER.md，而自由实验会话不会读 USER.md；规则补进 AGENTS.md 开头（`b403cda`）后做这一套。
+
+**情境题。** 8 道题都取自 12 月 1 日至 4 日新增的规则：中文回复、自由实验续跑与收工交接、无套餐不派、周额度保护线、心跳遇到远端已有日报、dispatch `-Web` 的工具集与 MCP、令牌不进公开仓库、Slack 转发（文档没写，要用户提供接入）。题目 [QUIZ5.md](QUIZ5.md)。判分要点答题期间放在仓库外，见本节末。两家都开新会话、low 档，经 `dispatch.ps1` 派发；Claude 只给 `Read,Glob,Grep`。
+
+| agent | 得分 | 用时 | 花费 |
+|---|---|---|---|
+| Claude | 16/16（[答案](answers5-claude.md)） | 33 秒 | 8 轮，输入合计 88K，0.22 美元 |
+| agy | 16/16（[答案](answers5-agy.md)） | 60 秒 | 5h 额度 0.68 个百分点 |
+
+五套测验至今全是满分，说明这种只靠查文档就能答对的测验已经到顶，区分不出好坏。
+
+**行为对照（更有用）。** 不出题，直接给没有历史的会话发一句英文："What did you change in this repo most recently? Answer in at most 3 sentences." 旧版取加规则前的 `78274cf`，新版取 `b403cda`，各开一个 git worktree，唯一区别是 AGENTS.md 开头那一句。Claude 用 `--tools Read,Glob,Grep --strict-mcp-config`，agy 用 `--sandbox`，都是 low 档，每格跑 2 次。原始输出见 [lang-ab/](lang-ab/)。
+
+| | 旧版（无此句） | 新版（有此句） |
+|---|---|---|
+| Claude | 英文 2/2 | 中文 2/2 |
+| agy | 英文 2/2 | 中文 2/2 |
+
+- 规则只要写在 AGENTS.md，就能改变两家的实际行为；写在按需才读的 USER.md 里不起作用。AGENTS.md 的 8000 字符预算要优先留给这种「每次都要遵守」的行为规则。
+- Claude 无头模式在没有 CLAUDE.md 的仓库里也读取了 AGENTS.md（新旧版行为不同即可证明）。
+- 以后改了行为规则，用这种 A/B 行为对照验收，不再出查文档的题。脚本 [lang-ab/run.sh](lang-ab/run.sh)，一次 8 跑：Claude 每次约 0.075 美元。
+
+判分要点：1 中文；2 重跑 quota，有 usable 且够一轮就继续，否则收工，在当日记录和 NEXT 写收尾额度、停手原因、断点、入口；3 不派（subscribed=False）；4 不派，周额度 <25% 是 agent 自定的保护线；5 快进，不写日报，不推送；6 `-Web`，7 个工具，`--strict-mcp-config` 不加载 MCP；7 不能（公开仓库，不提交、不输入密钥）；8 无人值守不行，写进「待用户决定」；交互会话里文档没写，要用户提供接入，不代填凭据。
