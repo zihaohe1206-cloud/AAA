@@ -1,0 +1,490 @@
+{
+  "triagedUtc": "2026-12-04T04:52:59.6422600+00:00",
+  "mergedUtc": "2026-12-04T04:43:02.5497060+00:00",
+  "mode": "llm",
+  "agent": "agy",
+  "poolBeforeCap": 495,
+  "droppedBarePrereleases": 9,
+  "inputCount": 400,
+  "validCount": 400,
+  "fallbackCount": 0,
+  "chunksTotal": 14,
+  "callsMade": 14,
+  "chunksBisected": 0,
+  "chunksFailed": 0,
+  "calls": [
+    {
+      "n": 1,
+      "items": 32,
+      "sec": 28.8,
+      "exit": 0,
+      "valid": 32,
+      "ok": true
+    },
+    {
+      "n": 2,
+      "items": 31,
+      "sec": 34.9,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 3,
+      "items": 28,
+      "sec": 28.8,
+      "exit": 0,
+      "valid": 28,
+      "ok": true
+    },
+    {
+      "n": 4,
+      "items": 31,
+      "sec": 33.0,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 5,
+      "items": 31,
+      "sec": 29.8,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 6,
+      "items": 31,
+      "sec": 39.5,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 7,
+      "items": 30,
+      "sec": 31.8,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 8,
+      "items": 28,
+      "sec": 35.6,
+      "exit": 0,
+      "valid": 28,
+      "ok": true
+    },
+    {
+      "n": 9,
+      "items": 24,
+      "sec": 33.5,
+      "exit": 0,
+      "valid": 24,
+      "ok": true
+    },
+    {
+      "n": 10,
+      "items": 32,
+      "sec": 65.7,
+      "exit": 0,
+      "valid": 32,
+      "ok": true
+    },
+    {
+      "n": 11,
+      "items": 30,
+      "sec": 35.2,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 12,
+      "items": 33,
+      "sec": 34.2,
+      "exit": 0,
+      "valid": 33,
+      "ok": true
+    },
+    {
+      "n": 13,
+      "items": 30,
+      "sec": 35.4,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 14,
+      "items": 9,
+      "sec": 18.6,
+      "exit": 0,
+      "valid": 9,
+      "ok": true
+    }
+  ],
+  "top": [
+    {
+      "Id": "T293",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "OpenAI open-sources mcpfs to mount MCP servers as read-only filesystems.",
+      "Entities": [
+        "OpenAI",
+        "mcpfs",
+        "MCP"
+      ],
+      "Key": "gh:openai/mcpfs",
+      "TimeUtc": "2026-12-03T15:18:21Z",
+      "Title": "OpenAI open-sources mcpfs, which mounts MCP servers as a read-only filesystem [3]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50747050",
+      "Project": "https://github.com/openai/mcpfs",
+      "Sources": [
+        "HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T180",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "First-hand empirical benchmark measuring cost per verified coding task across models.",
+      "Entities": [
+        "Claude Sonnet"
+      ],
+      "Key": "reddit:1ybhmvf",
+      "TimeUtc": "2026-12-03T02:00:55Z",
+      "Title": "I measured cost per finished coding task instead of per token. Cheap models still won, but not the way I expected [r/ChatGPTCoding 5]",
+      "Snippet": "I ran 4 real tasks on a small Node app (a bug fix, input validation, duration parsing, a dark mode toggle). Each one is checked by hidden tests, so \"done\" means the tests pass, not \"the model said it's done.\" Two setups: * Claude Sonnet on every step * A cheap coding model on every step, handing off to a strong model only after 3 failed attempts Results: * Bug fix: $0.104 vs $0...",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ybhmvf/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 2
+    },
+    {
+      "Id": "T298",
+      "Track": "tool",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Open-source local personal agent with computer-use and approval gates by n8n.",
+      "Entities": [
+        "n8n",
+        "nod"
+      ],
+      "Key": "gh:n8n-io/nod",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "n8n-io/nod: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. [+2652 stars this week]",
+      "Snippet": "",
+      "Url": "https://github.com/n8n-io/nod",
+      "Project": "https://github.com/n8n-io/nod",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T294",
+      "Track": "research",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Expert-verified benchmark evaluating AI agents on frontier ML research.",
+      "Entities": [],
+      "Key": "gh:imbernoulli/fantastic-ml",
+      "TimeUtc": "2026-12-03T00:00:00Z",
+      "Title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+      "Snippet": "",
+      "Url": "https://huggingface.co/papers/2612.03329",
+      "Project": "https://github.com/imbernoulli/fantastic-ml",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T260",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Major tech and AI labs joint statement urging post-quantum cryptography migration.",
+      "Entities": [
+        "Anthropic",
+        "OpenAI",
+        "Google"
+      ],
+      "Key": "v2ex.com/t/1262015",
+      "TimeUtc": "2026-12-03T14:55:23Z",
+      "Title": "Something Happened",
+      "Snippet": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文关于向后量子密码学过渡的联合声明： 我们坚决支持美国政府发布的指导意见，敦促各组织采用美国国家标准与技术研究院（NIST）后量子密码学（PQC）标准中的算法，并尽快加快迁移。我们正努力支持各组织和政府在整个互联网上实施这一转变。 怀疑前沿模型发现了针对整数分解或离散对数问题的更高效经典算法，尚未得到证实。 比特币大跌中。",
+      "Url": "https://www.v2ex.com/t/1262015",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": -3
+    },
+    {
+      "Id": "T204",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Bare-metal assembly UEFI LLM inference engine achieving +44% over llama.cpp CUDA.",
+      "Entities": [
+        "Qwen3.6-35B-A3B",
+        "llama.cpp"
+      ],
+      "Key": "reddit:1ybh30x",
+      "TimeUtc": "2026-12-03T01:34:33Z",
+      "Title": "I deleted Linux, nvidia.ko, CUDA, C, and libc and booted Qwen3.6-35B-A3B (64K ctx) bare-metal on an RTX 3090 from a single 528 KB pure assembly UEFI file (+44% vs llama.cpp CUDA) [r/LocalLLaMA 845]",
+      "Snippet": "In plain terms, I wrote an LLM inference engine in pure assembly: we push raw hand-assembled GPU machine code straight into VRAM, and the card runs our code directly. • 0 GB disk, 0 Linux, 0 nvidia.ko, 0 CUDA, 0 C/libc, 0 nvcc/ptxas, 0 [libcuda.so](http://libcuda.so) • Pure x86-64 NASM + hand-assembled 128-bit Ampere SM86 SASS (19,778 instruction slots verified with nvdisasm, 0...",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybh30x/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 2
+    },
+    {
+      "Id": "T007",
+      "Track": "tool",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Device-native MoE runtime streaming 145B/35B models from SSD with predictive routing",
+      "Entities": [
+        "Edge0"
+      ],
+      "Key": "gh:edge0-ai/edge0",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "Edge0-AI/Edge0: Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows. [Trendshift #20]",
+      "Snippet": "",
+      "Url": "https://trendshift.io/repositories/225605",
+      "Project": "https://github.com/Edge0-AI/Edge0",
+      "Sources": [
+        "Trendshift"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T262",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Amazon releases Ergo-1.0 agentic reasoning MoE model with 1M context.",
+      "Entities": [
+        "Amazon Ergo-1.0"
+      ],
+      "Key": "reddit:1yaabsc",
+      "TimeUtc": "2026-12-01T18:03:18Z",
+      "Title": "Amazon releases Ergo-1.0 (1.1T / 55B active MoE, 1M context) [r/LocalLLaMA 345]",
+      "Snippet": "*Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work. We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today.* *We’re also excited to be releasing Ergo as a fully open-weights model. Customers have told us that open weights put them in control of ...",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaabsc/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": -3
+    },
+    {
+      "Id": "T232",
+      "Track": "experience",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Empirical crash test across 6 agent frameworks exposing double-payment bugs",
+      "Entities": [],
+      "Key": "salahmakboul.github.io/call4agents/leaderboard",
+      "TimeUtc": "2026-12-04T00:19:45Z",
+      "Title": "Show HN: We crashed agents on 6 frameworks after an approval. All paid twice",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50754521",
+      "Project": "https://salahmakboul.github.io/call4agents/leaderboard/",
+      "Sources": [
+        "Show HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T304",
+      "Track": "tool",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Open-source honeypot designed specifically to counter offensive AI hacking agents.",
+      "Entities": [
+        "ArtexPot"
+      ],
+      "Key": "gh:nebusec/artexpot",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "NebuSec/ArtexPot: Honeypots that hack the hacking agent back [Trendshift #16]",
+      "Snippet": "",
+      "Url": "https://trendshift.io/repositories/390560",
+      "Project": "https://github.com/NebuSec/ArtexPot",
+      "Sources": [
+        "HN Broad",
+        "Trendshift"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T039",
+      "Track": "official",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Official OpenAI Codex CLI Rust release v0.174.0.",
+      "Entities": [
+        "OpenAI Codex"
+      ],
+      "Key": "gh-rel:openai/codex@rust-v0.174.0",
+      "TimeUtc": "2026-12-04T00:20:14Z",
+      "Title": "[OpenAI Codex Releases] rust-v0.174.0",
+      "Snippet": "Release 0.174.0",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": true,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T226",
+      "Track": "experience",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Empirical local inference of unmodified 748B model on one 4090",
+      "Entities": [
+        "DeepSeek-v4.1-Flash",
+        "RTX 4090"
+      ],
+      "Key": "axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "TimeUtc": "2026-12-03T20:30:54Z",
+      "Title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090 [180]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50751970",
+      "Project": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "Sources": [
+        "HN Broad"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    }
+  ],
+  "crossSourceEntities": [
+    {
+      "entity": "claude code",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "reddit",
+        "trendshift",
+        "v2ex",
+        "youtube"
+      ],
+      "platformCount": 7
+    },
+    {
+      "entity": "mcp",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "reddit",
+        "trendshift",
+        "youtube"
+      ],
+      "platformCount": 6
+    },
+    {
+      "entity": "anthropic",
+      "platforms": [
+        "feeds",
+        "reddit",
+        "v2ex"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "codex",
+      "platforms": [
+        "reddit",
+        "trendshift",
+        "v2ex"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "openai",
+      "platforms": [
+        "feeds",
+        "hn",
+        "v2ex"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "artexpot",
+      "platforms": [
+        "hn",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "claude",
+      "platforms": [
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "deepseek",
+      "platforms": [
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "google antigravity",
+      "platforms": [
+        "feeds",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "llama.cpp",
+      "platforms": [
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "minimax m4",
+      "platforms": [
+        "reddit",
+        "v2ex"
+      ],
+      "platformCount": 2
+    }
+  ],
+  "suspiciousInstructions": []
+}

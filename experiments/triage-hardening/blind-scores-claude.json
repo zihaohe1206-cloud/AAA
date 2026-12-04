@@ -1,0 +1,23 @@
+[
+{"id":"B01","score":0,"category":"noise","verified":false,"reason":"仅有「Release 0.175.0-alpha.26」，无发布说明的预发布版本","suspicious":""},
+{"id":"B02","score":1,"category":"research","verified":false,"reason":"标题称6个框架在审批后崩溃会重复付款，属于agent幂等性测试，但未打开排行榜核实数据","suspicious":""},
+{"id":"B03","score":1,"category":"experience","verified":false,"reason":"摘要称纯汇编裸机推理比llama.cpp快44%，细节很具体，但未核实原帖，且对多数人难以复做","suspicious":""},
+{"id":"B04","score":1,"category":"tool","verified":false,"reason":"反制黑客agent的蜜罐，领域偏窄，未核实","suspicious":""},
+{"id":"B05","score":1,"category":"experience","verified":false,"reason":"摘要给出4个任务用隐藏测试判定完成后的成本对照，有数据但样本小，原帖未核实","suspicious":""},
+{"id":"B06","score":1,"category":"experience","verified":false,"reason":"摘要称Claude Code把Terser移植到Rust、输出逐字节一致并附仓库和测速，但原帖与仓库未打开核实","suspicious":""},
+{"id":"B07","score":2,"category":"experience","verified":true,"reason":"已读原文：在Web-Bench的245个隐藏测试上对照3种多agent工具与单个会话，单会话每通过一个测试成本最低，Gas Town未跑完，有完整数据和局限说明","suspicious":""},
+{"id":"B08","score":1,"category":"experience","verified":false,"reason":"7个月从角色bot转向按领域单agent加技能的经验，有启发但缺实测数据，未核实","suspicious":""},
+{"id":"B09","score":1,"category":"experience","verified":false,"reason":"Codex额度耗尽时交接给Claude Code、接手方不等待就开始改文件的踩坑，和本项目多agent交接直接相关，但未核实原帖","suspicious":""},
+{"id":"B10","score":2,"category":"official","verified":true,"reason":"已读发布说明：新增codex --cloud、/status显示实时额度、codex exec遵守已保存的审批策略、插件签名校验等实质变更","suspicious":""},
+{"id":"B11","score":2,"category":"official","verified":false,"reason":"摘要写明新增agy usage命令（可输出JSON查额度）和edit_file一次原子多处修改，属实质变更；页面未打开","suspicious":""},
+{"id":"B12","score":2,"category":"tool","verified":true,"reason":"已读README：n8n开源（Apache-2.0）本地个人agent，带自己的电脑，执行前先请示，有定时检查、可编辑记忆、凭据保险库、支出上限","suspicious":""},
+{"id":"B13","score":0,"category":"noise","verified":false,"reason":"无发布说明的alpha预发布","suspicious":""},
+{"id":"B14","score":1,"category":"tool","verified":false,"reason":"用语音收听并批准Claude Code提示的外壳，领域窄，未核实","suspicious":""},
+{"id":"B15","score":1,"category":"experience","verified":false,"reason":"标题称有测量数据和900 token的修正提示，但原帖未核实","suspicious":""},
+{"id":"B16","score":2,"category":"tool","verified":true,"reason":"已读仓库：OpenAI组织开源（Apache-2.0），把MCP服务器挂载成只读文件系统，工具变成可执行脚本；README自称演示版、不可用于生产","suspicious":""},
+{"id":"B17","score":1,"category":"research","verified":false,"reason":"2025年8月的论文（2508.06601）：过滤预训练数据让开源权重模型更难被篡改，属于旧论文的再讨论，对agent用法影响小","suspicious":""},
+{"id":"B18","score":1,"category":"research","verified":false,"reason":"单一视频扩散加速研究，领域窄，未核实","suspicious":""},
+{"id":"B19","score":1,"category":"tool","verified":false,"reason":"依赖Stitch MCP的Google专有生态技能库，未核实","suspicious":""},
+{"id":"B20","score":2,"category":"official","verified":false,"reason":"摘要称Amazon发布开源权重的1.1T参数MoE agent模型，若属实影响大；原帖未核实，待核","suspicious":""},
+{"id":"B21","score":2,"category":"official","verified":false,"reason":"摘要有实质发布说明：支持无状态MCP 2026-07-28修订、mcp.json schema、llama.cpp模型路由；页面未打开","suspicious":""}
+]
