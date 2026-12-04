@@ -1,0 +1,226 @@
+[
+  {
+    "id": "L01",
+    "url": "https://github.com/bankai-skills/superpowers",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "封装 inference.sh/belt 云端付费生图 CLI 的技能合集；无标准开源许可，且与 L28 同名同内容疑似镜像/刷量分发，不符合本项目本地生图需求。"
+  },
+  {
+    "id": "L02",
+    "url": "https://github.com/remotion-dev/skills",
+    "provenance": "ok",
+    "score": 1,
+    "note": "Remotion 官方 Agent 技能集（含路由器 remotion-best-practices 及 12+ 子技能），持续更新；可参考其模块化技能路由设计，但底层 Remotion 含商业许可限制。"
+  },
+  {
+    "id": "L03",
+    "url": "https://github.com/higgsfield-ai/skills",
+    "provenance": "ok",
+    "score": 0,
+    "note": "Higgsfield AI 官方 MIT 技能集，封装其云端付费图文/视频 API；属商业平台引流，不满足本项目本地生图/视频与免费边界。"
+  },
+  {
+    "id": "L04",
+    "url": "https://github.com/VUILabsAI/Luna-Translator",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "基于 VUI Labs v3 API 的自托管实时语音互译工具（Apache-2.0）；垂直语音翻译场景，与本项目核心环节无关。"
+  },
+  {
+    "id": "L05",
+    "url": "https://github.com/AgriciDaniel/claude-seo",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "个人维护的 Claude Code SEO 技能合集（MIT，含 29 子技能与 20 子 agent）；垂直 SEO 营销工具，与本项目检索与个人代理无关。"
+  },
+  {
+    "id": "L06",
+    "url": "https://github.com/gkasinath2020/dney-guard-chrome",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "个人开发的 Chrome 敏感数据拦截扩展（Apache-2.0），面向网页版 ChatGPT/Claude；与本项目 CLI 多 agent 工作流无关。"
+  },
+  {
+    "id": "L07",
+    "url": "https://www.skills.sh/thinkui.xyz/thinkui",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "托管式 UI 设计证据 MCP 服务，需注册账号和 bearer token，非开源且来历不明，偏商业引流。"
+  },
+  {
+    "id": "L08",
+    "url": "https://github.com/readmet3xt-lab/foxhound",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "2026 年 11–12 月活跃的 NVIDIA RTX 游戏兼容层/DLSS 分支（GPL-3.0）；纯游戏图形领域，与 AI 及本项目无关。"
+  },
+  {
+    "id": "L09",
+    "url": "https://github.com/google/agents-cli",
+    "provenance": "ok",
+    "score": 1,
+    "note": "Google 官方开源（Apache-2.0）CLI 与技能集（含 google-agents-cli-adk-code），支持 Claude Code/Antigravity CLI/Codex 编写 ADK agent；可参考其多 CLI 技能打包方式。"
+  },
+  {
+    "id": "L10",
+    "url": "https://github.com/HKUDS/DeepTutor",
+    "provenance": "ok",
+    "score": 0,
+    "note": "港大 HKUDS 开源（Apache-2.0）个性化辅导系统，持续更新；属教育垂直应用，与本项目核心环节无关。"
+  },
+  {
+    "id": "L11",
+    "url": "https://github.com/obsidianmd/obsidian-skills",
+    "provenance": "ok",
+    "score": 2,
+    "note": "Obsidian 官方开源（MIT）Agent 技能集，覆盖 Markdown/Bases/JSON Canvas/CLI；直接对应本项目技能库与知识库联动，值得试跑或写进日报。"
+  },
+  {
+    "id": "L12",
+    "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+    "provenance": "ok",
+    "score": 0,
+    "note": "2023 年起维护的通用多线程下载器（GPL-3.0+CLA）；旧项目且与 AI agent 及本项目无关。"
+  },
+  {
+    "id": "L13",
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+    "provenance": "ok",
+    "score": 1,
+    "note": "MiniMax 官方仓库，2026 年 12 月仅放出 M4 技术报告，开源权重与许可尚未发布；作为模型动态可参考，暂无法本地复现。"
+  },
+  {
+    "id": "L14",
+    "url": "https://github.com/microsoft/azure-skills",
+    "provenance": "ok",
+    "score": 0,
+    "note": "微软官方开源（MIT）Azure 与 Microsoft Foundry 技能集；重度绑定 Azure 云端部署，与本项目本地工作流无关。"
+  },
+  {
+    "id": "L15",
+    "url": "https://github.com/francozanardi/tscaps",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "个人开源浏览器端视频编辑器（Studio 为 AGPL-3.0，核心引擎/技能为 MIT），支持 WebCodecs 与 MCP；可作为本项目视频工作流参考。"
+  },
+  {
+    "id": "L16",
+    "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "2025 年末创建的社区 UI/UX 设计技能包（MIT）；旧发布再传播且主打前端设计，与本项目核心环节关联弱。"
+  },
+  {
+    "id": "L17",
+    "url": "https://github.com/infinitary-labs/infinitary-apps",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "Infinitary Labs 开源（MIT+CLA）桌面/移动端 AI agent studio 应用；可作为 personal agent 客户端形态参考。"
+  },
+  {
+    "id": "L18",
+    "url": "https://github.com/dhruvil-codes/airgap",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "Rust 编写的 MCP 沙箱服务（MIT/Apache-2.0），在一次性微虚拟机中跑 agent 命令；思路可参考，但依赖外部 GMI Cloud AgentBox v2。"
+  },
+  {
+    "id": "L19",
+    "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "宣称免注册免费不限量调用 DeepSeek/Kimi 的 dsh 插件；存在 GPL/AGPL 上游许可争议及逆向网关合规风险，不予采纳。"
+  },
+  {
+    "id": "L20",
+    "url": "https://even.dev/",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "Todience Inc. 闭源商业桌面 agent 工作区（Tauri）；非开源，且与本项目 CLI 多 agent 体系不符。"
+  },
+  {
+    "id": "L21",
+    "url": "https://github.com/QuixiAI/nvdriver",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "2026 年 11 月底发布的 AI 辅助逆向 Rust Linux NVIDIA 驱动（MIT，v0.1.0）；可作为 AI 编写底层系统代码的行业案例参考，与本项目工具链无直接交集。"
+  },
+  {
+    "id": "L22",
+    "url": "https://github.com/n8n-io/nod",
+    "provenance": "ok",
+    "score": 2,
+    "note": "n8n 官方开源（Apache-2.0）本地 personal agent，自带执行环境、行动前征询用户且支持自选模型；直接对应本项目 personal agent 方向，值得试跑并写进日报。"
+  },
+  {
+    "id": "L23",
+    "url": "https://akinly.ai/builders",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "面向 coding agents 的远程 MCP 踩坑经验共享板，免登录只读；思路对应本项目跨会话经验沉淀，但属早期托管服务且来历不明。"
+  },
+  {
+    "id": "L24",
+    "url": "https://github.com/threatexpert/GuestGate",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "VMware 虚拟机透明代理工具（MIT）；纯虚拟化网络工具，与 AI 及本项目无关。"
+  },
+  {
+    "id": "L25",
+    "url": "https://github.com/RX-003/g1-multiline-research",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "2026 年 12 月初发布的 Google One 多商品订阅计费链路复现笔记（MIT）；属订阅套利/灰产研究，与本项目无关。"
+  },
+  {
+    "id": "L26",
+    "url": "https://github.com/dexterchock/101movies",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "基于 TMDB 与 Cloudflare Pages 的影视流媒体 Web 应用（MIT）；与 AI 及本项目完全无关。"
+  },
+  {
+    "id": "L27",
+    "url": "https://api.sisoco.co.uk/",
+    "provenance": "ok",
+    "score": 0,
+    "note": "Sisoco Partners Ltd 提供的英国/欧盟企业征信 API/MCP 商业服务；垂直合规查询工具，与本项目无关。"
+  },
+  {
+    "id": "L28",
+    "url": "https://github.com/whytryharder/superpowers",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "与 L01 高度雷同的 inference.sh/belt 生图技能合集，无明确开源许可，疑似镜像/刷量分发。"
+  },
+  {
+    "id": "L29",
+    "url": "https://github.com/Tracer-Cloud/opensre",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "开源（Apache-2.0）CI/CD 可靠性 SRE agent；面向云端运维场景，与本项目核心环节无关。"
+  },
+  {
+    "id": "L30",
+    "url": "https://github.com/badedokun/readback",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "个人开源（MIT）Claude Code 语音播报与审批插件，默认本地系统语音；可作为本项目通知与交互环节的参考。"
+  },
+  {
+    "id": "L31",
+    "url": "https://github.com/EVWD1337/NinebotDebug",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "九号电动车仪表 Android BLE 调试工具（MIT）；硬件调试工具，与 AI 及本项目完全无关。"
+  },
+  {
+    "id": "L32",
+    "url": "https://github.com/sherlock-project/sherlock",
+    "provenance": "ok",
+    "score": 0,
+    "note": "2019 年起维护的老牌 OSINT 用户名检索工具（MIT）；旧发布再传播，且与 AI agent 核心环节无关。"
+  }
+]

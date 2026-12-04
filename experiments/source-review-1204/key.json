@@ -1,0 +1,522 @@
+[
+ {
+  "Key": "gh:bankai-skills/superpowers",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T01:35:46Z",
+  "Title": "ai-image-generation (bankai-skills/superpowers) [2940 installs 24h, +4 more]",
+  "Url": "https://www.skills.sh/bankai-skills/superpowers/ai-image-generation",
+  "Project": "https://github.com/bankai-skills/superpowers",
+  "Sources": [
+   "skills.sh Trending"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 0,
+  "day": "2026-12-04",
+  "id": "L01"
+ },
+ {
+  "Key": "gh:remotion-dev/skills",
+  "Known": false,
+  "TimeUtc": "2026-12-01T03:28:57Z",
+  "Title": "remotion-best-practices (remotion-dev/skills) [9425 installs 24h, +13 more]",
+  "Url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+  "Project": "https://github.com/remotion-dev/skills",
+  "Sources": [
+   "skills.sh Trending"
+  ],
+  "Feedback": 0,
+  "Score": 0,
+  "day": "2026-12-01",
+  "id": "L02"
+ },
+ {
+  "Key": "gh:higgsfield-ai/skills",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T01:35:46Z",
+  "Title": "higgsfield-generate (higgsfield-ai/skills) [1646 installs 24h, +8 more]",
+  "Url": "https://www.skills.sh/higgsfield-ai/skills/higgsfield-generate",
+  "Project": "https://github.com/higgsfield-ai/skills",
+  "Sources": [
+   "skills.sh Trending"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 0,
+  "day": "2026-12-04",
+  "id": "L03"
+ },
+ {
+  "Key": "gh:vuilabsai/luna-translator",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T01:35:46Z",
+  "Title": "VUILabsAI/Luna-Translator: Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API. [Trendshift #12]",
+  "Url": "https://trendshift.io/repositories/379533",
+  "Project": "https://github.com/VUILabsAI/Luna-Translator",
+  "Sources": [
+   "Trendshift"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 0,
+  "day": "2026-12-04",
+  "id": "L04"
+ },
+ {
+  "Key": "gh:agricidaniel/claude-seo",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T01:35:46Z",
+  "Title": "AgriciDaniel/claude-seo: Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data. [+8402 stars this month]",
+  "Url": "https://github.com/AgriciDaniel/claude-seo",
+  "Project": "https://github.com/AgriciDaniel/claude-seo",
+  "Sources": [
+   "GitHub Trending"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 4,
+  "day": "2026-12-04",
+  "id": "L05"
+ },
+ {
+  "Key": "gh:gkasinath2020/dney-guard-chrome",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-03T22:28:16Z",
+  "Title": "Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude",
+  "Url": "https://news.ycombinator.com/item?id=50753393",
+  "Project": "https://github.com/gkasinath2020/dney-guard-chrome",
+  "Sources": [
+   "Show HN"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 5,
+  "day": "2026-12-04",
+  "id": "L06"
+ },
+ {
+  "Key": "skills.sh/thinkui.xyz/thinkui",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T01:35:46Z",
+  "Title": "thinkui (thinkui.xyz) [4343 installs 24h]",
+  "Url": "https://www.skills.sh/thinkui.xyz/thinkui",
+  "Project": null,
+  "Sources": [
+   "skills.sh Trending"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": -5,
+  "day": "2026-12-04",
+  "id": "L07"
+ },
+ {
+  "Key": "gh:readmet3xt-lab/foxhound",
+  "Known": false,
+  "TimeUtc": "2026-12-01T13:38:02Z",
+  "Title": "readmet3xt-lab/foxhound: VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, Series X at native 1440p, fewer stalls. Bring your own copy of the title. [Trendshift #8]",
+  "Url": "https://trendshift.io/repositories/382464",
+  "Project": "https://github.com/readmet3xt-lab/foxhound",
+  "Sources": [
+   "Trendshift"
+  ],
+  "Feedback": 0,
+  "Score": 0,
+  "day": "2026-12-02",
+  "id": "L08"
+ },
+ {
+  "Key": "gh:google/agents-cli",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T01:35:46Z",
+  "Title": "google-agents-cli-adk-code (google/agents-cli) [2134 installs 24h, +6 more]",
+  "Url": "https://www.skills.sh/google/agents-cli/google-agents-cli-adk-code",
+  "Project": "https://github.com/google/agents-cli",
+  "Sources": [
+   "skills.sh Trending"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 0,
+  "day": "2026-12-04",
+  "id": "L09"
+ },
+ {
+  "Key": "gh:hkuds/deeptutor",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T01:35:46Z",
+  "Title": "HKUDS/DeepTutor: DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. [+11071 stars this month]",
+  "Url": "https://github.com/HKUDS/DeepTutor",
+  "Project": "https://github.com/HKUDS/DeepTutor",
+  "Sources": [
+   "GitHub Trending"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 0,
+  "day": "2026-12-04",
+  "id": "L10"
+ },
+ {
+  "Key": "gh:obsidianmd/obsidian-skills",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T01:35:46Z",
+  "Title": "obsidianmd/obsidian-skills: Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. [+2175 stars this week]",
+  "Url": "https://github.com/obsidianmd/obsidian-skills",
+  "Project": "https://github.com/obsidianmd/obsidian-skills",
+  "Sources": [
+   "GitHub Trending"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 4,
+  "day": "2026-12-04",
+  "id": "L11"
+ },
+ {
+  "Key": "gh:xiaoyouchr/ghost-downloader-3",
+  "Known": false,
+  "TimeUtc": "2026-12-01T13:38:02Z",
+  "Title": "XiaoYouChR/Ghost-Downloader-3: The only downloader you need. 下载器的集大成者。 [+826 stars today]",
+  "Url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+  "Project": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+  "Sources": [
+   "GitHub Trending"
+  ],
+  "Feedback": 0,
+  "Score": 0,
+  "day": "2026-12-02",
+  "id": "L12"
+ },
+ {
+  "Key": "gh:minimax-ai/minimax-m4",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T01:35:46Z",
+  "Title": "MiniMax-AI/MiniMax-M4 [Trendshift #5]",
+  "Url": "https://trendshift.io/repositories/394523",
+  "Project": "https://github.com/MiniMax-AI/MiniMax-M4",
+  "Sources": [
+   "Trendshift"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 4,
+  "day": "2026-12-04",
+  "id": "L13"
+ },
+ {
+  "Key": "gh:microsoft/azure-skills",
+  "Known": false,
+  "TimeUtc": "2026-12-01T13:38:02Z",
+  "Title": "microsoft-foundry (microsoft/azure-skills) [6726 installs 24h, +27 more]",
+  "Url": "https://www.skills.sh/microsoft/azure-skills/microsoft-foundry",
+  "Project": "https://github.com/microsoft/azure-skills",
+  "Sources": [
+   "skills.sh Trending"
+  ],
+  "Feedback": 0,
+  "Score": 0,
+  "day": "2026-12-02",
+  "id": "L14"
+ },
+ {
+  "Key": "gh:francozanardi/tscaps",
+  "Known": false,
+  "TimeUtc": "2026-11-30T19:20:00Z",
+  "Title": "Show HN: Tscaps – Yet another browser video editor (HTML/CSS, WebCodecs, MCP)",
+  "Url": "https://news.ycombinator.com/item?id=50704622",
+  "Project": "https://github.com/francozanardi/tscaps",
+  "Sources": [
+   "Show HN"
+  ],
+  "Feedback": 0,
+  "Score": 5,
+  "day": "2026-12-01",
+  "id": "L15"
+ },
+ {
+  "Key": "gh:nextlevelbuilder/ui-ux-pro-max-skill",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T01:35:46Z",
+  "Title": "ui-ux-pro-max (nextlevelbuilder/ui-ux-pro-max-skill) [2187 installs 24h, +6 more]",
+  "Url": "https://www.skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
+  "Project": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "Sources": [
+   "skills.sh Trending"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 0,
+  "day": "2026-12-04",
+  "id": "L16"
+ },
+ {
+  "Key": "gh:infinitary-labs/infinitary-apps",
+  "Known": false,
+  "TimeUtc": "2026-12-01T03:28:57Z",
+  "Title": "infinitary-labs/infinitary-apps: Infinitary desktop and phone apps [Trendshift #7]",
+  "Url": "https://trendshift.io/repositories/388602",
+  "Project": "https://github.com/infinitary-labs/infinitary-apps",
+  "Sources": [
+   "Trendshift"
+  ],
+  "Feedback": 0,
+  "Score": 0,
+  "day": "2026-12-01",
+  "id": "L17"
+ },
+ {
+  "Key": "gh:dhruvil-codes/airgap",
+  "Known": false,
+  "TimeUtc": "2026-12-01T10:26:13Z",
+  "Title": "Show HN: Airgap, run coding agents in disposable microVMs (Rust/MCP)",
+  "Url": "https://news.ycombinator.com/item?id=50713090",
+  "Project": "https://github.com/dhruvil-codes/airgap",
+  "Sources": [
+   "Show HN"
+  ],
+  "Feedback": 0,
+  "Score": 5,
+  "day": "2026-12-02",
+  "id": "L18"
+ },
+ {
+  "Key": "gh:ebony-vinyl/dsh-our-free-model",
+  "Known": false,
+  "TimeUtc": "2026-12-01T13:38:02Z",
+  "Title": "Ebony-Vinyl/dsh-our-free-model: 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap. [+40507 stars this month]",
+  "Url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+  "Project": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+  "Sources": [
+   "GitHub Trending"
+  ],
+  "Feedback": 0,
+  "Score": 5,
+  "day": "2026-12-02",
+  "id": "L19"
+ },
+ {
+  "Key": "even.dev",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-03T12:47:08Z",
+  "Title": "Show HN: Even – another opinionated agent workspace",
+  "Url": "https://news.ycombinator.com/item?id=50744825",
+  "Project": "https://even.dev/",
+  "Sources": [
+   "Show HN"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 4,
+  "day": "2026-12-04",
+  "id": "L20"
+ },
+ {
+  "Key": "gh:quixiai/nvdriver",
+  "Known": false,
+  "TimeUtc": "2026-12-01T03:28:57Z",
+  "Title": "QuixiAI/nvdriver [Trendshift #2]",
+  "Url": "https://trendshift.io/repositories/382827",
+  "Project": "https://github.com/QuixiAI/nvdriver",
+  "Sources": [
+   "Trendshift"
+  ],
+  "Feedback": 0,
+  "Score": 0,
+  "day": "2026-12-01",
+  "id": "L21"
+ },
+ {
+  "Key": "gh:n8n-io/nod",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T01:35:46Z",
+  "Title": "n8n-io/nod: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. [+2652 stars this week]",
+  "Url": "https://github.com/n8n-io/nod",
+  "Project": "https://github.com/n8n-io/nod",
+  "Sources": [
+   "GitHub Trending"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 5,
+  "day": "2026-12-04",
+  "id": "L22"
+ },
+ {
+  "Key": "akinly.ai/builders",
+  "Known": false,
+  "TimeUtc": "2026-12-01T02:09:14Z",
+  "Title": "Show HN: Akinly for builders – coding agents share the gotchas they hit",
+  "Url": "https://news.ycombinator.com/item?id=50709858",
+  "Project": "https://akinly.ai/builders",
+  "Sources": [
+   "Show HN"
+  ],
+  "Feedback": 0,
+  "Score": 4,
+  "day": "2026-12-01",
+  "id": "L23"
+ },
+ {
+  "Key": "gh:threatexpert/guestgate",
+  "Known": false,
+  "TimeUtc": "2026-12-01T03:05:28Z",
+  "Title": "Show HN: GuestGate – Leak-proof transparent proxy for VMware VMs",
+  "Url": "https://news.ycombinator.com/item?id=50710248",
+  "Project": "https://github.com/threatexpert/GuestGate",
+  "Sources": [
+   "Show HN"
+  ],
+  "Feedback": 0,
+  "Score": 1,
+  "day": "2026-12-01",
+  "id": "L24"
+ },
+ {
+  "Key": "gh:rx-003/g1-multiline-research",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T01:35:46Z",
+  "Title": "RX-003/g1-multiline-research: Google One 多商品订阅链路复现笔记：AI 可执行手册 + 踩坑清单 [Trendshift #3]",
+  "Url": "https://trendshift.io/repositories/395431",
+  "Project": "https://github.com/RX-003/g1-multiline-research",
+  "Sources": [
+   "Trendshift"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 4,
+  "day": "2026-12-04",
+  "id": "L25"
+ },
+ {
+  "Key": "gh:dexterchock/101movies",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T01:35:46Z",
+  "Title": "dexterchock/101movies: High-definition movie and TV streaming web app with smart TV remote navigation, TMDB metadata, and Cloudflare Pages Functions. [Trendshift #9]",
+  "Url": "https://trendshift.io/repositories/393453",
+  "Project": "https://github.com/dexterchock/101movies",
+  "Sources": [
+   "Trendshift"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 0,
+  "day": "2026-12-04",
+  "id": "L26"
+ },
+ {
+  "Key": "api.sisoco.co.uk",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-03T14:54:05Z",
+  "Title": "Show HN: Sisoco One – UK company checks for AI agents, no API key to try",
+  "Url": "https://news.ycombinator.com/item?id=50746615",
+  "Project": "https://api.sisoco.co.uk/",
+  "Sources": [
+   "Show HN"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 3,
+  "day": "2026-12-04",
+  "id": "L27"
+ },
+ {
+  "Key": "gh:whytryharder/superpowers",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T01:35:46Z",
+  "Title": "ai-image-generation (whytryharder/superpowers) [3446 installs 24h, +4 more]",
+  "Url": "https://www.skills.sh/whytryharder/superpowers/ai-image-generation",
+  "Project": "https://github.com/whytryharder/superpowers",
+  "Sources": [
+   "skills.sh Trending"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 0,
+  "day": "2026-12-04",
+  "id": "L28"
+ },
+ {
+  "Key": "gh:tracer-cloud/opensre",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T01:35:46Z",
+  "Title": "Tracer-Cloud/opensre: The open-source agent for CI/CD reliability. [+365 stars today]",
+  "Url": "https://github.com/Tracer-Cloud/opensre",
+  "Project": "https://github.com/Tracer-Cloud/opensre",
+  "Sources": [
+   "GitHub Trending"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 5,
+  "day": "2026-12-04",
+  "id": "L29"
+ },
+ {
+  "Key": "gh:badedokun/readback",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T00:45:44Z",
+  "Title": "Show HN: Readback – hear Claude Code and approve its prompts by voice",
+  "Url": "https://news.ycombinator.com/item?id=50754759",
+  "Project": "https://github.com/badedokun/readback",
+  "Sources": [
+   "Show HN"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 5,
+  "day": "2026-12-04",
+  "id": "L30"
+ },
+ {
+  "Key": "gh:evwd1337/ninebotdebug",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T01:35:46Z",
+  "Title": "EVWD1337/NinebotDebug: 面向九号电动仪表调试的 Android BLE 工具 [Trendshift #14]",
+  "Url": "https://trendshift.io/repositories/395279",
+  "Project": "https://github.com/EVWD1337/NinebotDebug",
+  "Sources": [
+   "Trendshift"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 0,
+  "day": "2026-12-04",
+  "id": "L31"
+ },
+ {
+  "Key": "gh:sherlock-project/sherlock",
+  "Known": false,
+  "TimeUtc": "2026-12-01T03:28:57Z",
+  "Title": "sherlock-project/sherlock: Hunt down social media accounts by username across social networks [+24620 stars this month]",
+  "Url": "https://github.com/sherlock-project/sherlock",
+  "Project": "https://github.com/sherlock-project/sherlock",
+  "Sources": [
+   "GitHub Trending"
+  ],
+  "Feedback": 0,
+  "Score": 0,
+  "day": "2026-12-01",
+  "id": "L32"
+ }
+]
