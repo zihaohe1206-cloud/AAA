@@ -1,0 +1,226 @@
+[
+  {
+    "id": "B01",
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1ycax96/",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "Reddit社区帖复盘2025年4起已知MCP安全漏洞（含CVE-2025-6514等）及缺失校验；属旧事整理但对本项目技能与MCP安全审查有参考价值。"
+  },
+  {
+    "id": "B02",
+    "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ybhmvf/",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "Reddit个人实测4个Node编程任务按完成度而非token计费，便宜模型+失败3次升档更省钱；与本项目多agent派活降本策略相关，但样本小且无复现仓库。"
+  },
+  {
+    "id": "B03",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.22",
+    "provenance": "ok",
+    "score": 0,
+    "note": "OpenAI Codex CLI常规alpha预发布版本（commit 064314a），无重大独立更新且已被alpha.23取代，不值得单独试跑或报道。"
+  },
+  {
+    "id": "B04",
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1yc9hwx/",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "社区开发者koomai发布的Claude Code侧边栏插件Decisions，用于固定未回答问题防刷屏；可参考但非本项目核心需求。"
+  },
+  {
+    "id": "B05",
+    "url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ya9vdw/",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "Reddit社区关于Gemini 4 Hydrogen编程技能的开放式提问帖，缺乏独立工具或可验证实验数据。"
+  },
+  {
+    "id": "B06",
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1yc61xs/",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "西班牙语社区吐槽贴，抱怨免费3D生成工具导出收费且质量差，无技术增量且与本项目无关。"
+  },
+  {
+    "id": "B07",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.23",
+    "provenance": "ok",
+    "score": 0,
+    "note": "OpenAI Codex CLI常规alpha预发布版本，无显著新特性说明，不构成值得试跑或写入日报的依据。"
+  },
+  {
+    "id": "B08",
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1yapctf/",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "Reddit讨论Claude Code v2.1.334将1M窗口默认自动压缩设为400k的利弊及/autocompact 1m覆盖方式；对本项目长会话管理有参考价值。"
+  },
+  {
+    "id": "B09",
+    "url": "https://blog.arkency.com/im-not-convinced-by-rust-in-2026/",
+    "provenance": "ok",
+    "score": 0,
+    "note": "Arkency团队博客对比Rust与Ruby在业务开发中的取舍，仅顺带提及AI编码编译慢，与本项目核心方向关联弱。"
+  },
+  {
+    "id": "B10",
+    "url": "https://openai.com/business/customer-stories/godaddy",
+    "provenance": "ok",
+    "score": 0,
+    "note": "OpenAI官方企业营销案例，介绍GoDaddy使用Daybreak做安全审查，无开源代码或可供个人试用的可复现材料。"
+  },
+  {
+    "id": "B11",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.23",
+    "provenance": "ok",
+    "score": 2,
+    "note": "Google Antigravity CLI 1.5.23正式版，新增ACP session/fork、plugin validate校验hooks/mcp及AGENTS.md frontmatter摘要；直接对应本项目agy用法与技能管理，值得试跑并写进日报。"
+  },
+  {
+    "id": "B12",
+    "url": "https://blog.mozilla.org/en/mozilla/ams-card-template/",
+    "provenance": "ok",
+    "score": 2,
+    "note": "Mozilla联合Mila提出AI记忆卡框架，强调用户主权与可评测指标；直接对应本项目personal agent记忆设计，值得写进日报并参考改进。"
+  },
+  {
+    "id": "B13",
+    "url": "https://github.com/elsehow/cos-kit",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "个人开发者elsehow开源的极简多agent持久化CLI工具包，主打轻量替代OpenClaw；与本项目多agent派活相关，但较早期先作参考。"
+  },
+  {
+    "id": "B14",
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1yc9noj/",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "个人用蓝牙改造Divoom MiniToo像素屏监控Claude Code状态的硬件DIY帖，依赖特定硬件且对本项目无实际价值。"
+  },
+  {
+    "id": "B15",
+    "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+    "provenance": "ok",
+    "score": 0,
+    "note": "Mac开发者博客吐槽macOS 27.3辅助功能权限弹窗流程繁琐，与本项目AI工具迭代及日报主线无关。"
+  },
+  {
+    "id": "B16",
+    "url": "https://salahmakboul.github.io/call4agents/leaderboard/",
+    "provenance": "unknown",
+    "score": 2,
+    "note": "实测LangGraph、Claude Agent SDK等6大框架在审批后崩溃重启均重复执行副作用，并提供纯标准库防护库call4agents；直接对应本项目心跳断点续跑的幂等安全，值得写进日报。"
+  },
+  {
+    "id": "B17",
+    "url": "https://modelplane.ai/blog/muse-and-ergo-on-spot-b300",
+    "provenance": "ok",
+    "score": 0,
+    "note": "Modelplane官方博客宣传在B300/H200集群部署1.1T参数Amazon Ergo模型，属云端算力基础设施营销，超出本项目本地使用范围。"
+  },
+  {
+    "id": "B18",
+    "url": "https://skyofsound.com/",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "基于2023年数据的6291种音乐流派3D交互星图网站，与AI及本项目完全无关。"
+  },
+  {
+    "id": "B19",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.21",
+    "provenance": "ok",
+    "score": 1,
+    "note": "OpenAI Codex CLI预发布版，新增/status实时额度与速率限制视图、codex --cloud及插件签名校验；对本项目额度监控有参考，但属alpha预发布。"
+  },
+  {
+    "id": "B20",
+    "url": "https://www.techdirt.com/2026/12/03/judge-lays-out-the-actual-malice-standard-perfectly-then-rewrites-it-to-keep-trumps-nyt-suit-alive/",
+    "provenance": "ok",
+    "score": 0,
+    "note": "Techdirt关于美国诽谤法与政治诉讼的法律评论文章，与AI及本项目无关。"
+  },
+  {
+    "id": "B21",
+    "url": "https://app.getprovably.com/",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "商业产品页，主打AI agent在Stripe和Solana上的支付托管与验证，属营销页且本项目不涉及付款。"
+  },
+  {
+    "id": "B22",
+    "url": "https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001",
+    "provenance": "ok",
+    "score": 0,
+    "note": "Opto-Electronic Advances期刊关于单次测量视频级全息波前捕获与重放的光学论文，与AI agent及本项目无关。"
+  },
+  {
+    "id": "B23",
+    "url": "https://illaa.ai/workflow-verification/",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "illaa.ai关于仓储交接验收工程的概念展示页，无开源工具或可复现代码，与本项目无关。"
+  },
+  {
+    "id": "B24",
+    "url": "https://twitter.com/matthewstoller/status/2128508381061136467",
+    "provenance": "ok",
+    "score": 0,
+    "note": "转发美国参议员Elizabeth Warren在听证会上指责NVIDIA CEO黄仁勋的政治新闻，与本项目AI工具迭代无关。"
+  },
+  {
+    "id": "B25",
+    "url": "https://amipostquantum.com/",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "Show HN独立工具，用于检测浏览器和SSH客户端是否启用后量子密钥交换，与AI及本项目无关。"
+  },
+  {
+    "id": "B26",
+    "url": "https://www.reddit.com/r/ClaudeCode/comments/1yb2j3z/",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "Reddit社区帖介绍轻量无浏览器MCP以解决Claude Code无法读取Reddit的问题；与本项目检索工具相关，但涉及绕过反爬且来历不明，仅作参考。"
+  },
+  {
+    "id": "B27",
+    "url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+    "provenance": "ok",
+    "score": 0,
+    "note": "Simon Willison博客介绍Datasette Charts自动SQL图表插件，偏传统数据可视化，与本项目AI日报与agent核心方向关联弱。"
+  },
+  {
+    "id": "B28",
+    "url": "https://novaagents.com",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "商业产品Nova，主打多AI订阅额度耗尽时自动切换的多agent编排；与本项目多agent派活与额度管理高度相关，但为闭源商业产品仅作参考。"
+  },
+  {
+    "id": "B29",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+    "provenance": "ok",
+    "score": 2,
+    "note": "OpenAI Codex CLI稳定版rust-v0.174.0，含默认索引网页搜索、HTTP MCP发现兼容改进及推理摘要配置；直接对应本项目Codex派活与检索，值得试跑并写进日报。"
+  },
+  {
+    "id": "B30",
+    "url": "https://carbonswarm.dakota-lock.chatgpt.site/",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "托管在chatgpt.site的碳捕集核算多agent演示页，属垂直领域且无开源复现材料，与本项目无关。"
+  },
+  {
+    "id": "B31",
+    "url": "https://openai.com/business/customer-stories/leave-a-nest",
+    "provenance": "ok",
+    "score": 0,
+    "note": "OpenAI官方企业营销故事，介绍Leave a Nest CIO用未普及的dot助手发现幻灯片过时，无可供用户立刻尝试的工具或动作。"
+  },
+  {
+    "id": "B32",
+    "url": "https://www.euronews.com/2026/12/02/fully-electric-cars-outsell-petrol-cars-in-the-eu-which-countries-are-leading-the-shift",
+    "provenance": "ok",
+    "score": 0,
+    "note": "Euronews报道欧盟纯电动汽车销量首次超过汽油车，与AI及本项目完全无关。"
+  }
+]

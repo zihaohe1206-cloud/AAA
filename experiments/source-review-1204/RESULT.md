@@ -36,3 +36,20 @@ NEXT 第 3 条：11 月 29 日给「只在 skills.sh 出现」的条目减 4 分
 撤回：revert 本次提交。
 
 续（同日晚）：派活调用本身也碰到一次资格检查 EOF（0 token），`dispatch.ps1` 改为只在输出含 `Eligibility check failed` 时重试 2 次。心跳靠 `quota.ps1` 挑 agent，所以 `quota.ps1` 读 agy 额度也改为最多试 3 次。test-dispatch 28/28，两处都做了变异测试（改回只试 1 次，对应的测试失败）。
+
+## 第二轮（同日晚）：12 月 4 日新接的宽采来源
+
+做法和第一轮相同：从 12 月 4 日 `merged.json` 里取账本没见过、只被一个来源看到的条目，Feeds、HN Broad、Reddit 各抽 8 条，Show HN 抽 8 条做对照，种子 12042，并排除第一轮已经抽过的条目（[key](broad/key.json)）。agy 用了 224 秒，5 小时额度约 1.7%；Claude 用了 52 秒、14 轮、0.27 美元。计分：`python3 experiments/source-review-1204/score.py broad`。
+
+| 来源 | 条数 | agy 均分 / 2 分 / 0 分 | Claude 均分 / 2 分 / 0 分 |
+| --- | ---: | --- | --- |
+| Feeds | 8 | 0.62 / 2 / 5 | 0.62 / 2 / 5 |
+| HN Broad | 8 | 0.25 / 1 / 7 | 0.12 / 0 / 7 |
+| Reddit | 8 | 0.62 / 0 / 3 | 0.00 / 0 / 8 |
+| Show HN（对照） | 8 | 0.50 / 1 / 5 | 0.25 / 0 / 6 |
+
+两家完全一致 22/32，相反意见 0 条。
+
+- **Feeds**：两家都给 2 分的是 Antigravity CLI 1.5.23 和 Codex rust-v0.174.0 的发布说明，正是本项目在用的工具。均分并列最高。
+- **HN Broad**：两家都有 7/8 条是 0 分，是这一轮最弱的来源。它一天带来 60 条，会占用 LLM 粗分的名额和 token。只有一天、8 条的数据还不够改，等攒满 3 天后用同样的方法复评，那时再决定要不要限量。
+- **Reddit**：Claude 的 WebFetch 打不开 Reddit，8 条都写着「reddit 无法抓取」，按严标准给了 0 分；agy 能读，给了 5 条 1 分。所以这一栏的分歧来自访问能力，不是质量。**派活规则：要读 Reddit 原帖的核实任务交给 agy，不要交给 Claude。**

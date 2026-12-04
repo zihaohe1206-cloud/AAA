@@ -1,0 +1,514 @@
+[
+ {
+  "Key": "reddit:1ycax96",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T01:05:45Z",
+  "Title": "Four documented MCP security holes from 2025, and the check each one was missing [r/AI_Agents 1]",
+  "Url": "https://www.reddit.com/r/AI_Agents/comments/1ycax96/",
+  "Project": null,
+  "Sources": [
+   "Reddit"
+  ],
+  "Snippet": "i spent a while going through the documented mcp security cases for a writeup at work. what stood out: each one came down to a different check that nobody ran at the moment of the call. the four: 1. github's official mcp server, may 2025. researchers at invariant labs showed that an issue with instructions in it, filed on a public repo, could steer an agent connected to the ser...",
+  "Feedback": 0,
+  "Score": 1,
+  "id": "B01"
+ },
+ {
+  "Key": "reddit:1ybhmvf",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-03T02:00:55Z",
+  "Title": "I measured cost per finished coding task instead of per token. Cheap models still won, but not the way I expected [r/ChatGPTCoding 5]",
+  "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ybhmvf/",
+  "Project": null,
+  "Sources": [
+   "Reddit"
+  ],
+  "Snippet": "I ran 4 real tasks on a small Node app (a bug fix, input validation, duration parsing, a dark mode toggle). Each one is checked by hidden tests, so \"done\" means the tests pass, not \"the model said it's done.\" Two setups: * Claude Sonnet on every step * A cheap coding model on every step, handing off to a strong model only after 3 failed attempts Results: * Bug fix: $0.104 vs $0...",
+  "Feedback": 0,
+  "Score": 2,
+  "id": "B02"
+ },
+ {
+  "Key": "gh-rel:openai/codex@rust-v0.175.0-alpha.22",
+  "Known": false,
+  "KnownRepoUpdate": true,
+  "TimeUtc": "2026-12-03T14:15:12Z",
+  "Title": "[OpenAI Codex Releases] 0.175.0-alpha.22",
+  "Url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.22",
+  "Project": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.22",
+  "Sources": [
+   "Feeds"
+  ],
+  "Snippet": "Release 0.175.0-alpha.22",
+  "Feedback": 0,
+  "Score": 4,
+  "id": "B03"
+ },
+ {
+  "Key": "reddit:1yc9hwx",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T00:00:40Z",
+  "Title": "Decisions: A Claude Mod to track unanswered questions in a side pane [r/ClaudeCode 1]",
+  "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yc9hwx/",
+  "Project": null,
+  "Sources": [
+   "Reddit"
+  ],
+  "Snippet": "Claude Mods are such an underrated feature. I got tired of having to scroll back through terminal history in Claude Code to keep track of what questions I needed to answer, so I built a mod. **Decisions** puts those questions in a pane beside the chat so they don't scroll away. /𝚙𝚕𝚞𝚐𝚒𝚗 𝚒𝚗𝚜𝚝𝚊𝚕𝚕 𝚍𝚎𝚌𝚒𝚜𝚒𝚘𝚗𝚜 --𝚖𝚊𝚛𝚔𝚎𝚝𝚙𝚕𝚊𝚌𝚎 𝚔𝚘𝚘𝚖𝚊𝚒/𝚌𝚕𝚊𝚞𝚍𝚎-𝚔...",
+  "Feedback": 0,
+  "Score": 1,
+  "id": "B04"
+ },
+ {
+  "Key": "reddit:1ya9vdw",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-01T17:46:25Z",
+  "Title": "What skills do you use to improve coding with Gemini 4 Hydrogen? [r/GoogleGeminiAI 1]",
+  "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ya9vdw/",
+  "Project": null,
+  "Sources": [
+   "Reddit"
+  ],
+  "Snippet": "I’m using Gemini 4 Hydrogen to build websites and reusable templates with Next.js and Supabase. I’m looking for skills that help it build cleaner layouts, reuse existing components, and work well on mobile. If you’ve found a [SKILL.md](http://SKILL.md) file or skills repo that made a difference, could you share the link and say what it improved? It’d also help to know where you...",
+  "Feedback": 0,
+  "Score": 1,
+  "id": "B05"
+ },
+ {
+  "Key": "reddit:1yc61xs",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-03T21:31:21Z",
+  "Title": "Ia generativa de 3d [r/AI_Agents 2]",
+  "Url": "https://www.reddit.com/r/AI_Agents/comments/1yc61xs/",
+  "Project": null,
+  "Sources": [
+   "Reddit"
+  ],
+  "Snippet": "Cual es la mejor ia generativa de modelos 3d que está disponible de forma gratuita? Estuve buscando algunas alternativas pero todas cuentan con un pago obligatorio para poder exportar el modelo ya creado; y las versiones gratuitas son simplemente muy malas (como tripo 3D)",
+  "Feedback": 0,
+  "Score": 1,
+  "id": "B06"
+ },
+ {
+  "Key": "gh-rel:openai/codex@rust-v0.175.0-alpha.23",
+  "Known": false,
+  "KnownRepoUpdate": true,
+  "TimeUtc": "2026-12-03T15:57:40Z",
+  "Title": "[OpenAI Codex Releases] 0.175.0-alpha.23",
+  "Url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.23",
+  "Project": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.23",
+  "Sources": [
+   "Feeds"
+  ],
+  "Snippet": "Release 0.175.0-alpha.23",
+  "Feedback": 0,
+  "Score": 4,
+  "id": "B07"
+ },
+ {
+  "Key": "reddit:1yapctf",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-02T04:41:18Z",
+  "Title": "Why keep a 1M context window if Claude Code now defaults to auto-compacting at 400k? [r/ClaudeCode 415]",
+  "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yapctf/",
+  "Project": null,
+  "Sources": [
+   "Reddit"
+  ],
+  "Snippet": "Saw Lydia Hallie's post that Claude Code is rolling out 400k auto-compact as the default for most 1M models, to help with usage on long sessions. You can still get the full 1M with /autocompact 1m or in config. I'm a bit confused by the design choice, though. If the default is to compact at 400k because resending a huge history with every message gets expensive even with cachin...",
+  "Feedback": 0,
+  "Score": 1,
+  "id": "B08"
+ },
+ {
+  "Key": "blog.arkency.com/im-not-convinced-by-rust-in-2026",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-03T18:45:16Z",
+  "Title": "I'm not convinced by Rust in 2026 [5]",
+  "Url": "https://news.ycombinator.com/item?id=50750523",
+  "Project": "https://blog.arkency.com/im-not-convinced-by-rust-in-2026/",
+  "Sources": [
+   "HN Broad"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 0,
+  "id": "B09"
+ },
+ {
+  "Key": "openai.com/business/customer-stories/godaddy",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-02T00:00:00Z",
+  "Title": "[OpenAI News] How GoDaddy brings OpenAI Daybreak into everyday security work",
+  "Url": "https://openai.com/business/customer-stories/godaddy",
+  "Project": "https://openai.com/business/customer-stories/godaddy",
+  "Sources": [
+   "Feeds"
+  ],
+  "Snippet": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+  "Feedback": 0,
+  "Score": 3,
+  "id": "B10"
+ },
+ {
+  "Key": "gh-rel:google-antigravity/antigravity-cli@1.5.23",
+  "Known": false,
+  "KnownRepoUpdate": true,
+  "TimeUtc": "2026-12-03T07:46:12Z",
+  "Title": "[Antigravity CLI Releases] 1.5.23",
+  "Url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.23",
+  "Project": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.23",
+  "Sources": [
+   "Feeds"
+  ],
+  "Snippet": "Added an adaptive option to Color Scheme in /config (and colorScheme: \"adaptive\" in settings.json ) that automatically switches between configurable Light and Dark color schemes ( lightColorScheme and darkColorScheme , defaulting to light and dark ) when your terminal's background changes. Added support for the standard ACP session/fork method in a...",
+  "Feedback": 0,
+  "Score": 4,
+  "id": "B11"
+ },
+ {
+  "Key": "blog.mozilla.org/en/mozilla/ams-card-template",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-03T23:09:15Z",
+  "Title": "Memory should be sovereign, and measurable [5]",
+  "Url": "https://news.ycombinator.com/item?id=50753795",
+  "Project": "https://blog.mozilla.org/en/mozilla/ams-card-template/",
+  "Sources": [
+   "HN Broad"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": -1,
+  "id": "B12"
+ },
+ {
+  "Key": "gh:elsehow/cos-kit",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-03T17:34:32Z",
+  "Title": "Show HN: cos-kit – A minimalist HPMA (highly persistent, multi-agent) toolkit",
+  "Url": "https://news.ycombinator.com/item?id=50749407",
+  "Project": "https://github.com/elsehow/cos-kit",
+  "Sources": [
+   "Show HN"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 5,
+  "id": "B13"
+ },
+ {
+  "Key": "reddit:1yc9noj",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T00:06:35Z",
+  "Title": "I turned my Divoom MiniToo into a physical Claude Code status monitor [r/ClaudeCode 1]",
+  "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yc9noj/",
+  "Project": null,
+  "Sources": [
+   "Reddit"
+  ],
+  "Snippet": "Hey everyone! I had a Divoom MiniToo sitting on my desk and thought it would be pretty cool to turn it into a little Claude Code companion. I came across two awesome projects, Clawdmeter and ditoo-clawdmeter, and decided to build on top of them, adapting the experience to the MiniToo's 160×128 display. Here's what it currently does: * Shows an animated Clawd reacting to your Cl...",
+  "Feedback": 0,
+  "Score": 2,
+  "id": "B14"
+ },
+ {
+  "Key": "wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-03T21:41:18Z",
+  "Title": "macOS 27.3: New \"Accessibility\" Permission Warning [210]",
+  "Url": "https://news.ycombinator.com/item?id=50752861",
+  "Project": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+  "Sources": [
+   "HN Broad"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": -1,
+  "id": "B15"
+ },
+ {
+  "Key": "salahmakboul.github.io/call4agents/leaderboard",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T00:19:45Z",
+  "Title": "Show HN: We crashed agents on 6 frameworks after an approval. All paid twice",
+  "Url": "https://news.ycombinator.com/item?id=50754521",
+  "Project": "https://salahmakboul.github.io/call4agents/leaderboard/",
+  "Sources": [
+   "Show HN"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 5,
+  "id": "B16"
+ },
+ {
+  "Key": "modelplane.ai/blog/muse-and-ergo-on-spot-b300",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-03T22:52:24Z",
+  "Title": "Ergo (Day 0) on Modelplane: Out of the Box, at InferenceX Speed [6]",
+  "Url": "https://news.ycombinator.com/item?id=50753636",
+  "Project": "https://modelplane.ai/blog/muse-and-ergo-on-spot-b300",
+  "Sources": [
+   "HN Broad"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": -1,
+  "id": "B17"
+ },
+ {
+  "Key": "skyofsound.com",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T00:18:58Z",
+  "Title": "Show HN: Skyofsound – A star map of 6,291 music genres",
+  "Url": "https://news.ycombinator.com/item?id=50754511",
+  "Project": "https://skyofsound.com/",
+  "Sources": [
+   "Show HN"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 0,
+  "id": "B18"
+ },
+ {
+  "Key": "gh-rel:openai/codex@rust-v0.175.0-alpha.21",
+  "Known": false,
+  "KnownRepoUpdate": true,
+  "TimeUtc": "2026-12-03T12:50:56Z",
+  "Title": "[OpenAI Codex Releases] 0.175.0-alpha.21",
+  "Url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.21",
+  "Project": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.21",
+  "Sources": [
+   "Feeds"
+  ],
+  "Snippet": "Release 0.175.0-alpha.21",
+  "Feedback": 0,
+  "Score": 4,
+  "id": "B19"
+ },
+ {
+  "Key": "techdirt.com/2026/12/03/judge-lays-out-the-actual-malice-standard-perfectly-then-rewrites-it-to-keep-trumps-nyt-suit-alive",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-03T23:35:07Z",
+  "Title": "Judge Lays Out Actual Malice Test Perfectly yet Rewrites It to Protect a Lawsuit [5]",
+  "Url": "https://news.ycombinator.com/item?id=50754068",
+  "Project": "https://www.techdirt.com/2026/12/03/judge-lays-out-the-actual-malice-standard-perfectly-then-rewrites-it-to-keep-trumps-nyt-suit-alive/",
+  "Sources": [
+   "HN Broad"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": -2,
+  "id": "B20"
+ },
+ {
+  "Key": "app.getprovably.com",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-03T18:17:24Z",
+  "Title": "Show HN: Provably – Hold and verify AI agent payments on Stripe and Solana",
+  "Url": "https://news.ycombinator.com/item?id=50750099",
+  "Project": "https://app.getprovably.com/",
+  "Sources": [
+   "Show HN"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 4,
+  "id": "B21"
+ },
+ {
+  "Key": "oejournal.org/oea/article/doi/10.29026/oea.2026.260001",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-03T22:22:58Z",
+  "Title": "Video-rate wavefront capture and replay: toward holographic telepresence [11]",
+  "Url": "https://news.ycombinator.com/item?id=50753330",
+  "Project": "https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001",
+  "Sources": [
+   "HN Broad"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": -1,
+  "id": "B22"
+ },
+ {
+  "Key": "illaa.ai/workflow-verification",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T01:01:16Z",
+  "Title": "Show HN: Acceptance Engineering – Warehouse handoff in a synthetic test",
+  "Url": "https://news.ycombinator.com/item?id=50754912",
+  "Project": "https://illaa.ai/workflow-verification/",
+  "Sources": [
+   "Show HN"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 0,
+  "id": "B23"
+ },
+ {
+  "Key": "twitter.com/matthewstoller/status/2128508381061136467",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-03T23:09:43Z",
+  "Title": "Elizabeth Warren: \"Mr. Huang has repeatedly lied to the American people\" [9]",
+  "Url": "https://news.ycombinator.com/item?id=50753801",
+  "Project": "https://twitter.com/matthewstoller/status/2128508381061136467",
+  "Sources": [
+   "HN Broad"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": -4,
+  "id": "B24"
+ },
+ {
+  "Key": "amipostquantum.com",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-04T00:45:52Z",
+  "Title": "Show HN: Does your browser/SSH client use post-quantum key exchange?",
+  "Url": "https://news.ycombinator.com/item?id=50754761",
+  "Project": "https://amipostquantum.com/",
+  "Sources": [
+   "Show HN"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 0,
+  "id": "B25"
+ },
+ {
+  "Key": "reddit:1yb2j3z",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-02T16:06:40Z",
+  "Title": "Claude code can't read reddit, so i built an MCP that passes bot checks, without a browser (~200MB peak RAM) [r/ClaudeCode 1336]",
+  "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yb2j3z/",
+  "Project": null,
+  "Sources": [
+   "Reddit"
+  ],
+  "Snippet": "It's a very minimal MCP server with just two tools, `search` and `fetch`. No API keys or config are needed. Claude Code setup: claude mcp add -s user sharp-search -- docker run -i --rm ghcr.io/belluxx/sharp-search-mcp Repo: [https://github.com/Belluxx/sharp-search](https://github.com/Belluxx/sharp-search) I benchmarked it against other setups on 64 pages behind 11 different bot...",
+  "Feedback": 0,
+  "Score": 2,
+  "id": "B26"
+ },
+ {
+  "Key": "simonwillison.net/2026/Dec/2/datasette-charts",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-02T23:59:03Z",
+  "Title": "[Simon Willison Weblog] Datasette Charts: Datasette Advent Day 2",
+  "Url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+  "Project": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+  "Sources": [
+   "Feeds"
+  ],
+  "Snippet": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualizati...",
+  "Feedback": 0,
+  "Score": -1,
+  "id": "B27"
+ },
+ {
+  "Key": "novaagents.com",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-03T13:17:17Z",
+  "Title": "Show HN: Nova – coding agents that switch subscriptions when one hits its limit",
+  "Url": "https://news.ycombinator.com/item?id=50745169",
+  "Project": "https://novaagents.com",
+  "Sources": [
+   "Show HN"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 4,
+  "id": "B28"
+ },
+ {
+  "Key": "gh-rel:openai/codex@rust-v0.174.0",
+  "Known": false,
+  "KnownRepoUpdate": true,
+  "TimeUtc": "2026-12-04T00:20:14Z",
+  "Title": "[OpenAI Codex Releases] rust-v0.174.0",
+  "Url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+  "Project": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+  "Sources": [
+   "Feeds"
+  ],
+  "Snippet": "Release 0.174.0",
+  "Feedback": 0,
+  "Score": 5,
+  "id": "B29"
+ },
+ {
+  "Key": "carbonswarm.dakota-lock.chatgpt.site",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-03T23:05:17Z",
+  "Title": "Show HN: CarbonSwarm – AI agents claim and check carbon-capture accounting tasks",
+  "Url": "https://news.ycombinator.com/item?id=50753764",
+  "Project": "https://carbonswarm.dakota-lock.chatgpt.site/",
+  "Sources": [
+   "Show HN"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": 3,
+  "id": "B30"
+ },
+ {
+  "Key": "openai.com/business/customer-stories/leave-a-nest",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-02T20:00:00Z",
+  "Title": "[OpenAI News] How Leave a Nest’s CIO caught an outdated slide with his dot",
+  "Url": "https://openai.com/business/customer-stories/leave-a-nest",
+  "Project": "https://openai.com/business/customer-stories/leave-a-nest",
+  "Sources": [
+   "Feeds"
+  ],
+  "Snippet": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+  "Feedback": 0,
+  "Score": 3,
+  "id": "B31"
+ },
+ {
+  "Key": "euronews.com/2026/12/02/fully-electric-cars-outsell-petrol-cars-in-the-eu-which-countries-are-leading-the-shift",
+  "Known": false,
+  "KnownRepoUpdate": false,
+  "TimeUtc": "2026-12-03T22:51:26Z",
+  "Title": "Electric cars outsell petrol cars in the EU [6]",
+  "Url": "https://news.ycombinator.com/item?id=50753615",
+  "Project": "https://www.euronews.com/2026/12/02/fully-electric-cars-outsell-petrol-cars-in-the-eu-which-countries-are-leading-the-shift",
+  "Sources": [
+   "HN Broad"
+  ],
+  "Snippet": "",
+  "Feedback": 0,
+  "Score": -1,
+  "id": "B32"
+ }
+]

@@ -1,14 +1,14 @@
-"""Unblind the 32-lead review: per-source mean score for each judge and agreement.
-Run from repo root: python3 experiments/source-review-1204/score.py"""
-import json, os
-d = os.path.dirname(os.path.abspath(__file__))
+"""Unblind a 32-lead review: per-source mean score for each judge and agreement.
+Run from repo root: python3 experiments/source-review-1204/score.py [subdir, e.g. broad]"""
+import json, os, sys
+d = os.path.join(os.path.dirname(os.path.abspath(__file__)), *sys.argv[1:2])
 key = {x['id']: x for x in json.load(open(os.path.join(d, 'key.json')))}
 judges = {}
 for j in ('agy', 'claude'):
     p = os.path.join(d, j, 'triage.json')
     if os.path.exists(p):
         judges[j] = {x['id']: x for x in json.load(open(p))}
-srcs = ['GitHub Trending', 'Trendshift', 'skills.sh Trending', 'Show HN']
+srcs = sorted({x['Sources'][0] for x in key.values()}, key=lambda s: (s == 'Show HN', s))
 print('| source | n | ' + ' | '.join(f'{j} mean / 2s / 0s' for j in judges) + ' |')
 print('| --- | ---: | ' + ' | '.join('---' for _ in judges) + ' |')
 for s in srcs:
