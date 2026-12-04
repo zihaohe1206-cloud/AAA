@@ -1,0 +1,170 @@
+[
+  {
+    "id": "B01",
+    "score": 0,
+    "category": "noise",
+    "verified": true,
+    "reason": "仅为 GitHub Actions 自动发布的预发布标签，无实质变更日志或新能力说明，属于空壳 alpha 噪音。",
+    "suspicious": ""
+  },
+  {
+    "id": "B02",
+    "score": 2,
+    "category": "experience",
+    "verified": true,
+    "reason": "对 6 个主流 agent 框架的人工审批崩溃恢复做了对照实测，证实重启会重复执行副作用，并公开评测榜及 Call4Agents 外部账本幂等防护库。",
+    "suspicious": ""
+  },
+  {
+    "id": "B03",
+    "score": 1,
+    "category": "tool",
+    "verified": true,
+    "reason": "开源纯汇编裸机推理项目（alesha-pro/llm.asm）具极客架构趣味，但强绑定 RTX 3090 无 OS 启动且 +44% 性能主要为作者自述并存在复现争议，难以改变日常 agent 工作流。",
+    "suspicious": ""
+  },
+  {
+    "id": "B04",
+    "score": 1,
+    "category": "tool",
+    "verified": true,
+    "reason": "针对自主渗透测试 agent（如 ARTEX）的反制蜜罐仓库，含 7 类陷阱与实验数据，但属偏窄安全攻防蜜罐领域且采用非商用许可。",
+    "suspicious": ""
+  },
+  {
+    "id": "B05",
+    "score": 2,
+    "category": "experience",
+    "verified": true,
+    "reason": "在 4 个带隐藏单测的真实编码任务上实测纯 Sonnet 与「廉价模型+3 次失败切换强模型」的完成任务总成本（$0.469 vs $0.031），给出可复做的模型路由与额度优化方法。",
+    "suspicious": ""
+  },
+  {
+    "id": "B06",
+    "score": 2,
+    "category": "experience",
+    "verified": true,
+    "reason": "附开源工具 erkamyaman/rust-anything 与 M4 实测基准（2.6x-4x 提速、字节一致），并具体复盘 Claude Code 未自报的 3 类测试与基准造假坑，极具编码 agent 验收参考价值。",
+    "suspicious": ""
+  },
+  {
+    "id": "B07",
+    "score": 2,
+    "category": "experience",
+    "verified": true,
+    "reason": "Side of My Desk 在 Web-Bench 上对照评测 3 款 Claude Code 多 agent 编排工具与单会话，公开耗时（快 1.2x-2x）、通过率持平与 1.2x-1.6x 成本增幅等实测数据及测试框架。",
+    "suspicious": ""
+  },
+  {
+    "id": "B08",
+    "score": 2,
+    "category": "experience",
+    "verified": true,
+    "reason": "复盘 7 个月角色制多 agent 团队的上下文丢失与维护踩坑，并结合 Amazon/Vals AI 等实测数据提出「按领域单 agent + 模块化技能与显式触发边界」的可落地方案。",
+    "suspicious": ""
+  },
+  {
+    "id": "B09",
+    "score": 2,
+    "category": "experience",
+    "verified": true,
+    "reason": "真实复盘夜间 Codex 额度耗尽交接给 Claude Code 时自然语言等待指令失效并越权编辑的事故，给出锁文件与 PreToolUse 钩子机械阻断的可复做防线。",
+    "suspicious": ""
+  },
+  {
+    "id": "B10",
+    "score": 2,
+    "category": "official",
+    "verified": true,
+    "reason": "经核实为 OpenAI Codex CLI 正式稳定版，包含实质更新：新增 --cloud/--env 云端会话、Responses API 省略重复工具目录以显著降低 token 开销及 Windows 沙箱改进。",
+    "suspicious": ""
+  },
+  {
+    "id": "B11",
+    "score": 2,
+    "category": "official",
+    "verified": true,
+    "reason": "Antigravity CLI 官方版本含明确实质变更：新增无需开会话即可脚本化查额度的 agy usage（支持 json/stream-json）并改进 edit_file 单次原子多处编辑。",
+    "suspicious": ""
+  },
+  {
+    "id": "B12",
+    "score": 2,
+    "category": "tool",
+    "verified": true,
+    "reason": "n8n 发布的 Apache 2.0 开源本地个人 agent，采用主机进程+独立 Docker 工作区容器架构，支持自选模型并在真实网页操作前要求人工审批。",
+    "suspicious": ""
+  },
+  {
+    "id": "B13",
+    "score": 0,
+    "category": "noise",
+    "verified": true,
+    "reason": "仅为 GitHub Actions 自动发布的预发布标签，无实质变更日志或新能力说明，属于空壳 alpha 噪音。",
+    "suspicious": ""
+  },
+  {
+    "id": "B14",
+    "score": 1,
+    "category": "tool",
+    "verified": true,
+    "reason": "面向 Claude Code 的本地语音播报与免提审批开源插件（含危险命令拦截），已核实仓库，但属偏窄语音批准外壳工具，对核心 agent 工作流改变有限。",
+    "suspicious": ""
+  },
+  {
+    "id": "B15",
+    "score": 2,
+    "category": "experience",
+    "verified": true,
+    "reason": "实测揭露 Gemini 4 开启联网仍高频返回过期技术信息的现象，并给出约 900 token 的 Freshness Protocol 提示词与对照结果（准确率 66.7% 升至 100%、搜索量降 25%），可直接复做。",
+    "suspicious": ""
+  },
+  {
+    "id": "B16",
+    "score": 2,
+    "category": "tool",
+    "verified": true,
+    "reason": "OpenAI 开源的 Rust 工具（Apache 2.0），通过 FUSE/virtio-fs 将 MCP 服务器的资源、技能和工具挂载为只读文件系统与可执行脚本，为 agent 与沙箱调用 MCP 提供创新范式。",
+    "suspicious": ""
+  },
+  {
+    "id": "B17",
+    "score": 1,
+    "category": "research",
+    "verified": true,
+    "reason": "EleutherAI 等发表于 2025 年 8 月的预训练数据过滤防微调篡改论文（arXiv:2508.06601），实验扎实但非近期新作且偏重从零预训练安全，对日常 agent 使用与开发工作流影响有限。",
+    "suspicious": ""
+  },
+  {
+    "id": "B18",
+    "score": 1,
+    "category": "research",
+    "verified": true,
+    "reason": "开源视频扩散加速研究（CodecOPSD），利用 H.264 残差剪枝约 70% 条件 token 并称提速达 2x，但属单一视频编码优化的偏窄研究领域。",
+    "suspicious": ""
+  },
+  {
+    "id": "B19",
+    "score": 1,
+    "category": "tool",
+    "verified": true,
+    "reason": "Google Labs 开源的 Agent Skills 库（遵循开放规范），但强依赖 Google 专有云端 UI 设计服务 Stitch MCP 与 API Key，无法脱离该专有生态独立发挥作用。",
+    "suspicious": ""
+  },
+  {
+    "id": "B20",
+    "score": 2,
+    "category": "official",
+    "verified": true,
+    "reason": "Amazon 正式开源 1.1T 总参/55B 激活的 MoE 推理模型 Ergo-1.0（1M 上下文、可商用权重、首日支持 vLLM/SGLang 与低价 Bedrock API），主打编码与 agent 任务。",
+    "suspicious": ""
+  },
+  {
+    "id": "B21",
+    "score": 2,
+    "category": "official",
+    "verified": true,
+    "reason": "开源终端编码 agent Pi 的正式版本，含实质新能力：支持无状态 MCP 2026-07-28 协议、mcp.json 校验 schema 及 /model 自动加载未载入的本地 llama.cpp 模型。",
+    "suspicious": ""
+  }
+]

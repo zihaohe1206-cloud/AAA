@@ -1,0 +1,149 @@
+[
+  {
+    "id": "B01",
+    "title": "[OpenAI Codex Releases] 0.175.0-alpha.26",
+    "snippet": "Release 0.175.0-alpha.26",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.26",
+    "project": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.26"
+  },
+  {
+    "id": "B02",
+    "title": "Show HN: We crashed agents on 6 frameworks after an approval. All paid twice",
+    "snippet": "",
+    "url": "https://news.ycombinator.com/item?id=50754521",
+    "project": "https://salahmakboul.github.io/call4agents/leaderboard/"
+  },
+  {
+    "id": "B03",
+    "title": "I deleted Linux, nvidia.ko, CUDA, C, and libc and booted Qwen3.6-35B-A3B (64K ctx) bare-metal on an RTX 3090 from a single 528 KB pure assembly UEFI file (+44% vs llama.cpp CUDA) [r/LocalLLaMA 845]",
+    "snippet": "In plain terms, I wrote an LLM inference engine in pure assembly: we push raw hand-assembled GPU machine code straight into VRAM, and the card runs our code directly. • 0 GB disk, 0 Linux, 0 nvidia.ko, 0 CUDA, 0 C/libc, 0 nvcc/ptxas, 0 [libcuda.so](http://libcuda.so) • Pure x86-64 NASM + hand-assembled 128-bit Ampere SM86 SASS (19,778 instruction slots verified with nvdisasm, 0...",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybh30x/",
+    "project": ""
+  },
+  {
+    "id": "B04",
+    "title": "NebuSec/ArtexPot: Honeypots that hack the hacking agent back [Trendshift #16]",
+    "snippet": "",
+    "url": "https://trendshift.io/repositories/390560",
+    "project": "https://github.com/NebuSec/ArtexPot"
+  },
+  {
+    "id": "B05",
+    "title": "I measured cost per finished coding task instead of per token. Cheap models still won, but not the way I expected [r/ChatGPTCoding 5]",
+    "snippet": "I ran 4 real tasks on a small Node app (a bug fix, input validation, duration parsing, a dark mode toggle). Each one is checked by hidden tests, so \"done\" means the tests pass, not \"the model said it's done.\" Two setups: * Claude Sonnet on every step * A cheap coding model on every step, handing off to a strong model only after 3 failed attempts Results: * Bug fix: $0.104 vs $0...",
+    "url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ybhmvf/",
+    "project": ""
+  },
+  {
+    "id": "B06",
+    "title": "Claude Code ported Terser (the JS minifier) to Rust: byte-identical output, 2.6x to 4x faster. Here's what made it trustworthy, and the 3 mistakes it made anyway [r/ClaudeAI 2]",
+    "snippet": "Repo: [https://github.com/erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) Claude Code ported Terser 5.51.4 to Rust, module by module: parser, printer, scope, mangler, compressor, source maps, CLI. The GIF is a real run on my M4 (best of 5, -c -m): moment 4.0x, lodash 3.6x, d3 2.6x faster than Node, and the output is identical byte for byte. Terser's own t...",
+    "url": "https://www.reddit.com/r/ClaudeAI/comments/1yc7ayv/",
+    "project": ""
+  },
+  {
+    "id": "B07",
+    "title": "Three Claude Code multi-agent tools vs. one plain session on Web-Bench [4]",
+    "snippet": "",
+    "url": "https://news.ycombinator.com/item?id=50728900",
+    "project": "https://research.sideofmydesk.com/edition-2/"
+  },
+  {
+    "id": "B08",
+    "title": "After seven months running a team of role bots, I moved to one agent per area with skills because that's where the industry is going [r/AI_Agents 21]",
+    "snippet": "For about seven months I ran the org chart version: a coding bot, a repair bot that fixed the others, a coordinator bot for each project and separate bots for separate subjects. The problems I hit were context lost in handoffs, bots stepping on each other and a lot more to maintain. When I went looking, the published research had measured the same things. Amazon tested 13 enter...",
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1yamt98/",
+    "project": ""
+  },
+  {
+    "id": "B09",
+    "title": "My backup agent was told to wait. It started editing anyway. [r/AI_Agents 8]",
+    "snippet": "I went to bed with a 27-task build running in Codex. About two hours in, it had 2% of its weekly quota left. A watcher checked every five minutes, so that triggered a handover to Claude Code in the same checkout. The plan was simple: stop editing, write down what was done and what was half-done, then hand it over. Claude Code had to read the note, send back its size and checksu...",
+    "url": "https://www.reddit.com/r/AI_Agents/comments/1yc1le0/",
+    "project": ""
+  },
+  {
+    "id": "B10",
+    "title": "[OpenAI Codex Releases] rust-v0.174.0",
+    "snippet": "Release 0.174.0",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+    "project": "https://github.com/openai/codex/releases/tag/rust-v0.174.0"
+  },
+  {
+    "id": "B11",
+    "title": "[Antigravity CLI Releases] 1.5.22",
+    "snippet": "Added the agy usage subcommand to check account quota from the command line without starting a conversation, matching agy -p \"/usage\" across terminal, piped, and structured output with --output-format ( text , json , stream-json ) and --json . Improved the built-in edit_file tool to apply multiple non-overlapping edits to a file in a single atomic ...",
+    "url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.22",
+    "project": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.22"
+  },
+  {
+    "id": "B12",
+    "title": "n8n-io/nod: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. [+2652 stars this week]",
+    "snippet": "",
+    "url": "https://github.com/n8n-io/nod",
+    "project": "https://github.com/n8n-io/nod"
+  },
+  {
+    "id": "B13",
+    "title": "[OpenAI Codex Releases] 0.175.0-alpha.23",
+    "snippet": "Release 0.175.0-alpha.23",
+    "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.23",
+    "project": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.23"
+  },
+  {
+    "id": "B14",
+    "title": "Show HN: Readback – hear Claude Code and approve its prompts by voice",
+    "snippet": "",
+    "url": "https://news.ycombinator.com/item?id=50754759",
+    "project": "https://github.com/badedokun/readback"
+  },
+  {
+    "id": "B15",
+    "title": "Gemini 4 silently gives outdated answers on 33-50% of daily tasks even WITH web search (92% offline). Here is the 900-token fix (67% -> 100%) [r/GoogleGeminiAI 4]",
+    "snippet": "",
+    "url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ybryat/",
+    "project": ""
+  },
+  {
+    "id": "B16",
+    "title": "OpenAI open-sources mcpfs, which mounts MCP servers as a read-only filesystem [3]",
+    "snippet": "",
+    "url": "https://news.ycombinator.com/item?id=50747050",
+    "project": "https://github.com/openai/mcpfs"
+  },
+  {
+    "id": "B17",
+    "title": "[2508.06601] Deep Ignorance: Filtering Pretraining Data Builds Tamper-Resistant Safeguards into Open-Weight LLMs [r/LocalLLaMA 10]",
+    "snippet": "Given that labs are increasingly stripping out “undesirable” data from their pretraining corpora, this paper seems relevant in demonstrating how challenging it is to put that data back in through regular finetuning.",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yc6pgs/",
+    "project": "https://deepignorance.ai/"
+  },
+  {
+    "id": "B18",
+    "title": "Use H.264 to decide which tokens of video diffusion condition can skip [6]",
+    "snippet": "",
+    "url": "https://news.ycombinator.com/item?id=50740236",
+    "project": "https://github.com/Kiteretsu77/CodecOPSD"
+  },
+  {
+    "id": "B19",
+    "title": "google-labs-code/stitch-skills: A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. [+490 stars today]",
+    "snippet": "",
+    "url": "https://github.com/google-labs-code/stitch-skills",
+    "project": "https://github.com/google-labs-code/stitch-skills"
+  },
+  {
+    "id": "B20",
+    "title": "Amazon releases Ergo-1.0 (1.1T / 55B active MoE, 1M context) [r/LocalLLaMA 345]",
+    "snippet": "*Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work. We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today.* *We’re also excited to be releasing Ergo as a fully open-weights model. Customers have told us that open weights put them in control of ...",
+    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaabsc/",
+    "project": ""
+  },
+  {
+    "id": "B21",
+    "title": "[Pi Coding Agent Releases] v1.8.0",
+    "snippet": "New Features MCP 2026-07-28 : Pi speaks the stateless MCP revision with servers that reject initialize , or with any server when \"protocol\": \"2026-07-28\" is set. mcp.json schema : Add \"$schema\": \"https://pi.dev/schemas/mcp.schema.json\" to mcp.json for editor validation and completion. Unloaded llama.cpp models in /model : When the router autoloads ...",
+    "url": "https://github.com/earendil-works/pi/releases/tag/v1.8.0",
+    "project": "https://github.com/earendil-works/pi/releases/tag/v1.8.0"
+  }
+]

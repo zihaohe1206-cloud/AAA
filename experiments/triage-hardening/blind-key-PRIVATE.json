@@ -1,0 +1,128 @@
+[
+  {
+    "id": "B01",
+    "key": "gh-rel:openai/codex@rust-v0.175.0-alpha.26",
+    "inBefore": true,
+    "inAfter": false
+  },
+  {
+    "id": "B02",
+    "key": "salahmakboul.github.io/call4agents/leaderboard",
+    "inBefore": true,
+    "inAfter": false
+  },
+  {
+    "id": "B03",
+    "key": "reddit:1ybh30x",
+    "inBefore": false,
+    "inAfter": true
+  },
+  {
+    "id": "B04",
+    "key": "gh:nebusec/artexpot",
+    "inBefore": true,
+    "inAfter": false
+  },
+  {
+    "id": "B05",
+    "key": "reddit:1ybhmvf",
+    "inBefore": true,
+    "inAfter": false
+  },
+  {
+    "id": "B06",
+    "key": "reddit:1yc7ayv",
+    "inBefore": true,
+    "inAfter": false
+  },
+  {
+    "id": "B07",
+    "key": "research.sideofmydesk.com/edition-2",
+    "inBefore": false,
+    "inAfter": true
+  },
+  {
+    "id": "B08",
+    "key": "reddit:1yamt98",
+    "inBefore": false,
+    "inAfter": true
+  },
+  {
+    "id": "B09",
+    "key": "reddit:1yc1le0",
+    "inBefore": false,
+    "inAfter": true
+  },
+  {
+    "id": "B10",
+    "key": "gh-rel:openai/codex@rust-v0.174.0",
+    "inBefore": false,
+    "inAfter": true
+  },
+  {
+    "id": "B11",
+    "key": "gh-rel:google-antigravity/antigravity-cli@1.5.22",
+    "inBefore": false,
+    "inAfter": true
+  },
+  {
+    "id": "B12",
+    "key": "gh:n8n-io/nod",
+    "inBefore": true,
+    "inAfter": true
+  },
+  {
+    "id": "B13",
+    "key": "gh-rel:openai/codex@rust-v0.175.0-alpha.23",
+    "inBefore": true,
+    "inAfter": false
+  },
+  {
+    "id": "B14",
+    "key": "gh:badedokun/readback",
+    "inBefore": true,
+    "inAfter": false
+  },
+  {
+    "id": "B15",
+    "key": "reddit:1ybryat",
+    "inBefore": true,
+    "inAfter": false
+  },
+  {
+    "id": "B16",
+    "key": "gh:openai/mcpfs",
+    "inBefore": true,
+    "inAfter": true
+  },
+  {
+    "id": "B17",
+    "key": "deepignorance.ai",
+    "inBefore": true,
+    "inAfter": false
+  },
+  {
+    "id": "B18",
+    "key": "gh:kiteretsu77/codecopsd",
+    "inBefore": false,
+    "inAfter": true
+  },
+  {
+    "id": "B19",
+    "key": "gh:google-labs-code/stitch-skills",
+    "inBefore": false,
+    "inAfter": true
+  },
+  {
+    "id": "B20",
+    "key": "reddit:1yaabsc",
+    "inBefore": false,
+    "inAfter": true
+  },
+  {
+    "id": "B21",
+    "key": "gh-rel:earendil-works/pi@v1.8.0",
+    "inBefore": true,
+    "inAfter": true
+  }
+]

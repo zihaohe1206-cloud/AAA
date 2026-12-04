@@ -1,0 +1,382 @@
+{
+  "triagedUtc": "2026-12-04T03:49:13.9483990+00:00",
+  "mergedUtc": "2026-12-04T03:43:54.1223760+00:00",
+  "mode": "fixture",
+  "agent": "fixture",
+  "poolBeforeCap": 495,
+  "droppedBarePrereleases": 9,
+  "inputCount": 400,
+  "validCount": 400,
+  "fallbackCount": 0,
+  "chunksTotal": 0,
+  "chunksBisected": 0,
+  "chunksFailed": 0,
+  "top": [
+    {
+      "Id": "T162",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Antigravity CLI 1.5.22 adds non-interactive `agy usage` quota subcommand with JSON.",
+      "Entities": [
+        "Antigravity CLI"
+      ],
+      "Key": "gh-rel:google-antigravity/antigravity-cli@1.5.22",
+      "TimeUtc": "2026-12-02T07:20:34Z",
+      "Title": "[Antigravity CLI Releases] 1.5.22",
+      "Snippet": "Added the agy usage subcommand to check account quota from the command line without starting a conversation, matching agy -p \"/usage\" across terminal, piped, and structured output with --output-format ( text , json , stream-json ) and --json . Improved the built-in edit_file tool to apply multiple non-overlapping edits to a file in a single atomic ...",
+      "Url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.22",
+      "Project": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.22",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": true,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T380",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Empirical Web-Bench comparison of three Claude Code multi-agent tools vs plain session.",
+      "Entities": [
+        "Claude Code",
+        "Web-Bench"
+      ],
+      "Key": "research.sideofmydesk.com/edition-2",
+      "TimeUtc": "2026-12-02T13:40:02Z",
+      "Title": "Three Claude Code multi-agent tools vs. one plain session on Web-Bench [4]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50728900",
+      "Project": "https://research.sideofmydesk.com/edition-2/",
+      "Sources": [
+        "HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T365",
+      "Track": "tool",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "OpenAI open-sources mcpfs to mount MCP servers as read-only filesystems.",
+      "Entities": [
+        "OpenAI",
+        "mcpfs",
+        "MCP"
+      ],
+      "Key": "gh:openai/mcpfs",
+      "TimeUtc": "2026-12-03T15:18:21Z",
+      "Title": "OpenAI open-sources mcpfs, which mounts MCP servers as a read-only filesystem [3]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50747050",
+      "Project": "https://github.com/openai/mcpfs",
+      "Sources": [
+        "HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T193",
+      "Track": "research",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Novel H.264-guided token skipping for video diffusion with code",
+      "Entities": [],
+      "Key": "gh:kiteretsu77/codecopsd",
+      "TimeUtc": "2026-12-03T03:12:53Z",
+      "Title": "Use H.264 to decide which tokens of video diffusion condition can skip [6]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50740236",
+      "Project": "https://github.com/Kiteretsu77/CodecOPSD",
+      "Sources": [
+        "HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T161",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Amazon releases 1.1T/55B MoE, 1M-context Ergo-1.0 agentic model.",
+      "Entities": [
+        "Amazon Ergo"
+      ],
+      "Key": "reddit:1yaabsc",
+      "TimeUtc": "2026-12-01T18:03:18Z",
+      "Title": "Amazon releases Ergo-1.0 (1.1T / 55B active MoE, 1M context) [r/LocalLLaMA 345]",
+      "Snippet": "*Today we are introducing Amazon Ergo, an agentic reasoning model built for real-world work. We’ve designed Ergo to excel at enterprise agent and software development work while being one of the fastest and lowest-cost models available today.* *We’re also excited to be releasing Ergo as a fully open-weights model. Customers have told us that open weights put them in control of ...",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yaabsc/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": -3
+    },
+    {
+      "Id": "T094",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Multi-agent Codex-to-Claude-Code quota handover race condition postmortem.",
+      "Entities": [
+        "Codex",
+        "Claude Code"
+      ],
+      "Key": "reddit:1yc1le0",
+      "TimeUtc": "2026-12-03T18:33:02Z",
+      "Title": "My backup agent was told to wait. It started editing anyway. [r/AI_Agents 8]",
+      "Snippet": "I went to bed with a 27-task build running in Codex. About two hours in, it had 2% of its weekly quota left. A watcher checked every five minutes, so that triggered a handover to Claude Code in the same checkout. The plan was simple: stop editing, write down what was done and what was half-done, then hand it over. Claude Code had to read the note, send back its size and checksu...",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yc1le0/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 2
+    },
+    {
+      "Id": "T048",
+      "Track": "tool",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Open-source local personal agent by n8n with computer use and approvals.",
+      "Entities": [
+        "n8n",
+        "nod"
+      ],
+      "Key": "gh:n8n-io/nod",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "n8n-io/nod: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. [+2652 stars this week]",
+      "Snippet": "",
+      "Url": "https://github.com/n8n-io/nod",
+      "Project": "https://github.com/n8n-io/nod",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T039",
+      "Track": "official",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Official OpenAI Codex CLI rust-v0.174.0 release.",
+      "Entities": [
+        "OpenAI Codex"
+      ],
+      "Key": "gh-rel:openai/codex@rust-v0.174.0",
+      "TimeUtc": "2026-12-04T00:20:14Z",
+      "Title": "[OpenAI Codex Releases] rust-v0.174.0",
+      "Snippet": "Release 0.174.0",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": true,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T204",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Bare-metal assembly UEFI inference engine beating llama.cpp CUDA by 44%",
+      "Entities": [
+        "Qwen3.6-35B-A3B",
+        "llama.cpp"
+      ],
+      "Key": "reddit:1ybh30x",
+      "TimeUtc": "2026-12-03T01:34:33Z",
+      "Title": "I deleted Linux, nvidia.ko, CUDA, C, and libc and booted Qwen3.6-35B-A3B (64K ctx) bare-metal on an RTX 3090 from a single 528 KB pure assembly UEFI file (+44% vs llama.cpp CUDA) [r/LocalLLaMA 845]",
+      "Snippet": "In plain terms, I wrote an LLM inference engine in pure assembly: we push raw hand-assembled GPU machine code straight into VRAM, and the card runs our code directly. • 0 GB disk, 0 Linux, 0 nvidia.ko, 0 CUDA, 0 C/libc, 0 nvcc/ptxas, 0 [libcuda.so](http://libcuda.so) • Pure x86-64 NASM + hand-assembled 128-bit Ampere SM86 SASS (19,778 instruction slots verified with nvdisasm, 0...",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ybh30x/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 2
+    },
+    {
+      "Id": "T058",
+      "Track": "tool",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Google Labs Agent Skills library and MCP standard for coding agents.",
+      "Entities": [
+        "Google Labs",
+        "Stitch MCP",
+        "Agent Skills"
+      ],
+      "Key": "gh:google-labs-code/stitch-skills",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "google-labs-code/stitch-skills: A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. [+490 stars today]",
+      "Snippet": "",
+      "Url": "https://github.com/google-labs-code/stitch-skills",
+      "Project": "https://github.com/google-labs-code/stitch-skills",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T225",
+      "Track": "official",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Pi Coding Agent v1.8.0 adds stateless MCP 2026-07-28 protocol support",
+      "Entities": [
+        "Pi Coding Agent",
+        "MCP"
+      ],
+      "Key": "gh-rel:earendil-works/pi@v1.8.0",
+      "TimeUtc": "2026-12-03T12:41:14Z",
+      "Title": "[Pi Coding Agent Releases] v1.8.0",
+      "Snippet": "New Features MCP 2026-07-28 : Pi speaks the stateless MCP revision with servers that reject initialize , or with any server when \"protocol\": \"2026-07-28\" is set. mcp.json schema : Add \"$schema\": \"https://pi.dev/schemas/mcp.schema.json\" to mcp.json for editor validation and completion. Unloaded llama.cpp models in /model : When the router autoloads ...",
+      "Url": "https://github.com/earendil-works/pi/releases/tag/v1.8.0",
+      "Project": "https://github.com/earendil-works/pi/releases/tag/v1.8.0",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": true,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T145",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Seven-month postmortem replacing role-bot teams with domain agents and skills.",
+      "Entities": [],
+      "Key": "reddit:1yamt98",
+      "TimeUtc": "2026-12-02T02:36:35Z",
+      "Title": "After seven months running a team of role bots, I moved to one agent per area with skills because that's where the industry is going [r/AI_Agents 21]",
+      "Snippet": "For about seven months I ran the org chart version: a coding bot, a repair bot that fixed the others, a coordinator bot for each project and separate bots for separate subjects. The problems I hit were context lost in handoffs, bots stepping on each other and a lot more to maintain. When I went looking, the published research had measured the same things. Amazon tested 13 enter...",
+      "Url": "https://www.reddit.com/r/AI_Agents/comments/1yamt98/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 2
+    }
+  ],
+  "crossSourceEntities": [
+    {
+      "entity": "claude code",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "reddit",
+        "trendshift",
+        "v2ex",
+        "youtube"
+      ],
+      "platformCount": 7
+    },
+    {
+      "entity": "mcp",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "trendshift",
+        "youtube"
+      ],
+      "platformCount": 5
+    },
+    {
+      "entity": "codex",
+      "platforms": [
+        "reddit",
+        "trendshift",
+        "v2ex"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "openai",
+      "platforms": [
+        "feeds",
+        "hn",
+        "v2ex"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "anthropic",
+      "platforms": [
+        "reddit",
+        "v2ex"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "artexpot",
+      "platforms": [
+        "hn",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "chatgpt",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "claude",
+      "platforms": [
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "codex cli",
+      "platforms": [
+        "reddit",
+        "youtube"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "google antigravity",
+      "platforms": [
+        "feeds",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "llama.cpp",
+      "platforms": [
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "minimax m4",
+      "platforms": [
+        "reddit",
+        "v2ex"
+      ],
+      "platformCount": 2
+    }
+  ],
+  "suspiciousInstructions": []
+}
