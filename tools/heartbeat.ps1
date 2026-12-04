@@ -254,8 +254,15 @@ function Sync-Upstream {
     $u = Get-Upstream
     if (!$u) { return 'no-upstream' }
     $env:GIT_TERMINAL_PROMPT = '0'; $env:GCM_INTERACTIVE = 'never'   # never wait on a login prompt nobody answers
-    & git @git fetch --quiet $u.Split('/')[0] 2>$null
-    if ($LASTEXITCODE) { return 'fetch-failed' }
+    # Keep the first stderr line: 6 of 52 ticks on 2026-12-01..04 logged a bare fetch-failed with no reason.
+    $fetchOut = @(& git @git fetch --quiet $u.Split('/')[0] 2>&1)   # no Select -First here: it stops git early and LASTEXITCODE stays 0
+    $fetchCode = $LASTEXITCODE
+    $fetchErr = $fetchOut | ForEach-Object { "$_" } | Where-Object { $_.Trim() } | Select-Object -First 1
+    if ($fetchCode) {
+        $script:fetchError = if ($fetchErr) { ($fetchErr -replace '://[^/@\s]+@', '://***@').Trim() } else { "git fetch exited $fetchCode" }
+        if ($script:fetchError.Length -gt 200) { $script:fetchError = $script:fetchError.Substring(0, 200) }
+        return 'fetch-failed'
+    }
     $behind = (& git @git rev-list --count "HEAD..$u" 2>$null | Out-String).Trim()
     if ($LASTEXITCODE -or $behind -eq '0') { return 'up-to-date' }
     if (@(Get-Dirty).Count) { return 'dirty' }
@@ -294,7 +301,8 @@ try {
         return
     }
     $sync = Sync-Upstream
-    if ($sync -notin 'up-to-date', 'no-upstream') { Write-Log 'sync' @{ result = $sync } }
+    if ($sync -eq 'fetch-failed') { Write-Log 'sync' @{ result = $sync; error = $script:fetchError } }
+    elseif ($sync -notin 'up-to-date', 'no-upstream') { Write-Log 'sync' @{ result = $sync } }
     $script:upstreamReport = Test-UpstreamReport
     $state = Read-State
     $due = Resolve-Due $state

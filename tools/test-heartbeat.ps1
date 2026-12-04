@@ -542,6 +542,15 @@ try {
     Check 'no report anywhere: the daily is still due with an upstream configured' ($plan.due -eq 'daily')
 } finally { foreach ($d in $pair.r, $pair.bare, $pair.other) { Remove-Item -LiteralPath $d -Recurse -Force -ErrorAction SilentlyContinue } }
 
+$pair = New-SharedPair
+try {
+    Remove-Item -LiteralPath $pair.bare -Recurse -Force   # origin unreachable
+    $c = Tick $pair.r $morning
+    $log = Get-Content "$($pair.r)/.agent/heartbeat.jsonl" | ConvertFrom-Json
+    $sync = @($log | Where-Object event -eq 'sync')
+    Check 'fetch failure logs a reason, not just fetch-failed' ($sync.Count -ge 1 -and $sync[0].result -eq 'fetch-failed' -and [string]$sync[0].error -match '\S')
+} finally { foreach ($d in $pair.r, $pair.bare, $pair.other) { Remove-Item -LiteralPath $d -Recurse -Force -ErrorAction SilentlyContinue } }
+
 Check 'heartbeat.ps1 parses' ($null -eq (& { $e = $null; [void][Management.Automation.Language.Parser]::ParseFile("$src/heartbeat.ps1", [ref]$null, [ref]$e); if ($e.Count) { $e } }))
 if ($script:failures) { throw "$script:failures of $script:total checks failed" }
 "all $script:total checks passed"

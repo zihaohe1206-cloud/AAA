@@ -18,7 +18,7 @@
 
 ## 队列
 
-1. **personal agent 首周观察。** 心跳注册后看 `.agent/heartbeat.jsonl`：空转是否真的不花额度、日报是否在 8 点后自动发出、失败是否只弹一次通知。用户说「有用 / 不要」时用 `tools/feedback.ps1` 记，攒到 10 条后用 `feedback.ps1 -Summary` 看来源加减分是否合理，再决定要不要让反馈也改 `-Interest`。
+1. **personal agent 首周观察。** 12 月 4 日核对 Mac 的 `.agent/heartbeat.jsonl`（12 月 1–4 日共 52 条）：空转在额度检查和 agent 调用之前就返回，不花额度；Mac 休眠时不跳，长间隔 8–16 小时，醒来后恢复 30 分钟一次，12 月 4 日日报在醒来后第一跳写出（悉尼 13:02）；12 月 3 日失败 3 次，按代码只在第 3 次封顶时弹一次通知。`fetch-failed` 出现 6 次但没记原因，已改为记 stderr 第一行（[当日记录](runs/2026-12-04.md)），攒几天看是网络问题还是认证问题。还剩：Windows 那台的心跳日志没看过。两台的心跳都不推送，所以「远端已有当天日报就跳过」只在有人推送后才生效，两台可能各写一份当天日报，下次在 Windows 上 `git pull` 时留意 reports/ 冲突。用户说「有用 / 不要」时用 `tools/feedback.ps1` 记，攒到 10 条后用 `feedback.ps1 -Summary` 看来源加减分是否合理，再决定要不要让反馈也改 `-Interest`。
 2. **无人值守日报首跑的两处问题已修（11 月 29 日）。** 时区：心跳把 `+00:00` 时间转成本地后标作 UTC，已改为先转 UTC，`test-heartbeat` 用真实分片写法先红后绿；`parked` 漏导入：日报提示词写明必须带 `reopen` 或 `due`。下次无人值守日报后核对 `.agent/heartbeat.jsonl` 没有 `ledger-skip`、提示词窗口与分片 ISO 原值一致，即可删掉本条。
 3. **三个榜单来源已复评（12 月 4 日结案）。** 12 月 1–4 日只被单一来源看到的条目，每个来源抽 8 条，agy 和 Claude 两家盲评，严标准下均分 0.25–0.75，与 Show HN 对照差别不显著；两家都给 2 分的 2 条都来自 GitHub 趋势；skills.sh 的减 4 保留，权重不动（[记录](experiments/source-review-1204/RESULT.md)）。以后只在改 Score 或某来源出现被误压的官方条目时复评。顺带修了 dispatch 读 agy 额度偶发 EOF 导致误停（重试 2 次）。
 4. **Krea 2：出图与角色 LoRA 都已结论（11 月 29 日）。** [记录](experiments/krea2/RESULT.md)：Turbo FP8 胜 Z-Image 14:2，官方默认参数最好；角色 LoRA `kiri-k2-v1` 只写触发词时特征命中 94%（480 步最好，之后雨衣被染青；Anima LoRA v1 最高 56%），仍不如写全外观的 98–100%。网友公开提示词对照（sjh9714/krea2-wildcards 10 条）：本机 FP8 与 fal 云端持平（文件大小对齐后 11:9），用对方 fal 种子能复现同一构图。可选续做：480/720/960 步加「yellow raincoat」一词复评，或整理训练图（异色瞳左右统一、补全身）后训 600–900 步。还没决定要不要把 local-image-gen 技能默认模型从 Z-Image 换成 Krea 2（慢 3 倍，美感和中文都不差）。

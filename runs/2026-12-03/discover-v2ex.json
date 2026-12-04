@@ -1,0 +1,102 @@
+{
+  "source": "V2EX",
+  "since": "2026-12-01T13:38:02.2969540+00:00",
+  "until": "2026-12-03T07:45:07.2218150+00:00",
+  "fetchedUtc": "2026-12-03T07:45:34.2981980+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T07:41:03Z",
+      "Title": "拉了三周本地使用数据：Antigravity 的 5h 和周额度到底砍了多少？",
+      "Url": "https://www.v2ex.com/t/1261917",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T07:25:46Z",
+      "Title": "独立开发了一款文字修仙自走棋小游戏《万道棋局》，终于上线了，欢迎大家试玩",
+      "Url": "https://www.v2ex.com/t/1261908",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T07:24:02Z",
+      "Title": "[开源自荐] Peek：原生 Swift 写的免费 macOS 菜单栏工具，系统监控、磁盘占用分析、还能截图标注、系统 tab 切换增强",
+      "Url": "https://www.v2ex.com/t/1261905",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T06:24:03Z",
+      "Title": "做了一个清爽无二次元的免费网页麻将（港/川/国标/美式），顺便聊聊我怎么用纯 JS 写牌效 AI 和 100 分静态站",
+      "Url": "https://www.v2ex.com/t/1261892",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T05:43:57Z",
+      "Title": "不想用表格记咖啡豆，自己写了个纯离线的 iOS 豆架 App「豆架 · Beans」，开放 TestFlight 公测（送永久 Pro 码）",
+      "Url": "https://www.v2ex.com/t/1261880",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T05:30:58Z",
+      "Title": "vibe coding 了一个查看贵金属行情的小程序——观金序，支持各种贵金属及历史价格查询 欢迎各位使用",
+      "Url": "https://www.v2ex.com/t/1261874",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T05:14:52Z",
+      "Title": "TaroBird 安卓版已上架 Google Play",
+      "Url": "https://www.v2ex.com/t/1261870",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T04:32:07Z",
+      "Title": "又一个漫画服务端：MangaAlpha（针对网络/本地的超大型库设计，离线数据库高速刮削）",
+      "Url": "https://www.v2ex.com/t/1261868",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T03:58:37Z",
+      "Title": "玩了小丑牌之后我用 WebGPU 写了一个开卡开盲盒网站",
+      "Url": "https://www.v2ex.com/t/1261858",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T03:27:57Z",
+      "Title": "为了填一个「阅读原文」链接，我做了个小清新博客",
+      "Url": "https://www.v2ex.com/t/1261847",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T03:19:42Z",
+      "Title": "LANrurugi：用 Rust 重写 LANraragi，一个自托管漫画库",
+      "Url": "https://www.v2ex.com/t/1261841",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T03:09:57Z",
+      "Title": "总是忘记喝水，写了个小工具提醒自己（安卓 / Windows）",
+      "Url": "https://www.v2ex.com/t/1261836",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T03:09:26Z",
+      "Title": "Linger：我们做了一个比 Grok Bot 还好用的本地个人 Agent，已开源（附早鸟福利）",
+      "Url": "https://www.v2ex.com/t/1261834",
+      "Project": null
+    }
+  ]
+}
