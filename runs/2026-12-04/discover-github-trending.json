@@ -1,0 +1,263 @@
+{
+  "source": "GitHub Trending",
+  "since": "2026-12-01T13:38:02.2969540+00:00",
+  "until": "2026-12-04T01:35:46.1490030+00:00",
+  "fetchedUtc": "2026-12-04T01:41:57.9695060+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "pingdotgg/t3code: The best way to control Claude Code, Codex and more from any computer or phone [+45414 stars this month]",
+      "Url": "https://github.com/pingdotgg/t3code",
+      "Project": "https://github.com/pingdotgg/t3code"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices. [+1422 stars today]",
+      "Url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "Project": "https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "Ebony-Vinyl/dsh-our-free-model: 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap. [+37714 stars this month]",
+      "Url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+      "Project": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else. [+966 stars today]",
+      "Url": "https://github.com/firecrawl/firecrawl",
+      "Project": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "obra/superpowers: An agentic skills framework & software development methodology that works. [+904 stars today]",
+      "Url": "https://github.com/obra/superpowers",
+      "Project": "https://github.com/obra/superpowers"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "sherlock-project/sherlock: Hunt down social media accounts by username across social networks [+25668 stars this month]",
+      "Url": "https://github.com/sherlock-project/sherlock",
+      "Project": "https://github.com/sherlock-project/sherlock"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "XiaoYouChR/Ghost-Downloader-3: The only downloader you need. 下载器的集大成者。 [+833 stars today]",
+      "Url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+      "Project": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "cloudflare/security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings [+24416 stars this month]",
+      "Url": "https://github.com/cloudflare/security-audit-skill",
+      "Project": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "cathrynlavery/diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop. [+759 stars today]",
+      "Url": "https://github.com/cathrynlavery/diagram-design",
+      "Project": "https://github.com/cathrynlavery/diagram-design"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "zhouxiaoka/autoclip: AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 [+694 stars today]",
+      "Url": "https://github.com/zhouxiaoka/autoclip",
+      "Project": "https://github.com/zhouxiaoka/autoclip"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "pbakaus/impeccable: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships. [+20719 stars this month]",
+      "Url": "https://github.com/pbakaus/impeccable",
+      "Project": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "mvanhorn/last30days-skill: The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources. [+689 stars today]",
+      "Url": "https://github.com/mvanhorn/last30days-skill",
+      "Project": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "Nutlope/hallmark: Anti-AI-slop design skill for Claude Code, Cursor, and Codex. [+19701 stars this month]",
+      "Url": "https://github.com/Nutlope/hallmark",
+      "Project": "https://github.com/Nutlope/hallmark"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "milind-soni/OpenMausBot: Open-source Grok Bot alternative with a virtual machine that bots can use [+18938 stars this month]",
+      "Url": "https://github.com/milind-soni/OpenMausBot",
+      "Project": "https://github.com/milind-soni/OpenMausBot"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "anthropics/skills: Public repository for Agent Skills [+17590 stars this month]",
+      "Url": "https://github.com/anthropics/skills",
+      "Project": "https://github.com/anthropics/skills"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "HKUDS/CLI-Anything: \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/ [+585 stars today]",
+      "Url": "https://github.com/HKUDS/CLI-Anything",
+      "Project": "https://github.com/HKUDS/CLI-Anything"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "heygen-com/hyperframes: Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen. [+17495 stars this month]",
+      "Url": "https://github.com/heygen-com/hyperframes",
+      "Project": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "yetone/magpie: Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. [+16764 stars this month]",
+      "Url": "https://github.com/yetone/magpie",
+      "Project": "https://github.com/yetone/magpie"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "jingyaogong/minimind: 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours. [+513 stars today]",
+      "Url": "https://github.com/jingyaogong/minimind",
+      "Project": "https://github.com/jingyaogong/minimind"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "google-labs-code/stitch-skills: A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor. [+490 stars today]",
+      "Url": "https://github.com/google-labs-code/stitch-skills",
+      "Project": "https://github.com/google-labs-code/stitch-skills"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "toeverything/AFFiNE: There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. [+446 stars today]",
+      "Url": "https://github.com/toeverything/AFFiNE",
+      "Project": "https://github.com/toeverything/AFFiNE"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "mjmirza/app-store-compliance: Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents. [+402 stars today]",
+      "Url": "https://github.com/mjmirza/app-store-compliance",
+      "Project": "https://github.com/mjmirza/app-store-compliance"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "n8n-io/nod: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. [+2652 stars this week]",
+      "Url": "https://github.com/n8n-io/nod",
+      "Project": "https://github.com/n8n-io/nod"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "HKUDS/DeepTutor: DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. [+11071 stars this month]",
+      "Url": "https://github.com/HKUDS/DeepTutor",
+      "Project": "https://github.com/HKUDS/DeepTutor"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "kajisho5/ffmpeg-skill: Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys. [+2577 stars this week]",
+      "Url": "https://github.com/kajisho5/ffmpeg-skill",
+      "Project": "https://github.com/kajisho5/ffmpeg-skill"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "Tracer-Cloud/opensre: The open-source agent for CI/CD reliability. [+365 stars today]",
+      "Url": "https://github.com/Tracer-Cloud/opensre",
+      "Project": "https://github.com/Tracer-Cloud/opensre"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "thedotmack/claude-mem: Persistent Context Across Sessions for Every Agent – Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More [+10766 stars this month]",
+      "Url": "https://github.com/thedotmack/claude-mem",
+      "Project": "https://github.com/thedotmack/claude-mem"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "vercel-labs/agent-browser: Browser automation CLI for AI agents [+10103 stars this month]",
+      "Url": "https://github.com/vercel-labs/agent-browser",
+      "Project": "https://github.com/vercel-labs/agent-browser"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "obsidianmd/obsidian-skills: Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas. [+2175 stars this week]",
+      "Url": "https://github.com/obsidianmd/obsidian-skills",
+      "Project": "https://github.com/obsidianmd/obsidian-skills"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "cursor/plugins: Cursor plugin specification and official plugins [+290 stars today]",
+      "Url": "https://github.com/cursor/plugins",
+      "Project": "https://github.com/cursor/plugins"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "AgriciDaniel/claude-seo: Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data. [+8402 stars this month]",
+      "Url": "https://github.com/AgriciDaniel/claude-seo",
+      "Project": "https://github.com/AgriciDaniel/claude-seo"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "Jakeschincariol/instagram-agent-skill: Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT. [+6997 stars this month]",
+      "Url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+      "Project": "https://github.com/Jakeschincariol/instagram-agent-skill"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "backnotprop/plannotator: The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click. [+6555 stars this month]",
+      "Url": "https://github.com/backnotprop/plannotator",
+      "Project": "https://github.com/backnotprop/plannotator"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "alibaba/open-code-review: Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible. [+1511 stars this week]",
+      "Url": "https://github.com/alibaba/open-code-review",
+      "Project": "https://github.com/alibaba/open-code-review"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "meta/astryx: An open source design system that's fully customizable and agent ready [+1409 stars this week]",
+      "Url": "https://github.com/meta/astryx",
+      "Project": "https://github.com/meta/astryx"
+    },
+    {
+      "Source": "GitHub Trending",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "GoogleChrome/modern-web-guidance-src: Keep your coding agent up to date with the latest web best practices [+1319 stars this week]",
+      "Url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "Project": "https://github.com/GoogleChrome/modern-web-guidance-src"
+    }
+  ]
+}

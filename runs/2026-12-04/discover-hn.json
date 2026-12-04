@@ -1,0 +1,263 @@
+{
+  "source": "HN",
+  "since": "2026-12-01T13:38:02.2969540+00:00",
+  "until": "2026-12-04T01:35:46.1490030+00:00",
+  "fetchedUtc": "2026-12-04T01:36:05.8895730+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T23:25:11Z",
+      "Title": "Ped-Bench: Best AI agent scores 39% on real engineering design tasks [3]",
+      "Url": "https://news.ycombinator.com/item?id=50753963",
+      "Project": "https://www.pedbench.com"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T22:36:34Z",
+      "Title": "Show HN: AI Map Harness – A map generate by AI [3]",
+      "Url": "https://news.ycombinator.com/item?id=50753478",
+      "Project": "https://www.easytomato.com/ai-map"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T22:29:50Z",
+      "Title": "AI Agents Enable Mass Profiling [3]",
+      "Url": "https://news.ycombinator.com/item?id=50753414",
+      "Project": "https://arxiv.org/abs/2612.02638"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T21:34:54Z",
+      "Title": "Show HN: Flash your Philips Hue lights when Claude Code finishes or needs input [3]",
+      "Url": "https://news.ycombinator.com/item?id=50752786",
+      "Project": "https://github.com/michaeldmueller/hue-claude"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T20:34:03Z",
+      "Title": "Ask HN: What are you using for an IDE these days? [6]",
+      "Url": "https://news.ycombinator.com/item?id=50752017",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T20:25:15Z",
+      "Title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp) [10]",
+      "Url": "https://news.ycombinator.com/item?id=50751895",
+      "Project": "https://github.com/veniallc/cell-llm"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T19:32:49Z",
+      "Title": "Show HN: OSS Lakeserve, subsecond SQL on the Iceberg tables you have [4]",
+      "Url": "https://news.ycombinator.com/item?id=50751206",
+      "Project": "https://github.com/contrastdata/lakeserve"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T18:29:15Z",
+      "Title": "Ask HN: Why Aren't You Vibecoding? [6]",
+      "Url": "https://news.ycombinator.com/item?id=50750281",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T17:58:50Z",
+      "Title": "One AI agent does the work, another reviews it, a human signs off [4]",
+      "Url": "https://news.ycombinator.com/item?id=50749806",
+      "Project": "https://medium.com/@csdn/a-fourth-grader-built-a-playable-3d-tower-defense-game-in-10-minutes-live-at-a-conference-booth-5e0e30931946"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T17:19:17Z",
+      "Title": "What's the best coding agent harness? I built a benchmark to find out [3]",
+      "Url": "https://news.ycombinator.com/item?id=50749101",
+      "Project": "https://fariszr.com/benchmarks/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T17:08:12Z",
+      "Title": "Show HN: CodeYam, a free software factory for the coding agent you use [3]",
+      "Url": "https://news.ycombinator.com/item?id=50748910",
+      "Project": "https://github.com/codeyam-ai/codespaces-starter"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T16:54:58Z",
+      "Title": "Show HN: Macotron – Good-looking Mac menu bar plugins with QuickJS, agent-ready [6]",
+      "Url": "https://news.ycombinator.com/item?id=50748684",
+      "Project": "https://macotron.statico.io/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T16:52:54Z",
+      "Title": "An interactive reading of the leaked Windows XP source code [4]",
+      "Url": "https://news.ycombinator.com/item?id=50748645",
+      "Project": "https://lr0.org/blog/p/winxp/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T16:38:46Z",
+      "Title": "Rebuilding the Metabase MCP server: lessons for MCP tool design [11]",
+      "Url": "https://news.ycombinator.com/item?id=50748452",
+      "Project": "https://www.metabase.com/blog/mcp-tool-design-lessons"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T16:24:17Z",
+      "Title": "Ask HN: Freelance Programmers – Where are you pivoting? [4]",
+      "Url": "https://news.ycombinator.com/item?id=50748198",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T15:25:09Z",
+      "Title": "How I Work with AI Agents in 2026 [3]",
+      "Url": "https://news.ycombinator.com/item?id=50747158",
+      "Project": "https://vpetersson.com/2026/12/03/how-i-work-with-ai-agents-in-2026/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T15:23:21Z",
+      "Title": "Ask HN: Claude Opus 5.5 keeps rejecting formalizing Epicurus' god, why? [4]",
+      "Url": "https://news.ycombinator.com/item?id=50747126",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T15:23:10Z",
+      "Title": "Show HN: Free PDF road maps of all of the US, Canada, and Mexico in 3.6 GB [9]",
+      "Url": "https://news.ycombinator.com/item?id=50747123",
+      "Project": "https://ourcommonknowledge.com"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T15:18:21Z",
+      "Title": "OpenAI open-sources mcpfs, which mounts MCP servers as a read-only filesystem [3]",
+      "Url": "https://news.ycombinator.com/item?id=50747050",
+      "Project": "https://github.com/openai/mcpfs"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T15:05:35Z",
+      "Title": "Show HN: SkillUnit – build your agent skill from your tests [3]",
+      "Url": "https://news.ycombinator.com/item?id=50746821",
+      "Project": "https://github.com/Elecash/skillunit"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T11:00:14Z",
+      "Title": "Show HN: Cactorial, a Mac app that lets your AI agent make updatable tutorials [4]",
+      "Url": "https://news.ycombinator.com/item?id=50743848",
+      "Project": "https://cactorial.com/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-03T03:12:53Z",
+      "Title": "Use H.264 to decide which tokens of video diffusion condition can skip [6]",
+      "Url": "https://news.ycombinator.com/item?id=50740236",
+      "Project": "https://github.com/Kiteretsu77/CodecOPSD"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T22:22:50Z",
+      "Title": "Show HN: AgentKit – Sandboxing AI agents with Linux namespaces [3]",
+      "Url": "https://news.ycombinator.com/item?id=50737296",
+      "Project": "https://github.com/Zivora-Logic-Ventures/agentkit-cli"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T20:54:24Z",
+      "Title": "Show HN: My Claude searched Gaia's DR4 blind and matched its black-hole picks [3]",
+      "Url": "https://news.ycombinator.com/item?id=50736008",
+      "Project": "https://claude.ai/artifact/RAKy5sXP9HeKv79A45XRfY"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T20:16:27Z",
+      "Title": "Show HN: Cubicle – A pixel-art office where AI agents work on your repo [3]",
+      "Url": "https://news.ycombinator.com/item?id=50735356",
+      "Project": "https://github.com/JustVugg/cubicle"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T19:26:07Z",
+      "Title": "Ask HN: Should kids today learn programming or jump to directing agents [35]",
+      "Url": "https://news.ycombinator.com/item?id=50734479",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T18:42:39Z",
+      "Title": "Show HN: PiPiTi. Pi coding agent in your PowerPoint task-pane [6]",
+      "Url": "https://news.ycombinator.com/item?id=50733633",
+      "Project": "https://codefloe.com/yeikoff/pipiti"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T18:36:13Z",
+      "Title": "Apple's FileMaker Pro Gaining Support for AI Coding Agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50733497",
+      "Project": "https://www.macrumors.com/2026/12/02/filemaker-pro-ai-coding-agents/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T18:12:40Z",
+      "Title": "Show HN: Pump Up – Build agentic workflows to grow your startup [19]",
+      "Url": "https://news.ycombinator.com/item?id=50733032",
+      "Project": "https://pumpup.com"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T15:12:34Z",
+      "Title": "A Breadth-First Search for Industry Problems Worth Solving (Retail Edition) [6]",
+      "Url": "https://news.ycombinator.com/item?id=50730078",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T13:49:26Z",
+      "Title": "AWS Greenlight: Using automated reasoning to verify AI agent safety policies [7]",
+      "Url": "https://news.ycombinator.com/item?id=50728995",
+      "Project": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T13:41:42Z",
+      "Title": "Friends don't let friends build search on object stores [26]",
+      "Url": "https://news.ycombinator.com/item?id=50728913",
+      "Project": "https://www.unum.cloud/blog/usearch-v3-for-cpus-gpus-ssds"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T13:40:02Z",
+      "Title": "Three Claude Code multi-agent tools vs. one plain session on Web-Bench [4]",
+      "Url": "https://news.ycombinator.com/item?id=50728900",
+      "Project": "https://research.sideofmydesk.com/edition-2/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T11:42:18Z",
+      "Title": "Show HN: Strata, a Proved Language for Agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50727862",
+      "Project": "https://strata-lang.dev/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T10:07:30Z",
+      "Title": "The local-first safety and cost layer for your autonomous agents [3]",
+      "Url": "https://news.ycombinator.com/item?id=50727241",
+      "Project": "https://github.com/aisona-lab/tucana-code"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-12-02T09:40:37Z",
+      "Title": "Who Used A.I. Agents to Shop over Black Friday? Hardly Anyone [5]",
+      "Url": "https://news.ycombinator.com/item?id=50727081",
+      "Project": "https://www.nytimes.com/2026/12/01/technology/ai-agents-black-friday.html"
+    }
+  ]
+}

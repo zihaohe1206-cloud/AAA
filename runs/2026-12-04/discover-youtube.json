@@ -1,0 +1,137 @@
+{
+  "source": "YouTube",
+  "since": "2026-12-01T13:38:02.2969540+00:00",
+  "until": "2026-12-04T01:35:46.1490030+00:00",
+  "fetchedUtc": "2026-12-04T01:41:44.2666670+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-03T22:00:35Z",
+      "Title": "10 Hermes Agent Skills That Do Your Marketing for You (Julian Goldie SEO)",
+      "Url": "https://www.youtube.com/watch?v=hjwoVfh_qoc",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-03T19:44:52Z",
+      "Title": "How To Build a Shopify Store Using AI (Claude Code) (Jordan Welch)",
+      "Url": "https://www.youtube.com/watch?v=z1cPuPKQf_c",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-03T18:25:28Z",
+      "Title": "Can Claude Code Handle a 100,000-Line App? (Claude Code Projects Test) (Edward Donner)",
+      "Url": "https://www.youtube.com/watch?v=veV81MJbRzE",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-03T17:58:01Z",
+      "Title": "Just how fast is Codex Ultrafast? (Hal Shin)",
+      "Url": "https://www.youtube.com/watch?v=b_p-2K29m00",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-03T16:11:04Z",
+      "Title": "VRED 2027.2 What's New - MCP Server (Public Beta) (Autodesk Design Studio)",
+      "Url": "https://www.youtube.com/watch?v=fwIgvW5G52w",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-03T16:10:57Z",
+      "Title": "Alias 2027.1 What's New - MCP Server (Public Beta) (Autodesk Design Studio)",
+      "Url": "https://www.youtube.com/watch?v=QktkxcuER_c",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-03T15:29:29Z",
+      "Title": "How to Build AI Agent Skills the Right Way | 5 Best Practices for Agentic AI | Simplilearn (Simplilearn)",
+      "Url": "https://www.youtube.com/watch?v=9Y81ae7cLeU",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-03T13:00:34Z",
+      "Title": "Codex CLI: \"Not Inside a Trusted Directory\" Fixed (Where's My Semicolon?)",
+      "Url": "https://www.youtube.com/watch?v=LBLmKwMoajQ",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-03T12:56:37Z",
+      "Title": "Agentic AI Full Course 2027 : Build AI Agents From Scratch | RAG, MCP, Monitoring & Guardrails (Mayank Aggarwal)",
+      "Url": "https://www.youtube.com/watch?v=rSD2smHw_R8",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-03T11:30:38Z",
+      "Title": "Building and Securing MCP Servers for Java Developers (Java)",
+      "Url": "https://www.youtube.com/watch?v=1LnpBJ6TLLc",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-03T11:00:38Z",
+      "Title": "Claude AI Meets Mainframe Data: How the CONNX MCP Server Works | Software AG (SOFTWARE AG)",
+      "Url": "https://www.youtube.com/watch?v=LXRCKSujfRk",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-03T10:28:16Z",
+      "Title": "How to Install Codex CLI on windows (Quick Digital Help)",
+      "Url": "https://www.youtube.com/watch?v=mVuT6FDNS0A",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-03T02:43:24Z",
+      "Title": "【Codex CLI改造】公式オープンソースを自前ビルドして見た目を自分仕様にしてみた【Rust×ローカルLLM実録】 (ゆっくりAI実践ラボ)",
+      "Url": "https://www.youtube.com/watch?v=OB-rjD5J4bk",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-02T14:58:27Z",
+      "Title": "There is a new GNOME MCP Server 🚀 (Mii beta)",
+      "Url": "https://www.youtube.com/watch?v=y4EbrajVpRg",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-02T08:40:16Z",
+      "Title": "The 5 Skills That Will Keep You Relevant in the AI Era (Krish Naik)",
+      "Url": "https://www.youtube.com/watch?v=kV-D4_weW3A",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-01T16:11:57Z",
+      "Title": "Let Any Coding Assistant Run Your Workflows (MCP Server) (Kestra)",
+      "Url": "https://www.youtube.com/watch?v=PXLSAf034j8",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-01T14:11:48Z",
+      "Title": "Stop Prompting. Build Design Agents in Claude Code Instead (UI Collective)",
+      "Url": "https://www.youtube.com/watch?v=VsIM11iPErQ",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-12-01T13:53:20Z",
+      "Title": "Build Your FIRST AI Agent Team With Claude Skills. (10 Minutes). (Tristen O'Brien)",
+      "Url": "https://www.youtube.com/watch?v=Pog1pxKWt0k",
+      "Project": null
+    }
+  ]
+}

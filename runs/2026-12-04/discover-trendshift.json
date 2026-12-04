@@ -1,0 +1,186 @@
+{
+  "source": "Trendshift",
+  "since": "2026-12-01T13:38:02.2969540+00:00",
+  "until": "2026-12-04T01:35:46.1490030+00:00",
+  "fetchedUtc": "2026-12-04T01:41:59.9495470+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "GTA-VI-Port-Download/.github: Grand Theft Auto VI takes players to Leonida, a fictional state inspired by Florida, where sun-soaked coastlines meet crowded streets and a dangerous criminal underworld. [Trendshift #1]",
+      "Url": "https://trendshift.io/repositories/395127",
+      "Project": "https://github.com/GTA-VI-Port-Download/.github"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server [Trendshift #2]",
+      "Url": "https://trendshift.io/repositories/394093",
+      "Project": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "RX-003/g1-multiline-research: Google One 多商品订阅链路复现笔记：AI 可执行手册 + 踩坑清单 [Trendshift #3]",
+      "Url": "https://trendshift.io/repositories/395431",
+      "Project": "https://github.com/RX-003/g1-multiline-research"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "luka0x12/Lyra: A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline. [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/394017",
+      "Project": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "MiniMax-AI/MiniMax-M4 [Trendshift #5]",
+      "Url": "https://trendshift.io/repositories/394523",
+      "Project": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "Albert-Weasker/niubigeo: Open-source AI brand visibility and competitor reports. Official website: https://niubigeo.ai/ | Paid services: AI testing by real people and GEO optimization. Pricing: https://niubigeo.ai/pricing [Trendshift #6]",
+      "Url": "https://trendshift.io/repositories/212064",
+      "Project": "https://github.com/Albert-Weasker/niubigeo"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "cullenwebber/wordpress-rust: Native Rust rewrite of WordPress 7.1.4. Single binary, zero PHP, MySQL/PostgreSQL/SQLite, 155k+ cached req/s, 10.7x less RAM. [Trendshift #7]",
+      "Url": "https://trendshift.io/repositories/395522",
+      "Project": "https://github.com/cullenwebber/wordpress-rust"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "VRonGitHub/RustCord: Unofficial Discord Client Rewritten Natively In Rust. [Trendshift #8]",
+      "Url": "https://trendshift.io/repositories/395460",
+      "Project": "https://github.com/VRonGitHub/RustCord"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "dexterchock/101movies: High-definition movie and TV streaming web app with smart TV remote navigation, TMDB metadata, and Cloudflare Pages Functions. [Trendshift #9]",
+      "Url": "https://trendshift.io/repositories/393453",
+      "Project": "https://github.com/dexterchock/101movies"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "EL4CTEO/fast-anything: Don't rewrite it in Rust. Rewrite the 5% that's slow: profile your app, port the hot functions with your coding agent, prove they behave the same. Python, JS/TS, Ruby, Java, Kotlin, Go, PHP, C/C++, C#, R. [Trendshift #10]",
+      "Url": "https://trendshift.io/repositories/371252",
+      "Project": "https://github.com/EL4CTEO/fast-anything"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "pursae/pursae: 1:1 WordPress clone, rewritten in Go. [Trendshift #11]",
+      "Url": "https://trendshift.io/repositories/351022",
+      "Project": "https://github.com/pursae/pursae"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "VUILabsAI/Luna-Translator: Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API. [Trendshift #12]",
+      "Url": "https://trendshift.io/repositories/379533",
+      "Project": "https://github.com/VUILabsAI/Luna-Translator"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "microsoft/FreeHand [Trendshift #13]",
+      "Url": "https://trendshift.io/repositories/392718",
+      "Project": "https://github.com/microsoft/FreeHand"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "EVWD1337/NinebotDebug: 面向九号电动仪表调试的 Android BLE 工具 [Trendshift #14]",
+      "Url": "https://trendshift.io/repositories/395279",
+      "Project": "https://github.com/EVWD1337/NinebotDebug"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "tyr0nsur/Darner: Darner: an emulator for Xbox Series X|S games on Windows PCs. Unofficial mirror synced hourly. Please report issues and submit PRs to the official repository. [Trendshift #15]",
+      "Url": "https://trendshift.io/repositories/393147",
+      "Project": "https://github.com/tyr0nsur/Darner"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "NebuSec/ArtexPot: Honeypots that hack the hacking agent back [Trendshift #16]",
+      "Url": "https://trendshift.io/repositories/390560",
+      "Project": "https://github.com/NebuSec/ArtexPot"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "wy51ai/edulab [Trendshift #17]",
+      "Url": "https://trendshift.io/repositories/47822",
+      "Project": "https://github.com/wy51ai/edulab"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "gameautoresearch/gameautoresearch.github.io: Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget. [Trendshift #18]",
+      "Url": "https://trendshift.io/repositories/379125",
+      "Project": "https://github.com/gameautoresearch/gameautoresearch.github.io"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "mxhm11cr/WSM: Run macOS applications on your Windows desktop, with a background runtime and integrated app windows. [Trendshift #19]",
+      "Url": "https://trendshift.io/repositories/392740",
+      "Project": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "Edge0-AI/Edge0: Device-native foundation models: 145B on a laptop, 35B on a phone. Latent MoE, SSD-streamed weights, a router that predicts loads a step ahead. Mac, iPhone, Android, Windows. [Trendshift #20]",
+      "Url": "https://trendshift.io/repositories/225605",
+      "Project": "https://github.com/Edge0-AI/Edge0"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. [Trendshift #21]",
+      "Url": "https://trendshift.io/repositories/26256",
+      "Project": "https://github.com/stablyai/orca"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "affaan-m/ECC: The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond. [Trendshift #22]",
+      "Url": "https://trendshift.io/repositories/21488",
+      "Project": "https://github.com/affaan-m/ECC"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "firecrawl/firecrawl: Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. [Trendshift #23]",
+      "Url": "https://trendshift.io/repositories/14644",
+      "Project": "https://github.com/firecrawl/firecrawl"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "domcyrus/rustnet: Per-process network monitoring for your terminal with deep packet inspection. Cross-platform, sandboxed. [Trendshift #24]",
+      "Url": "https://trendshift.io/repositories/17448",
+      "Project": "https://github.com/domcyrus/rustnet"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "Ray-lea/Argus: 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. [Trendshift #25]",
+      "Url": "https://trendshift.io/repositories/310031",
+      "Project": "https://github.com/Ray-lea/Argus"
+    }
+  ]
+}

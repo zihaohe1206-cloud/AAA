@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="aaa-daily-report" content="2026-12-04">
+  <title>AI 技术日报 · 2026 年 12 月 4 日</title>
+  <style>
+    :root { color-scheme: light; font: 17px/1.8 "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; color: #172e32; background: #f4f5f0; }
+    body { max-width: 44rem; margin: auto; padding: clamp(20px, 5vw, 72px) 24px; }
+    header { border-bottom: 2px solid #275b53; padding-bottom: 1rem; }
+    h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.2; margin: .25em 0; }
+    h2 { font-size: 1.25rem; margin: 1.6em 0 .45em; }
+    p { margin: .55em 0; }
+    time, footer { color: #4d625f; font-size: .86rem; }
+    blockquote { margin: 1rem 0; border-left: 3px solid #357569; padding: .7rem 1rem; background: #e5eeea; }
+    table { border-collapse: collapse; margin: .8rem 0; font-size: .92rem; }
+    th, td { border-bottom: 1px solid #bac7c0; padding: .3rem .8rem .3rem 0; text-align: left; }
+    td.n { text-align: right; font-variant-numeric: tabular-nums; }
+    a { color: #185b50; text-underline-offset: .16em; }
+    a:focus-visible { outline: 2px solid #185b50; outline-offset: 3px; }
+    footer { border-top: 1px solid #bac7c0; margin-top: 2rem; padding-top: .7rem; }
+  </style>
+</head>
+<body>
+  <header><time datetime="2026-12-04">2026 年 12 月 4 日 · 悉尼</time><h1>AI 技术日报</h1></header>
+  <main>
+    <h2>让 agent 做有副作用的事（付款、发信、提交）时，别指望框架的「断点续跑」只执行一次</h2>
+    <p><strong>作者自述的测试。</strong>一个叫 Call4Agents 的小项目做了一组崩溃实验：agent 要调用 <code>pay(amount=10, to="alice")</code>，这个工具需要人工批准；人点了同意，工具往本地一个假账本里写一行，随即用 <code>os._exit</code> 直接杀掉进程，然后按各框架文档里的方法恢复运行，最后数账本有几行。被测的六个框架是 LangGraph、Pydantic AI、OpenAI Agents SDK、Google ADK、Microsoft Agent Framework 和 Claude Agent SDK。12 月 1 日重跑的结果是：按默认方式恢复，<strong>每一次</strong>都付了两笔（每组 10 到 30 次）；不杀进程的对照组都只付一笔。LangGraph 和 Google ADK 在恢复时甚至没有再问一次人。原因是这些框架默认「至少执行一次」：工具已经执行完、进度还没存下时进程就挂了，恢复后会把这一步再跑一遍，而且沿用之前那次批准。</p>
+    <p><strong>可以马上做的：</strong>自己写 agent、给 agent 配付款、发邮件、下单、发帖这类收不回来的工具时，在需求里加上这一段：</p>
+    <blockquote>这个工具有外部副作用。执行前先把「动作 ID + 参数 + 已开始」写进持久记录，完成后写「已完成 + 结果」。恢复运行时如果看到「已开始但没有结果」，不要重做，停下来问我，或者先向对方系统查询这笔是否已经发生。调用外部 API 时带上同一个幂等键。</blockquote>
+    <p>如果对方接口支持幂等键（多数支付接口都支持），这一条最省事。没有幂等键的，就按上面的思路「先记账、再动手、恢复时先核对」，Call4Agents 本身也是这么做的：遇到不确定的情况就抛出 <code>EffectInDoubt</code>，等人或查询结果来决定，不自己猜。</p>
+    <p><strong>本机核对</strong>（只读代码，没有运行）：本项目的心跳 <code>tools/heartbeat.ps1</code> 也是这种写法，先执行一步，成功后才标记完成（第 402–407 行），所以同样是「至少一次」。逐步看副作用：记账导入有去重，发布是覆盖同一个文件，提交只提交仍有改动的文件，重跑都不会出错；唯一会重复的是 Windows 通知，多弹一次无害。所以本项目暂时不用改，以后给心跳加发消息、发帖一类动作时，要按上面的写法来。</p>
+    <p><strong>适用边界：</strong>这份排行榜是 Call4Agents 作者自己维护的，作者本人就是被推荐方案的提供者。测试只在一台 Windows 10 上跑过，用的是假模型、一个工具、一个崩溃点，框架都用默认设置，没有开各家的持久化执行选项；假账本也没有幂等键，作者自己也写明，对方系统认幂等键的话结果会不同。次数是用来证明「会发生」的，不能当失败率。这个仓库只有 5 颗星，自称 1.0 之前的早期版本，本项目没装也没跑，这里只借用它的思路。<a href="https://salahmakboul.github.io/call4agents/leaderboard/">测试说明与逐框架结果</a> · <a href="https://github.com/salahmakboul/call4agents">Call4Agents 仓库</a></p>
+    <p><code>反馈：有用 / 不要 https://salahmakboul.github.io/call4agents/leaderboard/</code></p>
+  </main>
+  <footer>截至悉尼 12 月 4 日 12:35（UTC 12 月 4 日 01:35），采样窗口从 UTC 12 月 1 日 13:38 开始（12 月 3 日的心跳三次采样都失败了，这次一并补上）。十二个来源合并出 400 项候选，经语义粗分取前 12 条。<strong>HF Daily Papers 这次只采到一部分，其中的论文未能核实。</strong>实际打开了 GitHub 仓库、项目主页和 Hacker News 讨论；Reddit 原帖这次直连被拦，三条 Reddit 线索只读到标题和摘要，没能核实原文。没写进正文的几条：OpenAI 开源的 <code>mcpfs</code> 能把 MCP 服务器挂成只读文件夹，工具变成带 <code>--help</code> 的脚本，思路和上期讲的「少往上下文里塞工具定义」相通，但它只支持 Linux，README 自称是「开发演示、不能用于生产」，也没有给出节省 token 的数据，先留档；n8n 的 <code>nod</code> 是在本机跑的 personal agent，自带沙箱和浏览器，每个可能改动东西的动作都要先过规则检查，没覆盖到的等人批准，密码由保险库代填，不交给模型。它的「226 个任务完成 98%、678 次运行 0 次不安全动作」是厂商自测，而且默认会向 n8n 上报使用数据，还是研究预览版，本项目做 personal agent 时可以借鉴它的审批设计，暂不试装；<code>Readback</code> 是用语音听 Claude Code 摘要、口头批准权限的插件，需要 sox 和 whisper，和本项目关系不大。Reddit 上「Claude Code 把 Terser 移植到 Rust，输出逐字节一致」引用的 rust-anything 仓库 README 里根本没提 Terser，未能核实；「Gemini 4 有 33–50% 的日常问题给出过时答案，加 900 token 提示词后从 67% 升到 100%」搜不到原始数据；「按完成任务算成本，便宜模型失败 3 次再交给强模型」打不开原帖，找到的同类文章结论也互相矛盾（有人测出这样交接反而贵了 4 倍），都未能核实。Codex 两个 alpha 版本没有发布说明，不报道。</footer>
+</body>
+</html>

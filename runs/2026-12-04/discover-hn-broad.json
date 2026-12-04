@@ -1,0 +1,435 @@
+{
+  "source": "HN Broad",
+  "since": "2026-12-01T13:38:02.2969540+00:00",
+  "until": "2026-12-04T01:35:46.1490030+00:00",
+  "fetchedUtc": "2026-12-04T01:36:11.0567930+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-04T00:55:48Z",
+      "Title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong [23]",
+      "Url": "https://news.ycombinator.com/item?id=50754860",
+      "Project": "https://drawsolve.com/blog/building-with-ai"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-04T00:46:43Z",
+      "Title": "U.S. Lawmakers Are Poised to Keep Chinese Cars Out Through 2042 [7]",
+      "Url": "https://news.ycombinator.com/item?id=50754773",
+      "Project": "https://www.wsj.com/business/autos/u-s-lawmakers-are-poised-to-keep-chinese-cars-out-through-2042-5afa5046"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-04T00:33:40Z",
+      "Title": "The post-quantum right answers for December 2026 [6]",
+      "Url": "https://news.ycombinator.com/item?id=50754649",
+      "Project": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-04T00:23:05Z",
+      "Title": "Personal Finance in Claude [44]",
+      "Url": "https://news.ycombinator.com/item?id=50754549",
+      "Project": "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T23:49:30Z",
+      "Title": "Why Salesforce stopped reporting AI revenue [7]",
+      "Url": "https://news.ycombinator.com/item?id=50754226",
+      "Project": "https://www.semafor.com/article/12/03/2026/why-salesforce-stopped-reporting-ai-revenue"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T23:44:49Z",
+      "Title": "Nvidia CEO faces ridicule and rebuke from both parties over affair scandal [51]",
+      "Url": "https://news.ycombinator.com/item?id=50754174",
+      "Project": "https://www.reuters.com/world/china/us-senators-grill-nvidia-ceo-jensen-huang-over-china-first-public-hearing-2026-12-03/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T23:41:06Z",
+      "Title": "DoorDash says customer data was accessed in AI-assisted cybersecurity breach [8]",
+      "Url": "https://news.ycombinator.com/item?id=50754137",
+      "Project": "https://www.cbc.ca/news/canada/doordash-cyberattack-personal-info-accessed-9.7447175"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T23:40:03Z",
+      "Title": "The Justice Department Is Helping Patent Owners Dodge Antitrust Scrutiny [8]",
+      "Url": "https://news.ycombinator.com/item?id=50754120",
+      "Project": "https://www.eff.org/deeplinks/2026/12/justice-department-helping-patent-owners-dodge-antitrust-scrutiny"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T23:35:07Z",
+      "Title": "Judge Lays Out Actual Malice Test Perfectly yet Rewrites It to Protect a Lawsuit [5]",
+      "Url": "https://news.ycombinator.com/item?id=50754068",
+      "Project": "https://www.techdirt.com/2026/12/03/judge-lays-out-the-actual-malice-standard-perfectly-then-rewrites-it-to-keep-trumps-nyt-suit-alive/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T23:22:29Z",
+      "Title": "AI is upending everything we knew about data security [6]",
+      "Url": "https://news.ycombinator.com/item?id=50753942",
+      "Project": "https://www.rnz.co.nz/news/world/2995197/don-t-panic-but-this-is-not-a-drill-ai-is-upending-everything-we-knew-about-data-security"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T23:18:39Z",
+      "Title": "The Myth of Jensen Huang Is Unraveling [10]",
+      "Url": "https://news.ycombinator.com/item?id=50753897",
+      "Project": "https://www.theatlantic.com/technology/2026/12/jensen-huang-senate-hearing-nvidia/689656/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T23:09:47Z",
+      "Title": "Jensen Huang’s defiant approach during appearance before Senate committee [75]",
+      "Url": "https://news.ycombinator.com/item?id=50753804",
+      "Project": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+      "Snippet": "https://www.reuters.com/world/china/us-senators-grill-nvidia... https://www.nytimes.com/2026/12/03/business/jensen-huang-sec... , https://archive.ph/6Yopp"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T23:09:43Z",
+      "Title": "Elizabeth Warren: \"Mr. Huang has repeatedly lied to the American people\" [9]",
+      "Url": "https://news.ycombinator.com/item?id=50753801",
+      "Project": "https://twitter.com/matthewstoller/status/2128508381061136467"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T23:09:15Z",
+      "Title": "Memory should be sovereign, and measurable [5]",
+      "Url": "https://news.ycombinator.com/item?id=50753795",
+      "Project": "https://blog.mozilla.org/en/mozilla/ams-card-template/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T23:02:51Z",
+      "Title": "GTA 6 PC port hits a snag after dev admits \"burned\" their company's AI limit [5]",
+      "Url": "https://news.ycombinator.com/item?id=50753736",
+      "Project": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-pc-port-hits-a-snag-after-dev-admits-theyve-burned-their-companys-weekly-ai-limit-your-organization-has-disabled-claude-subscription-access/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T22:52:24Z",
+      "Title": "Ergo (Day 0) on Modelplane: Out of the Box, at InferenceX Speed [6]",
+      "Url": "https://news.ycombinator.com/item?id=50753636",
+      "Project": "https://modelplane.ai/blog/muse-and-ergo-on-spot-b300"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T22:51:39Z",
+      "Title": "Elon Musk Is a Liar [15]",
+      "Url": "https://news.ycombinator.com/item?id=50753620",
+      "Project": "https://twitter.com/TheSysMechanic/status/2128584980670648359"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T22:51:26Z",
+      "Title": "Electric cars outsell petrol cars in the EU [6]",
+      "Url": "https://news.ycombinator.com/item?id=50753615",
+      "Project": "https://www.euronews.com/2026/12/02/fully-electric-cars-outsell-petrol-cars-in-the-eu-which-countries-are-leading-the-shift"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T22:39:05Z",
+      "Title": "The Seattle-based Goodreads engineering team has been laid off [5]",
+      "Url": "https://news.ycombinator.com/item?id=50753497",
+      "Project": "https://goodereader.com/blog/amazon-news/the-entire-seattle-based-goodreads-engineering-team-has-been-laid-off"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T22:23:35Z",
+      "Title": "Tiny Hat puts old PCs back in the game [8]",
+      "Url": "https://news.ycombinator.com/item?id=50753339",
+      "Project": "https://www.theregister.com/os-platforms/2026/12/03/tiny-hat-puts-old-pcs-back-in-the-game/5313940"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T22:22:58Z",
+      "Title": "Video-rate wavefront capture and replay: toward holographic telepresence [11]",
+      "Url": "https://news.ycombinator.com/item?id=50753330",
+      "Project": "https://www.oejournal.org/oea/article/doi/10.29026/oea.2026.260001"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T22:21:11Z",
+      "Title": "Nvidia's Top Lawyer Confirms Trump Put Our National Security for Sale [11]",
+      "Url": "https://news.ycombinator.com/item?id=50753309",
+      "Project": "https://newrepublic.com/post/218557/nvidia-lawyer-confirms-trump-deal-cut-chips-sales"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T22:20:27Z",
+      "Title": "Elon Musk's \"zero deaths\" claim is \"a horrendous lie\"|The Economist [video] [18]",
+      "Url": "https://news.ycombinator.com/item?id=50753299",
+      "Project": "https://www.youtube.com/shorts/olqNrDw587E"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T22:14:36Z",
+      "Title": "US banks are sharing Social Security numbers with advertising giants Reddit, X [12]",
+      "Url": "https://news.ycombinator.com/item?id=50753226",
+      "Project": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T22:08:20Z",
+      "Title": "Mastodon 5.0 Released [13]",
+      "Url": "https://news.ycombinator.com/item?id=50753161",
+      "Project": "https://lwn.net/Articles/1111126/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T21:45:42Z",
+      "Title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer [23]",
+      "Url": "https://news.ycombinator.com/item?id=50752914",
+      "Project": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T21:41:18Z",
+      "Title": "macOS 27.3: New \"Accessibility\" Permission Warning [210]",
+      "Url": "https://news.ycombinator.com/item?id=50752861",
+      "Project": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T21:20:42Z",
+      "Title": "Bhopal Disaster [23]",
+      "Url": "https://news.ycombinator.com/item?id=50752626",
+      "Project": "https://en.wikipedia.org/wiki/Bhopal_disaster"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T21:20:34Z",
+      "Title": "Honeypots that hack the hacking agent back [30]",
+      "Url": "https://news.ycombinator.com/item?id=50752625",
+      "Project": "https://github.com/NebuSec/ArtexPot"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T21:03:03Z",
+      "Title": "China proposes rules to stop people falling in love with humanoid robots [8]",
+      "Url": "https://news.ycombinator.com/item?id=50752450",
+      "Project": "https://www.independent.co.uk/asia/china/china-rules-people-love-humanoid-robots-b3096103.html"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T21:02:34Z",
+      "Title": "He Lost Everything Betting on Sports – Except for VIP Perks at DraftKings [18]",
+      "Url": "https://news.ycombinator.com/item?id=50752440",
+      "Project": "https://www.propublica.org/article/sports-betting-draftkings-fanduel-addiction-profile"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T20:59:44Z",
+      "Title": "Multiple LLM systems exhibit robust semantic collapse [14]",
+      "Url": "https://news.ycombinator.com/item?id=50752399",
+      "Project": "https://www.nature.com/articles/s42256-026-01345-2.epdf?sharing_token=nBFNfCHNvC7ujFXYDMGwX9RgN0jAjWel9jnR3ZoTv0OKzwJk1dWNxGsq65suNfOTSDK1Pf0Z6HfHe05RupAuxvj9TIbcAHkltTpjgp4nqiMMKmJtEQn0PPL3roKgJTHFdwk7Pw1FS_3JvcY017_j5aHtDfsDtfMXT6RdhWoBbuQ%3D"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T20:58:47Z",
+      "Title": "Redmond WA Police secretly implemented AI mass surveillance [222]",
+      "Url": "https://news.ycombinator.com/item?id=50752383",
+      "Project": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T20:52:08Z",
+      "Title": "DoorDash Cybersecurity Incident [6]",
+      "Url": "https://news.ycombinator.com/item?id=50752291",
+      "Project": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T20:34:03Z",
+      "Title": "Ask HN: What are you using for an IDE these days? [6]",
+      "Url": "https://news.ycombinator.com/item?id=50752017",
+      "Project": null,
+      "Snippet": "I've been a happy Cursor user for a while now, though I find the Grok models that it keeps pushing on me to be less helpful. Now that it is rebranded as Grok Build, I suspect things won't get better, and am looking for an alternative. What do you use for code editing with AI assist?"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T20:33:18Z",
+      "Title": "Tesla scraps AI4.5 chip over memory bandwidth issues [11]",
+      "Url": "https://news.ycombinator.com/item?id=50752000",
+      "Project": "https://www.reuters.com/business/autos-transportation/tesla-scraps-ai45-chip-over-memory-bandwidth-issues-information-reports-2026-12-03/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T20:30:54Z",
+      "Title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090 [180]",
+      "Url": "https://news.ycombinator.com/item?id=50751970",
+      "Project": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T20:25:15Z",
+      "Title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp) [10]",
+      "Url": "https://news.ycombinator.com/item?id=50751895",
+      "Project": "https://github.com/veniallc/cell-llm"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T20:15:19Z",
+      "Title": "How to hard-fork to save most funds in a quantum emergency (2024) [127]",
+      "Url": "https://news.ycombinator.com/item?id=50751763",
+      "Project": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T20:14:36Z",
+      "Title": "My Frontier, Not Yours [6]",
+      "Url": "https://news.ycombinator.com/item?id=50751756",
+      "Project": "https://sutro.sh/blog/my-frontier-not-yours"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T20:12:29Z",
+      "Title": "Critical 21-year-old Linux flaw lets hackers bypass firewall rules [91]",
+      "Url": "https://news.ycombinator.com/item?id=50751730",
+      "Project": "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T20:08:57Z",
+      "Title": "Timeline of What Trump administration Officials Knew, and When They Knew It [6]",
+      "Url": "https://news.ycombinator.com/item?id=50751678",
+      "Project": "https://www.justsecurity.org/166538/nvidia-chips-china-what-trump-admin-knew/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T20:03:39Z",
+      "Title": "Open sourcing PG Proxy: How we proxy 4T queries a month [5]",
+      "Url": "https://news.ycombinator.com/item?id=50751586",
+      "Project": "https://www.datadoghq.com/blog/open-source-pg-proxy/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T20:03:34Z",
+      "Title": "Cryptographic Algorithm Plans and Recommendations [25]",
+      "Url": "https://news.ycombinator.com/item?id=50751585",
+      "Project": "https://letsencrypt.org/2026/12/03/crypto-algorithms"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T19:49:33Z",
+      "Title": "Wikimedia Australia's Indigenous and Cultural Intellectual Property initiative [29]",
+      "Url": "https://news.ycombinator.com/item?id=50751410",
+      "Project": "https://en.wikipedia.org/wiki/Wikipedia:Village_pump_(WMF)#Serious_concerns_about_Wikimedia_Australia%27s_Indigenous_and_Cultural_Intellectual_Property_initiative"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T19:47:26Z",
+      "Title": "Kioxia, Nvidia Begin 1.1 PB SSD-Based GPU Memory Expansion to Fix HBM Capacity [6]",
+      "Url": "https://news.ycombinator.com/item?id=50751386",
+      "Project": "https://www.trendforce.com/news/2026/11/27/news-kioxia-nvidia-begin-1-1-pb-ssd-based-gpu-memory-expansion-tests-to-address-hbm-capacity-limits/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T19:43:11Z",
+      "Title": "DeepSeek sets limits on open-source models as global AI safety fears mount [6]",
+      "Url": "https://news.ycombinator.com/item?id=50751347",
+      "Project": "https://www.reuters.com/legal/litigation/chinas-deepseek-sets-limits-open-source-models-global-ai-safety-fears-mount-2026-12-03/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T19:38:36Z",
+      "Title": "Cú Chulainn [5]",
+      "Url": "https://news.ycombinator.com/item?id=50751291",
+      "Project": "https://en.wikipedia.org/wiki/C%C3%BA_Chulainn"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T19:37:01Z",
+      "Title": "Shimano Chairman and CEO Yozo Shimano Has Died [11]",
+      "Url": "https://news.ycombinator.com/item?id=50751276",
+      "Project": "https://velo.outsideonline.com/news/shimano-chairman-and-ceo-yozo-shimano-has-died/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T19:25:11Z",
+      "Title": "7-OH-mitragynine: the \"gas station heroin\" [20]",
+      "Url": "https://news.ycombinator.com/item?id=50751091",
+      "Project": "https://psychotechnology.substack.com/p/7-oh-mitragynine-the-gas-station"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T19:24:34Z",
+      "Title": "NixOS 26.11 [371]",
+      "Url": "https://news.ycombinator.com/item?id=50751083",
+      "Project": "https://nixos.org/blog/announcements/2026/nixos-2611/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T19:18:30Z",
+      "Title": "How to Quit Your Job [7]",
+      "Url": "https://news.ycombinator.com/item?id=50750982",
+      "Project": "https://twitter.com/spakhm/status/2128550337388872098"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T19:04:32Z",
+      "Title": "Trump Crashes Out over Nvidia CEO Jensen Huang's Disastrous Hearing [12]",
+      "Url": "https://news.ycombinator.com/item?id=50750782",
+      "Project": "https://newrepublic.com/post/218573/donald-trump-nvidia-ceo-jensen-huang-disastrous-hearing"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T18:54:06Z",
+      "Title": "Huang says he had security clearance but did not report his affair [89]",
+      "Url": "https://news.ycombinator.com/item?id=50750642",
+      "Project": "https://www.nytimes.com/2026/12/03/business/jensen-huang-security-clearance-testimony.html",
+      "Snippet": "https://archive.ph/6Yopp"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T18:50:51Z",
+      "Title": "Frontier AI has found a classical attack on elliptic curve discrete log [19]",
+      "Url": "https://news.ycombinator.com/item?id=50750600",
+      "Project": "https://twitter.com/drakefjustin/status/2128545577956782355"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T18:45:16Z",
+      "Title": "I'm not convinced by Rust in 2026 [5]",
+      "Url": "https://news.ycombinator.com/item?id=50750523",
+      "Project": "https://blog.arkency.com/im-not-convinced-by-rust-in-2026/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T18:38:53Z",
+      "Title": "Huang concedes computers with Nvidia chips smuggled into China [8]",
+      "Url": "https://news.ycombinator.com/item?id=50750434",
+      "Project": "https://www.rte.ie/news/us/2026/1203/1601519-nvidia-congress/"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T18:30:20Z",
+      "Title": "Flux 3.1 Image [98]",
+      "Url": "https://news.ycombinator.com/item?id=50750293",
+      "Project": "https://bfl.ai/blog/flux-3-1"
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T18:29:15Z",
+      "Title": "Ask HN: Why Aren't You Vibecoding? [6]",
+      "Url": "https://news.ycombinator.com/item?id=50750281",
+      "Project": null,
+      "Snippet": "I promise this is a genuine question and not some autistic attempt at asserting technical superiority. Many engineers have been purely vibecoding for years at this point. If you still read or write code manually, I'm genuinely curious why? Is it because your software is too complex? corporate rules?..."
+    },
+    {
+      "Source": "HN Broad",
+      "TimeUtc": "2026-12-03T18:29:02Z",
+      "Title": "Post-quantum key exchange in Tailscale v1.106 [300]",
+      "Url": "https://news.ycombinator.com/item?id=50750276",
+      "Project": "https://tailscale.com/blog/pqc-key-exchange"
+    }
+  ]
+}

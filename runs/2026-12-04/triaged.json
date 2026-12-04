@@ -1,0 +1,309 @@
+{
+  "triagedUtc": "2026-12-04T01:57:26.9208080+00:00",
+  "mergedUtc": "2026-12-04T01:42:01.0046260+00:00",
+  "mode": "llm+rule",
+  "agent": "agy",
+  "inputCount": 400,
+  "validCount": 277,
+  "top": [
+    {
+      "Id": "T035",
+      "Track": "official",
+      "TriageScore": 5,
+      "Why": "OpenAI open-sources mcpfs to mount MCP servers as a read-only filesystem.",
+      "Entities": [
+        "OpenAI",
+        "mcpfs",
+        "MCP"
+      ],
+      "Key": "gh:openai/mcpfs",
+      "TimeUtc": "2026-12-03T15:18:21Z",
+      "Title": "OpenAI open-sources mcpfs, which mounts MCP servers as a read-only filesystem [3]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50747050",
+      "Project": "https://github.com/openai/mcpfs",
+      "Sources": [
+        "HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T039",
+      "Track": "experience",
+      "TriageScore": 5,
+      "Why": "Empirical crash-recovery test across 6 agent frameworks exposing double-payment bugs.",
+      "Entities": [],
+      "Key": "salahmakboul.github.io/call4agents/leaderboard",
+      "TimeUtc": "2026-12-04T00:19:45Z",
+      "Title": "Show HN: We crashed agents on 6 frameworks after an approval. All paid twice",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50754521",
+      "Project": "https://salahmakboul.github.io/call4agents/leaderboard/",
+      "Sources": [
+        "Show HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T167",
+      "Track": "tool",
+      "TriageScore": 5,
+      "Why": "Open-source local personal agent with computer use and approval flow by n8n.",
+      "Entities": [
+        "nod",
+        "n8n"
+      ],
+      "Key": "gh:n8n-io/nod",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "n8n-io/nod: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. [+2652 stars this week]",
+      "Snippet": "",
+      "Url": "https://github.com/n8n-io/nod",
+      "Project": "https://github.com/n8n-io/nod",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T079",
+      "Track": "research",
+      "TriageScore": 4,
+      "Why": "Paper on pretraining data filtering for tamper-resistant open-weight LLM safeguards.",
+      "Entities": [],
+      "Key": "deepignorance.ai",
+      "TimeUtc": "2026-12-03T21:59:14Z",
+      "Title": "[2508.06601] Deep Ignorance: Filtering Pretraining Data Builds Tamper-Resistant Safeguards into Open-Weight LLMs [r/LocalLLaMA 10]",
+      "Snippet": "Given that labs are increasingly stripping out “undesirable” data from their pretraining corpora, this paper seems relevant in demonstrating how challenging it is to put that data back in through regular finetuning.",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yc6pgs/",
+      "Project": "https://deepignorance.ai/",
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T274",
+      "Track": "official",
+      "TriageScore": 4,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh-rel:openai/codex@rust-v0.175.0-alpha.26",
+      "TimeUtc": "2026-12-03T21:06:49Z",
+      "Title": "[OpenAI Codex Releases] 0.175.0-alpha.26",
+      "Snippet": "Release 0.175.0-alpha.26",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.26",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.26",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": true,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T060",
+      "Track": "experience",
+      "TriageScore": 5,
+      "Why": "Detailed Claude Code Rust port case study with 2.6x-4x speedup, verification tactics, and 3 mistakes.",
+      "Entities": [
+        "Claude Code",
+        "Terser"
+      ],
+      "Key": "reddit:1yc7ayv",
+      "TimeUtc": "2026-12-03T22:24:31Z",
+      "Title": "Claude Code ported Terser (the JS minifier) to Rust: byte-identical output, 2.6x to 4x faster. Here's what made it trustworthy, and the 3 mistakes it made anyway [r/ClaudeAI 2]",
+      "Snippet": "Repo: [https://github.com/erkamyaman/rust-anything](https://github.com/erkamyaman/rust-anything) Claude Code ported Terser 5.51.4 to Rust, module by module: parser, printer, scope, mangler, compressor, source maps, CLI. The GIF is a real run on my M4 (best of 5, -c -m): moment 4.0x, lodash 3.6x, d3 2.6x faster than Node, and the output is identical byte for byte. Terser's own t...",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1yc7ayv/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 1
+    },
+    {
+      "Id": "T162",
+      "Track": "tool",
+      "TriageScore": 4,
+      "Why": "Open-source honeypot designed to counter-exploit autonomous hacking agents.",
+      "Entities": [
+        "ArtexPot"
+      ],
+      "Key": "gh:nebusec/artexpot",
+      "TimeUtc": "2026-12-04T01:35:46Z",
+      "Title": "NebuSec/ArtexPot: Honeypots that hack the hacking agent back [Trendshift #16]",
+      "Snippet": "",
+      "Url": "https://trendshift.io/repositories/390560",
+      "Project": "https://github.com/NebuSec/ArtexPot",
+      "Sources": [
+        "HN Broad",
+        "Trendshift"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T256",
+      "Track": "official",
+      "TriageScore": 4,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh-rel:openai/codex@rust-v0.175.0-alpha.23",
+      "TimeUtc": "2026-12-03T15:57:40Z",
+      "Title": "[OpenAI Codex Releases] 0.175.0-alpha.23",
+      "Snippet": "Release 0.175.0-alpha.23",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.23",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.175.0-alpha.23",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": true,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T360",
+      "Track": "experience",
+      "TriageScore": 5,
+      "Why": "Empirical measurement of Gemini 4 staleness with a 900-token fix (67% to 100%).",
+      "Entities": [
+        "Gemini 4"
+      ],
+      "Key": "reddit:1ybryat",
+      "TimeUtc": "2026-12-03T11:38:30Z",
+      "Title": "Gemini 4 silently gives outdated answers on 33-50% of daily tasks even WITH web search (92% offline). Here is the 900-token fix (67% -> 100%) [r/GoogleGeminiAI 4]",
+      "Snippet": "",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1ybryat/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 1
+    },
+    {
+      "Id": "T275",
+      "Track": "tool",
+      "TriageScore": 4,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh:badedokun/readback",
+      "TimeUtc": "2026-12-04T00:45:44Z",
+      "Title": "Show HN: Readback – hear Claude Code and approve its prompts by voice",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50754759",
+      "Project": "https://github.com/badedokun/readback",
+      "Sources": [
+        "Show HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T217",
+      "Track": "official",
+      "TriageScore": 4,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh-rel:earendil-works/pi@v1.8.0",
+      "TimeUtc": "2026-12-03T12:41:14Z",
+      "Title": "[Pi Coding Agent Releases] v1.8.0",
+      "Snippet": "New Features MCP 2026-07-28 : Pi speaks the stateless MCP revision with servers that reject initialize , or with any server when \"protocol\": \"2026-07-28\" is set. mcp.json schema : Add \"$schema\": \"https://pi.dev/schemas/mcp.schema.json\" to mcp.json for editor validation and completion. Unloaded llama.cpp models in /model : When the router autoloads ...",
+      "Url": "https://github.com/earendil-works/pi/releases/tag/v1.8.0",
+      "Project": "https://github.com/earendil-works/pi/releases/tag/v1.8.0",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": true,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T148",
+      "Track": "experience",
+      "TriageScore": 5,
+      "Why": "Rigorous empirical measurement of cost per completed coding task.",
+      "Entities": [
+        "Claude Sonnet"
+      ],
+      "Key": "reddit:1ybhmvf",
+      "TimeUtc": "2026-12-03T02:00:55Z",
+      "Title": "I measured cost per finished coding task instead of per token. Cheap models still won, but not the way I expected [r/ChatGPTCoding 5]",
+      "Snippet": "I ran 4 real tasks on a small Node app (a bug fix, input validation, duration parsing, a dark mode toggle). Each one is checked by hidden tests, so \"done\" means the tests pass, not \"the model said it's done.\" Two setups: * Claude Sonnet on every step * A cheap coding model on every step, handing off to a strong model only after 3 failed attempts Results: * Bug fix: $0.104 vs $0...",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1ybhmvf/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 2
+    }
+  ],
+  "crossSourceEntities": [
+    {
+      "entity": "claude code",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "reddit",
+        "trendshift",
+        "v2ex"
+      ],
+      "platformCount": 6
+    },
+    {
+      "entity": "codex",
+      "platforms": [
+        "reddit",
+        "trendshift",
+        "v2ex"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "mcp",
+      "platforms": [
+        "hn",
+        "reddit",
+        "youtube"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "openai",
+      "platforms": [
+        "feeds",
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "artexpot",
+      "platforms": [
+        "hn",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "claude",
+      "platforms": [
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "minimax m4",
+      "platforms": [
+        "reddit",
+        "trendshift"
+      ],
+      "platformCount": 2
+    }
+  ],
+  "suspiciousInstructions": []
+}

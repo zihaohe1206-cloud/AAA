@@ -1,0 +1,363 @@
+{
+  "source": "V2EX",
+  "since": "2026-12-01T13:38:02.2969540+00:00",
+  "until": "2026-12-04T01:35:46.1490030+00:00",
+  "fetchedUtc": "2026-12-04T01:35:59.6284470+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T01:34:21Z",
+      "Title": "京东上有两个拍拍二手，都是自营，靠谱吗？",
+      "Url": "https://www.v2ex.com/t/1262058",
+      "Project": null,
+      "Snippet": "如题 一个叫 拍拍二手 Apple 产品自营旗舰店 一个叫 拍拍二手自营旗舰店，带有黄色标识拍拍二手四个字 后者范围更大一点，啥都卖。前者只有部分苹果产品，但是店铺内部分手机的标识是第二家的。后者的防拆标签是贴在充电口上的，这就意味着你想要连接爱思必须破坏标签，破坏了就不能 7 天无理由退货了。 目前就了解到这么多，主要是我的国补今年已经用过了，想买个 iPhone Air。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T01:33:49Z",
+      "Title": "有用佳明的朋友吗？分享个辅助工具",
+      "Url": "https://www.v2ex.com/t/1262057",
+      "Project": null,
+      "Snippet": "## workbuddy 佳明连接器 两个月前，突发奇想，workbuddy 可不可以把佳明数据捞出来，做个每日的状态分析和提醒。 以搜发现果然已经有人搞过了，workbuddy 上有佳明的连接器。 最近分享给了用佳明的跑友，几个跑友竟然之前都不知道，所以分享给大家，大家也可以看看自己的 举一反三，大家可以看看自己华为，苹果等手表有没有相同的功能： 有现成的，大家不用自己弄： 下面这是 workbuddy 自己生成的提示词：然后每天定时任务运行，然后可以发送到飞书 ``` 用 garmin-connect 的 MCP 工具，生成用户今天的身体与训练状态日报。 背景：用户每天 10:00 由手机..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T01:28:27Z",
+      "Title": "我发现一个可以和同事一起钓鱼的休闲小游戏",
+      "Url": "https://www.v2ex.com/t/1262055",
+      "Project": null,
+      "Snippet": "最近发现一个挺有意思的网页小游戏，叫云涧垂钓。 网址是：[fish.dagunr.com](https://fish.dagunr.com) 一开始看到这个名字，我还以为就是那种很普通的单机小游戏，打开之后发现，它居然支持实时联机。 这就有点意思了。 ![云涧垂钓 - 多人在线钓鱼场景](https://yunjiang-fishing-img.app.workbuddy.host/scene-1.jpg?sharecode=UTGL7O5NA4) 平时上班，工作间隙总想找点事情放松一下。刷短视频吧，一不小心就刷过头了；玩大型游戏吧，又不太适合办公室的环境。 这种打开网页就能玩的小游戏，反而挺..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T01:25:25Z",
+      "Title": "开个贴，收集下 MiniMax M4 的真实反馈",
+      "Url": "https://www.v2ex.com/t/1262054",
+      "Project": null,
+      "Snippet": "有人真实使用过了么？前端方便真的提升很大？是否已经达到国模 sota 水平？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T01:23:14Z",
+      "Title": "[求职] 求职看看！",
+      "Url": "https://www.v2ex.com/t/1262052",
+      "Project": null,
+      "Snippet": "2.7k+star（oh-my-ppt）作者： https://github.com/arcsin1/oh-my-ppt 10 年+ AI 全栈技术经验，正在寻找工作机会。做这个产品更多是出于热爱，但生活也要继续。 也有 API 网关整个技术也是我写的，后续也开源掉（非我运营）：https://www.toumingren.xyz 有工作介绍，或者有意跟我聊！ v：emlqaWFuNzk4MDg2（加我请备注，谢谢！） email： enkxOTkzMTEyOUBnbWFpbC5jb20="
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T01:20:50Z",
+      "Title": "反击技术领主的第一步",
+      "Url": "https://www.v2ex.com/t/1262051",
+      "Project": null,
+      "Snippet": "希望一步步颠覆字节帝国这样的科技巨头 https://github.com/twinsant/aiat"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T01:17:45Z",
+      "Title": "碳和氖编程哪个强？",
+      "Url": "https://www.v2ex.com/t/1262049",
+      "Project": null,
+      "Snippet": "一直在用 Carbon high 写代码 但是好几个朋友都说 Neon 才是旗舰 哈基米这名字起的我是真的不会了。 兄弟们觉的这俩哪个写代码是大哥"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T01:15:07Z",
+      "Title": "剪贴板、截图标注、长截图、自动运镜录屏，我全塞进一个不到 3MB 的免费开源软件里",
+      "Url": "https://www.v2ex.com/t/1262048",
+      "Project": null,
+      "Snippet": "大家印象里的剪贴板工具，大多是一张白底黑字的系统列表。但每天要呼出来几十次的小家伙，也可以飘在桌面上，长成下面这样。 ![流光玻璃主题下的晾衣架剪贴板与自定义面板背景图](https://img.akang.store/nezus/a41666a0-4588-493a-9ce5-3d34fcf5dd3f/notes/20261203_c273038458ad_glass-clothesline-hero-zh.png \"这样\") ![二次元背景图晾衣架](https://img.akang.store/nezus/a41666a0-4588-493a-9ce5-3d34fcf5dd3f/not..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T01:14:38Z",
+      "Title": "Minimax M4 发布了，MiniMax Code 没有 Linux 客户端，基于官方 Windows 安装包重打包了一个",
+      "Url": "https://www.v2ex.com/t/1262047",
+      "Project": null,
+      "Snippet": "> 桌面端只提供 macOS 和 Windows，我这个 Linux 用户体验不到。于是就基于官方 Windows 安装包重打包，做了一个能在 Linux 上运行的版本。 下载仓库：https://cnb.cool/yanzhiming/minimax-code-linux 加了点儿： - 支持国际版和国内版客户端身份切换 - 终端从 Canvas 换成 DOM 渲染 - 托盘支持 问题和限制： - 只在 Fedora 45 / Wayland 上验证过，其它发行版没测 - GNOME 默认不显示托盘图标，需要装 AppIndicator 扩展，这是桌面环境的限制 - 应用内自动更新和部分功能..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T01:14:07Z",
+      "Title": "自行车被汽车撞了一下，看不太出异常，怎么定损？",
+      "Url": "https://www.v2ex.com/t/1262046",
+      "Project": null,
+      "Snippet": "交警事故单已出，对方全责，车子是铝架，十年前大概 3000 买的，几个月前花了小 2000 改装过。 联络了一家单车店，也不知道注意什么"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T01:13:17Z",
+      "Title": "已经没人关心雾霾了？",
+      "Url": "https://www.v2ex.com/t/1262045",
+      "Project": null,
+      "Snippet": "全国好多地方都是重度污染，早上还看到很多人跑步打篮球……"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T01:08:58Z",
+      "Title": "做了一个类数独的小游戏，星星别挨着，希望大佬们体验一下给点建议",
+      "Url": "https://www.v2ex.com/t/1262044",
+      "Project": null,
+      "Snippet": "https://i.imgur.com/8adtjC7.png https://i.imgur.com/wUZs2jf.jpeg"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T01:02:08Z",
+      "Title": "-1paper 手写笔记应用",
+      "Url": "https://www.v2ex.com/t/1262043",
+      "Project": null,
+      "Snippet": "欢迎体验下，在线应用（纯静态站无数据隐私问题）：https://fqmoon.github.io/n1paper/ 市面上的手写笔记应用太无聊了，做了个不一样的，可以有动画的的手写笔记应用。支持 PC，平板，手机，就是对 z 设备和浏览器要求比较 h 高，要支持 WebGPU 和有一定的 GPU 性能才行… 类似 shadertoy ，支持自定义 shader 实现不同的效果。不只是笔刷，还可以 x 写全局效果，提供一个 API 文档，xg 让 agentv 编写 shadery 就行。 利用下班的空余时间做做，本来原计划 3 个月，结果做了快一年🙃🙃🙃"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T00:57:10Z",
+      "Title": "FloPiP: 一个前天立项, 昨天调整, 今天开源的 Mac 端窗口画中画工具, 工具不重要, 重要的是过程中的思考.",
+      "Url": "https://www.v2ex.com/t/1262042",
+      "Project": null,
+      "Snippet": "> 整个项目全是 AI 梭哈, 我只提供一些思路以及做了一些 Ui 调整 * 前情提要: [今天在分享创造里面看到了一个非常有创意的 APP: iFloat, 然后将这个创意告诉了 AI, 最后让我陷入了一次内耗](https://edge.v2ex.com/t/1261408) * 另外一个更早的类似产品: [开发了 mac 上保护宝贵注意力的窗口画中画工具-PipNow，功能齐全，交互非常丝滑](https://edge.v2ex.com/t/1249988) ----- ## FloPiP GitHub 仓库地址: [https://github.com/HelloWorldImJoe/..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T00:51:22Z",
+      "Title": "画一条鱼",
+      "Url": "https://www.v2ex.com/t/1262041",
+      "Project": null,
+      "Snippet": "https://drawafish.online"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T00:48:05Z",
+      "Title": "记一件路上看见的小事",
+      "Url": "https://www.v2ex.com/t/1262039",
+      "Project": null,
+      "Snippet": "上班路上骑着我的电马儿，走的辅道。 一辆理想在我前面，准备在下个路口右转，一个电动车以比较快的速度突然从它右侧超过去到前面越过停止线的位置等红绿灯。把理想别了一下。 然后，理想的骚操作来了，它其实右侧的空位足够它右转，但是我看到它偏偏前轮左打，怼到那个电动车后面，按喇叭，按了几次，然后那个电动车往前挪了几步，理想才右转走了。 电动车应该也知道理想是故意的，朝理想走的方向指了指，然后摇摇头。 之前总在网上看到理想车主霸占两个车位啥的，现实中到没见过，反而我实际遇到的特斯拉是真的有很多乱开车。变道不打灯，随意加塞等等。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T00:42:01Z",
+      "Title": "《Airspace Monitor》 花 2 个月手搓的业余空管台，让你边看飞机边练习英语听力",
+      "Url": "https://www.v2ex.com/t/1262038",
+      "Project": null,
+      "Snippet": "![Airspace Monitor - 花 2 个月手搓的业余空管台](https://elfradio.net/images/airspace-monitor/cover-v2.jpg) 这是一个从 ATC Audio 航空频道接收上无限挖坑膨胀出来的怪物项目。我最开始的计划是通过 STT 音频大模型转录 ATC 音频为文字，练习自己的航空英语。但随后不断加上音频降噪、STT 模型训练、ADS-B 信号接收解码、无线电信号在网页上的可视化显示、部署到 Cloudflare Worker、大变焦云台摄像机接入、云台跟踪算法设计和优化、YouTube 直播推流、Instagram / TikT..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T00:33:54Z",
+      "Title": "香港全境像素志 v2：104 亿像素全港沙盘重绘，新增 81 条 3D 实景登山径与楼高遮挡",
+      "Url": "https://www.v2ex.com/t/1262037",
+      "Project": null,
+      "Snippet": "上次发了 v1 的分享帖（ https://www.v2ex.com/t/1260103 ），收到不少 V 友的建议，这两天把整个项目做了一次大重构，正式发布 **v2**！ 在线体验： https://hk.427795.xyz （截图预览也可以看刚发的推文： https://x.com/GarryLing1/status/2128490406811971946 ） ### v2 主要更新内容 1. **全港 4,211 块瓦片彻底重绘（Style-A v2）** - 全图分辨率 **137,216 × 75,776**（104 亿像素），基于香港地政总署（LandsD）3D 模型 + 自训..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-04T00:26:12Z",
+      "Title": "思考了很久，QuireKit 还是支持了 20 年前的 .doc，浏览器/Node 通用，MIT 开源",
+      "Url": "https://www.v2ex.com/t/1262036",
+      "Project": null,
+      "Snippet": "刚开始做 QuireKit Classic 编辑器时，我其实没打算支持 `.doc`。那是 Word 97–2003 年代的二进制格式，离现在已经 20 多年了，新软件默认导出的早就都是 `.docx`。 但其实真正对接业务可能绕不开这种老格式。不少企业内部系统、政企表单和老软件至今还在导出 `.doc`，运转多年的公司手里也沉淀着大量历史文件，WPS 和 Office 至今也都留着对 `.doc` 的支持。而且 Classic Editor 要走向企业，这一步也是必要的：其他格式我可以接受不兼容旧版本，但 Word 格式是重中之重，企业可以不用，但我们不能没有兜底。我们的目标不求把严重损坏的..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T23:11:33Z",
+      "Title": "做了一个带「数学自动对账验算」的 PDF 银行账单转 Excel 小工具（LedgerProof），欢迎体验拍砖",
+      "Url": "https://www.v2ex.com/t/1262035",
+      "Project": null,
+      "Snippet": "平时帮做海外独立开发/自由职业或跨境电商的朋友整理银行流水 PDF 时，发现市面上绝大多数通用 PDF 转 Excel 或 AI OCR 工具都有个很致命的问题： 哪怕识别准确率高达 99.2%，一份 5 页的账单里还是可能悄悄出现一两笔数字识别错误（比如把 $382.50 识别成 $340.00），肉眼扫一遍根本看不出来，只能等到月底对账时发现莫名其妙差了 $42.50，再一行行拿着计算器重算。 所以顺手用 Next.js + 纯 JS PDF 解析写了个小工具 **LedgerProof**： https://statement.linrol.eu.org 核心思路其实很朴素，在提取流水之..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T21:00:24Z",
+      "Title": "Claude CVP + Mythos 5.2 / 5.1 Ultra",
+      "Url": "https://www.v2ex.com/t/1262033",
+      "Project": null,
+      "Snippet": "Claude CVP + Mythos 5.1 / 5.2 + Ultra 提供包含 Mythos 5.1 和 5.2 的 Claude CVP 访问权限，外加有效的 Ultra 订阅。 您将获得： — CVP 控制面板访问权限 — Mythos 5.1 和 5.2 — 均可正常使用 — Ultra 套餐 t.me/andeliexin"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T18:52:45Z",
+      "Title": "终于把 rustcal 日程管理工具的 安卓版搞定了！ 欢迎使用体验",
+      "Url": "https://www.v2ex.com/t/1262032",
+      "Project": null,
+      "Snippet": "https://github.com/maichaide/rustcal-android 导入导出 ics 日历格式 导入导出 json 格式 支持与 CalDAV \\ WebDAV 同步 按年、月、周、日视图查看日程，并搜索关键字即时过滤所有日程"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T18:38:46Z",
+      "Title": "2020 年没有实现的 Android 开发梦想，几年后我用 AI 实现了，而且没用 Android Studio",
+      "Url": "https://www.v2ex.com/t/1262031",
+      "Project": null,
+      "Snippet": "以前一直被一些臃肿的 APK 折磨，明明很简单的功能，但是体积和内存占用好大。 我一直有个想法：等哪天有空了，自己用 Android Studio 写一个原生 APK。 其实我在 2020 年初就尝试过学习 Android 开发。 当时还是去 B 站找教程，从 Java、XML 开始学。结果发现很多课程的 Android Studio 版本和自己安装的版本不一样，基本都是几年前的课程偷跑上来的，导致视频里面的东西在我这里怎么找都找不到。 还有 Gradle 和 SDK，下载起来也特别慢，光是配置环境就能把人折磨死，后来就慢慢放弃了。 前阵子我还在古法编程，Copilot 基本就是帮忙补全一下代..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T17:44:18Z",
+      "Title": "Antigravity 现在已经全面支持香港地区了，有港卡和香港手机号的老哥可以单独注册一个号开冲了！",
+      "Url": "https://www.v2ex.com/t/1262030",
+      "Project": null,
+      "Snippet": "https://antigravity.google/docs/faq?hl=zh-cn#what-is-google-antigravitys-geographical-availability 谷歌是支持一个人持有多个谷歌账户的。 找一个 esim 手机，就可以直接去办理 3hk 的 esim 套餐。 港卡只要落地香港，就可以办理 zabank 和几个在线银行。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T17:29:47Z",
+      "Title": "做了一个 AI 游戏导航站，欢迎大家提交自己的游戏",
+      "Url": "https://www.v2ex.com/t/1262028",
+      "Project": null,
+      "Snippet": "最近发现用 AI 开发游戏的人越来越多，感觉明年可能会出现一波独立游戏爆发潮。 于是做了一个游戏导航站 Vibe Game List，主要收录 AI 开发的游戏和一些有趣的独立游戏，也希望帮助个人开发者获得更多曝光。 网站：https://vibegamelist.com/ 目前支持免费提交游戏，有自己作品的朋友欢迎来提交。 网站刚上线，还有很多地方需要完善，欢迎大家体验、提建议。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T16:49:54Z",
+      "Title": "[远程] UE 科技 诚聘 区块链交易所后端开发工程师 20k-50k RMB/月",
+      "Url": "https://www.v2ex.com/t/1262025",
+      "Project": null,
+      "Snippet": "## 薪资福利待遇 - 月薪：20k - 50k RMB / 月（可按 USDT / USD 等值结算，视经验与能力面议） - 弹性远程办公，绩效奖金，核心技术成长空间 ## 地点与工作性质 - 工作地点：全远程办公（Remote），全职 ## 岗位要求、职责 ### 岗位职责 1. 负责区块链交易所核心后端服务设计与开发（账户账务、资产清结算、充提币/链上对账、订单与行情网关等模块）； 2. 优化高并发低延迟交易链路，保障核心资金与交易系统的稳定性、一致性与安全性； 3. 参与系统架构演进、风控告警及日常性能调优。 ### 岗位要求 1. 3 年及以上后端开发经验，熟练掌握 Go / Jav..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T16:48:09Z",
+      "Title": "被阿里云封了，不光是封实例，账号也永封",
+      "Url": "https://www.v2ex.com/t/1262024",
+      "Project": null,
+      "Snippet": "下午收到两封邮件，中间间隔 5 分钟，第一次轻量云被拖沙箱了，第二次阿里云控制台直接报 403，刷新后被强制退出，不能登录了。 https://i.imgur.com/sFrUL94.png https://i.imgur.com/s1ZjnDH.png 只能打阿里云的客服，处理的很快，就是跟没处理一样。 说问了安全团队那边，因为涉及“翻墙”被判最高处罚（邮件写的发布传播违禁器具软件类违法违规内容），不予解禁，且**没有任何其他方案**。同实名下的所有账号都封禁且不允许新注册。这个理由给我听乐了，我阿里云只有一台国内的轻量+ESA，先抛开国内服务器能不能用来翻不谈，阿里云国际出口烂成什么样子，..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T16:28:36Z",
+      "Title": "在家配置一个流畅运行大模型的机器多少钱?可以编程可以制作短剧",
+      "Url": "https://www.v2ex.com/t/1262023",
+      "Project": null,
+      "Snippet": "有什么硬件方案吗/?"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T16:06:13Z",
+      "Title": "一个人做了半年的美股卖 put 筛选工具 PutFinder，今天上了 Product Hunt，求拍砖",
+      "Url": "https://www.v2ex.com/t/1262021",
+      "Project": null,
+      "Snippet": "大家好，我是 Jeffery。之前在北美做了 12 年技术（Goldman Sachs、Amazon/AWS、OKX），去年离职，今年 6 月开始一个人做这个产品，基本每天都在发版。 起因是我自己一直在卖现金担保 put（cash-secured put）。一只股票有几百个 put 合约，要在权利金、delta、安全垫、流动性、财报日、年化收益之间来回比，最后往往就是按年化排个序，结果承担了自己没算进去的风险。 PutFinder 做三件事： - 每天开盘后扫描一批流动性好的美股的 put 链，先过滤掉流动性和财报检查不合格的合约，再排名，每个排名旁边都列出权利金、盈亏平衡价、安全垫、delt..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T15:32:20Z",
+      "Title": "[Qoder] 意外地发现 Qoder 比 Codex 好用是怎么回事,错觉吗？",
+      "Url": "https://www.v2ex.com/t/1262019",
+      "Project": null,
+      "Snippet": "### 背景 1. 公司里用的是 Qoder + qwen3.8Max 2. 家里用的是 Codex + 6.1 Sol ### 任务 安装仓耳今楷字体到本地 Qoder: 没有问我安装哪一款，但是它说安装了官方推荐的 02 款，最常被当正文阅读的字体，然后告诉我还有 01/03/04/05 Codex：没有问我安装哪一款，直接就安装了 01 就结束了"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T15:28:46Z",
+      "Title": "Flow AI Video：在线的 flow ai 视频生成器，把文字或照片生成带声音的 AI 视频",
+      "Url": "https://www.v2ex.com/t/1262017",
+      "Project": null,
+      "Snippet": "我最近做了个 [Flow AI Video](https://flowaivideo.me)，起因是自己想试不同的 AI 视频模型时，总得在几个平台之间切换。现在把它做成了一个网页：输入一段描述，或者上传一张照片，选好模型和参数就能生成视频。发到「推广」节点，想听听大家的使用感受。 ## Flow AI Video 简介 [flow ai video generator](https://flowaivideo.me) 支持文生视频和图生视频，目前接入了 Veo 3.1、Gemini Omni Flash、Seedance 和 Kling 等模型。生成后可以下载 MP4；如果想先确定画面，也可..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T15:10:10Z",
+      "Title": "游戏策划",
+      "Url": "https://www.v2ex.com/t/1262016",
+      "Project": null,
+      "Snippet": "薪资范围：15~25K 岗位职责 核心玩法设计：负责 AI 互动游戏的核心玩法和系统设计，包括角色关系推进、好感度和情感状态、剧情分支与结局等，打造有沉浸感、可重复游玩的互动体验。 人机交互设计：设计玩家和 AI 角色之间的交互方式，比如自由对话、选项引导、语音互动、视频场景等，平衡自由度和剧情可控性，让 AI 的反馈自然、及时、有情绪张力。 AI 角色与剧情设计：制定角色人设、性格逻辑、说话风格和行为边界；设计章节剧情结构、关键事件和触发条件，确保 AI 在自由交互中始终保持人设一致、剧情不跑偏。 Prompt 与 AI 行为规则：将策划设定转化为 Prompt、状态规则和记忆机制，与算法团..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T14:55:23Z",
+      "Title": "Something Happened",
+      "Url": "https://www.v2ex.com/t/1262015",
+      "Project": null,
+      "Snippet": "亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文关于向后量子密码学过渡的联合声明： 我们坚决支持美国政府发布的指导意见，敦促各组织采用美国国家标准与技术研究院（NIST）后量子密码学（PQC）标准中的算法，并尽快加快迁移。我们正努力支持各组织和政府在整个互联网上实施这一转变。 怀疑前沿模型发现了针对整数分解或离散对数问题的更高效经典算法，尚未得到证实。 比特币大跌中。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T14:43:28Z",
+      "Title": "看到很多人反应 Agy pro 消耗快，大概是 Claude code pro 的一半，比 codex 多一些",
+      "Url": "https://www.v2ex.com/t/1262014",
+      "Project": null,
+      "Snippet": "想听听大家的体感，有使用其中两款 pro 或三款 pro 订阅的朋友说一下。 我个人感觉 codex pro 也就 claude code 的 1/3。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T14:42:53Z",
+      "Title": "求大佬指点，私有化部署 OCR 服务，哪一个效果最好？",
+      "Url": "https://www.v2ex.com/t/1262013",
+      "Project": null,
+      "Snippet": "公司要部署内部使用的 OCR 服务，对这个完全不了解，用什么模型效果最好，需要什么样的服务器配置，对并发没有什么要求，求有经验的大佬推荐和指点。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T14:29:36Z",
+      "Title": "把闲置的 iPhone 改成了盯着 Claude Code / Codex 干活的桌宠：看额度、算省钱、手机上批准，开源免费",
+      "Url": "https://www.v2ex.com/t/1262011",
+      "Project": null,
+      "Snippet": "![Tokling：电脑、手机、手表一起盯着 AI](https://cdn.jsdelivr.net/gh/chopper711/tokling@b8e25c1a131ce4d0fbe2d40fb8d291f478328bc2/docs/images/article/hero-zh.png) ## 起因：AI 在等我，我在等 AI 现在写代码，很多时间是让 Claude Code 或 Codex 自己跑。问题是它跑起来以后，我就去干别的了：回消息、倒水、看另一个项目。等我想起来回到终端，经常发现它五分钟前就停在一句“要不要执行这条命令？”上，一直在等我点确认。 另一个烦恼是额度。Claude..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T14:21:44Z",
+      "Title": "独立做了一个免费在线明信片盲盒网站",
+      "Url": "https://www.v2ex.com/t/1262010",
+      "Project": null,
+      "Snippet": "最近独立做了一个轻量级网页小作品 Unbox With Friends，主打「在线抽艺术明信片盲盒 + 好友互送带秘密留言的礼盒架」，打开浏览器就能玩，不用注册也不用下载 App，目前完全免费。 官网：https://unboxwithfriends.com/ 直接试玩 Demo 架子：https://unboxwithfriends.com/demo 主要包含三个玩法： 每日传送带抽盲盒：每天可以免费在传送带上抽 1 次盲盒，收集第一季 112 张原创数字艺术明信片（分 Common / Rare / Epic / 1% Secret，3 张重复卡可以熔炼保底出 Rare+）。 24 格胡桃..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T14:14:18Z",
+      "Title": "模型升级以后，大家删过哪些原来觉得挺有用的配置？",
+      "Url": "https://www.v2ex.com/t/1262009",
+      "Project": null,
+      "Snippet": "我最近在整理自己的 dotfiles，想慢慢把 skills 减到个位数，`AGENTS.md` 也尽量控制在 3000 token 左右。这次删掉的一个 skill 叫 [`set-goal`，是我以前配合 `/goal` 用的](https://github.com/liby/dotfiles/blob/1b03a5fd1ebec58ffa743657524963b2b2830816/dot_agents/skills/set-goal/SKILL.md)。 当时用 `/goal` 跑长任务，我经常只有个大概的想法，就会让 agent 先帮我想想，做到什么程度算完成，最后怎么检查。等这些说..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T12:48:55Z",
+      "Title": "使用微软的 OAuth2 要注册 Azure 吗？",
+      "Url": "https://www.v2ex.com/t/1261995",
+      "Project": null,
+      "Snippet": "如题，想用微软的 OAuth2，但是发现好像要注册 Azure 账户才能用？还是我操作方式不对？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T11:18:47Z",
+      "Title": "Python http.server 替代品：HFS mini 化繁为简的简易服务器",
+      "Url": "https://www.v2ex.com/t/1261982",
+      "Project": null,
+      "Snippet": "平时临时启动一个静态服务或局域网传文件，用 `python -m http.server` 每次都要打开终端、切目录、敲命令、复制地址到浏览器……太繁琐了。 这个开源的轻量级 HTTP 文件服务器 [**HFS Mini**](https://github.com/ok365/hfs-mini)，定位就是把这件事化繁为简，**绿色单文件、开箱即用**： ![HFS Mini 文件列表界面](https://it365.janqi.com/hfs-mini/assets/hfs-en-file-list-en.png) ### 核心特点 1. **Go 语言单文件 + 资源内嵌，零依赖跨平台, ..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T09:07:15Z",
+      "Title": "antigravity 支持 Hong Kong 账号了～",
+      "Url": "https://www.v2ex.com/t/1261955",
+      "Project": null,
+      "Snippet": "澳门账号也支持了～ https://antigravity.google/docs/faq/#what-is-google-antigravitys-geographical-availability 前两天香港账号出的 99 优惠，没敢上车。。。。 工具汉化也在开发了，怎么感觉要跟国际接轨了？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T08:12:03Z",
+      "Title": "Win10 系统手动杀毒有哪些比较好用的工具？",
+      "Url": "https://www.v2ex.com/t/1261936",
+      "Project": null,
+      "Snippet": "Win7 下有 PCHunter， 在 Win10 下 PCHunter 无法正常使用， 这里有大佬可以 vibe 一个 win10 下的 PCHunter 么"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T08:10:38Z",
+      "Title": "antigravity 用不了 claude",
+      "Url": "https://www.v2ex.com/t/1261935",
+      "Project": null,
+      "Snippet": "macOS 的 antigravity 中 gemini 的模型正常使用，但是 Claude 的模型每次都报错：Unknown: Agent execution terminated due to error.不输出回答但是 Claude 的额度却消耗了。用的 shadowrocket 代理，开不开 tun 模式都没用。clashX.meta 开了 tun 模式也用不了 claude。请问大家怎么解决的？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-03T07:54:10Z",
+      "Title": "不想用 chatgpt 了,想转战 gemini 或者 Claude",
+      "Url": "https://www.v2ex.com/t/1261926",
+      "Project": null,
+      "Snippet": "chatgpt 太拉了,最近买了 99 刀一年的 gemini 用了下,真香! 我觉得 chatgpt chrome 插件挺好用的,吊打 playwright 和 chrome tools. 现在有两个问题待解决,浏览器插件和 Claude 封号问题. 麻烦大佬推荐好用的浏览器插件. 有常用 Claude 的大佬推荐安全的教程"
+    }
+  ]
+}
