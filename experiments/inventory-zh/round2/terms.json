@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "query": ["文档", "链接", "参数", "doc", "link", "check"]
+  },
+  {
+    "id": 2,
+    "query": ["文档", "链接", "路径", "doc", "link", "check"]
+  },
+  {
+    "id": 3,
+    "query": ["合并", "去重", "排序", "merge", "dedup", "rank"]
+  },
+  {
+    "id": 4,
+    "query": ["合并", "候选", "线索", "merge", "lead", "rank"]
+  },
+  {
+    "id": 5,
+    "query": ["额度", "用量", "quota", "usage", "limit"]
+  },
+  {
+    "id": 6,
+    "query": ["视频", "字幕", "转写", "video", "transcript", "subtitle"]
+  },
+  {
+    "id": 7,
+    "query": ["心跳", "定时", "调度", "heartbeat", "schedule", "cron"]
+  },
+  {
+    "id": 8,
+    "query": ["监控", "上游", "发布", "watch", "release", "upstream"]
+  }
+]

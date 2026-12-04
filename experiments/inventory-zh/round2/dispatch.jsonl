@@ -1,0 +1,2 @@
+{"agent":"agy","kind":"judge","attempt":1,"effort":"low","seconds":4.0,"exit_code":1,"is_error":true,"pass":false,"status":"agent-error","quota":{"week_pp":-0.3696,"h5_pp":0.1011}}
+{"agent":"agy","kind":"judge","attempt":1,"effort":"low","seconds":27.0,"pass":null,"status":"done","quota":{"week_pp":0.0345,"h5_pp":0.1378}}

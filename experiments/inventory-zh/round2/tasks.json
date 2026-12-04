@@ -1,0 +1,10 @@
+[
+ {"id":1,"task":"改了几个脚本的参数名之后，想确认 AGENTS.md 和 NEXT.md 里写的命令还能对上，没有指向已删除文件的链接。","expected":["check-docs"]},
+ {"id":2,"task":"提交前做一遍文档体检，找出 markdown 里失效的相对路径。","expected":["check-docs"]},
+ {"id":3,"task":"几个平台抓回来的线索里同一个 GitHub 仓库出现了好几次，想把它们并成一行再排个序。","expected":["merge-leads"]},
+ {"id":4,"task":"把今天各个来源的采样分片汇总成一张候选表，账本里没见过的排前面。","expected":["merge-leads"]},
+ {"id":5,"task":"想知道 Claude 和 agy 现在各自还剩多少用量。","expected":["quota"]},
+ {"id":6,"task":"把一个 B 站或 YouTube 视频的内容转成文字来读。","expected":["read-video"]},
+ {"id":7,"task":"让电脑每半小时自动检查一次有没有待办，有就派 agent 去做。","expected":["heartbeat","schedule"]},
+ {"id":8,"task":"盯着几个上游项目，有新版本发布时提醒我。","expected":["watch-releases"]}
+]

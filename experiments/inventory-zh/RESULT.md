@@ -29,3 +29,13 @@
 - **采用**：整词去词尾，默认开启，`-NoStem` 关闭。脚本保持纯 ASCII，在 5.1 和 7 下都验证过。
 - **不采用**：固定的中文对照表。它补全召回的代价是 5 倍噪声，覆盖也有限，“去重”“批注”“滑块”这类领域词它管不到。agent 自己翻译效果更好。
 - **局限**：只有 12 道题，题目出自 Codex，检索词也出自 Codex，只有一家。
+
+## 第二轮（2026-12-04）：补检索词
+
+NEXT 第 11 条说过，下次改 `check-docs`、`merge-leads` 时顺手补常用检索词。动手前先测一遍，避免对着答案调参。
+
+- 我写了 8 道新题（[tasks.json](round2/tasks.json)），其中 4 道对应这两个脚本，另外 4 道对应额度、视频、心跳、上游发布，作对照。agy 看不到能力清单，只按 AGENTS 规则写检索词（[terms.json](round2/terms.json)）。计分：`pwsh experiments/inventory-zh/round2/measure.ps1 [-Terms 文件]`。
+- agy 写的是 doc、check、merge、dedup 这类短词，现有描述下 8/8 全部命中，共带出 81 行，主要靠脚本名命中。
+- 第一轮 Codex 写的是长短语（[terms-round1-codex.json](round2/terms-round1-codex.json)），用在同样 4 道题上：`check-docs` 0/2，`merge-leads` 2/2（“dedup” 本来就是 “deduplicate” 的子串）。
+- 改动：只在 `check-docs.ps1` 的头部注释里补了 “broken links, link checker”。改完 Codex 长短语也 2/2 命中，每题只带出 1 行；agy 短词仍是 8/8、81 行。`merge-leads` 改前就能命中，没改。
+- 另外，前一版测量脚本把参数 `[string] $Terms` 和变量 `$terms` 混用了。PowerShell 变量名不分大小写，JSON 数组被悄悄转成字符串，第一次测出 0/8。写 PowerShell 时，参数名和局部变量名不要只差大小写。
