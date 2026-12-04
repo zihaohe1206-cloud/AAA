@@ -34,3 +34,5 @@ NEXT 第 3 条：11 月 29 日给「只在 skills.sh 出现」的条目减 4 分
 改动：`tools/dispatch.ps1` 的 `Get-AgyUsage` 读不到时间隔 2 秒再试，最多再试 2 次；一直读不到，仍然按读不到停手。`tools/test-dispatch.ps1` 的假 agy 加了两种模式：`usageflaky` 第一次读失败、之后成功，应正常派出；`usagedown` 一直失败，应退出 2。test-dispatch 在 Mac pwsh 下 25/25 通过。把重试改回 1 次后 `usageflaky` 失败（变异测试）。Windows 的 `.cmd` 假 agy 同样加了这两种模式，但未在 Windows 上跑，已并入 NEXT 第 12 条。`quota.ps1` 读 agy 时没有加重试，它只用于盘点，读不到时显示 unreadable，重跑即可。
 
 撤回：revert 本次提交。
+
+续（同日晚）：派活调用本身也碰到一次资格检查 EOF（0 token），`dispatch.ps1` 改为只在输出含 `Eligibility check failed` 时重试 2 次。心跳靠 `quota.ps1` 挑 agent，所以 `quota.ps1` 读 agy 额度也改为最多试 3 次。test-dispatch 28/28，两处都做了变异测试（改回只试 1 次，对应的测试失败）。
