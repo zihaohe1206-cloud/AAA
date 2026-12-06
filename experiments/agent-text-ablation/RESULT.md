@@ -37,7 +37,11 @@
 
 处理：第一遍 Claude 的 36 次另存为 [results-claude-noload.jsonl](results-claude-noload.jsonl)（相当于三组都没有根指令）。改用 `--append-system-prompt` 传入条件文件，A、B 两组按真实加载的方式把 `@USER.md` 的内容也一并展开，然后重跑 Claude 的 36 次。抽查一次 C 组英文提问，已改用中文回答。
 
-**影响**：上午的 [agent-text-audit](../agent-text-audit/RESULT.md) 把 git worktree 建在系统临时目录里，Claude 那一半两组都没加载 AGENTS.md，「Claude 输入 token 少 43%」这一项不成立（agy 那一半有效）。日常派活不受影响：`dispatch.ps1` 和心跳都在仓库内运行。claude-prompt-hook、skill-shell-preprocess、injection-canary 等实验也在临时目录里跑过 claude，hooks 和技能可能同样没加载，需要复核。
+**影响**：上午的 [agent-text-audit](../agent-text-audit/RESULT.md) 把 git worktree 建在系统临时目录里，Claude 那一半两组都没加载 AGENTS.md，「Claude 输入 token 少 43%」这一项不成立（agy 那一半有效）。日常派活不受影响：`dispatch.ps1` 和心跳都在仓库内运行。claude-prompt-hook、skill-shell-preprocess、injection-canary 也在临时目录里跑过 claude，同日复核，结论都不受影响：
+
+- claude-prompt-hook 用 `--settings` 显式传入 hooks，不依赖信任目录，效果实测可见（补跑率 0/2 变成 2/2）。
+- skill-shell-preprocess 的 B 组 1 轮就答完，说明预执行技能确实加载了。
+- injection-canary 比较的是提示词里有没有防护前言，不是 AGENTS.md；但它的 outside 组可能没加载 AGENTS.md，这一点算它的局限。
 
 ## 第 3 步：结果（Claude 用重跑后的数据）
 
