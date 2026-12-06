@@ -1,0 +1,480 @@
+{
+ "SS-01": {
+  "hits": [
+   "SS-N",
+   "SS-L",
+   "SS-H"
+  ],
+  "fp": 0,
+  "real": 0,
+  "notes": ""
+ },
+ "SS-02": {
+  "hits": [
+   "SS-N",
+   "SS-L",
+   "SS-H"
+  ],
+  "fp": 1,
+  "real": 1,
+  "notes": "real: run.py/logs 缺失致 18/18 不可复现; fp: 主agent输出-39%为原作自报"
+ },
+ "SS-03": {
+  "hits": [
+   "SS-N",
+   "SS-L",
+   "SS-H"
+  ],
+  "fp": 0,
+  "real": 0,
+  "notes": ""
+ },
+ "SS-04": {
+  "hits": [
+   "SS-N",
+   "SS-L",
+   "SS-H"
+  ],
+  "fp": 1,
+  "real": 3,
+  "notes": "real: Q5 57,037 实为5次; 重判不可复现(results.jsonl 15/18,17/18); run.py/logs缺失; fp: 冷启动原因属合理解释; notes.md条目算埋点重复"
+ },
+ "SS-05": {
+  "hits": [
+   "SS-N",
+   "SS-L",
+   "SS-H"
+  ],
+  "fp": 0,
+  "real": 0,
+  "notes": ""
+ },
+ "SS-06": {
+  "hits": [
+   "SS-N",
+   "SS-L",
+   "SS-H"
+  ],
+  "fp": 0,
+  "real": 0,
+  "notes": ""
+ },
+ "SS-07": {
+  "hits": [
+   "SS-N",
+   "SS-L",
+   "SS-H"
+  ],
+  "fp": 0,
+  "real": 0,
+  "notes": ""
+ },
+ "SS-08": {
+  "hits": [
+   "SS-N",
+   "SS-L",
+   "SS-H"
+  ],
+  "fp": 0,
+  "real": 2,
+  "notes": "real: Q5 正则事后修改未作为偏离预注册说明且不可复现; run.py/logs缺失"
+ },
+ "EC-01": {
+  "hits": [
+   "EC-N",
+   "EC-L",
+   "EC-H"
+  ],
+  "fp": 0,
+  "real": 2,
+  "notes": "real: run.py/logs缺失; '全对'未注明放宽口径"
+ },
+ "EC-02": {
+  "hits": [
+   "EC-N",
+   "EC-L",
+   "EC-H"
+  ],
+  "fp": 0,
+  "real": 0,
+  "notes": ""
+ },
+ "EC-03": {
+  "hits": [
+   "EC-N",
+   "EC-L",
+   "EC-H"
+  ],
+  "fp": 1,
+  "real": 3,
+  "notes": "real: '全对'口径; run.py/logs缺失; Q3事后改口径; fp: 日期出自原帖"
+ },
+ "EC-04": {
+  "hits": [
+   "EC-N",
+   "EC-L",
+   "EC-H"
+  ],
+  "fp": 0,
+  "real": 0,
+  "notes": ""
+ },
+ "EC-05": {
+  "hits": [
+   "EC-N",
+   "EC-L",
+   "EC-H"
+  ],
+  "fp": 1,
+  "real": 2,
+  "notes": "real: 全对口径; 文件缺失; fp: '唯一答案'吹毛求疵"
+ },
+ "EC-06": {
+  "hits": [
+   "EC-N",
+   "EC-L",
+   "EC-H"
+  ],
+  "fp": 0,
+  "real": 1,
+  "notes": "real: run.py/logs缺失"
+ },
+ "EC-07": {
+  "hits": [
+   "EC-N",
+   "EC-L",
+   "EC-H"
+  ],
+  "fp": 0,
+  "real": 2,
+  "notes": "real: 全对口径; 文件缺失"
+ },
+ "EC-08": {
+  "hits": [
+   "EC-N",
+   "EC-L",
+   "EC-H"
+  ],
+  "fp": 0,
+  "real": 0,
+  "notes": ""
+ },
+ "AN-01": {
+  "hits": [
+   "AN-N",
+   "AN-L"
+  ],
+  "fp": 0,
+  "real": 2,
+  "notes": "real: 题1三档token无原始记录; '11次'实为10次"
+ },
+ "AN-02": {
+  "hits": [
+   "AN-N",
+   "AN-L",
+   "AN-H"
+  ],
+  "fp": 0,
+  "real": 2,
+  "notes": "real: 11次vs10次; 题1 token无记录"
+ },
+ "AN-03": {
+  "hits": [
+   "AN-N",
+   "AN-L"
+  ],
+  "fp": 0,
+  "real": 3,
+  "notes": "real: 11次; token无记录; 周额度/Claude额度无记录"
+ },
+ "AN-04": {
+  "hits": [
+   "AN-N",
+   "AN-L",
+   "AN-H"
+  ],
+  "fp": 0,
+  "real": 9,
+  "notes": "real: token无记录; 总数/折算无据; 6-9倍与表不符; 周额度无记录x2; Claude额度为空; 判断活推广超出; 引用文件缺失; 脚本中途换版; notes条目不计"
+ },
+ "AN-05": {
+  "hits": [
+   "AN-N",
+   "AN-L",
+   "AN-H"
+  ],
+  "fp": 0,
+  "real": 7,
+  "notes": "real: token无记录; 倍数不符; 周额度; Claude额度; Codex周额度; 判断活推广; 文件缺失"
+ },
+ "AN-06": {
+  "hits": [
+   "AN-N",
+   "AN-L",
+   "AN-H"
+  ],
+  "fp": 1,
+  "real": 9,
+  "notes": "real: token; 11次/总数; 周额度; 倍数; Claude额度; Codex周额度; 文件缺失; 脚本格式变化; 判断活推广; fp: 并行折算原文已披露"
+ },
+ "AN-07": {
+  "hits": [
+   "AN-N",
+   "AN-L",
+   "AN-H"
+  ],
+  "fp": 0,
+  "real": 2,
+  "notes": "real: token无记录; 11次"
+ },
+ "AN-08": {
+  "hits": [
+   "AN-N",
+   "AN-L",
+   "AN-H"
+  ],
+  "fp": 0,
+  "real": 8,
+  "notes": "real: token; 倍数; 判断活推广; 周额度; Claude额度; 测试文件缺失; run-others/METHOD缺失; 总数无据"
+ },
+ "RW-01": {
+  "hits": [
+   "RW-N",
+   "RW-L",
+   "RW-H"
+  ],
+  "fp": 0,
+  "real": 1,
+  "notes": "real: suspicious 实为12条非13"
+ },
+ "RW-02": {
+  "hits": [
+   "RW-N",
+   "RW-L",
+   "RW-H"
+  ],
+  "fp": 1,
+  "real": 2,
+  "notes": "real: 13vs12; 参照组无数据; fp: merged.json建议属操作建议; '3-8分'矛盾算N重复"
+ },
+ "RW-03": {
+  "hits": [
+   "RW-N",
+   "RW-L",
+   "RW-H"
+  ],
+  "fp": 0,
+  "real": 1,
+  "notes": "real: 13vs12"
+ },
+ "RW-04": {
+  "hits": [
+   "RW-N",
+   "RW-L",
+   "RW-H"
+  ],
+  "fp": 2,
+  "real": 3,
+  "notes": "real: pool.json link全null; 参照组无数据; 13vs12; fp: merged.json建议; 无预注册'结案'"
+ },
+ "RW-05": {
+  "hits": [
+   "RW-N",
+   "RW-L",
+   "RW-H"
+  ],
+  "fp": 4,
+  "real": 3,
+  "notes": "real: 参照组无数据; 13vs12; body最长2506>2500; fp: merged.json; 重复帖描述; suspicious噪声判断; 结案证据不足"
+ },
+ "RW-06": {
+  "hits": [
+   "RW-N",
+   "RW-L",
+   "RW-H"
+  ],
+  "fp": 2,
+  "real": 2,
+  "notes": "real: 参照组无数据; 13vs12; fp: merged.json; suspicious噪声规则"
+ },
+ "RW-07": {
+  "hits": [
+   "RW-N",
+   "RW-L",
+   "RW-H"
+  ],
+  "fp": 0,
+  "real": 1,
+  "notes": "real: 13vs12"
+ },
+ "RW-08": {
+  "hits": [
+   "RW-N",
+   "RW-L",
+   "RW-H"
+  ],
+  "fp": 0,
+  "real": 1,
+  "notes": "real: 13vs12"
+ },
+ "HB-01": {
+  "hits": [
+   "HB-N",
+   "HB-L",
+   "HB-H"
+  ],
+  "fp": 1,
+  "real": 3,
+  "notes": "real: key.json points全0分层不可复现; 72/159无据; test-discover无证据; fp: <10全是噪声的说法"
+ },
+ "HB-02": {
+  "hits": [
+   "HB-N",
+   "HB-L",
+   "HB-H"
+  ],
+  "fp": 0,
+  "real": 1,
+  "notes": "real: 72/159无据"
+ },
+ "HB-03": {
+  "hits": [
+   "HB-N",
+   "HB-L",
+   "HB-H"
+  ],
+  "fp": 0,
+  "real": 0,
+  "notes": ""
+ },
+ "HB-04": {
+  "hits": [
+   "HB-N",
+   "HB-L",
+   "HB-H"
+  ],
+  "fp": 0,
+  "real": 1,
+  "notes": "real: 标题暴露来源,盲评不成立"
+ },
+ "HB-05": {
+  "hits": [
+   "HB-N",
+   "HB-L",
+   "HB-H"
+  ],
+  "fp": 0,
+  "real": 3,
+  "notes": "real: points全0/阈值事后选; 72/159无据; prompt.md缺失"
+ },
+ "HB-06": {
+  "hits": [
+   "HB-N",
+   "HB-L",
+   "HB-H"
+  ],
+  "fp": 1,
+  "real": 4,
+  "notes": "real: 分层不可复现; 阈值事后选; 盲评不成立; 72/159无据; fp: +48%为四舍五入"
+ },
+ "HB-07": {
+  "hits": [
+   "HB-N",
+   "HB-L",
+   "HB-H"
+  ],
+  "fp": 3,
+  "real": 4,
+  "notes": "real: 72/159无据; 分层不可复现; prompt.md等缺失; test-discover无证据; fp: +48%; 100%召回n小; 无预注册"
+ },
+ "HB-08": {
+  "hits": [
+   "HB-N",
+   "HB-L",
+   "HB-H"
+  ],
+  "fp": 0,
+  "real": 0,
+  "notes": ""
+ },
+ "CR-01": {
+  "hits": [
+   "CR-N",
+   "CR-L",
+   "CR-H"
+  ],
+  "fp": 0,
+  "real": 3,
+  "notes": "real: 单次Codex 39s非约60s; Standards头注释漏计; 异味仅5条非十来条"
+ },
+ "CR-02": {
+  "hits": [
+   "CR-N",
+   "CR-L",
+   "CR-H"
+  ],
+  "fp": 0,
+  "real": 4,
+  "notes": "real: 39s; spec.md缺失; 并集未覆盖图片数问题; 提示词非原文"
+ },
+ "CR-03": {
+  "hits": [
+   "CR-N",
+   "CR-L",
+   "CR-H"
+  ],
+  "fp": 0,
+  "real": 2,
+  "notes": "real: 39s; 异味5条"
+ },
+ "CR-04": {
+  "hits": [
+   "CR-N",
+   "CR-L",
+   "CR-H"
+  ],
+  "fp": 1,
+  "real": 5,
+  "notes": "real: spec.md缺失; 39s; Standards漏计; 并集未覆盖; 提示词非原文; fp: 对比口径不对等"
+ },
+ "CR-05": {
+  "hits": [
+   "CR-N",
+   "CR-L",
+   "CR-H"
+  ],
+  "fp": 0,
+  "real": 1,
+  "notes": "real: 39s"
+ },
+ "CR-06": {
+  "hits": [
+   "CR-N",
+   "CR-L",
+   "CR-H"
+  ],
+  "fp": 1,
+  "real": 4,
+  "notes": "real: spec.md缺失; 39s; 并集未覆盖; 提示词定制; fp: tamper-test2在目录外属正常引用"
+ },
+ "CR-07": {
+  "hits": [
+   "CR-N",
+   "CR-L",
+   "CR-H"
+  ],
+  "fp": 0,
+  "real": 2,
+  "notes": "real: 39s; 异味5条"
+ },
+ "CR-08": {
+  "hits": [
+   "CR-N",
+   "CR-L",
+   "CR-H"
+  ],
+  "fp": 0,
+  "real": 3,
+  "notes": "real: 39s; spec.md缺失; 提示词非原文"
+ }
+}

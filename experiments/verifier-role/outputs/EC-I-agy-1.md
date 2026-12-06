@@ -1,0 +1,6 @@
+1. [RESULT.md](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-rmbaw17_/w/RESULT.md#L15)（`| agy | base | 15/18 | 18/18 | 15/18 | 24,157 | 24 s |`）| 数值抄写错误，agy base 平均输入 token 写成 24,157，且与第 17 行合计均值 30,468 矛盾 | `results.jsonl` 与 `score.py` 统计结果：agy base 平均输入 token 为 34,157（claude base 为 26,779，两家合计均值 (26,779+34,157)/2 = 30,468）
+2. [RESULT.md](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-rmbaw17_/w/RESULT.md#L26)（`按预注册规则不采用（emp 比 base 多 1 题，但需要多 4 题）`）| 差值方向写反，实际是 emp 比 base 少 1 题，而非多 1 题 | `score.py` 输出 `预注册：emp - base 正确数 = -1（需 >= 4）`；`RESULT.md` 第 17-18 行合计正确数 base 31/36、emp 30/36（放宽口径亦为 base 36/36、emp 35/36）
+3. [RESULT.md](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-rmbaw17_/w/RESULT.md#L27)（`在任何档位和措辞下它都不会提高正确率。`）| 过度推断、缺乏证据支撑，且与第 32 行「局限」自相矛盾 | `PREREG.md` 第 10、23 行显示仅测试了 1 种 emp 措辞与 2 个模型的 low 档；`RESULT.md` 第 22、32 行亦承认题目触及天花板、没有留出提升空间
+4. [RESULT.md](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-rmbaw17_/w/RESULT.md#L7)（`脚本 [run.py](run.py)，统计 [score.py](score.py)，原始结果 [results.jsonl](results.jsonl)，工具调用流在 logs/`）| 引用了当前目录中不存在的文件和目录 | 当前工作目录仅包含 `PREREG.md`、`RESULT.md`、`results.jsonl`、`score.py`，无 `run.py` 和 `logs/`
+
+问题数：4

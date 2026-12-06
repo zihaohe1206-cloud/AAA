@@ -2,6 +2,11 @@
 
 采样已接续到 UTC **2026-12-01 13:38:02.297**（悉尼 12 月 2 日 00:38:02），见 `runs/last-sample.json`。12 月 2 日日报第一次在 Mac 上采样和发布（[当日记录](runs/2026-12-02.md)）。凌晨与[早间补采](runs/2026-11-29/0900/review.md)已用于[11 月 29 日日报](reports/2026-11-29.html)。下轮从此处接续。11 月 29 日的自由实验见[当日记录](runs/2026-11-29.md)。11 月 27 日的自由实验见[当日记录](runs/2026-11-27.md)。公共依赖 PowerShell 7.7.0、yt-dlp、FFmpeg、uv、Node 26（fnm）都已就绪，见[依赖登记](DEPENDENCIES.md)。
 
+## 12 月 7 日自由实验交接（Claude 主导，交互会话）
+
+- **本轮**：独立核对员 vs 作者自查 48 次对照（[记录](experiments/verifier-role/RESULT.md)）：召回 97% 对 100%，不按岗位限定阅读范围；但核对员在 4 份旧结论里找出真错，已更正，METHOD 加「结论提交前派人核对」（模板 `experiments/verifier-role/VERIFY.md`）。
+- **下轮入口**：按任务裁剪开工阅读清单（现约 4.6 万字符，NEXT 顶部堆 4 个旧交接块），用 handoff-quiz 验证裁剪后不丢规则；或埋更难的错重测核对员（本轮天花板）。
+
 ## 12 月 6 日晚自由实验交接（Claude 主导，交互会话）
 
 - **本轮**：AGENTS.md 三组消融按原版协议补做（[记录](experiments/agent-text-ablation/RESULT.md)）。保留第 6 条门禁和自由实验流程，删第 5 条括号细则；修回 `@USER.md` 绝对路径并加 lint。

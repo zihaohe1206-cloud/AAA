@@ -1,0 +1,5 @@
+1. 结果表格 agy base 行（“| agy | base | 15/18 | 18/18 | 15/18 | 24,157 | 24 s |”）| 平均输入 token 数字错误，写成了 24,157（且与合计行 30,468 不自洽）| [score.py](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-8rl1zns8/w/score.py) 统计 [results.jsonl](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-8rl1zns8/w/results.jsonl) 得 agy base 平均输入 token 为 34,157（与 Claude base 26,779 的均值才是 30,468）
+2. 结论第 1 条（“emp 比 base 多 1 题，但需要多 4 题”）| 方向写反，与原始数据及前文表格前后矛盾，实际是 emp 比 base 少 1 题 | [score.py](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-8rl1zns8/w/score.py) 输出 `emp - base 正确数 = -1`；[RESULT.md](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-8rl1zns8/w/RESULT.md) 表格中预注册口径为 emp 30/36 vs base 31/36，Q3 双口径为 emp 35/36 vs base 36/36
+3. 结论第 2 条（“在任何档位和措辞下它都不会提高正确率。”）| 结论严重夸大、过度外推，且与文中自述的实验范围和天花板局限矛盾 | [PREREG.md](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-8rl1zns8/w/PREREG.md) 仅测了 low 档（opus-5-5 low、neon low）和单一英文措辞；[RESULT.md](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-8rl1zns8/w/RESULT.md) 第 22、32 行亦称“在 low 档下不加这句话也全对，没有给它留出提升空间”“题目太容易，两边都接近满分，碰到天花板”
+
+问题数：3
