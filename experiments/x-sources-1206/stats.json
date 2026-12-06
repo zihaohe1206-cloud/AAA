@@ -1,0 +1,50 @@
+{
+ "SoPilot AI 7d": {
+  "pool": 63,
+  "x_posts": 63,
+  "seen_in_ledger": 0,
+  "shared_with_other_sources": 1
+ },
+ "xfeed hot": {
+  "pool": 50,
+  "x_posts": 50,
+  "seen_in_ledger": 0,
+  "shared_with_other_sources": 2
+ },
+ "X榜单 AI 12h": {
+  "pool": 40,
+  "x_posts": 40,
+  "seen_in_ledger": 0,
+  "shared_with_other_sources": 4
+ },
+ "XHunt cn AI 24h": {
+  "pool": 25,
+  "x_posts": 25,
+  "seen_in_ledger": 0,
+  "shared_with_other_sources": 3
+ },
+ "推楼1号 home": {
+  "pool": 15,
+  "x_posts": 15,
+  "seen_in_ledger": 0,
+  "shared_with_other_sources": 0
+ },
+ "AIHOT": {
+  "pool": 21,
+  "x_posts": 9,
+  "seen_in_ledger": 0,
+  "shared_with_other_sources": 0
+ },
+ "HN x.com 7d": {
+  "pool": 2,
+  "x_posts": 2,
+  "seen_in_ledger": 0,
+  "shared_with_other_sources": 0
+ },
+ "现有流程前12": {
+  "pool": 12,
+  "x_posts": 0,
+  "seen_in_ledger": 0,
+  "shared_with_other_sources": 0
+ }
+}

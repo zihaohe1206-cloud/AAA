@@ -11,6 +11,7 @@
 
 ## 待用户决定（agent 不自行处理）
 
+- **agy 在本机报「所在地区不支持」（12 月 6 日起）。** `agy -p` 每次返回 `FAILED_PRECONDITION (code 400): User location is not supported for the API use.`，0 token；`agy -p /usage` 仍能读额度，所以 `quota.ps1` 报 `usable=True`。很可能和这台 Mac 当前的网络出口有关，需要用户看一下网络或代理设置。agent 不改网络设置。恢复后用 [X 聚合站盲评](experiments/x-sources-1206/RESULT.md) 的同一份 prompt 补一位 agy 评委。
 - **FLUX.3 Image Klein 需要用户授权。** 要在 Hugging Face 登录、接受 FLUX Kommunity 许可，并给本机配置令牌（不写进仓库）。之后 agent 用 [本地生图实验](experiments/image-gen/RESULT.md) 的同一套盲评复测（它自带 9B 提示词扩写器）。
 
 11 月 29 日晚已结（用户决定）：
@@ -39,6 +40,9 @@
 11. **本地检索补词已结（12 月 4 日）。** 用 8 道新题测：agy 写的短词在现有描述下 8/8 命中；Codex 那种长短语只会漏掉 `check-docs`，所以只给它的描述补了 “broken links, link checker”（[记录](experiments/inventory-zh/RESULT.md) 第二轮）。以后只在新增脚本时检查描述里有没有常用检索词。
 12. **Windows 上复跑移植、开放发现与粗分加固改动测试。** 2026-12-02 移植测试在 Mac 11 套件全过（[cross-platform](experiments/cross-platform/RESULT.md)）；2026-12-04 开放发现升级与下午 Antigravity × Claude 两轮通审加固（`lead-key`、`discover` 宽采、`merge-leads`、`triage-leads`、`heartbeat`，[open-discovery](experiments/open-discovery/RESULT.md)、[triage-hardening](experiments/triage-hardening/RESULT.md)）在 Mac 全部通过（`test-discover` 28/28、`test-heartbeat` 43/43）并完成真实 `agy` 14 块实跑（400/400，491.7s）。下次在 Windows 上用 pwsh 和 powershell 各跑一遍 `test-discover`（Windows 跑 27 项，另关注真实 `agy.exe` 路径）、`test-heartbeat`、`test-start`、`test-notify`、`test-knowledge`、`test-dispatch`（含 12 月 4 日新加的 `usageflaky`/`usagedown` 两种 `.cmd` 假 agy 模式）、`test-check-docs`，并观察 3 天心跳自动日报的 `triaged.json`（`poolBeforeCap`、`calls[].sec`、`chunksBisected`、`fallbackCount`、及 `claude`/`codex` 单块耗时）与 `crossSourceEntities` 实际产出。全过后删掉本条。
 13. **dispatch 派给 Claude 现在始终传 `--tools`（12 月 4 日已结）。** 每轮输入约 35K 降到约 6.6K，费用降到 1/2.4 到 1/4，答案不变（[记录](experiments/claude-tools-flag/RESULT.md)）。剩：在 Windows 上复跑 test-dispatch，已并入第 12 条；以后派给 Claude 的任务要是需要 Bash，用 `-ClaudeTools` 显式加上。
+14. **dispatch 启动 `claude -p` 前清掉 `ANTHROPIC_API_KEY` / `ANTHROPIC_AUTH_TOKEN`（12 月 5 日无人值守日报提出，需有人值守的会话改 `tools/`）。** 官方文档写明 `-p` 模式只要有 `ANTHROPIC_API_KEY` 就一定用它，排在订阅登录前面（[日报](reports/2026-12-05.html)）。`tools/dispatch.ps1` 第 116–118 行用的是当前进程的环境。做法：Claude 分支在子进程里去掉这两个变量（不改用户的 shell 配置），`test-dispatch` 加一个假 claude 打印收到的环境变量，先红后绿。另外查一下 Codex（`OPENAI_API_KEY`/`CODEX_API_KEY`）和 agy 的同类行为，有原文依据再一起处理。
+
+15. **X 聚合站已盲评（12 月 6 日）。** 现有流程仍然最好；AIHOT 有开放接口，已作为 Feeds 的一项接入；xfeed 和 X榜单 AI 栏分数最高，但程序访问被 Cloudflare 挡住，列为每日用内置浏览器手动扫的渠道；SoPilot、XHunt、推楼1号丢弃（[记录](experiments/x-sources-1206/RESULT.md)）。12 月 9 日前后看 3 天的 `merged.json`：AIHOT 条目有多少只被它一家看到、进前 12 的有几条，在 Windows 的 Windows PowerShell 5.1 下它会不会因为压缩被拒（406）。
 
 ## 已知缺口
 

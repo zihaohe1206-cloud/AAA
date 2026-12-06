@@ -1,0 +1,408 @@
+[
+ {
+  "id": "X01",
+  "url": "https://x.com/AYi_AInotes/status/2128010307352383530",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "MAGI-2人像视频带货帖，含年付五折推广，无原始证据"
+ },
+ {
+  "id": "X02",
+  "url": "https://x.com/gaborhollbeck/status/2128920442702590252",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "称NeurIPS论文让AI经营公司后代理卖可卡因；一句话无链接，需找论文，可作agent安全参考"
+ },
+ {
+  "id": "X03",
+  "url": "https://x.com/lin_btc/status/2129274766326735093",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "币圈视角转述Anthropic/OpenAI密码学联合声明，二手无新信息"
+ },
+ {
+  "id": "X04",
+  "url": "https://x.com/_mixy1/status/2127374724791697629",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "玩笑式帖子提及格密码学量子算法论文标题，无证据细节"
+ },
+ {
+  "id": "X05",
+  "url": "https://x.com/bwenews/status/2129265071167791393",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "新闻聚合转述联合声明，原文已核实存在但属二手；仅背景"
+ },
+ {
+  "id": "X06",
+  "url": "https://x.com/wufantouzi/status/2129314734625391064",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "感慨威尔史密斯吃面视频三年，情绪段子"
+ },
+ {
+  "id": "X07",
+  "url": "https://x.com/fchollet/status/2129285542634570186",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "Chollet称ECC被破；与官方声明(未点名算法、无即时威胁)不符，无证据，疑似夸大"
+ },
+ {
+  "id": "X08",
+  "url": "https://x.com/studio_yebisu/status/2129341867666108909",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "转述Firecrawl新文件解析器(Rust,5ms,PDF/Word/Excel,有开源本地版)；可对照本项目文档读取，但官方数据未核"
+ },
+ {
+  "id": "X09",
+  "url": "https://x.com/liamAlpha_cn/status/2129097844669702464",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "GIF分享，无信息"
+ },
+ {
+  "id": "X10",
+  "url": "https://github.com/sl5234/balanceai",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "MCP服务器做复式记账让Claude问开支；个人项目，与本项目环节关联弱"
+ },
+ {
+  "id": "X11",
+  "url": "https://x.com/CryptoSociety42/status/2128092216258404593",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "孙宇晨访谈转述，币圈观点无证据"
+ },
+ {
+  "id": "X12",
+  "url": "https://x.com/tyay2015/status/2129148822827999682",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "辛顿讲座观点转述，情绪化二手，无可用做法"
+ },
+ {
+  "id": "X13",
+  "url": "https://x.com/xiaohu/status/2127658891966398537",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "NSFW AI工具聚合站，无关"
+ },
+ {
+  "id": "X14",
+  "url": "https://github.com/google/elephant-goldfish-model",
+  "provenance": "ok",
+  "score": 2,
+  "note": "Google开源插件：Elephant持上下文起草规格、Goldfish无上下文新agent评审，已读README，25k星Apache-2.0；可对照本项目多agent验收/独立评委做法试跑"
+ },
+ {
+  "id": "X15",
+  "url": "https://x.com/fei2411/status/2129231227005845974",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "提示词工程段子"
+ },
+ {
+  "id": "X16",
+  "url": "https://x.com/ryanleeminimax/status/2129187740348821720",
+  "provenance": "ok",
+  "score": 1,
+  "note": "MiniMax研究员称M4发布、M4.1将至；作者本人但无评测数据"
+ },
+ {
+  "id": "X17",
+  "url": "https://x.com/PandaTalk8/status/2127709551504093604",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "用antigravity+qwen3 tts+hyperframes做视频的流程自述；可参考本地视频流程，无实测证据"
+ },
+ {
+  "id": "X18",
+  "url": "https://x.com/leo114119/status/2129382613496537424",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "中美AI差距12小时段子"
+ },
+ {
+  "id": "X19",
+  "url": "https://x.com/TeksEdge/status/2129310087428833610",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "转述LookAtMyQuant对Qwen4-35B-A3B量化(3.5GB 85%准确率,263题自测)；本地模型参考，需核原作"
+ },
+ {
+  "id": "X20",
+  "url": "https://x.com/dotey/status/2129365734069329958",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "详细转述联合声明及时间线，信息与官方一致，无新证据"
+ },
+ {
+  "id": "X21",
+  "url": "https://www.ithome.com/1/037/328.htm",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "OpenAI上市前要向钱看，公司新闻，与用法无关"
+ },
+ {
+  "id": "X22",
+  "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+  "provenance": "ok",
+  "score": 2,
+  "note": "官方博客：Comfy Agent进入本地ComfyUI Desktop，可建工作流、装节点、按硬件推荐模型，但需Comfy Credits且无本地LLM；对应本地生图环节，可对照现有ComfyUI headless流程评估"
+ },
+ {
+  "id": "X23",
+  "url": "https://x.com/studio_yebisu/status/2129345427392852379",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "Tailscale科普，用于外部访问家中AI；通用知识，可作远程访问参考"
+ },
+ {
+  "id": "X24",
+  "url": "https://x.com/jullerino/status/2129312986062094424",
+  "provenance": "ok",
+  "score": 1,
+  "note": "T3 Code 0.1.14作者发布：agent任务可跨机器迁移含未提交改动；可参考两台机器协作，未核实"
+ },
+ {
+  "id": "X25",
+  "url": "https://replit.com/blog/encryption-y2k-moment",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "Replit借密码学事件的营销文"
+ },
+ {
+  "id": "X26",
+  "url": "https://github.com/theblixguy/warm-worktrees",
+  "provenance": "ok",
+  "score": 2,
+  "note": "作者仓库：warm让git worktree共享构建目录，自测构建时间降64-78%、磁盘降45-50%；对应多agent并行worktree派活，值得试"
+ },
+ {
+  "id": "X27",
+  "url": "https://github.com/unslothai/unsloth",
+  "provenance": "ok",
+  "score": 1,
+  "note": "Unsloth本地UI运行/训练模型；知名项目，趋势榜条目无具体新能力"
+ },
+ {
+  "id": "X28",
+  "url": "https://github.com/Donglai-Wang/scholar-board",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "Canvas学生学习助手，与本项目无关"
+ },
+ {
+  "id": "X29",
+  "url": "https://x.com/hodu382759/status/2129387817381859466",
+  "provenance": "ok",
+  "score": 2,
+  "note": "DIYgod的pinky开源(Apache)，MCP让Claude Code/Codex操作真机，已读README，pre-alpha，Claude Code已真机跑通；对应personal agent手机环节，可试读/试装需谨慎"
+ },
+ {
+  "id": "X30",
+  "url": "https://x.com/0xczyan/status/2129075265901150675",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "威尔史密斯吃面段子"
+ },
+ {
+  "id": "X31",
+  "url": "https://x.com/Alibaba_Qwen/status/2128684188610261276",
+  "provenance": "ok",
+  "score": 1,
+  "note": "Qwen官方：Qwen4-35B-A3B发布，SGLang在5090上512 tok/s；本地模型参考，需看具体能否上本机"
+ },
+ {
+  "id": "X32",
+  "url": "https://x.com/Re7_AI/status/2129102757449879856",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "Gemini Live练口语夸张营销"
+ },
+ {
+  "id": "X33",
+  "url": "https://x.com/laobaishare/status/2129121626545602961",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "下颌肌肉健身，无关"
+ },
+ {
+  "id": "X34",
+  "url": "https://x.com/yxl44/status/2129223653770571856",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "介绍Orca开源agent IDE，多agent并行与定时任务；与派活相关但为转述夸张，未核仓库"
+ },
+ {
+  "id": "X35",
+  "url": "https://x.com/norpadon/status/2129345181849915623",
+  "provenance": "ok",
+  "score": 1,
+  "note": "Uzu推理引擎作者称Mac上跑Qwen4最快；自述无数据且需macOS 27，可参考本机Mac本地推理"
+ },
+ {
+  "id": "X36",
+  "url": "https://x.com/MiaAI_lab/status/2129344404632600937",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "Qwen4-35B EXL3 16GB量化HF链接；仅模型发布无评测"
+ },
+ {
+  "id": "X37",
+  "url": "https://x.com/btcmos/status/2128485301240930781",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "匿名灰产传闻，无证据"
+ },
+ {
+  "id": "X38",
+  "url": "https://x.com/lionman888888/status/2129419307927183695",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "称Claude for Open Source送6个月Ultra，条件严；未核官方页，用户须自查资格且涉及额度申请"
+ },
+ {
+  "id": "X39",
+  "url": "https://x.com/mdabdurrahim98/status/2129231822286684421",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "Teneo推广帖，数据自述，营销性质"
+ },
+ {
+  "id": "X40",
+  "url": "https://x.com/Fred834567/status/2129251703207702611",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "据卡迪夫论文提出6文件科研工作流(协议、证据表、独立审查agent)；是转述者设想，独立审查思路可借鉴"
+ },
+ {
+  "id": "X41",
+  "url": "https://x.com/CuiMao/status/2127648873762218425",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "低俗段子"
+ },
+ {
+  "id": "X42",
+  "url": "https://x.com/dotey/status/2129327785533444505",
+  "provenance": "unknown",
+  "score": 2,
+  "note": "推荐Anthropic官方两篇AI原生SDLC文章(skill+hooks强制验证、阶段成环)；官方原文可读，对应本项目技能与自动验收环节"
+ },
+ {
+  "id": "X43",
+  "url": "https://x.com/NFT_Chen/status/2127335112853598679",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "人事八卦"
+ },
+ {
+  "id": "X44",
+  "url": "https://x.com/iamtheQwen/status/2129227422679920813",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "转述Gemini 4 Cobalt/Krypton出现在VS Code扩展名单的传闻，未证实"
+ },
+ {
+  "id": "X45",
+  "url": "https://x.com/bitexiaohu/status/2129082535292424489",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "3GB显存跑满血MiniMax H3，无人实测，下载站带货，疑似不可信"
+ },
+ {
+  "id": "X46",
+  "url": "https://x.com/qinbafrank/status/2129356529715523969",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "转述并链接OpenAI官方联合声明，信息与官方一致，无新增"
+ },
+ {
+  "id": "X47",
+  "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+  "provenance": "ok",
+  "score": 0,
+  "note": "黄仁勋参议院听证新闻，政策新闻与用法无关"
+ },
+ {
+  "id": "X48",
+  "url": "https://x.com/0xecho99/status/2129176240443809959",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "称用Meta Muse做UGC视频的工作流和skills开源；长文未核，营销倾向"
+ },
+ {
+  "id": "X49",
+  "url": "https://x.com/TokenGremlin/status/2129411680459280671",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "未发布模型GPT-6.3的传闻与路由探测法，无证据"
+ },
+ {
+  "id": "X50",
+  "url": "https://x.com/MaxForAI/status/2129287666613326308",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "详细转述联合声明，与官方一致，另提P=BQP传闻已否认"
+ },
+ {
+  "id": "X51",
+  "url": "https://github.com/Infisical/infisical",
+  "provenance": "ok",
+  "score": 1,
+  "note": "开源密钥管理平台含AI agent访问控制；成熟项目，可参考agent密钥管理但无新发布"
+ },
+ {
+  "id": "X52",
+  "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+  "provenance": "ok",
+  "score": 0,
+  "note": "芯片政策分析，与用法无关"
+ },
+ {
+  "id": "X53",
+  "url": "https://x.com/ohayou792/status/2129365962097037764",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "用户自述Google重置并修复orchestrator缓存命中，但Neon额度缩到三分之一；对应agy额度监控，单人目测"
+ },
+ {
+  "id": "X54",
+  "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "OpenAI营收报道，商业新闻"
+ },
+ {
+  "id": "X55",
+  "url": "https://github.com/zhouxiaoka/autoclip",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "开源AI视频剪辑桌面工具含MCP，趋势榜4478星；与本地视频有关联但未核"
+ },
+ {
+  "id": "X56",
+  "url": "https://x.com/btcmos/status/2127614444243173815",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "观点提问帖，无证据"
+ },
+ {
+  "id": "X57",
+  "url": "https://x.com/kuritian24/status/2129225782543200762",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "OpenUI以紧凑语法称省67% token；官方自测数据未核，仓库可查"
+ },
+ {
+  "id": "X58",
+  "url": "https://github.com/nichochar/ari",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "本地优先学习应用，AI家教批改手写；已读README，与本项目环节无关"
+ }
+]
