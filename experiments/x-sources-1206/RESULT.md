@@ -64,3 +64,28 @@
 ## 撤回
 
 `git revert` 本次提交即可：feeds.json 去掉 AIHOT 一行，discover.ps1 的 `linkFrom` 分支和对应测试一并撤回。
+
+## 第二轮：同一时间窗的往日内容对比（同日稍后）
+
+用户要求读取这些站过去几天收集的内容，和我们同期采到的东西比质量。
+
+- **窗口**：UTC 2026-12-01 13:38 到 12-06 04:04，正好是 `runs/2026-12-04`、`12-05`、`12-06` 三份 `merged.json` 合起来覆盖的范围（三天采样都从同一个起点开始）。
+- **能拿到往日内容的**：AIHOT 开放 API 翻页，窗口内精选 69 条（[aihot-window.json](history/aihot-window.json)）；xfeed 的 `/feed.xml` **程序可以直接读**（首页挡程序，RSS 不挡），最近 30 条，都落在 12-03 到 12-05（[xfeed-feed.xml](history/xfeed-feed.xml)）；X榜单 的「X 日报」有往期存档，但内容是账号曝光和涨粉战报，不是 AI 内容，不纳入比较；SoPilot、XHunt、推楼1号 上一轮已丢弃。我方取三天各自账本未见过的前 12 条（日报实际取材的那一段），去重后 28 条。
+- **重合**（[overlap.py](history/overlap.py)，按仓库、论文、帖子 id 或域名加路径比对；同一件事换了链接就认不出来，所以是下限）：AIHOT 69 条里我们三天的采样只见过 9 条（6 条来自 Feeds 的官方博客），**进过我们前 12 的 0 条**；xfeed 30 条我们一条都没见过；AIHOT 和 xfeed 之间重合 0；我们的前 12 也不在它们两家里。三家基本互不重叠。
+- **盲评**：每边抽 15 条，种子 1207，提示词和上一轮相同（[history/prompt.md](history/prompt.md)），评委 Opus 5.5（dispatch）和 Sonnet 子 agent。计分：`python3 -I experiments/x-sources-1206/history/score.py`。
+
+| 来源 | 抽样 | Opus 均分 / 2 分 / 0 分 | Sonnet 均分 / 2 分 / 0 分 | 两家都 ≥1 | 两家都 2 |
+| --- | ---: | --- | --- | ---: | ---: |
+| 现有流程前 12 | 15 | 0.80 / 1 / 4 | 1.00 / 2 / 2 | 11 | 1 |
+| AIHOT 精选 | 15 | 1.07 / 3 / 2 | 1.07 / 4 / 3 | 12 | 3 |
+| xfeed RSS | 15 | 0.60 / 2 / 8 | 0.53 / 0 / 7 | 7 | 0 |
+
+两家完全一致 37/45，相反意见 0 条。
+
+**两家都给 2 分**的 4 条里，AIHOT 占 3 条：Anthropic DevRel 介绍的 tool search（bm25/regex）加 `defer_loading`，据称能省 85% 以上的工具定义 token；Claude Code 技能 `SKILL.md` 里写 `` !`命令` ``，加载前先执行（可以让本项目技能预先注入额度或 git 状态）；Comfy Agent 进入 ComfyUI Desktop。另一条是我们自己的 `google/elephant-goldfish-model`。AIHOT 这 3 条，再加上 Sonnet 给 2 分的 OpenRouter token 实测成本文章，**我们的采样都没有采到过**。
+
+### 第二轮结论
+
+- **AIHOT 的完整精选比上一轮的抽样表现更好**，均分略高于我们的前 12，而且高分条目我们都没有。12 月 6 日把它接进 Feeds 是对的。它进的是采样池，能不能进日报取材的前 12 还要看 `merge-leads` 的排序，3 天后按第 15 条复查。
+- **xfeed：RSS 能读，但不接。** 它的 RSS 偏“高收藏的提示词、玩法、变现”，均分最低，8/15 和 7/15 是零分。上一轮首页「最近热门」得分高，可能因为首页和 RSS 选材不同，也可能只是 8 条的抽样波动。保持手动渠道。
+- 两轮都是每边 8 到 15 条，评委都是 Claude 家族，差距只有零点几分，结论按“方向”看，不按名次看。

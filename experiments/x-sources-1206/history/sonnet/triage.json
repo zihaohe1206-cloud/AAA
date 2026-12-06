@@ -1,0 +1,317 @@
+[
+ {
+  "id": "H01",
+  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "provenance": "ok",
+  "score": 1,
+  "note": "OpenAI官方产品公告，未打开核实，仅标题，对本项目无直接改动"
+ },
+ {
+  "id": "H02",
+  "url": "https://github.com/getagni/agni",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "个人学习用编码agent仓库，未核实，参考价值有限"
+ },
+ {
+  "id": "H03",
+  "url": "https://github.com/gionn/vibe-audit-skill",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "面向Lovable/Bolt代码库的审计技能，未核实，与本项目技能库相关但非必需"
+ },
+ {
+  "id": "H04",
+  "url": "https://x.com/danyay/status/2128316337566966144",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "用ChatGPT读书签长文的个人体验，无证据"
+ },
+ {
+  "id": "H05",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "provenance": "ok",
+  "score": 1,
+  "note": "Anthropic/OpenAI联合声明：测试未发布模型时发现部分互联网密码学缺陷，不公开方法；官方，但不改变用户做法"
+ },
+ {
+  "id": "H06",
+  "url": "https://github.com/sl5234/balanceai",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "记账MCP服务器个人项目，未核实，与本项目关联弱"
+ },
+ {
+  "id": "H07",
+  "url": "https://x.com/Jouhatsu_ai/status/2128536621049934258",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "法语转述Claude Code作者28分钟视频，二手营销口吻，无新信息"
+ },
+ {
+  "id": "H08",
+  "url": "https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work/",
+  "provenance": "ok",
+  "score": 1,
+  "note": "Fireworks自家基准指数博客，厂商自述，参考模型选择"
+ },
+ {
+  "id": "H09",
+  "url": "https://rdi.berkeley.edu/blog/fantasticml",
+  "provenance": "ok",
+  "score": 1,
+  "note": "伯克利RDI关于AI驱动ML研究的可信验证，未打开，仅标题"
+ },
+ {
+  "id": "H10",
+  "url": "https://www.recraft.ai/blog/flux-3-1-image",
+  "provenance": "ok",
+  "score": 1,
+  "note": "Recraft厂商对比FLUX 3.1生图，利益相关，对本地生图只作参考"
+ },
+ {
+  "id": "H11",
+  "url": "https://github.com/google/elephant-goldfish-model",
+  "provenance": "ok",
+  "score": 2,
+  "note": "Google官方仓库：Claude Code/Codex/Antigravity通用插件，长上下文agent起草规格、新鲜上下文reviewer审查，可试跑，对应本项目多agent分工与验收环节"
+ },
+ {
+  "id": "H12",
+  "url": "https://x.com/lingdujiemi/status/2128839102015611288",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "3GB显存跑满血模型的夸张带货，下载站链接，可疑"
+ },
+ {
+  "id": "H13",
+  "url": "https://mistral.ai/news/content-authenticity/",
+  "provenance": "ok",
+  "score": 1,
+  "note": "Mistral官方内容真实性检测工具公告，未打开，无直接用法改动"
+ },
+ {
+  "id": "H14",
+  "url": "https://github.com/zhouxiaoka/autoclip",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "本地优先AI视频切片开源工具，未核实，视频类参考"
+ },
+ {
+  "id": "H15",
+  "url": "https://x.com/jiangding01/status/2128497770457952381",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "Agent Harness图解指南中文译文，对比Pi/OpenCode/Hermes/OpenClaw，二手译文，可作背景阅读"
+ },
+ {
+  "id": "H16",
+  "url": "https://x.com/makaneko_AI/status/2128783113539199422",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "提示词：审查技能把固定流程改成脚本，减少token；观点合理但无实测数据，与本项目技能瘦身一致"
+ },
+ {
+  "id": "H17",
+  "url": "https://x.com/GaoShanZkk/status/2128909838319297001",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "称Google AI Studio发布Cua Driver接入Antigravity实现后台computer use，指南链接未核实，情绪化转述，值得顺链接确认"
+ },
+ {
+  "id": "H18",
+  "url": "https://x.com/adocomplete/status/2128985231051120656",
+  "provenance": "ok",
+  "score": 2,
+  "note": "Claude相关布道者转述官方文档：tool_search_tool_bm25+defer_loading可削减MCP定义约85% token；可试跑，对应agent额度与MCP工具成本"
+ },
+ {
+  "id": "H19",
+  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "provenance": "ok",
+  "score": 1,
+  "note": "Anthropic官方研究文章，回应OpenAI以预训练loss衡量前沿进展的提案，政策性，不改用法"
+ },
+ {
+  "id": "H20",
+  "url": "https://x.com/MethodByVid/status/2128557630709018721",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "Shorts搬运赚钱带货"
+ },
+ {
+  "id": "H21",
+  "url": "https://x.com/johnAGI168/status/2128501534057001360",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "竖版四视图角色卡生图提示词模板，可本地生图参考，无实测"
+ },
+ {
+  "id": "H22",
+  "url": "https://github.com/isacssw/serra",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "从Slack/Telegram等驱动编码agent的仓库，未核实，与personal agent相关"
+ },
+ {
+  "id": "H23",
+  "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+  "provenance": "ok",
+  "score": 0,
+  "note": "DeepMind生物医学模型，与本项目无关"
+ },
+ {
+  "id": "H24",
+  "url": "https://x.com/awe0_io/status/2129102426515116086",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "推荐AI导演技能仓库，作者转述无实测，可参考技能设计"
+ },
+ {
+  "id": "H25",
+  "url": "https://x.com/adocomplete/status/2128161673454489903",
+  "provenance": "ok",
+  "score": 2,
+  "note": "Claude Code技能支持SKILL.md内嵌!`命令`预执行shell；官方特性，可直接用于本项目技能减少回合"
+ },
+ {
+  "id": "H26",
+  "url": "https://x.com/wuyi_ai/status/2128779340557279346",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "YouTube变现带货"
+ },
+ {
+  "id": "H27",
+  "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+  "provenance": "ok",
+  "score": 2,
+  "note": "ComfyUI官方：Desktop内置Comfy Agent，读取GPU/模型自动建工作流、装节点，已核实；对应本地生图流程，值得试跑"
+ },
+ {
+  "id": "H28",
+  "url": "https://github.com/maxkxd/extremely-autonomous-agents",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "桌面开源agent团队，未核实"
+ },
+ {
+  "id": "H29",
+  "url": "https://github.com/badedokun/readback",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "语音审批Claude Code提示，未核实，与personal agent弱相关"
+ },
+ {
+  "id": "H30",
+  "url": "https://x.com/Re7_AI/status/2129102757449879856",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "夸张标题的英语口语教程带货"
+ },
+ {
+  "id": "H31",
+  "url": "https://github.com/bluelikeness/roundtable-agent",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "Claude Code指挥安卓手机上多个AI应用，未核实，与多agent有关"
+ },
+ {
+  "id": "H32",
+  "url": "https://github.com/Donglai-Wang/scholar-board",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "Canvas学生学习助手，与本项目无关"
+ },
+ {
+  "id": "H33",
+  "url": "https://machinelearning.apple.com/research/fastframes-video-generation",
+  "provenance": "ok",
+  "score": 1,
+  "note": "Apple研究：交互延迟视频生成，论文级，未打开，不可本机直接用"
+ },
+ {
+  "id": "H34",
+  "url": "https://github.com/theblixguy/warm-worktrees",
+  "provenance": "ok",
+  "score": 2,
+  "note": "作者仓库已核实：worktree共享池化构建，构建时间降64-78%、磁盘降45-50%；对应多agent并行worktree场景，值得试跑(作者自测)"
+ },
+ {
+  "id": "H35",
+  "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+  "provenance": "ok",
+  "score": 0,
+  "note": "英伟达SEC申报新闻，与AI用法无关"
+ },
+ {
+  "id": "H36",
+  "url": "https://x.com/leaf_sanren/status/2128348753279238189",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "Antigravity+Colab+Flow+Editroom自动出片流程提示词，作者自述无实测，可参考"
+ },
+ {
+  "id": "H37",
+  "url": "https://x.com/RachidSettas/status/2128488625922818075",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "转述腾讯WorkBuddy课程，营销"
+ },
+ {
+  "id": "H38",
+  "url": "https://github.com/arsentev-ai/arsguard",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "提示注入检测器，作者自测英文98.8%召回、误报0.9%，但部分数据集参与选模，自述；可作无人值守读网页的参考"
+ },
+ {
+  "id": "H39",
+  "url": "https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/",
+  "provenance": "ok",
+  "score": 2,
+  "note": "OpenRouter实测：Sonnet 5.5同文本token比GPT-6.1 Sol多41%，缓存使二次调用便宜72%，推理耗尽预算返回空仍计费；对应额度估算与派活选型"
+ },
+ {
+  "id": "H40",
+  "url": "https://github.com/nichochar/ari",
+  "provenance": "unknown",
+  "score": 0,
+  "note": "纸笔学习AI导师，与本项目无关"
+ },
+ {
+  "id": "H41",
+  "url": "https://github.com/srbryers/sinter",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "Rust本地LLM引擎称3.1倍mlx-lm，未核实自述，Mac本地推理可留意"
+ },
+ {
+  "id": "H42",
+  "url": "https://github.com/tusharsrivastava/shark-skills",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "技能集版本更新，未核实"
+ },
+ {
+  "id": "H43",
+  "url": "https://x.com/weiyong_wang/status/2128802786020057188",
+  "provenance": "unknown",
+  "score": 1,
+  "note": "Agent进阶使用长文译文推荐，二手转述，无具体证据"
+ },
+ {
+  "id": "H44",
+  "url": "https://x.com/theadnaankhan/status/2128623909394415690",
+  "provenance": "ok",
+  "score": 1,
+  "note": "Jane Street官方agent_skills仓库有socratic-tutor技能(SKILL.md已确认存在，内容未读)；学习用，与本项目关联弱"
+ },
+ {
+  "id": "H45",
+  "url": "https://replit.com/blog/encryption-y2k-moment",
+  "provenance": "ok",
+  "score": 0,
+  "note": "Replit对密码学事件的营销博客，二手无新信息"
+ }
+]

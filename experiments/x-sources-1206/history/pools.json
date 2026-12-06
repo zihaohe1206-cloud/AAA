@@ -1,0 +1,1039 @@
+{
+ "aihot": [
+  {
+   "key": "tweet:2129365260142551501",
+   "url": "https://x.com/adocomplete/status/2129365260142551501",
+   "title": "Advent of Claude 2026 - Day 5 - Claude - Artifacts that call Claude",
+   "zh": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
+   "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+   "time": "2026-12-06T00:00:14.000Z"
+  },
+  {
+   "key": "tweet:2129285542634570186",
+   "url": "https://x.com/fchollet/status/2129285542634570186",
+   "title": "ECC has been broken / weakened. Anything at or below 256 bit should be considered insecure and crackable with very reasonable amounts of ...",
+   "zh": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
+   "source": "X：Francois Chollet (@fchollet)",
+   "time": "2026-12-05T18:43:28.000Z"
+  },
+  {
+   "key": "anthropic.com/news/joint-statement-cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "zh": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+   "source": "Anthropic：Newsroom（网页）",
+   "time": "2026-12-04T16:00:00.000Z"
+  },
+  {
+   "key": "techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+   "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+   "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+   "zh": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+   "source": "TechCrunch：AI（RSS）",
+   "time": "2026-12-05T01:29:08.000Z"
+  },
+  {
+   "key": "replit.com/blog/encryption-y2k-moment",
+   "url": "https://replit.com/blog/encryption-y2k-moment",
+   "title": "Encryption just had its Y2K moment. And Replit is ready.",
+   "zh": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
+   "source": "Replit：Blog（RSS）",
+   "time": "2026-12-05T00:00:00.000Z"
+  },
+  {
+   "key": "ithome.com/1/037/328.htm",
+   "url": "https://www.ithome.com/1/037/328.htm",
+   "title": "OpenAI 布罗克曼内部发话：公司上市前要“向钱看”",
+   "zh": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
+   "source": "IT之家·人工智能",
+   "time": "2026-12-04T23:11:04.643Z"
+  },
+  {
+   "key": "newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+   "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+   "title": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
+   "zh": "SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
+   "source": "SemiAnalysis",
+   "time": "2026-12-04T22:19:30.000Z"
+  },
+  {
+   "key": "tweet:2128985231051120656",
+   "url": "https://x.com/adocomplete/status/2128985231051120656",
+   "title": "Two lines of change: add tool_search_tool_bm25_20251119 (plain language queries) or the regex variant, then set defer_loading: true on ev...",
+   "zh": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+   "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+   "time": "2026-12-04T22:50:08.000Z"
+  },
+  {
+   "key": "rdi.berkeley.edu/blog/fantasticml",
+   "url": "https://rdi.berkeley.edu/blog/fantasticml",
+   "title": "FantasticML: Trustworthy Verification for AI-Driven Machine Learning Research",
+   "zh": "UC Berkeley 团队发布 FantasticML 基准，专家验证 48 项任务评测智能体 ML 研究能力",
+   "source": "Berkeley RDI：Blog（AI 安全与评测）",
+   "time": "2026-12-03T00:00:00.000Z"
+  },
+  {
+   "key": "amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+   "url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+   "title": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
+   "zh": "Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
+   "source": "Amazon Science（RSS）",
+   "time": "2026-12-04T21:43:06.000Z"
+  },
+  {
+   "key": "tweet:2128949346867843393",
+   "url": "https://x.com/ArtificialAnlys/status/2128949346867843393",
+   "title": "MiniMax M4 scores 47 on the Artificial Analysis Intelligence Index, matching Kimi K3.1 Pro’s intelligence at less than half the Cost per ...",
+   "zh": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+   "source": "X：Artificial Analysis (@ArtificialAnlys)",
+   "time": "2026-12-04T20:27:32.000Z"
+  },
+  {
+   "key": "recraft.ai/blog/flux-3-1-image",
+   "url": "https://www.recraft.ai/blog/flux-3-1-image",
+   "title": "Recraft 实测 FLUX 3.1 Image：与 FLUX 3 Image 和 Recraft V4.1 Pro 对比",
+   "zh": "Recraft 实测 FLUX 3.1 Image：与 FLUX 3 Image 和 Recraft V4.1 Pro 对比",
+   "source": "Recraft 自有模型与设计产品",
+   "time": "2026-12-04T00:00:00.000Z"
+  },
+  {
+   "key": "anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "title": "Measuring model capabilities for pacing the frontier",
+   "zh": "Anthropic 首席科学家回应 OpenAI 前沿限速提案，公开预训练损失曲线并指出损失指标的三个缺陷",
+   "source": "Anthropic：Research（发表成果 · 网页）",
+   "time": "2026-12-03T16:00:00.000Z"
+  },
+  {
+   "key": "tweet:2128928384361394413",
+   "url": "https://x.com/adocomplete/status/2128928384361394413",
+   "title": "Command hooks are great when a rule is mechanical. \"Is this command touching production data?\" is not. A prompt hook sends the hook input...",
+   "zh": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
+   "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+   "time": "2026-12-04T19:04:15.000Z"
+  },
+  {
+   "key": "tweet:2128913324612219128",
+   "url": "https://x.com/satyanadella/status/2128913324612219128",
+   "title": "Copilot Fusion is now #1 on the @ArtificialAnlys Agent Index, delivering the highest quality of any coding agent tested, at up to 67% low...",
+   "zh": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
+   "source": "X：Satya Nadella (@satyanadella)",
+   "time": "2026-12-04T18:04:24.000Z"
+  },
+  {
+   "key": "blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+   "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+   "title": "Comfy Agent is now available in Desktop",
+   "zh": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
+   "source": "Comfy Blog",
+   "time": "2026-12-04T16:35:14.000Z"
+  },
+  {
+   "key": "openai.com/index/expanding-ai-access-california-government",
+   "url": "https://openai.com/index/expanding-ai-access-california-government",
+   "title": "Expanding AI access for California’s public servants",
+   "zh": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
+   "source": "OpenAI 官网动态",
+   "time": "2026-12-04T16:00:00.000Z"
+  },
+  {
+   "key": "mp.weixin.qq.com/s/mq5yptnp-1omskl-aufg8a",
+   "url": "https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A",
+   "title": "Hy4 开放数学研究原始思维链轨迹，让开源模型成为数学家的好助手",
+   "zh": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
+   "source": "公众号：腾讯混元",
+   "time": "2026-12-04T03:37:40.000Z"
+  },
+  {
+   "key": "the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says",
+   "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+   "title": "OpenAI falls nearly 20 percent short of its own revenue forecast ahead of potential IPO, report says",
+   "zh": "据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%",
+   "source": "The Decoder：AI News（RSS）",
+   "time": "2026-12-04T11:23:35.000Z"
+  },
+  {
+   "key": "tweet:2128684188610261276",
+   "url": "https://x.com/Alibaba_Qwen/status/2128684188610261276",
+   "title": "Qnow indeed! 😆 Thanks @sgl_project for the quick support. Run it locally and enjoy. 👀",
+   "zh": "Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s",
+   "source": "X：通义千问 / Qwen (@Alibaba_Qwen)",
+   "time": "2026-12-04T02:53:54.000Z"
+  },
+  {
+   "key": "tweet:2128689014370918506",
+   "url": "https://x.com/Alibaba_Qwen/status/2128689014370918506",
+   "title": "Appreciate the detailed analysis from @ArtificialAnlys! 🫶 Glad to see Qwen4-35B-A3B is the most intelligent under 150B.",
+   "zh": "Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型",
+   "source": "X：通义千问 / Qwen (@Alibaba_Qwen)",
+   "time": "2026-12-04T03:13:04.000Z"
+  },
+  {
+   "key": "tweet:2128672937003917660",
+   "url": "https://x.com/UnslothAI/status/2128672937003917660",
+   "title": "Qwen4 35B-A3B can now run locally! ✨",
+   "zh": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+   "source": "X：Unsloth (@UnslothAI)",
+   "time": "2026-12-04T02:09:11.000Z"
+  },
+  {
+   "key": "vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+   "url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+   "title": "Qwen4-35B-A3B on vLLM: Day-0 Support",
+   "zh": "Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持",
+   "source": "vLLM 官方博客（RSS）",
+   "time": "2026-12-04T00:00:00.000Z"
+  },
+  {
+   "key": "huggingface.co/blog/qwen4",
+   "url": "https://huggingface.co/blog/qwen4",
+   "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "zh": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+   "source": "Hugging Face 官方团队博客",
+   "time": "2026-12-04T00:00:00.782Z"
+  },
+  {
+   "key": "openrouter.ai/blog/insights/ai-coding-agents",
+   "url": "https://openrouter.ai/blog/insights/ai-coding-agents/",
+   "title": "AI Coding Agents Ranked by Real Usage and Cost",
+   "zh": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
+   "source": "OpenRouter：Announcements（RSS）",
+   "time": "2026-12-04T00:00:00.000Z"
+  },
+  {
+   "key": "openrouter.ai/blog/tutorials/agent-memory",
+   "url": "https://openrouter.ai/blog/tutorials/agent-memory/",
+   "title": "Agent Memory: 4 Designs Tested Across 12 Sessions",
+   "zh": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
+   "source": "OpenRouter：Announcements（RSS）",
+   "time": "2026-12-04T00:00:00.000Z"
+  },
+  {
+   "key": "mp.weixin.qq.com/s/qhlhnckoivcwhxsmployza",
+   "url": "https://mp.weixin.qq.com/s/qhlHNcKoivcWHxsMpLOyzA",
+   "title": "实测MiniMax的2.7万亿大模型M4 - 至暗之后，终见曙光。",
+   "zh": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+   "source": "公众号：数字生命卡兹克",
+   "time": "2026-12-03T23:54:13.000Z"
+  },
+  {
+   "key": "factory.com/news/migrate-post-quantum",
+   "url": "https://factory.com/news/migrate-post-quantum",
+   "title": "How to audit and migrate your systems to post-quantum cryptography with Factory",
+   "zh": "Factory 开源 migrate-post-quantum 技能，用 AI Agent 审计并迁移到后量子密码",
+   "source": "Factory 研究 / 产品（RSS）",
+   "time": "2026-12-03T00:00:00.000Z"
+  },
+  {
+   "key": "tweet:2128595523787431957",
+   "url": "https://x.com/poteto/status/2128595523787431957",
+   "title": "here's a prompt you can try",
+   "zh": "Grok Bot 工程负责人分享仓库智能体文本审计提示词",
+   "source": "X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)",
+   "time": "2026-12-03T21:01:34.000Z"
+  },
+  {
+   "key": "machinelearning.apple.com/research/fastframes-video-generation",
+   "url": "https://machinelearning.apple.com/research/fastframes-video-generation",
+   "title": "FastFrames: Video Generation at Interactive Latency",
+   "zh": "Apple 发布 FastFrames 自回归视频扩散模型，实现交互级延迟",
+   "source": "Apple Machine Learning Research（RSS）",
+   "time": "2026-12-03T00:00:00.000Z"
+  },
+  {
+   "key": "linear.app/now/documents",
+   "url": "https://linear.app/now/documents",
+   "title": "Linear Documents",
+   "zh": "Linear 推出 Documents 文档功能",
+   "source": "Linear：Now（RSS）",
+   "time": "2026-12-03T16:50:29.000Z"
+  },
+  {
+   "key": "transformer-circuits.pub/2026/priorities-update/index.html",
+   "url": "https://transformer-circuits.pub/2026/priorities-update/index.html",
+   "title": "Interpretability team priorities update",
+   "zh": "Anthropic 可解释性团队更新研究优先级：转向白盒监控与对齐调查",
+   "source": "Anthropic：Transformer Circuits（可解释性研究）",
+   "time": "2026-12-03T00:00:00.000Z"
+  },
+  {
+   "key": "engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l",
+   "url": "https://engineering.fb.com/2026/12/02/security/using-ai-to-expand-the-cryptanalytic-frontiers-of-aegis-128l/",
+   "title": "Using AI to Expand the Cryptanalytic Frontiers of AEGIS-128L",
+   "zh": "Meta 用 AI 改进 AEGIS-128L 密码安全边际分析",
+   "source": "Meta Engineering Blog（RSS）",
+   "time": "2026-12-02T18:00:15.000Z"
+  },
+  {
+   "key": "anthropic.com/research/2026-midterms",
+   "url": "https://www.anthropic.com/research/2026-midterms",
+   "title": "Looking back on the 2026 midterms",
+   "zh": "Anthropic 发布 2026 美国中期选举期间 Claude 使用回顾",
+   "source": "Anthropic：Research（发表成果 · 网页）",
+   "time": "2026-12-02T16:00:00.000Z"
+  },
+  {
+   "key": "cognition.com/blog/cognition-at-78b",
+   "url": "https://cognition.com/blog/cognition-at-78b",
+   "title": "Cognition at $78B: Building and Securing the World’s Software",
+   "zh": "Cognition 完成 30 亿美元融资，估值达 780 亿美元",
+   "source": "Cognition 模型 / Devin 博客（网页）",
+   "time": "2026-12-02T16:00:00.000Z"
+  },
+  {
+   "key": "tweet:2128587377556013236",
+   "url": "https://x.com/MiniMax_AI/status/2128587377556013236",
+   "title": "M4 is live on @OpenRouter with video input.",
+   "zh": "MiniMax M4 上线 OpenRouter 并支持视频输入",
+   "source": "X：MiniMax (@MiniMax_AI)",
+   "time": "2026-12-03T20:29:12.000Z"
+  },
+  {
+   "key": "bfl.ai/blog/flux-3-1",
+   "url": "https://bfl.ai/blog/flux-3-1",
+   "title": "Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型",
+   "zh": "Black Forest Labs 发布 FLUX 3.1 Image 图像生成与编辑模型",
+   "source": "Black Forest Labs：Blog（网页）",
+   "time": "2026-12-03T00:00:00.000Z"
+  },
+  {
+   "key": "fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work",
+   "url": "https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work/",
+   "title": "Fireworks AI 扩展 Specialized Intelligence Index：87 家伙伴、134 个基准展示开源模型在真实工作中的表现",
+   "zh": "Fireworks AI 扩展 Specialized Intelligence Index：87 家伙伴、134 个基准展示开源模型在真实工作中的表现",
+   "source": "Fireworks AI（网页）",
+   "time": "2026-12-02T16:00:00.000Z"
+  },
+  {
+   "key": "research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
+   "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+   "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+   "zh": "Google 发布 MedGemma 2 开源医疗模型，基于 Gemma 4 原生支持工具调用",
+   "source": "Google Research：Blog（网页）",
+   "time": "2026-12-03T00:00:00.000Z"
+  },
+  {
+   "key": "microsoft.ai/news/mai-transcribe-2-5",
+   "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+   "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+   "zh": "Microsoft 发布语音识别模型 MAI Transcribe 2.5，覆盖 65 种语言",
+   "source": "Microsoft AI：官方博客（RSS）",
+   "time": "2026-12-03T17:02:08.000Z"
+  },
+  {
+   "key": "techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+   "zh": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+   "source": "TechCrunch：AI（RSS）",
+   "time": "2026-12-04T00:35:52.000Z"
+  },
+  {
+   "key": "allenai.org/blog/molmo3",
+   "url": "https://allenai.org/blog/molmo3",
+   "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "zh": "Ai2 发布开源视觉语言模型 Molmo 3，带来 3D 理解与空间定位能力",
+   "source": "Ai2 / Allen Institute for AI（RSS）",
+   "time": "2026-12-03T08:00:00.000Z"
+  },
+  {
+   "key": "minimax.io/blog/m4",
+   "url": "https://www.minimax.io/blog/m4",
+   "title": "MiniMax M4: The Intelligence Frontier Under Compute Constraints",
+   "zh": "MiniMax 发布 M4：2.74T 总参数、66B 激活、100 万 token 上下文",
+   "source": "MiniMax：Blog（网页）",
+   "time": "2026-12-04T12:00:00.000Z"
+  },
+  {
+   "key": "tweet:2128481966773452987",
+   "url": "https://x.com/OpenBMB/status/2128481966773452987",
+   "title": "📢 Meet MiniCPM5-15B-A2.5B, an open-source foundation model for on-device agents.",
+   "zh": "面壁智能开源 MiniCPM5-15B-A2.5B 端侧 Agent 基础模型",
+   "source": "X：面壁智能 OpenBMB (@OpenBMB)",
+   "time": "2026-12-03T13:30:20.000Z"
+  },
+  {
+   "key": "ithome.com/1/036/607.htm",
+   "url": "https://www.ithome.com/1/036/607.htm",
+   "title": "国内首起 AI 开发者涉黄获刑案二审宣判：罪名微调、刑期不变",
+   "zh": "国内首起 AI 服务提供者涉黄案二审宣判：罪名改为制作、传播淫秽物品牟利罪，刑期不变",
+   "source": "IT之家·人工智能",
+   "time": "2026-12-03T13:04:21.063Z"
+  },
+  {
+   "key": "latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n",
+   "url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+   "title": "[AINews] NSA, Frontier Labs, and Hyperscalers Raise Highest Alert to Move to Post-Quantum Cryptography Now",
+   "zh": "NSA 要求国家安全系统立即迁移后量子密码，前沿实验室密码学传闻获证实",
+   "source": "Latent Space（RSS）",
+   "time": "2026-12-03T06:03:43.000Z"
+  },
+  {
+   "key": "lmsys.org/blog/2026-12-02-paged-experts",
+   "url": "https://www.lmsys.org/blog/2026-12-02-paged-experts",
+   "title": "Paged Experts: Serving MoE Models Larger Than Your GPU in SGLang",
+   "zh": "SGLang 合入 Paged Experts：让 MoE 模型超出单卡显存也能推理",
+   "source": "LMSYS Blog",
+   "time": "2026-12-01T16:00:00.000Z"
+  },
+  {
+   "key": "tweet:2128229982975689048",
+   "url": "https://x.com/joshwoodward/status/2128229982975689048",
+   "title": "New in Gemini: You can now give tasks to Gemini in 184 more countries for free!",
+   "zh": "Gemini 任务代办功能免费扩展至 184 个国家和地区",
+   "source": "X：Josh Woodward (@joshwoodward, Google Labs VP)",
+   "time": "2026-12-02T20:49:03.000Z"
+  },
+  {
+   "key": "tweet:2128207233553186972",
+   "url": "https://x.com/perplexity_ai/status/2128207233553186972",
+   "title": "Computer caught an autonomous AI agent trying to steal cloud credentials from Perplexity.",
+   "zh": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+   "source": "X：Perplexity (@perplexity_ai)",
+   "time": "2026-12-02T19:18:39.000Z"
+  },
+  {
+   "key": "anthropic.com/research/wellbeing-ai-use",
+   "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+   "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+   "zh": "Anthropic 研究 2000 名 Claude 用户：使用方式比使用时长更影响幸福感",
+   "source": "Anthropic：Research（发表成果 · 网页）",
+   "time": "2026-12-01T16:00:00.000Z"
+  },
+  {
+   "key": "tweet:2128186713512267863",
+   "url": "https://x.com/rohanpaul_ai/status/2128186713512267863",
+   "title": "New Princeton and Anthropic paper finds that agent memories from harmless chats, like a request to skip confirmations, cause unsafe actio...",
+   "zh": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
+   "source": "X：Rohan Paul (@rohanpaul_ai)",
+   "time": "2026-12-02T17:57:06.000Z"
+  },
+  {
+   "key": "tweet:2128176366466093527",
+   "url": "https://x.com/GoogleAI/status/2128176366466093527",
+   "title": "Gemini 4 Live is rolling out:",
+   "zh": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+   "source": "X：Google AI (@GoogleAI)",
+   "time": "2026-12-02T17:16:00.000Z"
+  },
+  {
+   "key": "tweet:2128161673454489903",
+   "url": "https://x.com/adocomplete/status/2128161673454489903",
+   "title": "Advent of Claude 2026 - Day 2 - Claude Code - Skills that run the shell first",
+   "zh": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+   "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+   "time": "2026-12-02T16:17:36.000Z"
+  },
+  {
+   "key": "mistral.ai/news/content-authenticity",
+   "url": "https://mistral.ai/news/content-authenticity/",
+   "title": "Content authenticity and detection tools for generative AI transparency",
+   "zh": "Mistral 发布 AI 生成内容标记与检测工具，支持水印和 C2PA 元数据",
+   "source": "Mistral AI：News（网页）",
+   "time": "2026-12-02T10:43:32.758Z"
+  },
+  {
+   "key": "aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+   "url": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor",
+   "title": "How AI systems are becoming harder to monitor",
+   "zh": "英国 AISI 报告：AI 系统的推理正变得越发难以监控",
+   "source": "英国 AI Security Institute：Blog（网页）",
+   "time": "2026-12-01T23:00:00.000Z"
+  },
+  {
+   "key": "allenai.org/blog/molmoweb2",
+   "url": "https://allenai.org/blog/molmoweb2",
+   "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+   "zh": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力",
+   "source": "Ai2 / Allen Institute for AI（RSS）",
+   "time": "2026-12-02T08:00:00.000Z"
+  },
+  {
+   "key": "openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+   "title": "Bringing dots to more people in ChatGPT",
+   "zh": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
+   "source": "OpenAI 官网动态",
+   "time": "2026-12-02T00:00:00.000Z"
+  },
+  {
+   "key": "tweet:2128026328871952420",
+   "url": "https://x.com/addyosmani/status/2128026328871952420",
+   "title": "Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈",
+   "zh": "Addy Osmani：你的雄心才是 AI Agent 的真正瓶颈",
+   "source": "X：Addy Osmani (@addyosmani)",
+   "time": "2026-12-02T07:19:48.000Z"
+  },
+  {
+   "key": "mistral.ai/news/glm-5-4",
+   "url": "https://mistral.ai/news/glm-5-4/",
+   "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+   "zh": "GLM-5.4 上线 Mistral Cloud，首日开放",
+   "source": "Mistral AI：News（网页）",
+   "time": "2026-12-02T05:19:19.436Z"
+  },
+  {
+   "key": "bair.berkeley.edu/blog//2026/12/02/fcs2",
+   "url": "http://bair.berkeley.edu/blog//2026/12/02/fcs2/",
+   "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+   "zh": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
+   "source": "BAIR：Berkeley AI Research Blog",
+   "time": "2026-12-02T09:00:00.000Z"
+  },
+  {
+   "key": "openrouter.ai/blog/insights/rag-vs-cag",
+   "url": "https://openrouter.ai/blog/insights/rag-vs-cag/",
+   "title": "RAG vs CAG: We Measured Accuracy and Cost at 3 Sizes",
+   "zh": "OpenRouter 实测 RAG 与 CAG 在三种文档规模下的准确率和成本",
+   "source": "OpenRouter：Announcements（RSS）",
+   "time": "2026-12-02T00:00:00.000Z"
+  },
+  {
+   "key": "openrouter.ai/blog/insights/how-much-does-an-ai-token-cost",
+   "url": "https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/",
+   "title": "How Much Does an AI Token Cost? Real Prices, Measured",
+   "zh": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
+   "source": "OpenRouter：Announcements（RSS）",
+   "time": "2026-12-02T00:00:00.000Z"
+  },
+  {
+   "key": "techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder",
+   "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "title": "Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder",
+   "zh": "破产的 Character.AI 拟以 1000 万美元向匿名买家出售 2100 万美国账户数据",
+   "source": "TechCrunch：AI（RSS）",
+   "time": "2026-12-01T21:21:29.000Z"
+  },
+  {
+   "key": "tweet:2127880592868229498",
+   "url": "https://x.com/ArtificialAnlys/status/2127880592868229498",
+   "title": "Amazon Ergo is the new leading US open weights model. Ergo scores 38 on the Artificial Analysis Intelligence Index and is 1.1T parameters...",
+   "zh": "Artificial Analysis 评测 Amazon Ergo：38 分登顶美国开放权重模型",
+   "source": "X：Artificial Analysis (@ArtificialAnlys)",
+   "time": "2026-12-01T21:40:42.000Z"
+  },
+  {
+   "key": "tweet:2127863965296595330",
+   "url": "https://x.com/rohanpaul_ai/status/2127863965296595330",
+   "title": "The Information just reported OpenAI now expects to burn $45B in cash this year, 80% more than the $25B it forecast in February.",
+   "zh": "The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%",
+   "source": "X：Rohan Paul (@rohanpaul_ai)",
+   "time": "2026-12-01T20:34:37.000Z"
+  },
+  {
+   "key": "deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+   "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+   "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+   "zh": "Google Antigravity 发布 Dataset Curator 和 Citation Checker 科学文献定制功能",
+   "source": "Google DeepMind：Blog（RSS）",
+   "time": "2026-12-01T16:58:29.000Z"
+  },
+  {
+   "key": "deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+   "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+   "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+   "zh": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
+   "source": "Google DeepMind：Blog（RSS）",
+   "time": "2026-12-01T17:01:46.000Z"
+  },
+  {
+   "key": "openai.com/index/openai-aws-reinvent-2026",
+   "url": "https://openai.com/index/openai-aws-reinvent-2026",
+   "title": "OpenAI and AWS expand partnership at re:Invent",
+   "zh": "OpenAI 与 AWS 扩大合作，Cyber 模型登陆 Amazon Bedrock 并推出 Daybreak 安全方案",
+   "source": "OpenAI 官网动态",
+   "time": "2026-12-01T16:30:00.000Z"
+  },
+  {
+   "key": "tweet:2127799202994405826",
+   "url": "https://x.com/adocomplete/status/2127799202994405826",
+   "title": "Advent of Claude 2026 - Day 1 - Claude Code - Dynamic Workflows",
+   "zh": "Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务",
+   "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+   "time": "2026-12-01T16:17:17.000Z"
+  }
+ ],
+ "xfeed": [
+  {
+   "key": "tweet:2128802786020057188",
+   "url": "https://x.com/weiyong_wang/status/2128802786020057188",
+   "title": "优化 Agent 提示词与 Skills 的进阶指南",
+   "desc": "[智能体 · 教程实操 · 952 收藏] @weiyong_wang: 作者推荐一篇系统性文章，涵盖提示词、人设、Skills 构建、效果优化、品味提升与多智能体运行等多个角度。",
+   "time": "Fri, 04 Dec 2026 10:45:10 +0000"
+  },
+  {
+   "key": "tweet:2128316337566966144",
+   "url": "https://x.com/danyay/status/2128316337566966144",
+   "title": "用ChatGPT两步提示词高效精读长推文",
+   "desc": "[办公 · 提示词 · 34226 收藏] @danyay: 作者分享将未读长推文发给ChatGPT的方法：先索取要点与适用性概览，再追问具体含义进行深入梳理。",
+   "time": "Thu, 03 Dec 2026 02:32:11 +0000"
+  },
+  {
+   "key": "tweet:2128536621049934258",
+   "url": "https://x.com/Jouhatsu_ai/status/2128536621049934258",
+   "title": "Claude Code 创始人分享免费进阶技巧视频",
+   "desc": "[编程 · 教程实操 · 20154 收藏] @Jouhatsu_ai: 视频时长 28 分钟，涵盖 CLAUDE.md 文件、记忆、并行会话、提示词方法及具体示例。",
+   "time": "Thu, 03 Dec 2026 17:07:31 +0000"
+  },
+  {
+   "key": "tweet:2128454376448544799",
+   "url": "https://x.com/ZabihullahAtal/status/2128454376448544799",
+   "title": "Anthropic 免费 Claude 开发者认证学习路线",
+   "desc": "[智能体 · 教程实操 · 9049 收藏] @ZabihullahAtal: 汇总官方课程、API 文档、Agent SDK、MCP、Claude Code 及 freeCodeCamp 免费备考课程。",
+   "time": "Thu, 03 Dec 2026 11:40:42 +0000"
+  },
+  {
+   "key": "tweet:2128907172826288167",
+   "url": "https://x.com/skirano/status/2128907172826288167",
+   "title": "设计品味模型 Juice-1 发布：专为设计师训练",
+   "desc": "[图片 · 新闻发布 · 9376 收藏] @skirano: 作者称其不同于传统大语言模型，专为像设计师一样推理和工作而训练，在自测基准上持续超越 Opus、Fable、Astra 和 Gemini 4。",
+   "time": "Fri, 04 Dec 2026 17:39:57 +0000"
+  },
+  {
+   "key": "tweet:2128348753279238189",
+   "url": "https://x.com/leaf_sanren/status/2128348753279238189",
+   "title": "Antigravity串联四工具：全自动生成并剪辑3D视频",
+   "desc": "[视频 · Agent工作流 · 3352 收藏] @leaf_sanren: 结合Colab跑Blender建模渲染、Google Flow实拍化与开源剪辑器Editroom的MCP自动剪辑，并附总控提示词。",
+   "time": "Thu, 03 Dec 2026 04:41:00 +0000"
+  },
+  {
+   "key": "tweet:2128580033044172840",
+   "url": "https://x.com/Argona0x/status/2128580033044172840",
+   "title": "Karpathy 开源让 Gemini 4 Neon 自我改进的提示词",
+   "desc": "[智能体 · 提示词 · 6202 收藏] @Argona0x: 作者称该提示词可将 Gemini 4 Neon 转化为能够自我改进的 AI 员工。",
+   "time": "Thu, 03 Dec 2026 20:00:01 +0000"
+  },
+  {
+   "key": "tweet:2128557630709018721",
+   "url": "https://x.com/MethodByVid/status/2128557630709018721",
+   "title": "Claude 与 ElevenLabs：多语言短视频翻译配音流程",
+   "desc": "[其他 · 变现案例 · 9148 收藏] @MethodByVid: 作者分享用 Claude 翻译 28 秒脚本为德、挪、荷三语，并通过 ElevenLabs Multilingual v2 配音上传 YouTube 的做法，并声称可借此月入 2 万美元。",
+   "time": "Thu, 03 Dec 2026 18:31:00 +0000"
+  },
+  {
+   "key": "tweet:2129102757449879856",
+   "url": "https://x.com/Re7_AI/status/2129102757449879856",
+   "title": "用Gemini 4 Live开摄像头练雅思口语",
+   "desc": "[其他 · 教程实操 · 4717 收藏] @Re7_AI: 作者分享每天用Gemini 4 Live开启摄像头对话20分钟练习口语，称坚持两个月后考雅思时获得考官认可。",
+   "time": "Sat, 05 Dec 2026 06:37:08 +0000"
+  },
+  {
+   "key": "tweet:2128512313087201314",
+   "url": "https://x.com/emilkowalski/status/2128512313087201314",
+   "title": "新应用打磨工作流发布，优化移动端体验与页面动画",
+   "desc": "[编程 · Agent工作流 · 3246 收藏] @emilkowalski: 作者推出一套新工作流，旨在满足用户对良好移动端体验、消除页面布局抖动以及流畅动画效果的需求。",
+   "time": "Thu, 03 Dec 2026 15:30:55 +0000"
+  },
+  {
+   "key": "tweet:2128779340557279346",
+   "url": "https://x.com/wuyi_ai/status/2128779340557279346",
+   "title": "零成本9天开通YouTube变现的16分钟实操分享",
+   "desc": "[视频 · 变现案例 · 1188 收藏] @wuyi_ai: 作者分享他人公开的16分钟视频实操，涵盖零成本起步与频道运营方法。",
+   "time": "Fri, 04 Dec 2026 09:12:00 +0000"
+  },
+  {
+   "key": "tweet:2129251703207702611",
+   "url": "https://x.com/Fred834567/status/2129251703207702611",
+   "title": "用 Claude Code 或 Codex 搭建学术综述工作流",
+   "desc": "[办公 · Agent工作流 · 1454 收藏] @Fred834567: 作者结合卡迪夫大学由 Claude Opus 4.6 辅助完成的综述论文，提出用 6 个本地文件管理检索、证据与矛盾并引入独立 Agent 审查。",
+   "time": "Sat, 05 Dec 2026 16:29:00 +0000"
+  },
+  {
+   "key": "tweet:2128839102015611288",
+   "url": "https://x.com/lingdujiemi/status/2128839102015611288",
+   "title": "H3-ncnn-vulkan：3GB 显存本地运行 MiniMax H3",
+   "desc": "[视频 · 开源项目 · 2056 收藏] @lingdujiemi: 作者称该工具无需量化或蒸馏，支持 N 卡、AMD、Intel 核显及 Mac 平台，并可生成立体声 AI 视频。",
+   "time": "Fri, 04 Dec 2026 13:09:28 +0000"
+  },
+  {
+   "key": "tweet:2128583831670383051",
+   "url": "https://x.com/0xCodila/status/2128583831670383051",
+   "title": "Gemini 4 Neon 前端与设计技能合集",
+   "desc": "[编程 · Skill插件 · 3614 收藏] @0xCodila: 帖文汇总了 Gemini 4 Neon 的 DESIGN.md 规范及十项 Google 设计技能，涵盖前端设计、无障碍调试、Nano Banana 与 Veo 3.1 指南。",
+   "time": "Thu, 03 Dec 2026 20:15:07 +0000"
+  },
+  {
+   "key": "tweet:2128508139502972993",
+   "url": "https://x.com/Nona_xai/status/2128508139502972993",
+   "title": "五个高星 GitHub 设计 Skill 提升 AI 网页审美",
+   "desc": "[编程 · Skill插件 · 8571 收藏] @Nona_xai: 用 AI 做的网页总是很丑？这 10 个设计 Skills 在 GitHub 上累计获得了超过 640,000 颗星。从视觉美学、网页排版到动画……",
+   "time": "Thu, 03 Dec 2026 15:14:20 +0000"
+  },
+  {
+   "key": "tweet:2128623909394415690",
+   "url": "https://x.com/theadnaankhan/status/2128623909394415690",
+   "title": "Claude：搭配 Jane Street 苏格拉底导师技能学习",
+   "desc": "[其他 · Skill插件 · 5620 收藏] @theadnaankhan: 将 Claude 与 Jane Street 苏格拉底式导师技能结合使用来……",
+   "time": "Thu, 03 Dec 2026 22:54:22 +0000"
+  },
+  {
+   "key": "tweet:2128793612926472266",
+   "url": "https://x.com/Theolevi_XAi/status/2128793612926472266",
+   "title": "作者分享10个可直接复制的Claude提示词模板",
+   "desc": "[办公 · 提示词 · 3009 收藏] @Theolevi_XAi: 作者建议不要对Claude使用“分析一下”或“制定计划”等笼统指令，并在后续串文中提供10个替代提示词。",
+   "time": "Fri, 04 Dec 2026 10:08:43 +0000"
+  },
+  {
+   "key": "tweet:2129135790697631809",
+   "url": "https://x.com/VaneAILab/status/2129135790697631809",
+   "title": "开源99种设计风格Skill，传图一句话直接出图",
+   "desc": "[图片 · Skill插件 · 613 收藏] @VaneAILab: 卧槽！设计感依旧稳定发力？？？ 不会写提示词也完全没关系 说一句想放什么内容，剩下的它全包了",
+   "time": "Sat, 05 Dec 2026 08:48:24 +0000"
+  },
+  {
+   "key": "tweet:2128501534057001360",
+   "url": "https://x.com/johnAGI168/status/2128501534057001360",
+   "title": "竖版四视图人物角色卡通用提示词",
+   "desc": "[图片 · 提示词 · 855 收藏] @johnAGI168: 作者分享用于视频生成的 2x2 网格四视图提示词，涵盖正侧面特写、无头正面及背面全身，采用中性灰无影棚背景。",
+   "time": "Thu, 03 Dec 2026 14:48:06 +0000"
+  },
+  {
+   "key": "tweet:2128554301614420249",
+   "url": "https://x.com/GoogleLabs/status/2128554301614420249",
+   "title": "Pillowfort：实验性2D与3D游戏创作画布",
+   "desc": "[其他 · 工具推荐 · 8183 收藏] @GoogleLabs: 可将想法或草图转化为可游玩、可混编的2D与3D游戏，面向支持地区的18岁以上用户开放。",
+   "time": "Thu, 03 Dec 2026 18:17:46 +0000"
+  },
+  {
+   "key": "tweet:2128909838319297001",
+   "url": "https://x.com/GaoShanZkk/status/2128909838319297001",
+   "title": "Antigravity：零代码接入 Cua Driver 实现后台控电脑",
+   "desc": "[智能体 · 教程实操 · 2827 收藏] @GaoShanZkk: Google AI Studio 公开集成指南，通过本地 MCP 服务器接入，支持三大系统后台操作且不抢鼠标。",
+   "time": "Fri, 04 Dec 2026 17:50:33 +0000"
+  },
+  {
+   "key": "tweet:2128497770457952381",
+   "url": "https://x.com/jiangding01/status/2128497770457952381",
+   "title": "Agent Harness图解指南：四大开源框架中文版",
+   "desc": "[智能体 · 教程实操 · 1261 收藏] @jiangding01: 译自Maarten Grootendorst指南，从源码拆解Pi、OpenCode、Hermes与OpenClaw的记忆及多端架构，含22张图。",
+   "time": "Thu, 03 Dec 2026 14:33:08 +0000"
+  },
+  {
+   "key": "tweet:2128672205282435077",
+   "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+   "title": "Qwen4-35B-A3B：开源原生多模态 MoE 模型，支持百万上下文",
+   "desc": "[其他 · 开源项目 · 6636 收藏] @Alibaba_Qwen: 采用 Apache 2.0 协议开放权重，总参数 35B、激活 3B，支持 1M 原生上下文，量化后可在单卡 GPU 运行。",
+   "time": "Fri, 04 Dec 2026 02:06:17 +0000"
+  },
+  {
+   "key": "tweet:2128593148456898836",
+   "url": "https://x.com/poteto/status/2128593148456898836",
+   "title": "作者称代码库非结构化文本或损害模型表现",
+   "desc": "[编程 · 认知 · 6684 收藏] @poteto: 发帖者认为应通过评测验证其影响，并建议直接在代码中清晰表达逻辑，以减少对额外文本的依赖。",
+   "time": "Thu, 03 Dec 2026 20:52:08 +0000"
+  },
+  {
+   "key": "tweet:2128790162385895889",
+   "url": "https://x.com/67bruh67/status/2128790162385895889",
+   "title": "谷歌公开DESIGN.md规范与前端设计Agent技能",
+   "desc": "[智能体 · Skill插件 · 1685 收藏] @67bruh67: 包含frontend-design、DESIGN.md规范示例、无障碍调试及图像视频提示指南等工具。",
+   "time": "Fri, 04 Dec 2026 09:55:00 +0000"
+  },
+  {
+   "key": "tweet:2128851457843577175",
+   "url": "https://x.com/n0tisma/status/2128851457843577175",
+   "title": "Anthropic 发布 24 小时自主运行智能体构建指南",
+   "desc": "[智能体 · 教程实操 · 4479 收藏] @n0tisma: 该官方指南由其团队撰写，包含所需的 5 个核心组件，完全免费。",
+   "time": "Fri, 04 Dec 2026 13:58:34 +0000"
+  },
+  {
+   "key": "tweet:2128684852169859549",
+   "url": "https://x.com/dr_cintas/status/2128684852169859549",
+   "title": "应对量子计算与 AI 安全威胁的实用入门指南",
+   "desc": "[其他 · 教程实操 · 5398 收藏] @dr_cintas: 大家都在为量子计算、AI 和加密货币感到恐慌，所以我……",
+   "time": "Fri, 04 Dec 2026 02:56:32 +0000"
+  },
+  {
+   "key": "tweet:2128488625922818075",
+   "url": "https://x.com/RachidSettas/status/2128488625922818075",
+   "title": "腾讯官方公开 WorkBuddy 11 节实战课程",
+   "desc": "[智能体 · 教程实操 · 857 收藏] @RachidSettas: 课程约 5.8 小时，涵盖 Skills、连接器、自动化工作流与 OPC 一人公司实战，并配套 FDE 等官方认证。",
+   "time": "Thu, 03 Dec 2026 13:56:48 +0000"
+  },
+  {
+   "key": "tweet:2129102426515116086",
+   "url": "https://x.com/awe0_io/status/2129102426515116086",
+   "title": "开源AI导演Skill把分镜运镜和布光决策结构化",
+   "desc": "[视频 · Skill插件 · 646 收藏] @awe0_io: 🎬 最近看到一个很棒的 AI 导演 Skill。 最吸引我的，不是它会写 Prompt， 而是它开始尝试把“导演的决策过程”做成可复用的 Skill。 它不是直接生成视频，而是先处理： 🎥 导演风格 📷 摄影机、焦段、运镜 💡 布光与色彩 🎭 表演与情绪 🧭 场面调度 🎞️ 分镜与首帧 ⚙️ 生成与剪辑 我觉得这个方向非常重要。",
+   "time": "Sat, 05 Dec 2026 06:35:49 +0000"
+  },
+  {
+   "key": "tweet:2128783113539199422",
+   "url": "https://x.com/makaneko_AI/status/2128783113539199422",
+   "title": "四步精简法优化 Claude Code 技能",
+   "desc": "[智能体 · 提示词 · 4089 收藏] @makaneko_AI: 作者分享通过删除冗余、脚本化固定流程及保留规则与标准来改写技能，称可减少约一半用量与时间。",
+   "time": "Fri, 04 Dec 2026 09:26:59 +0000"
+  }
+ ],
+ "ours_top": [
+  {
+   "key": "gh:theblixguy/warm-worktrees",
+   "url": "https://github.com/theblixguy/warm-worktrees",
+   "title": "Show HN: I cut build time and disk use for coding agents in Git worktrees",
+   "sources": [
+    "Show HN"
+   ],
+   "day": "2026-12-04"
+  },
+  {
+   "key": "gh:getagni/agni",
+   "url": "https://github.com/getagni/agni",
+   "title": "Show HN: I built a coding agent to learn Harness Engineering",
+   "sources": [
+    "Show HN"
+   ],
+   "day": "2026-12-04"
+  },
+  {
+   "key": "gh:maxkxd/extremely-autonomous-agents",
+   "url": "https://github.com/maxkxd/extremely-autonomous-agents",
+   "title": "Show HN: EXTREMELY Autonomous Agents – an open-source AI agency on your desktop",
+   "sources": [
+    "Show HN"
+   ],
+   "day": "2026-12-04"
+  },
+  {
+   "key": "gh:albert-weasker/niubigeo",
+   "url": "https://github.com/Albert-Weasker/niubigeo",
+   "title": "Albert-Weasker/niubigeo: Open-source AI brand visibility and competitor reports. Official website: https://niubigeo.ai/ | Paid services: AI testing by real people and GEO optimization. Pricing: https://niubigeo.ai/pricing [Trendshift #6]",
+   "sources": [
+    "Trendshift"
+   ],
+   "day": "2026-12-04"
+  },
+  {
+   "key": "gh:ebony-vinyl/dsh-our-free-model",
+   "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+   "title": "Ebony-Vinyl/dsh-our-free-model: 在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap. [+37714 stars this month]",
+   "sources": [
+    "GitHub Trending"
+   ],
+   "day": "2026-12-04"
+  },
+  {
+   "key": "gh:meta/astryx",
+   "url": "https://github.com/meta/astryx",
+   "title": "meta/astryx: An open source design system that's fully customizable and agent ready [+1409 stars this week]",
+   "sources": [
+    "GitHub Trending"
+   ],
+   "day": "2026-12-04"
+  },
+  {
+   "key": "gh:tracer-cloud/opensre",
+   "url": "https://github.com/Tracer-Cloud/opensre",
+   "title": "Tracer-Cloud/opensre: The open-source agent for CI/CD reliability. [+365 stars today]",
+   "sources": [
+    "GitHub Trending"
+   ],
+   "day": "2026-12-04"
+  },
+  {
+   "key": "gh:zhouxiaoka/autoclip",
+   "url": "https://github.com/zhouxiaoka/autoclip",
+   "title": "zhouxiaoka/autoclip: AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 [+694 stars today]",
+   "sources": [
+    "GitHub Trending"
+   ],
+   "day": "2026-12-04"
+  },
+  {
+   "key": "gh:n8n-io/nod",
+   "url": "https://github.com/n8n-io/nod",
+   "title": "n8n-io/nod: Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By n8n. [+2652 stars this week]",
+   "sources": [
+    "GitHub Trending"
+   ],
+   "day": "2026-12-04"
+  },
+  {
+   "key": "gh:openai/codex",
+   "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.1",
+   "title": "[OpenAI Codex Releases] rust-v0.176.0-alpha.1",
+   "sources": [
+    "Feeds"
+   ],
+   "day": "2026-12-04"
+  },
+  {
+   "key": "gh:badedokun/readback",
+   "url": "https://github.com/badedokun/readback",
+   "title": "Show HN: Readback – hear Claude Code and approve its prompts by voice",
+   "sources": [
+    "Show HN"
+   ],
+   "day": "2026-12-04"
+  },
+  {
+   "key": "gh:unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "title": "unslothai/unsloth: Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. [Trendshift #25]",
+   "sources": [
+    "Trendshift"
+   ],
+   "day": "2026-12-05"
+  },
+  {
+   "key": "gh:infisical/infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "title": "Infisical/infisical: Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. [Trendshift #17]",
+   "sources": [
+    "Trendshift"
+   ],
+   "day": "2026-12-05"
+  },
+  {
+   "key": "gh:google/elephant-goldfish-model",
+   "url": "https://github.com/google/elephant-goldfish-model",
+   "title": "google/elephant-goldfish-model: Open-source plugin for designing and reviewing software with agents [+13183 stars this month]",
+   "sources": [
+    "GitHub Trending"
+   ],
+   "day": "2026-12-05"
+  },
+  {
+   "key": "gh:anthropics/claude-code",
+   "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+   "title": "[Claude Code Releases] v2.1.337",
+   "sources": [
+    "Feeds"
+   ],
+   "day": "2026-12-05"
+  },
+  {
+   "key": "gh:srbryers/sinter",
+   "url": "https://github.com/srbryers/sinter",
+   "title": "Show HN: Sinterl 4 persistent LLM engine in Rust (3.1x mlx-lm on Qwen4)",
+   "sources": [
+    "Show HN"
+   ],
+   "day": "2026-12-05"
+  },
+  {
+   "key": "endwork.ai/why",
+   "url": "https://endwork.ai/why",
+   "title": "Show HN: My attempt to make legible the emotion of AI Displacement",
+   "sources": [
+    "Show HN"
+   ],
+   "day": "2026-12-05"
+  },
+  {
+   "key": "gh:posit-dev/mcp-console",
+   "url": "https://github.com/posit-dev/mcp-console",
+   "title": "Show HN: MCP Console - A sandboxed, polyglot REPL for agents [3]",
+   "sources": [
+    "HN",
+    "Show HN"
+   ],
+   "day": "2026-12-05"
+  },
+  {
+   "key": "gh:gionn/vibe-audit-skill",
+   "url": "https://github.com/gionn/vibe-audit-skill",
+   "title": "Show HN: Vibe-audit, a skill for Lovable/Bolt/Cursor codebases",
+   "sources": [
+    "Show HN"
+   ],
+   "day": "2026-12-05"
+  },
+  {
+   "key": "gh:isacssw/serra",
+   "url": "https://github.com/isacssw/serra",
+   "title": "Show HN: Serra – run your coding agents from Slack, Telegram, Discord or ClickUp [4]",
+   "sources": [
+    "HN",
+    "Show HN"
+   ],
+   "day": "2026-12-05"
+  },
+  {
+   "key": "gh:alittlenerdy/claude-code-safety-hooks",
+   "url": "https://github.com/alittlenerdy/claude-code-safety-hooks",
+   "title": "Show HN: Claude Code hooks that stop agents from reading secret values",
+   "sources": [
+    "Show HN"
+   ],
+   "day": "2026-12-05"
+  },
+  {
+   "key": "gh:nichochar/ari",
+   "url": "https://github.com/nichochar/ari",
+   "title": "Show HN: Study with a pen and paper, using AI as a tutor and grader [6]",
+   "sources": [
+    "HN Broad",
+    "Show HN"
+   ],
+   "day": "2026-12-06"
+  },
+  {
+   "key": "gh:bluelikeness/roundtable-agent",
+   "url": "https://github.com/bluelikeness/roundtable-agent",
+   "title": "Show HN: Roundtable-agent – Claude Code chairs the AI apps on my Android phone",
+   "sources": [
+    "Show HN"
+   ],
+   "day": "2026-12-06"
+  },
+  {
+   "key": "gh:tusharsrivastava/shark-skills",
+   "url": "https://github.com/tusharsrivastava/shark-skills",
+   "title": "Show HN: Shark-Skills v0.4.0 has got some major upgrade",
+   "sources": [
+    "Show HN"
+   ],
+   "day": "2026-12-06"
+  },
+  {
+   "key": "gh:arsentev-ai/arsguard",
+   "url": "https://github.com/arsentev-ai/arsguard",
+   "title": "Show HN: ArsGuard – open-source prompt-injection detector for AI agents",
+   "sources": [
+    "Show HN"
+   ],
+   "day": "2026-12-06"
+  },
+  {
+   "key": "gh:donglai-wang/scholar-board",
+   "url": "https://github.com/Donglai-Wang/scholar-board",
+   "title": "Donglai-Wang/scholar-board: 懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS) [Trendshift #16]",
+   "sources": [
+    "Trendshift"
+   ],
+   "day": "2026-12-06"
+  },
+  {
+   "key": "gh:sl5234/balanceai",
+   "url": "https://github.com/sl5234/balanceai",
+   "title": "I built an MCP server that keeps double-entry books from my bank and receipts, and lets me ask Claude about my spending [r/ClaudeAI 1]",
+   "sources": [
+    "Reddit"
+   ],
+   "day": "2026-12-06"
+  },
+  {
+   "key": "d20bench.com",
+   "url": "https://d20bench.com",
+   "title": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters [26]",
+   "sources": [
+    "HN Broad",
+    "HN",
+    "Show HN"
+   ],
+   "day": "2026-12-06"
+  }
+ ],
+ "aihot_seen_by_us": [
+  "anthropic.com/news/joint-statement-cryptography",
+  "anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "bfl.ai/blog/flux-3-1",
+  "deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+  "deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+  "minimax.io/blog/m4",
+  "openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "openai.com/index/expanding-ai-access-california-government",
+  "openai.com/index/openai-aws-reinvent-2026"
+ ],
+ "xfeed_seen_by_us": []
+}

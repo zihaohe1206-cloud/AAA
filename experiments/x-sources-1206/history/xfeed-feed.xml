@@ -1,0 +1,251 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>XFeed · 全球 AI 实战派每日精选雷达</title>
+    <link>https://xfeed.ai/</link>
+    <atom:link href="https://xfeed.ai/feed.xml" rel="self" type="application/rss+xml" />
+    <description>每 3 小时更新，从全球 X 创作者中精选高收藏 AI 开源项目、实战工作流、提示词、视觉玩法与变现复盘。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Sun, 06 Dec 2026 09:40:05 +0000</lastBuildDate>
+    <item>
+      <title>优化 Agent 提示词与 Skills 的进阶指南</title>
+      <link>https://x.com/weiyong_wang/status/2128802786020057188</link>
+      <guid isPermaLink="false">xfeed:2128802786020057188</guid>
+      <pubDate>Fri, 04 Dec 2026 10:45:10 +0000</pubDate>
+      <category>智能体</category>
+      <description>[智能体 · 教程实操 · 952 收藏] @weiyong_wang: 作者推荐一篇系统性文章，涵盖提示词、人设、Skills 构建、效果优化、品味提升与多智能体运行等多个角度。</description>
+    </item>
+    <item>
+      <title>用ChatGPT两步提示词高效精读长推文</title>
+      <link>https://x.com/danyay/status/2128316337566966144</link>
+      <guid isPermaLink="false">xfeed:2128316337566966144</guid>
+      <pubDate>Thu, 03 Dec 2026 02:32:11 +0000</pubDate>
+      <category>办公</category>
+      <description>[办公 · 提示词 · 34226 收藏] @danyay: 作者分享将未读长推文发给ChatGPT的方法：先索取要点与适用性概览，再追问具体含义进行深入梳理。</description>
+    </item>
+    <item>
+      <title>Claude Code 创始人分享免费进阶技巧视频</title>
+      <link>https://x.com/Jouhatsu_ai/status/2128536621049934258</link>
+      <guid isPermaLink="false">xfeed:2128536621049934258</guid>
+      <pubDate>Thu, 03 Dec 2026 17:07:31 +0000</pubDate>
+      <category>编程</category>
+      <description>[编程 · 教程实操 · 20154 收藏] @Jouhatsu_ai: 视频时长 28 分钟，涵盖 CLAUDE.md 文件、记忆、并行会话、提示词方法及具体示例。</description>
+    </item>
+    <item>
+      <title>Anthropic 免费 Claude 开发者认证学习路线</title>
+      <link>https://x.com/ZabihullahAtal/status/2128454376448544799</link>
+      <guid isPermaLink="false">xfeed:2128454376448544799</guid>
+      <pubDate>Thu, 03 Dec 2026 11:40:42 +0000</pubDate>
+      <category>智能体</category>
+      <description>[智能体 · 教程实操 · 9049 收藏] @ZabihullahAtal: 汇总官方课程、API 文档、Agent SDK、MCP、Claude Code 及 freeCodeCamp 免费备考课程。</description>
+    </item>
+    <item>
+      <title>设计品味模型 Juice-1 发布：专为设计师训练</title>
+      <link>https://x.com/skirano/status/2128907172826288167</link>
+      <guid isPermaLink="false">xfeed:2128907172826288167</guid>
+      <pubDate>Fri, 04 Dec 2026 17:39:57 +0000</pubDate>
+      <category>图片</category>
+      <description>[图片 · 新闻发布 · 9376 收藏] @skirano: 作者称其不同于传统大语言模型，专为像设计师一样推理和工作而训练，在自测基准上持续超越 Opus、Fable、Astra 和 Gemini 4。</description>
+    </item>
+    <item>
+      <title>Antigravity串联四工具：全自动生成并剪辑3D视频</title>
+      <link>https://x.com/leaf_sanren/status/2128348753279238189</link>
+      <guid isPermaLink="false">xfeed:2128348753279238189</guid>
+      <pubDate>Thu, 03 Dec 2026 04:41:00 +0000</pubDate>
+      <category>视频</category>
+      <description>[视频 · Agent工作流 · 3352 收藏] @leaf_sanren: 结合Colab跑Blender建模渲染、Google Flow实拍化与开源剪辑器Editroom的MCP自动剪辑，并附总控提示词。</description>
+    </item>
+    <item>
+      <title>Karpathy 开源让 Gemini 4 Neon 自我改进的提示词</title>
+      <link>https://x.com/Argona0x/status/2128580033044172840</link>
+      <guid isPermaLink="false">xfeed:2128580033044172840</guid>
+      <pubDate>Thu, 03 Dec 2026 20:00:01 +0000</pubDate>
+      <category>智能体</category>
+      <description>[智能体 · 提示词 · 6202 收藏] @Argona0x: 作者称该提示词可将 Gemini 4 Neon 转化为能够自我改进的 AI 员工。</description>
+    </item>
+    <item>
+      <title>Claude 与 ElevenLabs：多语言短视频翻译配音流程</title>
+      <link>https://x.com/MethodByVid/status/2128557630709018721</link>
+      <guid isPermaLink="false">xfeed:2128557630709018721</guid>
+      <pubDate>Thu, 03 Dec 2026 18:31:00 +0000</pubDate>
+      <category>其他</category>
+      <description>[其他 · 变现案例 · 9148 收藏] @MethodByVid: 作者分享用 Claude 翻译 28 秒脚本为德、挪、荷三语，并通过 ElevenLabs Multilingual v2 配音上传 YouTube 的做法，并声称可借此月入 2 万美元。</description>
+    </item>
+    <item>
+      <title>用Gemini 4 Live开摄像头练雅思口语</title>
+      <link>https://x.com/Re7_AI/status/2129102757449879856</link>
+      <guid isPermaLink="false">xfeed:2129102757449879856</guid>
+      <pubDate>Sat, 05 Dec 2026 06:37:08 +0000</pubDate>
+      <category>其他</category>
+      <description>[其他 · 教程实操 · 4717 收藏] @Re7_AI: 作者分享每天用Gemini 4 Live开启摄像头对话20分钟练习口语，称坚持两个月后考雅思时获得考官认可。</description>
+    </item>
+    <item>
+      <title>新应用打磨工作流发布，优化移动端体验与页面动画</title>
+      <link>https://x.com/emilkowalski/status/2128512313087201314</link>
+      <guid isPermaLink="false">xfeed:2128512313087201314</guid>
+      <pubDate>Thu, 03 Dec 2026 15:30:55 +0000</pubDate>
+      <category>编程</category>
+      <description>[编程 · Agent工作流 · 3246 收藏] @emilkowalski: 作者推出一套新工作流，旨在满足用户对良好移动端体验、消除页面布局抖动以及流畅动画效果的需求。</description>
+    </item>
+    <item>
+      <title>零成本9天开通YouTube变现的16分钟实操分享</title>
+      <link>https://x.com/wuyi_ai/status/2128779340557279346</link>
+      <guid isPermaLink="false">xfeed:2128779340557279346</guid>
+      <pubDate>Fri, 04 Dec 2026 09:12:00 +0000</pubDate>
+      <category>视频</category>
+      <description>[视频 · 变现案例 · 1188 收藏] @wuyi_ai: 作者分享他人公开的16分钟视频实操，涵盖零成本起步与频道运营方法。</description>
+    </item>
+    <item>
+      <title>用 Claude Code 或 Codex 搭建学术综述工作流</title>
+      <link>https://x.com/Fred834567/status/2129251703207702611</link>
+      <guid isPermaLink="false">xfeed:2129251703207702611</guid>
+      <pubDate>Sat, 05 Dec 2026 16:29:00 +0000</pubDate>
+      <category>办公</category>
+      <description>[办公 · Agent工作流 · 1454 收藏] @Fred834567: 作者结合卡迪夫大学由 Claude Opus 4.6 辅助完成的综述论文，提出用 6 个本地文件管理检索、证据与矛盾并引入独立 Agent 审查。</description>
+    </item>
+    <item>
+      <title>H3-ncnn-vulkan：3GB 显存本地运行 MiniMax H3</title>
+      <link>https://x.com/lingdujiemi/status/2128839102015611288</link>
+      <guid isPermaLink="false">xfeed:2128839102015611288</guid>
+      <pubDate>Fri, 04 Dec 2026 13:09:28 +0000</pubDate>
+      <category>视频</category>
+      <description>[视频 · 开源项目 · 2056 收藏] @lingdujiemi: 作者称该工具无需量化或蒸馏，支持 N 卡、AMD、Intel 核显及 Mac 平台，并可生成立体声 AI 视频。</description>
+    </item>
+    <item>
+      <title>Gemini 4 Neon 前端与设计技能合集</title>
+      <link>https://x.com/0xCodila/status/2128583831670383051</link>
+      <guid isPermaLink="false">xfeed:2128583831670383051</guid>
+      <pubDate>Thu, 03 Dec 2026 20:15:07 +0000</pubDate>
+      <category>编程</category>
+      <description>[编程 · Skill插件 · 3614 收藏] @0xCodila: 帖文汇总了 Gemini 4 Neon 的 DESIGN.md 规范及十项 Google 设计技能，涵盖前端设计、无障碍调试、Nano Banana 与 Veo 3.1 指南。</description>
+    </item>
+    <item>
+      <title>五个高星 GitHub 设计 Skill 提升 AI 网页审美</title>
+      <link>https://x.com/Nona_xai/status/2128508139502972993</link>
+      <guid isPermaLink="false">xfeed:2128508139502972993</guid>
+      <pubDate>Thu, 03 Dec 2026 15:14:20 +0000</pubDate>
+      <category>编程</category>
+      <description>[编程 · Skill插件 · 8571 收藏] @Nona_xai: 用 AI 做的网页总是很丑？这 10 个设计 Skills 在 GitHub 上累计获得了超过 640,000 颗星。从视觉美学、网页排版到动画……</description>
+    </item>
+    <item>
+      <title>Claude：搭配 Jane Street 苏格拉底导师技能学习</title>
+      <link>https://x.com/theadnaankhan/status/2128623909394415690</link>
+      <guid isPermaLink="false">xfeed:2128623909394415690</guid>
+      <pubDate>Thu, 03 Dec 2026 22:54:22 +0000</pubDate>
+      <category>其他</category>
+      <description>[其他 · Skill插件 · 5620 收藏] @theadnaankhan: 将 Claude 与 Jane Street 苏格拉底式导师技能结合使用来……</description>
+    </item>
+    <item>
+      <title>作者分享10个可直接复制的Claude提示词模板</title>
+      <link>https://x.com/Theolevi_XAi/status/2128793612926472266</link>
+      <guid isPermaLink="false">xfeed:2128793612926472266</guid>
+      <pubDate>Fri, 04 Dec 2026 10:08:43 +0000</pubDate>
+      <category>办公</category>
+      <description>[办公 · 提示词 · 3009 收藏] @Theolevi_XAi: 作者建议不要对Claude使用“分析一下”或“制定计划”等笼统指令，并在后续串文中提供10个替代提示词。</description>
+    </item>
+    <item>
+      <title>开源99种设计风格Skill，传图一句话直接出图</title>
+      <link>https://x.com/VaneAILab/status/2129135790697631809</link>
+      <guid isPermaLink="false">xfeed:2129135790697631809</guid>
+      <pubDate>Sat, 05 Dec 2026 08:48:24 +0000</pubDate>
+      <category>图片</category>
+      <description>[图片 · Skill插件 · 613 收藏] @VaneAILab: 卧槽！设计感依旧稳定发力？？？ 不会写提示词也完全没关系 说一句想放什么内容，剩下的它全包了</description>
+    </item>
+    <item>
+      <title>竖版四视图人物角色卡通用提示词</title>
+      <link>https://x.com/johnAGI168/status/2128501534057001360</link>
+      <guid isPermaLink="false">xfeed:2128501534057001360</guid>
+      <pubDate>Thu, 03 Dec 2026 14:48:06 +0000</pubDate>
+      <category>图片</category>
+      <description>[图片 · 提示词 · 855 收藏] @johnAGI168: 作者分享用于视频生成的 2x2 网格四视图提示词，涵盖正侧面特写、无头正面及背面全身，采用中性灰无影棚背景。</description>
+    </item>
+    <item>
+      <title>Pillowfort：实验性2D与3D游戏创作画布</title>
+      <link>https://x.com/GoogleLabs/status/2128554301614420249</link>
+      <guid isPermaLink="false">xfeed:2128554301614420249</guid>
+      <pubDate>Thu, 03 Dec 2026 18:17:46 +0000</pubDate>
+      <category>其他</category>
+      <description>[其他 · 工具推荐 · 8183 收藏] @GoogleLabs: 可将想法或草图转化为可游玩、可混编的2D与3D游戏，面向支持地区的18岁以上用户开放。</description>
+    </item>
+    <item>
+      <title>Antigravity：零代码接入 Cua Driver 实现后台控电脑</title>
+      <link>https://x.com/GaoShanZkk/status/2128909838319297001</link>
+      <guid isPermaLink="false">xfeed:2128909838319297001</guid>
+      <pubDate>Fri, 04 Dec 2026 17:50:33 +0000</pubDate>
+      <category>智能体</category>
+      <description>[智能体 · 教程实操 · 2827 收藏] @GaoShanZkk: Google AI Studio 公开集成指南，通过本地 MCP 服务器接入，支持三大系统后台操作且不抢鼠标。</description>
+    </item>
+    <item>
+      <title>Agent Harness图解指南：四大开源框架中文版</title>
+      <link>https://x.com/jiangding01/status/2128497770457952381</link>
+      <guid isPermaLink="false">xfeed:2128497770457952381</guid>
+      <pubDate>Thu, 03 Dec 2026 14:33:08 +0000</pubDate>
+      <category>智能体</category>
+      <description>[智能体 · 教程实操 · 1261 收藏] @jiangding01: 译自Maarten Grootendorst指南，从源码拆解Pi、OpenCode、Hermes与OpenClaw的记忆及多端架构，含22张图。</description>
+    </item>
+    <item>
+      <title>Qwen4-35B-A3B：开源原生多模态 MoE 模型，支持百万上下文</title>
+      <link>https://x.com/Alibaba_Qwen/status/2128672205282435077</link>
+      <guid isPermaLink="false">xfeed:2128672205282435077</guid>
+      <pubDate>Fri, 04 Dec 2026 02:06:17 +0000</pubDate>
+      <category>其他</category>
+      <description>[其他 · 开源项目 · 6636 收藏] @Alibaba_Qwen: 采用 Apache 2.0 协议开放权重，总参数 35B、激活 3B，支持 1M 原生上下文，量化后可在单卡 GPU 运行。</description>
+    </item>
+    <item>
+      <title>作者称代码库非结构化文本或损害模型表现</title>
+      <link>https://x.com/poteto/status/2128593148456898836</link>
+      <guid isPermaLink="false">xfeed:2128593148456898836</guid>
+      <pubDate>Thu, 03 Dec 2026 20:52:08 +0000</pubDate>
+      <category>编程</category>
+      <description>[编程 · 认知 · 6684 收藏] @poteto: 发帖者认为应通过评测验证其影响，并建议直接在代码中清晰表达逻辑，以减少对额外文本的依赖。</description>
+    </item>
+    <item>
+      <title>谷歌公开DESIGN.md规范与前端设计Agent技能</title>
+      <link>https://x.com/67bruh67/status/2128790162385895889</link>
+      <guid isPermaLink="false">xfeed:2128790162385895889</guid>
+      <pubDate>Fri, 04 Dec 2026 09:55:00 +0000</pubDate>
+      <category>智能体</category>
+      <description>[智能体 · Skill插件 · 1685 收藏] @67bruh67: 包含frontend-design、DESIGN.md规范示例、无障碍调试及图像视频提示指南等工具。</description>
+    </item>
+    <item>
+      <title>Anthropic 发布 24 小时自主运行智能体构建指南</title>
+      <link>https://x.com/n0tisma/status/2128851457843577175</link>
+      <guid isPermaLink="false">xfeed:2128851457843577175</guid>
+      <pubDate>Fri, 04 Dec 2026 13:58:34 +0000</pubDate>
+      <category>智能体</category>
+      <description>[智能体 · 教程实操 · 4479 收藏] @n0tisma: 该官方指南由其团队撰写，包含所需的 5 个核心组件，完全免费。</description>
+    </item>
+    <item>
+      <title>应对量子计算与 AI 安全威胁的实用入门指南</title>
+      <link>https://x.com/dr_cintas/status/2128684852169859549</link>
+      <guid isPermaLink="false">xfeed:2128684852169859549</guid>
+      <pubDate>Fri, 04 Dec 2026 02:56:32 +0000</pubDate>
+      <category>其他</category>
+      <description>[其他 · 教程实操 · 5398 收藏] @dr_cintas: 大家都在为量子计算、AI 和加密货币感到恐慌，所以我……</description>
+    </item>
+    <item>
+      <title>腾讯官方公开 WorkBuddy 11 节实战课程</title>
+      <link>https://x.com/RachidSettas/status/2128488625922818075</link>
+      <guid isPermaLink="false">xfeed:2128488625922818075</guid>
+      <pubDate>Thu, 03 Dec 2026 13:56:48 +0000</pubDate>
+      <category>智能体</category>
+      <description>[智能体 · 教程实操 · 857 收藏] @RachidSettas: 课程约 5.8 小时，涵盖 Skills、连接器、自动化工作流与 OPC 一人公司实战，并配套 FDE 等官方认证。</description>
+    </item>
+    <item>
+      <title>开源AI导演Skill把分镜运镜和布光决策结构化</title>
+      <link>https://x.com/awe0_io/status/2129102426515116086</link>
+      <guid isPermaLink="false">xfeed:2129102426515116086</guid>
+      <pubDate>Sat, 05 Dec 2026 06:35:49 +0000</pubDate>
+      <category>视频</category>
+      <description>[视频 · Skill插件 · 646 收藏] @awe0_io: 🎬 最近看到一个很棒的 AI 导演 Skill。 最吸引我的，不是它会写 Prompt， 而是它开始尝试把“导演的决策过程”做成可复用的 Skill。 它不是直接生成视频，而是先处理： 🎥 导演风格 📷 摄影机、焦段、运镜 💡 布光与色彩 🎭 表演与情绪 🧭 场面调度 🎞️ 分镜与首帧 ⚙️ 生成与剪辑 我觉得这个方向非常重要。</description>
+    </item>
+    <item>
+      <title>四步精简法优化 Claude Code 技能</title>
+      <link>https://x.com/makaneko_AI/status/2128783113539199422</link>
+      <guid isPermaLink="false">xfeed:2128783113539199422</guid>
+      <pubDate>Fri, 04 Dec 2026 09:26:59 +0000</pubDate>
+      <category>智能体</category>
+      <description>[智能体 · 提示词 · 4089 收藏] @makaneko_AI: 作者分享通过删除冗余、脚本化固定流程及保留规则与标准来改写技能，称可减少约一半用量与时间。</description>
+    </item>
+  </channel>
+</rss>

@@ -49,7 +49,7 @@
 13. **dispatch 派给 Claude 现在始终传 `--tools`（12 月 4 日已结）。** 每轮输入约 35K 降到约 6.6K，费用降到 1/2.4 到 1/4，答案不变（[记录](experiments/claude-tools-flag/RESULT.md)）。剩：在 Windows 上复跑 test-dispatch，已并入第 12 条；以后派给 Claude 的任务要是需要 Bash，用 `-ClaudeTools` 显式加上。
 14. **dispatch 启动 `claude -p` 前去掉 `ANTHROPIC_API_KEY` / `ANTHROPIC_AUTH_TOKEN`（12 月 6 日已改）。** 读了官方原文（code.claude.com/docs/en/authentication）：`-p` 模式下只要有 API key 就一定用它，`ANTHROPIC_AUTH_TOKEN` 排得更高。Claude 分支在子进程启动前清掉这两个变量，结束后恢复调用方的环境；`platform.ps1` 新增 `AAA_<NAME>_EXE` 覆盖，让测试的假 claude 能排在 `~/.local/bin` 前面；`test-dispatch` 新增用例，先红后绿，29/29。`ANTHROPIC_BASE_URL` 不是凭据，没动。剩：Codex（`OPENAI_API_KEY`/`CODEX_API_KEY`）和 agy 的同类行为，有原文依据再处理；Windows 复跑并入第 12 条。
 
-15. **X 聚合站已盲评（12 月 6 日）。** 现有流程仍然最好；AIHOT 有开放接口，已作为 Feeds 的一项接入；xfeed 和 X榜单 AI 栏分数最高，但程序访问被 Cloudflare 挡住，列为每日用内置浏览器手动扫的渠道；SoPilot、XHunt、推楼1号丢弃（[记录](experiments/x-sources-1206/RESULT.md)）。12 月 9 日前后看 3 天的 `merged.json`：AIHOT 条目有多少只被它一家看到、进前 12 的有几条，在 Windows 的 Windows PowerShell 5.1 下它会不会因为压缩被拒（406）。
+15. **X 聚合站已盲评（12 月 6 日）。** 现有流程仍然最好；AIHOT 有开放接口，已作为 Feeds 的一项接入；xfeed 和 X榜单 AI 栏分数最高，但程序访问被 Cloudflare 挡住，列为每日用内置浏览器手动扫的渠道；SoPilot、XHunt、推楼1号丢弃（[记录](experiments/x-sources-1206/RESULT.md)）。同日第二轮比往日内容：AIHOT 窗口内精选的均分略高于我们的前 12，两家都给 2 分的 4 条里它占 3 条，且我们都没采到；xfeed RSS 能读但均分最低，不接。12 月 9 日前后看 3 天的 `merged.json`：AIHOT 条目有多少只被它一家看到、进前 12 的有几条，在 Windows 的 Windows PowerShell 5.1 下它会不会因为压缩被拒（406）。
 
 16. **心跳在 agent 自身报错后换人（12 月 6 日已改）。** 上一次失败是 `dispatch exit 4 (X)` 时，`Invoke-Woken` 用 `Select-Agent -Exclude X`；只有一家可用时仍会选它。`test-heartbeat` 新增用例（假 agy exit 4，第二跳应派给 claude），先红后绿，Mac pwsh 45/45。剩：在 Windows 上复跑，已并入第 12 条。
 

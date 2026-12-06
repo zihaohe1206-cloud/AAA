@@ -1,0 +1,505 @@
+[
+ {
+  "key": "openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+  "title": "Bringing dots to more people in ChatGPT",
+  "zh": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
+  "source": "OpenAI 官网动态",
+  "time": "2026-12-02T00:00:00.000Z",
+  "pool": "AIHOT",
+  "id": "H01"
+ },
+ {
+  "key": "gh:getagni/agni",
+  "url": "https://github.com/getagni/agni",
+  "title": "Show HN: I built a coding agent to learn Harness Engineering",
+  "sources": [
+   "Show HN"
+  ],
+  "day": "2026-12-04",
+  "pool": "现有流程前12",
+  "id": "H02"
+ },
+ {
+  "key": "gh:gionn/vibe-audit-skill",
+  "url": "https://github.com/gionn/vibe-audit-skill",
+  "title": "Show HN: Vibe-audit, a skill for Lovable/Bolt/Cursor codebases",
+  "sources": [
+   "Show HN"
+  ],
+  "day": "2026-12-05",
+  "pool": "现有流程前12",
+  "id": "H03"
+ },
+ {
+  "key": "tweet:2128316337566966144",
+  "url": "https://x.com/danyay/status/2128316337566966144",
+  "title": "用ChatGPT两步提示词高效精读长推文",
+  "desc": "[办公 · 提示词 · 34226 收藏] @danyay: 作者分享将未读长推文发给ChatGPT的方法：先索取要点与适用性概览，再追问具体含义进行深入梳理。",
+  "time": "Thu, 03 Dec 2026 02:32:11 +0000",
+  "pool": "xfeed",
+  "author": "danyay",
+  "created": "Thu Dec 03 02:32:11 +0000 2026",
+  "text": "I’ve been seeing this tweet for almost a year now. Bookmarked it like most of you did. Never read it.\n\nSo today I pasted it into ChatGPT (unread) and asked it\n\n“dan koe wrote this in january and everyone seems to love it. i never got to the end of it. does it apply to me, do you think? what quick takeaways should i have with this?”\n\nGet the overview. Then follow up with “walk through what this means with me.”\n\nAmazingly profound\n[引用]",
+  "id": "H04"
+ },
+ {
+  "key": "anthropic.com/news/joint-statement-cryptography",
+  "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+  "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+  "zh": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+  "source": "Anthropic：Newsroom（网页）",
+  "time": "2026-12-04T16:00:00.000Z",
+  "pool": "AIHOT",
+  "id": "H05"
+ },
+ {
+  "key": "gh:sl5234/balanceai",
+  "url": "https://github.com/sl5234/balanceai",
+  "title": "I built an MCP server that keeps double-entry books from my bank and receipts, and lets me ask Claude about my spending [r/ClaudeAI 1]",
+  "sources": [
+   "Reddit"
+  ],
+  "day": "2026-12-06",
+  "pool": "现有流程前12",
+  "id": "H06"
+ },
+ {
+  "key": "tweet:2128536621049934258",
+  "url": "https://x.com/Jouhatsu_ai/status/2128536621049934258",
+  "title": "Claude Code 创始人分享免费进阶技巧视频",
+  "desc": "[编程 · 教程实操 · 20154 收藏] @Jouhatsu_ai: 视频时长 28 分钟，涵盖 CLAUDE.md 文件、记忆、并行会话、提示词方法及具体示例。",
+  "time": "Thu, 03 Dec 2026 17:07:31 +0000",
+  "pool": "xfeed",
+  "author": "Jouhatsu_ai",
+  "created": "Thu Dec 03 17:07:31 +0000 2026",
+  "text": "L’ingénieur qui a créé Claude Code vient de partager une vidéo de 28 minutes pour montrer comment tirer le maximum de Claude.\n\nEt honnêtement, certaines de ses techniques valent à elles seules une formation payante.\n\n(La suite de la vidéo est dans les commentaires.)\n\nAu programme : fichiers CLAUDE.md, mémoire, sessions parallèles, méthodes de prompting et astuces pour mieux travailler avec l’IA.\n\nTout est expliqué gratuitement, avec des exemples concrets.\n\nQue tu sois développeur ou simple utilisateur de Claude, tu vas découvrir des façons de travailler auxquelles tu n’avais peut-être jamais pensé.\n\nUn contenu à garder précieusement dans tes signets. 🔖",
+  "id": "H07"
+ },
+ {
+  "key": "fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work",
+  "url": "https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work/",
+  "title": "Fireworks AI 扩展 Specialized Intelligence Index：87 家伙伴、134 个基准展示开源模型在真实工作中的表现",
+  "zh": "Fireworks AI 扩展 Specialized Intelligence Index：87 家伙伴、134 个基准展示开源模型在真实工作中的表现",
+  "source": "Fireworks AI（网页）",
+  "time": "2026-12-02T16:00:00.000Z",
+  "pool": "AIHOT",
+  "id": "H08"
+ },
+ {
+  "key": "rdi.berkeley.edu/blog/fantasticml",
+  "url": "https://rdi.berkeley.edu/blog/fantasticml",
+  "title": "FantasticML: Trustworthy Verification for AI-Driven Machine Learning Research",
+  "zh": "UC Berkeley 团队发布 FantasticML 基准，专家验证 48 项任务评测智能体 ML 研究能力",
+  "source": "Berkeley RDI：Blog（AI 安全与评测）",
+  "time": "2026-12-03T00:00:00.000Z",
+  "pool": "AIHOT",
+  "id": "H09"
+ },
+ {
+  "key": "recraft.ai/blog/flux-3-1-image",
+  "url": "https://www.recraft.ai/blog/flux-3-1-image",
+  "title": "Recraft 实测 FLUX 3.1 Image：与 FLUX 3 Image 和 Recraft V4.1 Pro 对比",
+  "zh": "Recraft 实测 FLUX 3.1 Image：与 FLUX 3 Image 和 Recraft V4.1 Pro 对比",
+  "source": "Recraft 自有模型与设计产品",
+  "time": "2026-12-04T00:00:00.000Z",
+  "pool": "AIHOT",
+  "id": "H10"
+ },
+ {
+  "key": "gh:google/elephant-goldfish-model",
+  "url": "https://github.com/google/elephant-goldfish-model",
+  "title": "google/elephant-goldfish-model: Open-source plugin for designing and reviewing software with agents [+13183 stars this month]",
+  "sources": [
+   "GitHub Trending"
+  ],
+  "day": "2026-12-05",
+  "pool": "现有流程前12",
+  "id": "H11"
+ },
+ {
+  "key": "tweet:2128839102015611288",
+  "url": "https://x.com/lingdujiemi/status/2128839102015611288",
+  "title": "H3-ncnn-vulkan：3GB 显存本地运行 MiniMax H3",
+  "desc": "[视频 · 开源项目 · 2056 收藏] @lingdujiemi: 作者称该工具无需量化或蒸馏，支持 N 卡、AMD、Intel 核显及 Mac 平台，并可生成立体声 AI 视频。",
+  "time": "Fri, 04 Dec 2026 13:09:28 +0000",
+  "pool": "xfeed",
+  "author": "lingdujiemi",
+  "created": "Fri Dec 04 13:09:28 +0000 2026",
+  "text": "太疯狂了！仅需 3GB 显存，满血运行 MiniMax H3！不量化、不蒸馏，N卡、AMD、Intel 核显、Mac 全平台通吃，还能生成立体声 AI 视频！|h3-ncnn-vulkan| 零度解说\n【H3-ncnn-vulkan 部署工具】下载：https://www.freedidi.com/26223.html",
+  "id": "H12"
+ },
+ {
+  "key": "mistral.ai/news/content-authenticity",
+  "url": "https://mistral.ai/news/content-authenticity/",
+  "title": "Content authenticity and detection tools for generative AI transparency",
+  "zh": "Mistral 发布 AI 生成内容标记与检测工具，支持水印和 C2PA 元数据",
+  "source": "Mistral AI：News（网页）",
+  "time": "2026-12-02T10:43:32.758Z",
+  "pool": "AIHOT",
+  "id": "H13"
+ },
+ {
+  "key": "gh:zhouxiaoka/autoclip",
+  "url": "https://github.com/zhouxiaoka/autoclip",
+  "title": "zhouxiaoka/autoclip: AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。 [+694 stars today]",
+  "sources": [
+   "GitHub Trending"
+  ],
+  "day": "2026-12-04",
+  "pool": "现有流程前12",
+  "id": "H14"
+ },
+ {
+  "key": "tweet:2128497770457952381",
+  "url": "https://x.com/jiangding01/status/2128497770457952381",
+  "title": "Agent Harness图解指南：四大开源框架中文版",
+  "desc": "[智能体 · 教程实操 · 1261 收藏] @jiangding01: 译自Maarten Grootendorst指南，从源码拆解Pi、OpenCode、Hermes与OpenClaw的记忆及多端架构，含22张图。",
+  "time": "Thu, 03 Dec 2026 14:33:08 +0000",
+  "pool": "xfeed",
+  "author": "jiangding01",
+  "created": "Thu Dec 03 14:33:08 +0000 2026",
+  "text": "Agent Harness 图解指南（译）\n把 Maarten Grootendorst 爆火的《Agent Harness 图解指南》完整译成了中文。\n\n从源码视角横向拆解了 Pi、OpenCode、Hermes 和 OpenClaw 四大开源框架在上下文预算、记忆系统和多端架构上的真实差异。整理了 22 张核心架构图，完整译文戳下方 👇 https://x.com/i/article/2127949340752986112",
+  "id": "H15"
+ },
+ {
+  "key": "tweet:2128783113539199422",
+  "url": "https://x.com/makaneko_AI/status/2128783113539199422",
+  "title": "四步精简法优化 Claude Code 技能",
+  "desc": "[智能体 · 提示词 · 4089 收藏] @makaneko_AI: 作者分享通过删除冗余、脚本化固定流程及保留规则与标准来改写技能，称可减少约一半用量与时间。",
+  "time": "Fri, 04 Dec 2026 09:26:59 +0000",
+  "pool": "xfeed",
+  "author": "makaneko_AI",
+  "created": "Fri Dec 04 09:26:59 +0000 2026",
+  "text": "これほんとムダが多いんですよね。\n\nなんでもAIを使って自動化している人ほど陥りやすい罠。決まった処理をさせるなら、スクリプトで機械的に処理すれば無料で早く完了するのに、Claudeにやらせて使用量をムダに燃やしてたりする。\n\nこのムダが一番出やすいのがClaude Codeなどのスキル。特に自分でスキルを作っていて、その内容とか品質の検証をしていない場合、ほぼ100%ムダな内容が入っています。\n\nなぜなら最先端のAIモデルですら、自分への最適な指示の仕方を理解してないから。\n\n指示には細かい手順を書くべきではないと各社が主張してるにもかかわらず、ほぼ確実に書く。OpusやNeonなど最高性能のAIでも素でスキルを作るとムダな内容が多いです。\n\nなので以下のような指示をして、スキルでムダなことをさせていないかチェック・改善するのおすすめ。使用量と時間を半分ぐらいに減らせるケースも多いはず。\n\n----\n# 目的\n手元のスキル（SKILL.md などの指示ファイルと付属ファイル）を見直し、同じ結果をより少ないトークンと時間で出せるようにする。AIへの指示には細かい手順を書かずに、目標や完了条件、制約、判断の基準などを書き、決まった手順は消すかスクリプトに移す。\n\n# やること\nスキル内の指示を1つずつ次の4つに分けて書き直す。\n1. 削除：モデルが言われなくてもやること、一般的なやり方の説明、重複や言い換え。\n2. スクリプト化：毎回同じ入力から同じ結果になる処理（整形・変換・集計・照合・決まった順のコマンド実行・形式チェックなど）。続けて実行するものは1つのコマンドにまとめ、指示ファイルには「いつ何のために実行するか」とコマンドだけを残す。\n3. 残す（短縮）：その環境固有の事実（パス、ID、仕様）、守るべきルール、落とし穴。\n4. 残す（基準）：文章の質、優先順位、例外の扱いなど。手順ではなく判断の基準として書く。\n\n# 制約\n- 結果を変えない。作るファイルの形式と置き場所、利用者への返答、終了コード、確認の手順は見直し前と同じにする。スクリプトに移した決まりでも、止まる条件と確認が要る操作は指示ファイルに残す。迷ったら残す。\n- スクリプトは元の指示どおりに実装し、元に無いことを新しく決めない。決める必要があれば確認事項として報告する。\n- 変更は git などで元に戻せる状態でだけ行う。戻せないときは何も変えずに止まり、確認する。\n- 削除・外部送信・課金の前の確認は残し、確認した対象だけに行う。成果物は検査に通ってから書く。\n- 見直しの最中は、作業用のコピーの上でも本物の削除・外部送信・課金を起こさない。dry-run など本物にならない形でだけ試し、できなければ未確認とする。\n\n# 報告\n- スキルごとに、分類表（指示ごとに分類と一行の理由）、書き直した指示ファイル、追加したスクリプトと実行して確かめた結果、見直し前後の文字数。\n- 確認が必要な点（決めた解釈、試せなかった処理）。\n[引用] 【悲報】今のIT世代、AIに毎回トークン燃やして自動化してるけど、AIにPython書かせてローカルで回せばタダなことに気づいてないwwww\n\nインフラエンジニア： AIにPython書かせてローカルで回せばタダだよな。\n\n情シス： それな。定型処理まで毎回LLM呼ぶのは、電卓で済むのにスパコン呼ぶもんだ。",
+  "id": "H16"
+ },
+ {
+  "key": "tweet:2128909838319297001",
+  "url": "https://x.com/GaoShanZkk/status/2128909838319297001",
+  "title": "Antigravity：零代码接入 Cua Driver 实现后台控电脑",
+  "desc": "[智能体 · 教程实操 · 2827 收藏] @GaoShanZkk: Google AI Studio 公开集成指南，通过本地 MCP 服务器接入，支持三大系统后台操作且不抢鼠标。",
+  "time": "Fri, 04 Dec 2026 17:50:33 +0000",
+  "pool": "xfeed",
+  "author": "GaoShanZkk",
+  "created": "Fri Dec 04 17:50:33 +0000 2026",
+  "text": "卧槽！Antigravity 用户全体起立！！\n\n再也不用羡慕隔壁 Codex 了😭\n\nGoogle AI Studio 公开了 Cua Driver 的集成指南，直接为 Antigravity 解锁 Computer Use 能力。\n\n功能非常强大：\n\n1、后台干活，不抢鼠标\n\nAI 在后台疯狂操作桌面软件，你在前台照常办公、写代码、刷推特，互不干扰！\n\n2、三大操作系统全部支持\n\nmacOS、Windows、Linux，原生桌面 App、Electron 软件、浏览器，统统都能操作。\n\n3、告别截图猜坐标\n\n通过读取系统原生无障碍树，直接识别按钮、输入框、菜单等 UI 控件，结合截图实现更精准的操作。\n\n4、Antigravity 零代码接入\n\n直接将 Cua Driver 配置为本地 MCP 服务器，一行代码都不用写！\n\n进阶玩家还可以通过 Python 或 TypeScript SDK 搭建自己的自动化工作流。\n\n/\n\n前几天还有人在问 Antigravity 什么时候才能拥有 Codex 的桌面控制能力，没想到 Google 直接把作业送到脸上了！\n\n安装也极其简单，把下面这份官方文档丢给 Antigravity，让它自己完成安装和配置。\n\nGoogle 官方集成指南：\n\nhttps://aistudio.google.com/learn/partner-cua-computer-use-gemini\n\n以前 Antigravity 帮你写代码，现在还能在后台帮你操作电脑。\n\n这波 Antigravity 玩家必须安排上！！",
+  "id": "H17"
+ },
+ {
+  "key": "tweet:2128985231051120656",
+  "url": "https://x.com/adocomplete/status/2128985231051120656",
+  "title": "Two lines of change: add tool_search_tool_bm25_20251119 (plain language queries) or the regex variant, then set defer_loading: true on ev...",
+  "zh": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+  "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+  "time": "2026-12-04T22:50:08.000Z",
+  "pool": "AIHOT",
+  "author": "adocomplete",
+  "created": "Fri Dec 04 22:50:08 +0000 2026",
+  "text": "Two lines of change: add tool_search_tool_bm25_20251119 (plain language queries) or the regex variant, then set defer_loading: true on everything you rarely use.\n\nClaude's context starts with just the search tool. It searches names, descriptions and argument names, and the API expands up to 5 matches in place by default. Per the docs, a typical five server MCP setup burns about 55k tokens on definitions before any work, and search usually cuts that by over 85 percent. Selection stays sharp too, since accuracy drops past 30 to 50 loaded tools.",
+  "id": "H18"
+ },
+ {
+  "key": "anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+  "title": "Measuring model capabilities for pacing the frontier",
+  "zh": "Anthropic 首席科学家回应 OpenAI 前沿限速提案，公开预训练损失曲线并指出损失指标的三个缺陷",
+  "source": "Anthropic：Research（发表成果 · 网页）",
+  "time": "2026-12-03T16:00:00.000Z",
+  "pool": "AIHOT",
+  "id": "H19"
+ },
+ {
+  "key": "tweet:2128557630709018721",
+  "url": "https://x.com/MethodByVid/status/2128557630709018721",
+  "title": "Claude 与 ElevenLabs：多语言短视频翻译配音流程",
+  "desc": "[其他 · 变现案例 · 9148 收藏] @MethodByVid: 作者分享用 Claude 翻译 28 秒脚本为德、挪、荷三语，并通过 ElevenLabs Multilingual v2 配音上传 YouTube 的做法，并声称可借此月入 2 万美元。",
+  "time": "Thu, 03 Dec 2026 18:31:00 +0000",
+  "pool": "xfeed",
+  "author": "MethodByVid",
+  "created": "Thu Dec 03 18:31:00 +0000 2026",
+  "text": "im fucking BEGGING YOU\n\n- start a Shorts channel\n- make every short speak 4 languages\n- get paid 4x on the same video\n- make $20k/mo\n- move out of your grandmas house\n- sleep with snowbunnies\n\n1. START THE CHANNEL\n\npick high paying niches: money, cars, luxury, real estate and \"most expensive\" rankings. advertisers in every one of those countries pay the most to reach grown men with money\n\nskip US-only topics (IRS, 401ks, US politics). a guy in Oslo doesn't care and your dubs die\n\nstick to universal visuals (cars, watches, mansions) and only burn universal text: \"$400,000\", \"1998\", \"ROLEX\", \"#3, #2, #1\". English sentences make Germans swipe\n\n2. MAKE EVERY SHORT SPEAK GERMAN, NORWEGIAN AND DUTCH\n\ndrop your 28 second script into Claude:\n\n\"Translate this script into natural spoken German, Norwegian and Dutch. Keep each version between 65 and 72 words so it takes the exact same 28 seconds to read out loud. Make no mistakes nigga\"\n\nElevenLabs Multilingual v2 exports 3 MP3s in your same voice matching your cut\n\nin Studio:\n- turn on Advanced Features in Channel Settings\n- open Subtitles -> click the video -> Add language\n- upload each MP3 under \"Audio\"\n- paste the translated title in \"Title & description\" (skip it and Youtube won't test those countries)\n\n3. WHY THOSE 3 AND NOT SPANISH\n\nfuck Hindi and Spanish. huge audiences with cheap ads\n\n- German: 1 file covers Germany, Switzerland and Austria at $0.35-$0.48\n- Norwegian: almost no competition, some of the highest ad rates on earth\n- Dutch: rich audience, almost zero faceless channels\n\nverify in Studio -> Analytics -> Audience -> Geography and watch Germany, Switzerland, Norway and the Netherlands climb on the same video\n\n4. MAKE $20K/MO\n\ndon't dub flops. add the 3 tracks to your 10 best old Shorts so dead videos get tested in 3 new countries\n\nfrom now on, only dub Shorts hitting 2x your normal views\n\n$20k/mo is ~50M views at $0.40, and 3 extra countries on the same uploads gets you there way faster\n\nYoutube doubles monetization from 10M to 20M views on February 1st, and every country counts toward the same 10M on one channel\n\n50,000 creators are fighting over the same mf in Ohio while rich guys in Zurich have nothing to watch\n\ni'll teach you how i personally make $100,000+ every month from youtube shorts for FREE in my tg channel, join or stay poor. link in bio",
+  "id": "H20"
+ },
+ {
+  "key": "tweet:2128501534057001360",
+  "url": "https://x.com/johnAGI168/status/2128501534057001360",
+  "title": "竖版四视图人物角色卡通用提示词",
+  "desc": "[图片 · 提示词 · 855 收藏] @johnAGI168: 作者分享用于视频生成的 2x2 网格四视图提示词，涵盖正侧面特写、无头正面及背面全身，采用中性灰无影棚背景。",
+  "time": "Thu, 03 Dec 2026 14:48:06 +0000",
+  "pool": "xfeed",
+  "author": "johnAGI168",
+  "created": "Thu Dec 03 14:48:06 +0000 2026",
+  "text": "人物角色卡三视图升级到这种竖版四视图📷\n\n竖版四视图生成视频会不会效果更好呢？\n\n我看国内很多顶级创作者都是使用这种竖版的角色卡来生成视频。试试看效果吧！\n\n通用模板 prompt 👇\n\nA vertical four-panel character reference sheet of the exact same subject from the attached reference image, composed as a 2x2 grid with thin clean white separation between panels, preserving 100% identical facial identity, apparent age, build, skin tone, natural age-appropriate skin texture, hair, and outfit across all four panels. Naturally complete any cropped lower-body garments or footwear to match the outfit if not fully visible in the reference, and remove any temporary handheld props or framing borders.\n\nTOP-LEFT PANEL (FACE FRONT) — tight chest-up front portrait from just above the crown to the upper chest, face filling most of the panel. Override any head tilt or exaggerated expression in the reference: upright level head, squared shoulders, eyes looking straight into the camera, lips closed and relaxed in a completely neutral, calm expression.\n\nTOP-RIGHT PANEL (FACE SIDE) — tight chest-up 45-degree side profile in the same upright neutral posture and relaxed expression, clearly showing the profile silhouette, jawline, ear, and hairline.\n\nBOTTOM-LEFT PANEL (BODY FRONT (HEADLESS)) — full-body front view from the shoulders down to the feet, standing straight and squared to the camera with arms relaxed at the sides, hands open, weight even across both feet. Completely headless — no head, no face, and no hair falling across the chest or shoulders. For collared or high-neck outfits, hold the collar's three-dimensional shape with an empty dark hollow ghost-mannequin opening; for open necklines, terminate the neck in a clean, flat, crisp horizontal sculptural cut at the base of the throat. Full headroom preserved — generous empty backdrop above the shoulders/cut so the figure matches the exact scale and height of the rear panel.\n\nBOTTOM-RIGHT PANEL (BACK) — full-body rear view from head to toe, photographed from directly behind in the same upright neutral standing posture, showing the back of the head and hair, rear garment construction, and heels at the exact same scale as the bottom-left panel.\n\nPanel labels in small clean white sans-serif text centered at the bottom of each panel: FACE FRONT / FACE SIDE / BODY FRONT (HEADLESS) / BACK.\n\n18% neutral gray seamless studio backdrop applied uniformly across all four panels — one single flat uniform value corner to corner, no seam line, no gradient, no hotspot, no vignette. Relight from scratch overriding all lighting and shadows in the reference: completely flat shadowless frontal illumination with matched equal fill from all sides, no harsh shadow side, no nose or under-chin shadow, no rim light, zero cast shadow on the background, and no contact shadow beneath the feet. True natural skin tone preserved identically across all four panels, never darkened or cool-shifted; natural matte skin without artificial shine, strand-by-strand hair texture, real fabric weave and drape. Photographed on a 50mm prime, even sharpness across all four panels, soft natural 35mm film grain. Photographed not generated — no CGI, no 3D render look, no plastic skin, no skin smoothing.",
+  "id": "H21"
+ },
+ {
+  "key": "gh:isacssw/serra",
+  "url": "https://github.com/isacssw/serra",
+  "title": "Show HN: Serra – run your coding agents from Slack, Telegram, Discord or ClickUp [4]",
+  "sources": [
+   "HN",
+   "Show HN"
+  ],
+  "day": "2026-12-05",
+  "pool": "现有流程前12",
+  "id": "H22"
+ },
+ {
+  "key": "deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+  "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+  "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+  "zh": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
+  "source": "Google DeepMind：Blog（RSS）",
+  "time": "2026-12-01T17:01:46.000Z",
+  "pool": "AIHOT",
+  "id": "H23"
+ },
+ {
+  "key": "tweet:2129102426515116086",
+  "url": "https://x.com/awe0_io/status/2129102426515116086",
+  "title": "开源AI导演Skill把分镜运镜和布光决策结构化",
+  "desc": "[视频 · Skill插件 · 646 收藏] @awe0_io: 🎬 最近看到一个很棒的 AI 导演 Skill。 最吸引我的，不是它会写 Prompt， 而是它开始尝试把“导演的决策过程”做成可复用的 Skill。 它不是直接生成视频，而是先处理： 🎥 导演风格 📷 摄影机、焦段、运镜 💡 布光与色彩 🎭 表演与情绪 🧭 场面调度 🎞️ 分镜与首帧 ⚙️ 生成与剪辑 我觉得这个方向非常重要。",
+  "time": "Sat, 05 Dec 2026 06:35:49 +0000",
+  "pool": "xfeed",
+  "author": "awe0_io",
+  "created": "Sat Dec 05 06:35:49 +0000 2026",
+  "text": "🎬 最近看到一个很棒的 AI 导演 Skill。\n\n最吸引我的，不是它会写 Prompt，\n而是它开始尝试把“导演的决策过程”做成可复用的 Skill。\n\n它不是直接生成视频，而是先处理：\n\n🎥 导演风格\n📷 摄影机、焦段、运镜\n💡 布光与色彩\n🎭 表演与情绪\n🧭 场面调度\n🎞️ 分镜与首帧\n⚙️ 生成与剪辑\n\n我觉得这个方向非常重要。\n\n因为模型越强，单纯“会写 Prompt”的价值会越来越低。\n\n真正拉开差距的，会变成：\n\n🧠 你能不能把“导演怎么思考”这件事结构化。\n\n为什么推近？\n为什么用长焦？\n为什么这里不能直接哭？\n为什么光线要变化？\n\n这些都不是提示词技巧，而是导演判断。\n\n🚀 AI 影视下一阶段，比拼的不只是模型，而是 Skill / Agent / Workflow。\n\n未来真正有价值的，也许不是一条万能 Prompt，而是一套可以反复调用的：\n\n🎬 导演决策系统。\n\n这个 Skill 我非常推荐，\n如果你在做 AI 影视，真的值得下载研究。\n\nGitHub：https://github.com/tomatoparkdao/omniailab-ai-director\n\n#AIFilm #AIVideo #AIDirector #AgentSkills",
+  "id": "H24"
+ },
+ {
+  "key": "tweet:2128161673454489903",
+  "url": "https://x.com/adocomplete/status/2128161673454489903",
+  "title": "Advent of Claude 2026 - Day 2 - Claude Code - Skills that run the shell first",
+  "zh": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+  "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+  "time": "2026-12-02T16:17:36.000Z",
+  "pool": "AIHOT",
+  "author": "adocomplete",
+  "created": "Wed Dec 02 16:17:36 +0000 2026",
+  "text": "Advent of Claude 2026 - Day 2 - Claude Code - Skills that run the shell first\n\nA skill can run commands before Claude reads it. Write !`gh pr diff` in SKILL.md and the real diff is sitting there when the skill loads. No turn wasted on \"let me check the diff\".",
+  "id": "H25"
+ },
+ {
+  "key": "tweet:2128779340557279346",
+  "url": "https://x.com/wuyi_ai/status/2128779340557279346",
+  "title": "零成本9天开通YouTube变现的16分钟实操分享",
+  "desc": "[视频 · 变现案例 · 1188 收藏] @wuyi_ai: 作者分享他人公开的16分钟视频实操，涵盖零成本起步与频道运营方法。",
+  "time": "Fri, 04 Dec 2026 09:12:00 +0000",
+  "pool": "xfeed",
+  "author": "wuyi_ai",
+  "created": "Fri Dec 04 09:12:00 +0000 2026",
+  "text": "卧槽，9 天就开通 YouTube 变现？这哥们直接把自己的玩法公开了！\n\n零成本怎么起步、频道怎么运营，整套实操压进了一个 16 分钟的视频，不绕弯子，直接摊开讲。\n\n想做 YouTube 赚美元的兄弟，这份作业先存下，慢慢拆👇",
+  "id": "H26"
+ },
+ {
+  "key": "blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+  "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+  "title": "Comfy Agent is now available in Desktop",
+  "zh": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
+  "source": "Comfy Blog",
+  "time": "2026-12-04T16:35:14.000Z",
+  "pool": "AIHOT",
+  "id": "H27"
+ },
+ {
+  "key": "gh:maxkxd/extremely-autonomous-agents",
+  "url": "https://github.com/maxkxd/extremely-autonomous-agents",
+  "title": "Show HN: EXTREMELY Autonomous Agents – an open-source AI agency on your desktop",
+  "sources": [
+   "Show HN"
+  ],
+  "day": "2026-12-04",
+  "pool": "现有流程前12",
+  "id": "H28"
+ },
+ {
+  "key": "gh:badedokun/readback",
+  "url": "https://github.com/badedokun/readback",
+  "title": "Show HN: Readback – hear Claude Code and approve its prompts by voice",
+  "sources": [
+   "Show HN"
+  ],
+  "day": "2026-12-04",
+  "pool": "现有流程前12",
+  "id": "H29"
+ },
+ {
+  "key": "tweet:2129102757449879856",
+  "url": "https://x.com/Re7_AI/status/2129102757449879856",
+  "title": "用Gemini 4 Live开摄像头练雅思口语",
+  "desc": "[其他 · 教程实操 · 4717 收藏] @Re7_AI: 作者分享每天用Gemini 4 Live开启摄像头对话20分钟练习口语，称坚持两个月后考雅思时获得考官认可。",
+  "time": "Sat, 05 Dec 2026 06:37:08 +0000",
+  "pool": "xfeed",
+  "author": "Re7_AI",
+  "created": "Sat Dec 05 06:37:08 +0000 2026",
+  "text": "从哑巴英语到雅思口语 7 分水平：Gemini 4 Live 每天 20 分钟的完整练法\n全网所有口语私教和背单词软件今天可以直接宣布倒闭了\n\n每天拿着Gemini 4 Live 开摄像头 边在家里溜达边跟它聊 20 分钟\n两个月后你去考雅思 考官听完五分钟反手问你在伦敦住了几年 https://x.com/i/article/2128910336476749824",
+  "id": "H30"
+ },
+ {
+  "key": "gh:bluelikeness/roundtable-agent",
+  "url": "https://github.com/bluelikeness/roundtable-agent",
+  "title": "Show HN: Roundtable-agent – Claude Code chairs the AI apps on my Android phone",
+  "sources": [
+   "Show HN"
+  ],
+  "day": "2026-12-06",
+  "pool": "现有流程前12",
+  "id": "H31"
+ },
+ {
+  "key": "gh:donglai-wang/scholar-board",
+  "url": "https://github.com/Donglai-Wang/scholar-board",
+  "title": "Donglai-Wang/scholar-board: 懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS) [Trendshift #16]",
+  "sources": [
+   "Trendshift"
+  ],
+  "day": "2026-12-06",
+  "pool": "现有流程前12",
+  "id": "H32"
+ },
+ {
+  "key": "machinelearning.apple.com/research/fastframes-video-generation",
+  "url": "https://machinelearning.apple.com/research/fastframes-video-generation",
+  "title": "FastFrames: Video Generation at Interactive Latency",
+  "zh": "Apple 发布 FastFrames 自回归视频扩散模型，实现交互级延迟",
+  "source": "Apple Machine Learning Research（RSS）",
+  "time": "2026-12-03T00:00:00.000Z",
+  "pool": "AIHOT",
+  "id": "H33"
+ },
+ {
+  "key": "gh:theblixguy/warm-worktrees",
+  "url": "https://github.com/theblixguy/warm-worktrees",
+  "title": "Show HN: I cut build time and disk use for coding agents in Git worktrees",
+  "sources": [
+   "Show HN"
+  ],
+  "day": "2026-12-04",
+  "pool": "现有流程前12",
+  "id": "H34"
+ },
+ {
+  "key": "techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues",
+  "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+  "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+  "zh": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+  "source": "TechCrunch：AI（RSS）",
+  "time": "2026-12-05T01:29:08.000Z",
+  "pool": "AIHOT",
+  "id": "H35"
+ },
+ {
+  "key": "tweet:2128348753279238189",
+  "url": "https://x.com/leaf_sanren/status/2128348753279238189",
+  "title": "Antigravity串联四工具：全自动生成并剪辑3D视频",
+  "desc": "[视频 · Agent工作流 · 3352 收藏] @leaf_sanren: 结合Colab跑Blender建模渲染、Google Flow实拍化与开源剪辑器Editroom的MCP自动剪辑，并附总控提示词。",
+  "time": "Thu, 03 Dec 2026 04:41:00 +0000",
+  "pool": "xfeed",
+  "author": "leaf_sanren",
+  "created": "Thu Dec 03 04:41:00 +0000 2026",
+  "text": "🤯好牛逼！！🎉 我要吹爆这个自动出片+剪辑的王炸组合：Antigravity + Colab + Google Flow + Editroom！！\n\n四个工具各干一件事，全链路自动跑通，全程手都不用碰鼠标，爽之！！\n1️⃣ Antigravity：直接看懂对标视频，拆解运镜和分镜脚本，当总导演统一调度\n2️⃣ Colab：白嫖会员免费云显卡跑 Blender，搞定 3D 建模和灰模/线稿渲染\n3️⃣ Google Flow：接住 3D 毛坯做 V2V 实拍化，一键补齐电影级光影和细节\n4️⃣ Editroom：23MB 免费开源剪辑器自带 MCP，AI 多光标并发接管时间线，自动微调剪辑、卡点配乐并导出\n\n🔥直接拿走这套「一句话派活」总控提示词（装好 google-colab-cli、gflow-cli，并打开免费开源的 Editroom，丢给 Antigravity 对话框即可👇）：\n\n---\n帮我按下面 4 步全自动复刻这条参考视频：\n1. 先逐秒拆解参考视频的运镜、切点和节奏，输出分镜脚本和 Blender 建模渲染代码；\n2. 用 google-colab-cli 借一台 L4 显卡，在云端跑 Blender 渲出灰白模、线框和底片，跑完立刻 colab stop 关机；\n3. 把底片交给 Google Flow（gflow-cli）做 V2V 实拍化，严格锁定原运镜、补齐电影质感；\n4. 连接本地 Editroom MCP（\"/Applications/Editroom.app/Contents/MacOS/Editroom\" --mcp），把白模、线框、实景成片和 BGM 自动导入多轨时间线，按“先白模线框、后实景”排好序导出成片，并同步录屏剪辑过程（加倍速和 BGM）。\n---\n\n最后一段可以根据你自己的剪辑想法随便微调。\n\n最爽的是一鱼两吃：跑完这一趟，3D 电影成片和下面这种 AI 多光标狂飙剪辑的过程素材， 一次性全出来，直接拿去发推、起号、出爆款，一条龙搞定！！👇\n[引用] 🤯 揭秘一下！！之前那两条近 12 万人围观的 Colab 3D 建模大片，除了 Blender 建模渲染，其实还有一个最关键的隐藏步骤！！！！👉 V2V（视频转视频）！！⚠️\n而且是有非常结构化提示词模板的👇\n\n其实，3D 建模是很吃详细的建模数据的。对于很多虚构的场景和空间，哪有那么多数据？所以，你只能做个大概，出一个渲染的底片，再用视频模型去二次重绘成一个丰富的画面效果（V2V就是Video to video）。看看下面这条赛博雨夜就一目了然。\n\n🔥 直接拿走这条赛博雨夜同款的 V2V 实拍化提示词（套任何 3D 灰模/毛坯视频都能用，记得自己改一下）：\n---\nTransform th",
+  "id": "H36"
+ },
+ {
+  "key": "tweet:2128488625922818075",
+  "url": "https://x.com/RachidSettas/status/2128488625922818075",
+  "title": "腾讯官方公开 WorkBuddy 11 节实战课程",
+  "desc": "[智能体 · 教程实操 · 857 收藏] @RachidSettas: 课程约 5.8 小时，涵盖 Skills、连接器、自动化工作流与 OPC 一人公司实战，并配套 FDE 等官方认证。",
+  "time": "Thu, 03 Dec 2026 13:56:48 +0000",
+  "pool": "xfeed",
+  "author": "RachidSettas",
+  "created": "Thu Dec 03 13:56:48 +0000 2026",
+  "text": "卧槽！腾讯这是要砸AI培训机构的饭碗啊！外面动辄卖几万块钱的AI智能体实战课程，腾讯官方直接公开了！\n\n整整11个模块，接近6个小时，从WorkBuddy基础入门，到Skills、连接器、自动化工作流，再到OPC一人公司的实战应用。\n\n不管你是做AI创业、自媒体、跨境电商，还是想转型做FDE企业AI服务的，这套教程都值得认真刷一遍。\n\n什么是FDE？\n\nForward Deployed Engineer，前沿部署工程师。\n\n说白了，就是深入企业的真实业务场景，帮助老板把AI真正装进公司的业务流程里，实现商业价值的人。\n\n这也是我非常看好2027年AI创业的一个方向。\n\n现在腾讯WorkBuddy的官方课程，主要教你怎么让AI真正替你干活。\n\n课程包含：\n\n- WorkBuddy基础操作与任务管理。\n- AI助理配置与微信连接。\n- Skills安装、调用及自定义创建。\n- 连接器与企业资料库。\n- 自动化任务与工作流搭建。\n- AI专家团与多角色协作。\n- 文档、报表、PPT、深度研究。\n- OPC一人公司实战。\n\n这些东西学会了，不仅能提高自己的生产效率，还可以包装成商业服务卖给企业老板。\n\n比如帮外贸公司搭建AI客户开发和询盘处理流程，帮电商公司搭建内容生产系统，帮传统企业搭建知识库、自动化办公系统和专属智能体。\n\n小到几千块钱的AI办公改造，大到几万元的企业AI落地项目，都可以成为你的商业方向。\n\n腾讯甚至已经推出了专门的FDE人才培养计划和官方认证体系。\n\n为什么连腾讯这种级别的大厂，都开始亲自下场培养FDE人才了？\n\n因为现在AI产业最缺的，已经不只是开发模型的人，而是能够把AI技术转化成实际商业价值的人。\n\n别再天天收藏AI搞钱案例了。\n\n花一个晚上系统学一下，然后找一个真实的商业场景，尝试独立完成一次AI项目交付。\n\n未来真正值钱的能力，不是你会使用多少个AI工具，而是你能用AI帮企业解决多少问题。\n\n官方教程链接，建议收藏！\n\n腾讯WorkBuddy官方教程及认证入口：\n\n1. WorkBuddy OPC一人公司官方课程（11个模块，约5.8小时）\nhttps://cloud.tencent.com/edu/training/workbuddy-opc-cert\n\n2. WorkBuddy官方视频课程直达入口\nhttps://cloud.tencent.com/edu/learning/course-4698-83322\n\n3. WorkBuddy从入门到精通（企业智能体构建与管理）\nhttps://cloud.tencent.com/edu/training/workbuddy-a-course\n\n4. 腾讯云官方认证中心（FDE前沿部署工程师、OPC从业者、WorkBuddy应用师等认证）\nhttps://cloud.tencent.com/edu/training",
+  "id": "H37"
+ },
+ {
+  "key": "gh:arsentev-ai/arsguard",
+  "url": "https://github.com/arsentev-ai/arsguard",
+  "title": "Show HN: ArsGuard – open-source prompt-injection detector for AI agents",
+  "sources": [
+   "Show HN"
+  ],
+  "day": "2026-12-06",
+  "pool": "现有流程前12",
+  "id": "H38"
+ },
+ {
+  "key": "openrouter.ai/blog/insights/how-much-does-an-ai-token-cost",
+  "url": "https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/",
+  "title": "How Much Does an AI Token Cost? Real Prices, Measured",
+  "zh": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
+  "source": "OpenRouter：Announcements（RSS）",
+  "time": "2026-12-02T00:00:00.000Z",
+  "pool": "AIHOT",
+  "id": "H39"
+ },
+ {
+  "key": "gh:nichochar/ari",
+  "url": "https://github.com/nichochar/ari",
+  "title": "Show HN: Study with a pen and paper, using AI as a tutor and grader [6]",
+  "sources": [
+   "HN Broad",
+   "Show HN"
+  ],
+  "day": "2026-12-06",
+  "pool": "现有流程前12",
+  "id": "H40"
+ },
+ {
+  "key": "gh:srbryers/sinter",
+  "url": "https://github.com/srbryers/sinter",
+  "title": "Show HN: Sinterl 4 persistent LLM engine in Rust (3.1x mlx-lm on Qwen4)",
+  "sources": [
+   "Show HN"
+  ],
+  "day": "2026-12-05",
+  "pool": "现有流程前12",
+  "id": "H41"
+ },
+ {
+  "key": "gh:tusharsrivastava/shark-skills",
+  "url": "https://github.com/tusharsrivastava/shark-skills",
+  "title": "Show HN: Shark-Skills v0.4.0 has got some major upgrade",
+  "sources": [
+   "Show HN"
+  ],
+  "day": "2026-12-06",
+  "pool": "现有流程前12",
+  "id": "H42"
+ },
+ {
+  "key": "tweet:2128802786020057188",
+  "url": "https://x.com/weiyong_wang/status/2128802786020057188",
+  "title": "优化 Agent 提示词与 Skills 的进阶指南",
+  "desc": "[智能体 · 教程实操 · 952 收藏] @weiyong_wang: 作者推荐一篇系统性文章，涵盖提示词、人设、Skills 构建、效果优化、品味提升与多智能体运行等多个角度。",
+  "time": "Fri, 04 Dec 2026 10:45:10 +0000",
+  "pool": "xfeed",
+  "author": "weiyong_wang",
+  "created": "Fri Dec 04 10:45:10 +0000 2026",
+  "text": "[译] 如何把 AI Agent 用到强得离谱：简报、记忆、Skill、评测、品味，七步搭起模型外面那套体系\n为什么一样的Agent，我们用的效果和大佬比差这么多？\n\n这篇文章写系统写了优化Agent工作效果的方案，覆盖提示词、人设、Skills构建，agent效果优化，品味提升，多智能体运行等多个角度\n\n是难得的好文，读完这一篇，就能完成Agent进阶使用了 https://x.com/i/article/2128795953045884928",
+  "id": "H43"
+ },
+ {
+  "key": "tweet:2128623909394415690",
+  "url": "https://x.com/theadnaankhan/status/2128623909394415690",
+  "title": "Claude：搭配 Jane Street 苏格拉底导师技能学习",
+  "desc": "[其他 · Skill插件 · 5620 收藏] @theadnaankhan: 将 Claude 与 Jane Street 苏格拉底式导师技能结合使用来……",
+  "time": "Thu, 03 Dec 2026 22:54:22 +0000",
+  "pool": "xfeed",
+  "author": "theadnaankhan",
+  "created": "Thu Dec 03 22:54:22 +0000 2026",
+  "text": "Use Claude with the Jane Street socratic tutor skill to STUDY and thank me later. absolutely goated way to learn and a literal hack\n\nhttps://github.com/janestreet/agent_skills/tree/master/socratic-tutor\n[引用] NUNCA USE Claude PARA ESTUDAR\nNUNCA USE Claude PARA ESTUDAR\nNUNCA USE Claude PARA ESTUDAR\nNUNCA USE Claude PARA ESTUDAR\nNUNCA USE Claude PARA ESTUDAR\n\nDizendo mais uma vez:\n\nNUNCA USE Claude PARA ESTUDAR",
+  "id": "H44"
+ },
+ {
+  "key": "replit.com/blog/encryption-y2k-moment",
+  "url": "https://replit.com/blog/encryption-y2k-moment",
+  "title": "Encryption just had its Y2K moment. And Replit is ready.",
+  "zh": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
+  "source": "Replit：Blog（RSS）",
+  "time": "2026-12-05T00:00:00.000Z",
+  "pool": "AIHOT",
+  "id": "H45"
+ }
+]
