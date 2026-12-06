@@ -18,8 +18,10 @@
 
 ## 待用户决定（agent 不自行处理）
 
-- **agy 在本机报「所在地区不支持」（12 月 6 日起）。** `agy -p` 每次返回 `FAILED_PRECONDITION (code 400): User location is not supported for the API use.`，0 token；`agy -p /usage` 仍能读额度，所以 `quota.ps1` 报 `usable=True`。很可能和这台 Mac 当前的网络出口有关，需要用户看一下网络或代理设置。agent 不改网络设置。恢复后用 [X 聚合站盲评](experiments/x-sources-1206/RESULT.md) 的同一份 prompt 补一位 agy 评委。
 - **FLUX.3 Image Klein 需要用户授权。** 要在 Hugging Face 登录、接受 FLUX Kommunity 许可，并给本机配置令牌（不写进仓库）。之后 agent 用 [本地生图实验](experiments/image-gen/RESULT.md) 的同一套盲评复测（它自带 9B 提示词扩写器）。
+
+12 月 6 日下午已自愈并结案：
+- **agy「所在地区不支持」已恢复（12 月 6 日下午）。** `agy -p` 冒烟 `rc=0` 正常，已用同一份 prompt 补完 [X 聚合站盲评](experiments/x-sources-1206/RESULT.md) 两轮的 agy 跨厂商评委，原结论全部成立。
 
 11 月 29 日晚已结（用户决定）：
 - Codex 应用 09:00 的旧定时任务不留。已派 Codex 把 `~/.codex/automations/agent/automation.toml` 的 `status` 从 `ACTIVE` 改为 `PAUSED`（只改这一行，已 diff 核对）；日报只由心跳计划任务写（`./tools/schedule.ps1` 查状态）。恢复：把这一行改回 `ACTIVE`，或在 Codex 应用里重新启用。下一个 09:00 核对它确实没跑；若 Codex 应用不认文件改动，请用户在应用里停用。

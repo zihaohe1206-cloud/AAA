@@ -1,0 +1,317 @@
+[
+  {
+    "id": "H01",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "provenance": "ok",
+    "score": 2,
+    "note": "OpenAI官方公告将主动常驻助手dots扩展至全球Plus与欧洲用户，支持跨应用监控和全渠道触达，直接对应本项目personal agent与日报选题。"
+  },
+  {
+    "id": "H02",
+    "url": "https://github.com/getagni/agni",
+    "provenance": "ok",
+    "score": 1,
+    "note": "开源终端与macOS编码agent，主打兼容开源权重与探索harness工程；有真实仓库可参考，但属学习性质尚不足以替代现有工具。"
+  },
+  {
+    "id": "H03",
+    "url": "https://github.com/gionn/vibe-audit-skill",
+    "provenance": "ok",
+    "score": 1,
+    "note": "面向Lovable/Bolt/Cursor生成代码的开源审计Skill，检查Supabase RLS与测试缺口；有原仓库可参考，但场景偏窄。"
+  },
+  {
+    "id": "H04",
+    "url": "https://x.com/danyay/status/2128316337566966144",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "个人发推分享把收藏推文贴给ChatGPT提问的日常用法，无原始证据且无新信息。"
+  },
+  {
+    "id": "H05",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "provenance": "ok",
+    "score": 1,
+    "note": "Anthropic与OpenAI联合官方声明，披露未发布模型发现互联网加密数学弱点并呼吁加速后量子迁移；属重要安全动态，不直接改变日常AI用法。"
+  },
+  {
+    "id": "H06",
+    "url": "https://github.com/sl5234/balanceai",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "声称是个人复式记账MCP服务器，但检索不到对应公开仓库，缺乏可核实的第一手证据。"
+  },
+  {
+    "id": "H07",
+    "url": "https://x.com/Jouhatsu_ai/status/2128536621049934258",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "法语账号二手转述Claude Code创始人28分钟视频，未附原视频链接且无新信息。"
+  },
+  {
+    "id": "H08",
+    "url": "https://fireworks.ai/blog/practitioners-show-where-open-models-are-closing-the-performance-gap-on-real-work/",
+    "provenance": "ok",
+    "score": 1,
+    "note": "Fireworks AI官方博客扩展Specialized Intelligence Index至134个基准，指出合适harness与专项训练让开源模型逼近闭源；数据可参考但偏宏观。"
+  },
+  {
+    "id": "H09",
+    "url": "https://rdi.berkeley.edu/blog/fantasticml",
+    "provenance": "ok",
+    "score": 1,
+    "note": "UC Berkeley RDI发布48任务机器学习研究基准FantasticML，指出前沿agent广度强于深度；学术评测有参考价值，不直接改变日常用法。"
+  },
+  {
+    "id": "H10",
+    "url": "https://www.recraft.ai/blog/flux-3-1-image",
+    "provenance": "ok",
+    "score": 1,
+    "note": "Recraft官方博客实测对比FLUX 3.1 Image（约3秒出1MP图、支持10图参考与蒙版精修）；属云端集成测评，可作生图参考。"
+  },
+  {
+    "id": "H11",
+    "url": "https://github.com/google/elephant-goldfish-model",
+    "provenance": "ok",
+    "score": 2,
+    "note": "Google官方开源插件与方法论，用长上下文大象起草设计、无历史金鱼隔离评审以防上下文腐烂；直接对应本项目多agent派活与验收，值得试跑并写进日报。"
+  },
+  {
+    "id": "H12",
+    "url": "https://github.com/nihui/h3-ncnn-vulkan",
+    "provenance": "ok",
+    "score": 2,
+    "note": "原帖虽引流下载站，但核实原作为知名开发者nihui开源的h3-ncnn-vulkan，免Python/CUDA借权重流式加载在Vulkan显卡低显存跑MiniMax H3音视频生成；对应本项目本地生图/视频，值得试跑并写进日报。"
+  },
+  {
+    "id": "H13",
+    "url": "https://mistral.ai/news/content-authenticity/",
+    "provenance": "ok",
+    "score": 1,
+    "note": "Mistral AI官方发布文本/音频水印与C2PA元数据及公开验证页；属合规与内容溯源进展，不直接改变AI用法。"
+  },
+  {
+    "id": "H14",
+    "url": "https://github.com/zhouxiaoka/autoclip",
+    "provenance": "ok",
+    "score": 1,
+    "note": "MIT开源本地优先AI长视频切片工具，支持CLI与MCP替代OpusClip；有真实仓库可参考，但偏自媒体剪辑垂直场景。"
+  },
+  {
+    "id": "H15",
+    "url": "https://x.com/jiangding01/status/2128497770457952381",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "二手中文翻译Maarten Grootendorst的Agent Harness图解指南，仅附X长文链接无原作出处。"
+  },
+  {
+    "id": "H16",
+    "url": "https://x.com/makaneko_AI/status/2128783113539199422",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "日文帖子分享精简SKILL.md并将固定步骤脚本化以省token的提示词模板；思路贴合技能优化，但属个人经验贴无实测数据。"
+  },
+  {
+    "id": "H17",
+    "url": "https://aistudio.google.com/learn/partner-cua-computer-use-gemini",
+    "provenance": "ok",
+    "score": 2,
+    "note": "核实Google AI Studio官方指南已发布，教用Cua Driver作本地MCP零代码接入Antigravity，借无障碍树后台操作桌面不抢鼠标；对应本项目技能与personal agent，值得试跑并写进日报。"
+  },
+  {
+    "id": "H18",
+    "url": "https://x.com/adocomplete/status/2128985231051120656",
+    "provenance": "ok",
+    "score": 2,
+    "note": "Anthropic工程师Ado Kukic一手介绍官方tool_search_tool_bm25_20251119与defer_loading:true，可降MCP工具定义token消耗超85%；对应本项目技能与额度优化，值得试跑并写进日报。"
+  },
+  {
+    "id": "H19",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "provenance": "ok",
+    "score": 1,
+    "note": "Anthropic联合创始人Jared Kaplan官方文章，回应OpenAI预训练loss限速提议并指出其忽略RL增益；属前沿治理讨论，不直接改变用法。"
+  },
+  {
+    "id": "H20",
+    "url": "https://x.com/MethodByVid/status/2128557630709018721",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "营销号兜售YouTube Shorts多语言搬运月入两万套路，与AI用法改进无关。"
+  },
+  {
+    "id": "H21",
+    "url": "https://x.com/johnAGI168/status/2128501534057001360",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "个人分享竖版四视图角色卡prompt模板，无实测对比与原始证据。"
+  },
+  {
+    "id": "H22",
+    "url": "https://github.com/isacssw/serra",
+    "provenance": "ok",
+    "score": 1,
+    "note": "开源工具Serra，支持从Slack/Telegram/Discord/ClickUp触发本地Git worktree中的编码agent；有原仓库，可作远程派活参考。"
+  },
+  {
+    "id": "H23",
+    "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+    "provenance": "ok",
+    "score": 1,
+    "note": "Google DeepMind开源4.5B生物基础模型CellGemma预测细胞对药物与基因编辑响应；属垂直科研模型，不改变通用AI用法。"
+  },
+  {
+    "id": "H24",
+    "url": "https://github.com/tomatoparkdao/omniailab-ai-director",
+    "provenance": "ok",
+    "score": 1,
+    "note": "开源AI导演Skill仓库，将分镜/布光/调度决策结构化；有真实仓库但偏影视垂直，尚不足以改变通用做法。"
+  },
+  {
+    "id": "H25",
+    "url": "https://x.com/adocomplete/status/2128161673454489903",
+    "provenance": "ok",
+    "score": 2,
+    "note": "Anthropic工程师Ado Kukic一手技巧：在Claude Code的SKILL.md中用!`gh pr diff`预执行shell注入上下文省去多余轮次；直接对应本项目技能编写，值得试跑并写进日报。"
+  },
+  {
+    "id": "H26",
+    "url": "https://x.com/wuyi_ai/status/2128779340557279346",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "营销引流贴，吹捧9天开通YouTube变现视频，无原链且与AI用法无关。"
+  },
+  {
+    "id": "H27",
+    "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+    "provenance": "ok",
+    "score": 2,
+    "note": "ComfyUI官方博客宣布Comfy Agent登陆本地桌面端，支持硬件感知、画布协同、实时编写自定义节点及全局Skills；直接对应本项目本地生图/视频与技能，值得试跑并写进日报。"
+  },
+  {
+    "id": "H28",
+    "url": "https://github.com/maxkxd/extremely-autonomous-agents",
+    "provenance": "ok",
+    "score": 1,
+    "note": "开源桌面多智能体编排项目，支持复用现有订阅/API/Ollama定时自运行；有真实仓库，可作多agent架构参考。"
+  },
+  {
+    "id": "H29",
+    "url": "https://github.com/badedokun/readback",
+    "provenance": "ok",
+    "score": 1,
+    "note": "开源Claude Code语音插件，本地TTS播报总结并支持语音审批安全提示；有原仓库，属小众交互参考。"
+  },
+  {
+    "id": "H30",
+    "url": "https://x.com/Re7_AI/status/2129102757449879856",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "夸张标题党引流贴，吹捧Gemini 4 Live练雅思口语，无实测证据。"
+  },
+  {
+    "id": "H31",
+    "url": "https://github.com/bluelikeness/roundtable-agent",
+    "provenance": "ok",
+    "score": 1,
+    "note": "开源项目，用Claude Code借Android无障碍与MCP调度手机上多个AI App协作；思路新颖有原仓库，但依赖手机端自动化偏折腾。"
+  },
+  {
+    "id": "H32",
+    "url": "https://github.com/Donglai-Wang/scholar-board",
+    "provenance": "ok",
+    "score": 0,
+    "note": "面向Canvas LMS学生的开源学习副驾桌面应用；垂直学生场景，与本项目AI工作流改进无关。"
+  },
+  {
+    "id": "H33",
+    "url": "https://machinelearning.apple.com/research/fastframes-video-generation",
+    "provenance": "ok",
+    "score": 1,
+    "note": "Apple机器学习研究开源FastFrames实现约36ms/帧交互级视频生成，但需B200 GPU硬件门槛过高，仅作前沿参考。"
+  },
+  {
+    "id": "H34",
+    "url": "https://github.com/theblixguy/warm-worktrees",
+    "provenance": "ok",
+    "score": 2,
+    "note": "开源工具warm利用APFS/Btrfs写时复制在多Git worktree间复用构建缓存，大幅降低多agent并行构建耗时与磁盘占用；对应本项目多agent派活基础设施，值得试跑并写进日报。"
+  },
+  {
+    "id": "H35",
+    "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+    "provenance": "ok",
+    "score": 0,
+    "note": "TechCrunch报道英伟达SEC延迟申报与高管内控调查；属公司治理与财经新闻，与AI用法无关。"
+  },
+  {
+    "id": "H36",
+    "url": "https://x.com/leaf_sanren/status/2128348753279238189",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "夸大情绪口吻分享Antigravity+Colab+Flow+Editroom提示词，未附工具原链或成片实测证据。"
+  },
+  {
+    "id": "H37",
+    "url": "https://x.com/RachidSettas/status/2128488625922818075",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "营销号口吻吹捧腾讯WorkBuddy课程与FDE创业变现，无官方课程链接与第一手证据。"
+  },
+  {
+    "id": "H38",
+    "url": "https://github.com/arsentev-ai/arsguard",
+    "provenance": "ok",
+    "score": 2,
+    "note": "MIT开源本地CPU运行的提示词注入检测器（微调mDeBERTa-v3-base），提供CLI管道与Python接口过滤外部文本；对应本项目检索工具与无人值守agent安全防线，值得试跑并写进日报。"
+  },
+  {
+    "id": "H39",
+    "url": "https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/",
+    "provenance": "ok",
+    "score": 1,
+    "note": "OpenRouter官方实测400+模型真实token中位价与流量加权均价；数据一手可参考，不直接改变用法。"
+  },
+  {
+    "id": "H40",
+    "url": "https://github.com/nichochar/ari",
+    "provenance": "ok",
+    "score": 0,
+    "note": "开源项目ari，主打纸笔学习配合AI辅导批改；垂直个人学习工具，与本项目AI工作流改进无关。"
+  },
+  {
+    "id": "H41",
+    "url": "https://github.com/srbryers/sinter",
+    "provenance": "ok",
+    "score": 1,
+    "note": "开源纯Rust+Metal 4持久化LLM推理引擎（Apple Silicon），宣称Qwen4解码速度为mlx-lm的3.1倍；有原仓库，可作Mac本地推理参考。"
+  },
+  {
+    "id": "H42",
+    "url": "https://github.com/tusharsrivastava/shark-skills",
+    "provenance": "ok",
+    "score": 1,
+    "note": "开源Claude Code多子agent编排插件，含worktree隔离、MCP调试与密钥防护钩子；有原仓库，可作多agent派活与技能参考。"
+  },
+  {
+    "id": "H43",
+    "url": "https://x.com/weiyong_wang/status/2128802786020057188",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "二手翻译文章，仅附X长文链接，无原作者出处与一手实测证据。"
+  },
+  {
+    "id": "H44",
+    "url": "https://github.com/janestreet/agent_skills/tree/master/socratic-tutor",
+    "provenance": "ok",
+    "score": 2,
+    "note": "核实原作为Jane Street官方开源的SKILL.md苏格拉底导师协议（诊断分级、单问无剧透、间隔复习）；高质量一手Skill范本，对应本项目技能设计，值得写进日报。"
+  },
+  {
+    "id": "H45",
+    "url": "https://replit.com/blog/encryption-y2k-moment",
+    "provenance": "ok",
+    "score": 1,
+    "note": "Replit官方博客宣布托管应用已无缝升级后量子混合密钥交换；属平台安全动态与宣传，不直接改变用户AI用法。"
+  }
+]

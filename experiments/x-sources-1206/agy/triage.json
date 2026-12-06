@@ -1,0 +1,408 @@
+[
+  {
+    "id": "X01",
+    "url": "https://x.com/AYi_AInotes/status/2128010307352383530",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "Sand.ai MAGI-2 视频模型宣传与 OpenDesign Go 5折年付带货帖，无官方一手链接或实测证据，属营销带货。"
+  },
+  {
+    "id": "X02",
+    "url": "https://x.com/gaborhollbeck/status/2128920442702590252",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "仅两句话提及 NeurIPS 论文《Claude Coke》称 AI 代理在线卖毒品，无附论文链接或实验细节，无法核实且不改变 AI 用法。"
+  },
+  {
+    "id": "X03",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "provenance": "ok",
+    "score": 1,
+    "note": "转述 Anthropic 与 OpenAI 联合密码学声明并结合 BTC 视角解读，虽附官方声明链接但核心信息偏币圈与宏观安全，不足以让用户改变 AI 用法。"
+  },
+  {
+    "id": "X04",
+    "url": "https://x.com/_mixy1/status/2127374724791697629",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "语焉不详的格密码量子算法论文标题猜测帖，无论文链接或可核实证据，属八卦/谜语。"
+  },
+  {
+    "id": "X05",
+    "url": "https://x.com/bwenews/status/2129265071167791393",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "新闻聚合号对 Anthropic/OpenAI 密码学联合声明的快讯转述，无原链接与新增信息。"
+  },
+  {
+    "id": "X06",
+    "url": "https://x.com/wufantouzi/status/2129314734625391064",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "转发“威尔·史密斯吃意大利面”AI 视频三年对比的感叹帖，纯情绪无工具或方法信息。"
+  },
+  {
+    "id": "X07",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "provenance": "ok",
+    "score": 1,
+    "note": "François Chollet 引用 Anthropic/OpenAI 联合声明评论 256 位及以下 ECC 已不安全，有知名研究者背书和官方声明链接，但属密码学安全范畴，不直接改变 AI 用法。"
+  },
+  {
+    "id": "X08",
+    "url": "https://alexandria.firecrawl.dev/go/parse",
+    "provenance": "ok",
+    "score": 2,
+    "note": "Firecrawl 官方推出基于 Rust 的高速文件解析器（<5ms、PDF 成本降 42 倍、支持开源本地运行及插件），有官方发布页可核实，对应本项目检索工具与文档解析环节，值得试跑。"
+  },
+  {
+    "id": "X09",
+    "url": "https://x.com/liamAlpha_cn/status/2129097844669702464",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "分享一张表情包 GIF，与 AI 用法完全无关。"
+  },
+  {
+    "id": "X10",
+    "url": "https://github.com/sl5234/balanceai",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "声称构建复式记账 MCP 服务器的 GitHub 链接，经检索无公开可核实仓库，缺乏原始证据。"
+  },
+  {
+    "id": "X11",
+    "url": "https://x.com/CryptoSociety42/status/2128092216258404593",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "孙宇晨关于 AI 瓶颈与存储股票的泛泛访谈转述，偏币圈/投资观点，无实操价值。"
+  },
+  {
+    "id": "X12",
+    "url": "https://x.com/tyay2015/status/2129148822827999682",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "二手转述辛顿 2026 麦克斯韦讲座言论，无原视频/文字稿链接，偏观点与情绪输出，不改变 AI 用法。"
+  },
+  {
+    "id": "X13",
+    "url": "https://uncensored-nsfw-ai.pages.dev",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "收录 54 款 NSFW 生图/视频工具的导航站分享，与本项目正经 AI 工作流及日报方向无关。"
+  },
+  {
+    "id": "X14",
+    "url": "https://github.com/google/elephant-goldfish-model",
+    "provenance": "ok",
+    "score": 2,
+    "note": "Google 官方开源的 Elephant-Goldfish Model 插件与技能集（长上下文主会话写规范 + 零上下文子 agent 审查盲区），有官方仓库及 1.3 万星，直接对应本项目多 agent 协作与技能环节，值得试跑并写进日报。"
+  },
+  {
+    "id": "X15",
+    "url": "https://x.com/fei2411/status/2129231227005845974",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "关于提示词工程演变的段子，无原始证据或具体方法。"
+  },
+  {
+    "id": "X16",
+    "url": "https://x.com/ryanleeminimax/status/2129187740348821720",
+    "provenance": "ok",
+    "score": 1,
+    "note": "MiniMax 团队成员发帖回顾 M4 发布幕后并预告 M4.1，属一手开发者动态但无评测链接或技术细节，不足以让用户改做法。"
+  },
+  {
+    "id": "X17",
+    "url": "https://x.com/PandaTalk8/status/2127709551504093604",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "夸赞 Antigravity 配合 qwen3 tts 与 hyperframes 剪辑视频，仅列五步提纲，无仓库、skill 链接或实测成片证据。"
+  },
+  {
+    "id": "X18",
+    "url": "https://x.com/leo114119/status/2129382613496537424",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "“中美 AI 差距缩短至 12 小时”的调侃段子，无任何证据与实用信息。"
+  },
+  {
+    "id": "X19",
+    "url": "https://x.com/TeksEdge/status/2129310087428833610",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "转述 @shinboson 发布的 Qwen4-35B-A3B 极致量化 LookAtMyQuant（3.5GB 内存跑出 85.17% 推理准确率），有具体数据但帖子未附仓库/模型下载链接，可作参考。"
+  },
+  {
+    "id": "X20",
+    "url": "https://x.com/dotey/status/2129365734069329958",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "对 Anthropic 与 OpenAI 密码学联合声明的中文二手解读，无新增一手信息或原链接。"
+  },
+  {
+    "id": "X21",
+    "url": "https://www.ithome.com/1/037/328.htm",
+    "provenance": "ok",
+    "score": 0,
+    "note": "IT之家报道 OpenAI 总裁布罗克曼内部备忘录要求上市前转向营收指标，属商业八卦/公司战略新闻，与用户 AI 用法无关。"
+  },
+  {
+    "id": "X22",
+    "url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+    "provenance": "ok",
+    "score": 2,
+    "note": "Comfy Org 官方公告 Comfy Agent 登陆本地 ComfyUI Desktop，支持调用本地 GPU/模型自动搭工作流、写自定义节点并支持自定义 Skills，直接对应本项目本地生图/视频环节，值得试跑并写进日报。"
+  },
+  {
+    "id": "X23",
+    "url": "https://x.com/studio_yebisu/status/2129345427392852379",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "面向新手的 Tailscale 基础科普帖，介绍外网连家里电脑跑 AI 的概念，无新工具或新方法。"
+  },
+  {
+    "id": "X24",
+    "url": "https://x.com/jullerino/status/2129312986062094424",
+    "provenance": "ok",
+    "score": 1,
+    "note": "T3 Code 0.1.14 发布说明，支持将运行中的 agent 会话、分支与未提交改动一键迁移到另一台机器继续，有一定跨机参考价值但未附仓库/发布页链接。"
+  },
+  {
+    "id": "X25",
+    "url": "https://replit.com/blog/encryption-y2k-moment",
+    "provenance": "ok",
+    "score": 1,
+    "note": "Replit CTO 官方博客宣布其托管应用已自动切换后量子混合加密以应对提前至 2027-2028 的 Y2Q，有官方一手信息但偏基础设施安全，不足以改变日常 AI 用法。"
+  },
+  {
+    "id": "X26",
+    "url": "https://github.com/theblixguy/warm-worktrees",
+    "provenance": "ok",
+    "score": 2,
+    "note": "开源 CLI 工具 warm-worktrees，利用 APFS/Btrfs CoW 克隆在多个 Git worktree 间复用构建缓存，有完整 GitHub 仓库与实操用法，直接对应本项目多 agent 并行开发（worktree）提速省盘环节，值得试跑。"
+  },
+  {
+    "id": "X27",
+    "url": "https://github.com/unslothai/unsloth",
+    "provenance": "ok",
+    "score": 2,
+    "note": "Unsloth 官方开源本地桌面 UI，支持 GGUF/MLX 一键运行和训练 Qwen4-35B-A3B（含自动 SSD Engram 卸载省 30% 内存）、FLUX 等模型，有官方仓库与文档核实，对应本项目本地模型/生图与日报推荐，值得试跑。"
+  },
+  {
+    "id": "X28",
+    "url": "https://github.com/Donglai-Wang/scholar-board",
+    "provenance": "ok",
+    "score": 1,
+    "note": "开源桌面应用 scholar-board，面向 Canvas 学生提供 GPA、课表、笔记与 AI 学习副驾，有 GitHub 仓库但场景过于垂直，不适合泛用日报或本项目迭代。"
+  },
+  {
+    "id": "X29",
+    "url": "https://github.com/DIYgod/pinky",
+    "provenance": "ok",
+    "score": 2,
+    "note": "DIYgod 开源项目 Pinky，通过 MCP 让 Claude Code/Codex/Cursor 操作真机 Android/iOS，支持后台隐藏第二屏与敏感操作人工确认，有 GitHub 仓库核实，对应本项目 personal agent 与技能扩展，值得试跑并写进日报。"
+  },
+  {
+    "id": "X30",
+    "url": "https://x.com/0xczyan/status/2129075265901150675",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "感慨“威尔·史密斯吃意大利面”AI 视频三年进步，纯情绪无工具或方法论。"
+  },
+  {
+    "id": "X31",
+    "url": "https://x.com/Alibaba_Qwen/status/2128684188610261276",
+    "provenance": "ok",
+    "score": 1,
+    "note": "Qwen 官方账号转发 SGLang 对 Qwen4-35B-A3B 的 NVFP4+DFlash2 本地推理速度数据（RTX 5090 达 512 tok/s），属官方一手参考数据但偏硬件跑分展示。"
+  },
+  {
+    "id": "X32",
+    "url": "https://x.com/Re7_AI/status/2129102757449879856",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "夸大宣传用 Gemini 4 Live 每天聊 20 分钟练雅思口语，属标题党/营销体，无实证。"
+  },
+  {
+    "id": "X33",
+    "url": "https://x.com/laobaishare/status/2129121626545602961",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "外国老哥练下颌肌肉 80 天颜值变化，与 AI 完全无关。"
+  },
+  {
+    "id": "X34",
+    "url": "https://github.com/stablyai/orca",
+    "provenance": "ok",
+    "score": 2,
+    "note": "开源多 Agent 开发环境 Orca（MIT 协议），统一编排 Claude Code/Codex/Cursor 等并行开发、管理独立 Git worktree、定时任务与远程/手机控制，有 GitHub 仓库核实，直接对应本项目多 agent 派活与编排环节，值得试跑。"
+  },
+  {
+    "id": "X35",
+    "url": "https://github.com/trymirai/uzu",
+    "provenance": "ok",
+    "score": 2,
+    "note": "Mirai 团队开源的 Apple Silicon 专用推理引擎 Uzu（Rust+Metal），宣称在 Mac 上运行 Qwen4-35B-A3B 解码速度与量化质量领先，有 GitHub 仓库核实，对应本项目 macOS 本地模型运行环节，值得关注试跑。"
+  },
+  {
+    "id": "X36",
+    "url": "https://huggingface.co/Mia-AiLab/Qwen4-35B-A3B-EXL3-16GB",
+    "provenance": "ok",
+    "score": 1,
+    "note": "社区发布的 Qwen4-35B-A3B EXL3 量化版（适配 16GB 显存 GPU），有 HuggingFace 模型链接可查，但属常规量化分发，不足以单独改变用户做法。"
+  },
+  {
+    "id": "X37",
+    "url": "https://x.com/btcmos/status/2128485301240930781",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "听闻东南亚灰产转型做 Claude 批量卖号与芯片走私的八卦段子，无证据且与 AI 正向用法无关。"
+  },
+  {
+    "id": "X38",
+    "url": "https://claude.com/contact-sales/claude-for-oss",
+    "provenance": "ok",
+    "score": 2,
+    "note": "Anthropic 官方「Claude for Open Source」计划，向符合条件的开源维护者/贡献者免费提供 6 个月 Claude Ultra 顶配订阅，经官方页面核实，直接对应本项目多 agent 额度与日报“值得用户改变 AI 用法”条目。"
+  },
+  {
+    "id": "X39",
+    "url": "https://x.com/mdabdurrahim98/status/2129231822286684421",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "借网页内容衰减话题推广 Web3/DePIN 项目 Teneo Protocol 的 Beacon 抓取网络，属营销软文且无实证链接。"
+  },
+  {
+    "id": "X40",
+    "url": "https://x.com/Fred834567/status/2129251703207702611",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "总结用 Claude Code/Codex 复现 AI 论文写作与独立会话审计的 6 文件工作流（protocol/search_log/evidence 等），方法较具体可参考，但未附原论文或实操仓库证据。"
+  },
+  {
+    "id": "X41",
+    "url": "https://x.com/CuiMao/status/2127648873762218425",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "关于 Anthropic 封号的低俗调侃段子，与 AI 用法无关。"
+  },
+  {
+    "id": "X42",
+    "url": "https://claude.com/resources/articles/the-ai-native-sdlc-playbook",
+    "provenance": "ok",
+    "score": 2,
+    "note": "Anthropic 官方发布《The AI-native SDLC playbook》，系统阐述用机器可读文档（intent.md/CLAUDE.md）、Skills 约束与 Hooks 强制门禁闭环研发流程，经官方页面核实，直接对应本项目技能/门禁与日报方法论。"
+  },
+  {
+    "id": "X43",
+    "url": "https://x.com/NFT_Chen/status/2127335112853598679",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "前 Kimi 员工跳槽 Anthropic 的人事八卦与女装梗，与 AI 用法无关。"
+  },
+  {
+    "id": "X44",
+    "url": "https://x.com/iamtheQwen/status/2129227422679920813",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "二手转述 VS Code 扩展代码中出现 Gemini 4 Cobalt/Krypton 名称的未证实传闻，无官方公告或实测。"
+  },
+  {
+    "id": "X45",
+    "url": "https://www.freedidi.com/26223.html",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "二手转述某博主声称 3GB 显存跑满血 MiniMax H3 视频模型的工具 h3-ncnn-vulkan，帖主自己也承认未见第三方实测且无开源仓库，高度存疑。"
+  },
+  {
+    "id": "X46",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+    "provenance": "ok",
+    "score": 1,
+    "note": "附 OpenAI 官网联合声明链接，总结两家在未发布模型测试中发现密码学弱点并提前至 2027 上半年迁移后量子加密，信息准确但属宏观安全新闻，不改变日常 AI 用法。"
+  },
+  {
+    "id": "X47",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "provenance": "ok",
+    "score": 0,
+    "note": "TechCrunch 报道黄仁勋在美参议院听证会遭两党质询芯片走私与个人丑闻，属政治与商业新闻，与 AI 用法无关。"
+  },
+  {
+    "id": "X48",
+    "url": "https://x.com/0xecho99/status/2129176240443809959",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "仅一行标题党文案称用 Meta 免费 Muse 做 AI UGC 视频并开源 Skills，正文缺失且未附 GitHub 仓库，无从核实。"
+  },
+  {
+    "id": "X49",
+    "url": "https://x.com/TokenGremlin/status/2129411680459280671",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "分享 ChatGPT 内测 GPT-6.3 Astra/Sol 的主观体感与触发检测提示词，可作新模型灰度测试参考，但无官方证实或客观基准。"
+  },
+  {
+    "id": "X50",
+    "url": "https://x.com/MaxForAI/status/2129287666613326308",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "对 OpenAI 与 Anthropic 密码学联合声明的二手转述与情绪感叹，无原链接与新增信息。"
+  },
+  {
+    "id": "X51",
+    "url": "https://github.com/Infisical/infisical",
+    "provenance": "ok",
+    "score": 2,
+    "note": "开源密钥管理平台 Infisical 新增 Agent Vault 代理与 AI Skills/MCP，在网络边界动态注入凭据防提示词注入泄露，有官方仓库核实，对应本项目 personal agent 与安全边界（密钥隔离）环节，值得试跑。"
+  },
+  {
+    "id": "X52",
+    "url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+    "provenance": "ok",
+    "score": 0,
+    "note": "SemiAnalysis 深度分析中美 AI 芯片出口管制、走私数据与立法升级，属地缘政治与供应链分析，与用户 AI 用法无关。"
+  },
+  {
+    "id": "X53",
+    "url": "https://x.com/ohayou792/status/2129365962097037764",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "用户实测反馈 Google 重置配额并修复 orchestrator 模式下主控与子代理切换的缓存未命中问题，同时体感 Neon 配额缩水，可作本项目多 agent 额度观察参考但缺乏官方公告佐证。"
+  },
+  {
+    "id": "X54",
+    "url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+    "provenance": "ok",
+    "score": 0,
+    "note": "THE DECODER 转述 WSJ 报道 OpenAI 年化营收低于内部预期约 20%，属财报与资本市场新闻，与 AI 用法无关。"
+  },
+  {
+    "id": "X55",
+    "url": "https://github.com/zhouxiaoka/autoclip",
+    "provenance": "ok",
+    "score": 2,
+    "note": "开源本地优先 AI 视频剪辑桌面工具 AutoClip（MIT 协议，周增 4400+ 星），支持长视频一键剪短视频、字幕封面生成并提供 MCP server 接入 agent，有 GitHub 仓库核实，对应本项目本地视频工具与日报推荐，值得试跑。"
+  },
+  {
+    "id": "X56",
+    "url": "https://x.com/btcmos/status/2127614444243173815",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "主观讨论为何国人更习惯用 GPT 而非 Gemini，纯口水情绪帖，无数据或方法论。"
+  },
+  {
+    "id": "X57",
+    "url": "https://github.com/thesysdev/openui",
+    "provenance": "ok",
+    "score": 1,
+    "note": "Thesys 开源的生成式 UI 协议 OpenUI（MIT 协议），用紧凑流式语法替代 JSON 渲染 React/Vue 等前端组件以省 Token，有 GitHub 仓库核实，偏前端开发集成，对通用用户改用法或本项目直接关联较弱。"
+  },
+  {
+    "id": "X58",
+    "url": "https://github.com/nichochar/ari",
+    "provenance": "ok",
+    "score": 1,
+    "note": "开源 AI 纸笔学习辅助工具 Ari，支持在对话中生成可交互 2D/3D 数学图表并回传视图快照，有 GitHub 仓库核实，有创意但偏学习细分场景，不足以改变通用 AI 用法。"
+  }
+]
