@@ -1,0 +1,254 @@
+[
+  {
+    "id": "B01",
+    "url": "https://news.ycombinator.com/item?id=50778654",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "气候变化相关文章，与 AI 用法无关，无 AI 原始证据。"
+  },
+  {
+    "id": "B02",
+    "url": "https://news.ycombinator.com/item?id=50751083",
+    "provenance": "ok",
+    "score": 0,
+    "note": "NixOS 26.11 系统发布公告，属泛科技/操作系统更新，与 AI 用法无关。"
+  },
+  {
+    "id": "B03",
+    "url": "https://news.ycombinator.com/item?id=50754174",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "关于 Nvidia CEO 绯闻与两党批评的八卦政治新闻，与 AI 用法无关。"
+  },
+  {
+    "id": "B04",
+    "url": "https://news.ycombinator.com/item?id=50777671",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "Show HN 开放网页内容聚合与 web mentions 工具，非 AI 工具，与 AI 用法无关。"
+  },
+  {
+    "id": "B05",
+    "url": "https://news.ycombinator.com/item?id=50777184",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "Show HN 蒙娜丽莎版百万美元主页趣味项目，与 AI 用法无关。"
+  },
+  {
+    "id": "B06",
+    "url": "https://news.ycombinator.com/item?id=50751970",
+    "provenance": "ok",
+    "score": 1,
+    "note": "Axel Labs 实测单张 RTX 4090 跑未量化 748B DeepSeek-v4.1-Flash，有实测数据但依赖服务器级 EPYC 与 468GiB 内存，普通用户难以照搬，仅作参考。"
+  },
+  {
+    "id": "B07",
+    "url": "https://news.ycombinator.com/item?id=50752000",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "Tesla 因显存带宽问题取消 AI4.5 芯片的硬件新闻，不涉及日常 AI 工具或用法改变。"
+  },
+  {
+    "id": "B08",
+    "url": "https://news.ycombinator.com/item?id=50765470",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "关于恢复注意力的生活/效率文章，与 AI 用法无关。"
+  },
+  {
+    "id": "B09",
+    "url": "https://news.ycombinator.com/item?id=50764235",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "神学/三位一体异端趣味测试页面，与 AI 用法无关。"
+  },
+  {
+    "id": "B10",
+    "url": "https://news.ycombinator.com/item?id=50778579",
+    "provenance": "ok",
+    "score": 1,
+    "note": "Google DeepMind 官方开源 2.8 万篇数学论文的 AI 生成 Lean 4 形式化库，有官方仓库证据，但偏纯数学科研，不足以改变日常 AI 用法。"
+  },
+  {
+    "id": "B11",
+    "url": "https://news.ycombinator.com/item?id=50766234",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "美国前官员 John Bolton 涉密入狱的政治新闻，与 AI 用法无关。"
+  },
+  {
+    "id": "B12",
+    "url": "https://github.com/JonnaMat/claude-skill-self-improve",
+    "provenance": "ok",
+    "score": 2,
+    "note": "开源 Claude Code 自迭代技能与轮次计数 hook（UserPromptSubmit 定期触发复盘并更新记忆/规则），有源码与作者实测，直接对应本项目技能与 personal agent 自我迭代环节，值得试跑并写进日报。"
+  },
+  {
+    "id": "B13",
+    "url": "https://maity.dev",
+    "provenance": "ok",
+    "score": 2,
+    "note": "Maity 开源多 coding agent 协作控制中心，支持跨厂商 agent 共享任务板、租约防冲突、互审与单一人类收件箱，直接对应本项目多 agent 派活与协作环节，值得试跑并写进日报。"
+  },
+  {
+    "id": "B14",
+    "url": "https://news.ycombinator.com/item?id=50753736",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "GTA 6 PC 移植开发者耗尽公司 AI 额度的游戏行业八卦/段子，无原始技术证据与新用法。"
+  },
+  {
+    "id": "B15",
+    "url": "https://news.ycombinator.com/item?id=50778772",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "关于 Tesla 股东大会与 SpaceX 纾困的商业评论，与 AI 用法无关。"
+  },
+  {
+    "id": "B16",
+    "url": "https://news.ycombinator.com/item?id=50753226",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "美国银行向广告平台共享社保号的隐私新闻，与 AI 用法无关。"
+  },
+  {
+    "id": "B17",
+    "url": "https://news.ycombinator.com/item?id=50777674",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "MI6 局长关于 AI 带来全球安全风险的宏观表态新闻，无具体技术证据或 AI 用法改变。"
+  },
+  {
+    "id": "B18",
+    "url": "https://news.ycombinator.com/item?id=50761315",
+    "provenance": "unknown",
+    "score": 1,
+    "note": "Show HN 面向 Lovable/Bolt/Cursor 代码库的安全审计 skill，属 AI 辅助编程生态参考，但偏 Web 应用上线前排查，对本项目非核心刚需。"
+  },
+  {
+    "id": "B19",
+    "url": "https://news.ycombinator.com/item?id=50777765",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "围绕 AI 发现椭圆曲线密码学弱点的社区传闻与猜测讨论，缺乏公开论文或可核实技术细节，无直接 AI 用法改变。"
+  },
+  {
+    "id": "B20",
+    "url": "https://github.com/srbryers/sinter",
+    "provenance": "ok",
+    "score": 1,
+    "note": "开源纯 Rust + Metal 本地推理引擎 Sinter，作者实测 Apple Silicon 跑 Qwen4 比 mlx-lm 快 3.1 倍，有仓库证据，属早期实验引擎，可作本地推理参考。"
+  },
+  {
+    "id": "B21",
+    "url": "https://news.ycombinator.com/item?id=50754008",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "Show HN 寻找付费客户与获客渠道的营销工具，与 AI 用法无关。"
+  },
+  {
+    "id": "B22",
+    "url": "https://news.ycombinator.com/item?id=50766453",
+    "provenance": "ok",
+    "score": 1,
+    "note": "Artificial Analysis 发布的 MiniMax M4 官方基准评测与定价数据，有可核实评测证据，可作模型选型参考但不足以单独改变做法。"
+  },
+  {
+    "id": "B23",
+    "url": "https://news.ycombinator.com/item?id=50779180",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "比特币安全攻防挑战帖，与 AI 用法无关。"
+  },
+  {
+    "id": "B24",
+    "url": "https://news.ycombinator.com/item?id=50779149",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "Show HN 通过写入 Core Data 导入 Apple Journal 的小工具，与 AI 用法无关。"
+  },
+  {
+    "id": "B25",
+    "url": "https://news.ycombinator.com/item?id=50765403",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "Show HN 对比不同编程语言开发 CRUD 应用成本的测试套件，非 AI 用法主题。"
+  },
+  {
+    "id": "B26",
+    "url": "https://news.ycombinator.com/item?id=50777899",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "开源作者归档 GTK 绑定项目的公告，与 AI 用法无关。"
+  },
+  {
+    "id": "B27",
+    "url": "https://news.ycombinator.com/item?id=50777534",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "Show HN 用 Crystal 编写的轻量邮件管理工具 EXU，与 AI 用法无关。"
+  },
+  {
+    "id": "B28",
+    "url": "https://news.ycombinator.com/item?id=50780464",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "实用抗量子比特币方案讨论，属加密货币/密码学领域，与 AI 用法无关。"
+  },
+  {
+    "id": "B29",
+    "url": "https://news.ycombinator.com/item?id=50767881",
+    "provenance": "ok",
+    "score": 2,
+    "note": "MIT 开源本地 prompt-injection 检测 CLI 工具 ArsGuard，可在 agent 读取不可信网页/文档前拦截注入攻击，有开源仓库与实测，直接对应本项目检索工具与 personal agent 安全环节，值得试跑。"
+  },
+  {
+    "id": "B30",
+    "url": "https://news.ycombinator.com/item?id=50779137",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "Show HN 扫描代码库中抗量子脆弱加密算法的工具 Pqkit，属密码学安全工具，与 AI 用法无关。"
+  },
+  {
+    "id": "B31",
+    "url": "https://news.ycombinator.com/item?id=50765391",
+    "provenance": "ok",
+    "score": 2,
+    "note": "Peregrine 官方工程博客，带生产实测数据（延迟降 17%、主 agent 输出 token 降 39%、上下文增长降 41%）阐述专职子 agent 加速检索的架构模式，直接对应本项目多 agent 派活与检索工具环节，值得写进日报并借鉴。"
+  },
+  {
+    "id": "B32",
+    "url": "https://news.ycombinator.com/item?id=50779744",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "Ask HN 讨论现代电脑是否应像复古电脑启动进 BASIC 一样启动进 AI，属纯开放讨论，无原始证据与新做法。"
+  },
+  {
+    "id": "B33",
+    "url": "https://news.ycombinator.com/item?id=50753942",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "关于 AI 颠覆数据安全认知的泛行业评论，无具体工具、实验证据或可落地的 AI 用法改变。"
+  },
+  {
+    "id": "B34",
+    "url": "https://news.ycombinator.com/item?id=50764997",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "Elon Musk 承认 Tesla HW3 车辆搭载缺陷芯片的汽车硬件新闻，与 AI 用法无关。"
+  },
+  {
+    "id": "B35",
+    "url": "https://news.ycombinator.com/item?id=50779346",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "家长拒绝给婴儿注射维生素 K 的医疗社会新闻，与 AI 用法无关。"
+  },
+  {
+    "id": "B36",
+    "url": "https://news.ycombinator.com/item?id=50765013",
+    "provenance": "unknown",
+    "score": 0,
+    "note": "因担忧 AI 破解加密导致比特币跌破 5 万美元的币圈行情新闻，无原始技术证据，与 AI 用法无关。"
+  }
+]
