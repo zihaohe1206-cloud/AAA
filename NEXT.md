@@ -6,6 +6,7 @@
 
 - **本轮**：AGENTS.md 三组消融按原版协议补做（[记录](experiments/agent-text-ablation/RESULT.md)）。保留第 6 条门禁和自由实验流程，删第 5 条括号细则；修回 `@USER.md` 绝对路径并加 lint。
 - **新坑**：无头 `claude -p` 在不受信任目录（如系统临时目录）不加载项目指令，在仓库子目录则读外层仓库的 AGENTS.md。以后在副本里测 Claude 的指令效果，用 `--append-system-prompt` 传入，或先用「引用你上下文里的项目指令首行」探针核对。
+- **同晚第二、三题**：ArsGuard 只读不采用（不支持中文）；"be empirical" 提示词 72 次对照不采用（[记录](experiments/empirical-cue/RESULT.md)）。
 - **已复核**：claude-prompt-hook、skill-shell-preprocess、injection-canary 三个在临时目录跑 claude 的实验，结论都不受影响（见记录「影响」一段）。
 - **下轮入口**：Windows 上用 5.1 跑一次 `test-check-docs`（并入第 12 条）；其余沿用下面 agy 下午交接里的候选（ArsGuard、Peregrine、AIHOT 独占率）。
 
