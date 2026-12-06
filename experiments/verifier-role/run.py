@@ -40,7 +40,7 @@ def run_agent(agent, wt, prompt, log):
     except subprocess.TimeoutExpired as e:
         out = e.stdout.decode() if isinstance(e.stdout, bytes) else (e.stdout or '')
         rc = 'timeout'
-    log.write_text(out.replace(str(Path.home()), '/Users/<user>'))
+    log.write_text(out.replace(str(Path.home()), '/Users/<user>').replace(' ' + Path.home().name + ' ', ' <user> '))
     return out, rc, round(time.time() - t0, 1)
 
 
