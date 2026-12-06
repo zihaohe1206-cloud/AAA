@@ -1,0 +1,2 @@
+{"agent":"agy","kind":"design","attempt":1,"effort":"medium","seconds":142.0,"pass":false,"status":"fail","quota":{"week_pp":1.0178,"h5_pp":1.7864}}
+{"agent":"agy","kind":"design","attempt":2,"effort":"high","seconds":127.0,"pass":true,"status":"pass","quota":{"week_pp":0.0,"h5_pp":1.0}}
