@@ -1,4 +1,4 @@
-#Requires -Version 7
+﻿#Requires -Version 7
 # Personal-agent tick: plain PowerShell decides whether anything is due and wakes an agent only then (no tokens otherwise).
 #   pwsh -NoProfile -File tools/heartbeat.ps1          one tick (tools/schedule.ps1 registers it to run every 30 minutes)
 #   pwsh -NoProfile -File tools/heartbeat.ps1 -Plan    print what is due and exit; wakes nothing, writes nothing
@@ -304,6 +304,14 @@ try {
     if ($sync -eq 'fetch-failed') { Write-Log 'sync' @{ result = $sync; error = $script:fetchError } }
     elseif ($sync -notin 'up-to-date', 'no-upstream') { Write-Log 'sync' @{ result = $sync } }
     $script:upstreamReport = Test-UpstreamReport
+    # Zero-token quota reset watcher -> macOS Calendar + toast (only on real unattended ticks, never on pinned-clock tests)
+    if (!$NoNotify -and !$nowPinned) {
+        $qrScript = Join-Path $tools 'check-quota-reset.ps1'
+        if (Test-Path -LiteralPath $qrScript) {
+            try { & pwsh -NoProfile -File $qrScript -Root $Root | Out-Null }
+            catch { Write-Log 'quota-reset-error' @{ error = $_.Exception.Message } }
+        }
+    }
     $state = Read-State
     $due = Resolve-Due $state
     if (!$due) { Write-Log 'idle'; return }
