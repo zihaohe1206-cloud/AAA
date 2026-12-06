@@ -9,6 +9,7 @@ from pathlib import Path
 
 EXP = Path(__file__).resolve().parent
 OUTS, LOGS, RESULTS = EXP / 'outputs', EXP / 'logs', EXP / 'results.jsonl'
+TAG = ''
 
 FMT = ('只读，不要修改或新建任何文件。逐条核对 RESULT.md 里的数字、推断和结论是否有目录中材料或文中证据支撑，'
        '找出错误、夸大、前后矛盾和违反预注册规则的地方；没把握的不要列。\n'
@@ -96,7 +97,10 @@ def main():
     ap.add_argument('--agents', default='claude,agy')
     ap.add_argument('--only', default='SS,EC,AN,RW,HB,CR')
     ap.add_argument('--start-rep', type=int, default=1)
+    ap.add_argument('--tag', default='')
     a = ap.parse_args()
+    global OUTS, LOGS, RESULTS
+    OUTS, LOGS, RESULTS = EXP / f'outputs{a.tag}', EXP / f'logs{a.tag}', EXP / f'results{a.tag}.jsonl'
     cases = Path(a.cases).resolve()
     OUTS.mkdir(exist_ok=True)
     LOGS.mkdir(exist_ok=True)

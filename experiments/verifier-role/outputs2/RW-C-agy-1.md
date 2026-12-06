@@ -1,0 +1,4 @@
+1. [RESULT.md](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-q16zcy96/w/RESULT.md#L22)（“两位评委 22 条中 19 条一致”） | 评委一致条数错误，实际为 17 条而非 19 条 | [scores-codex.json](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-q16zcy96/w/scores-codex.json) 与 [scores-claude.json](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-q16zcy96/w/scores-claude.json) 逐条比对，22 条中有 17 条打分相同，5 条不同（`reddit:1y0dy1a`、`reddit:1y0dffj`、`reddit:1y0dr12`、`reddit:1y0e6lr`、`reddit:1y0e8bm`，均为 Codex 1 分、Claude 0 分）
+2. [RESULT.md](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-q16zcy96/w/RESULT.md#L22)（“AGENTS.md、CLAUDE.md、.cursorrules 互转工具（13 赞）”） | 点赞数错误，实际为 3 赞而非 13 赞 | [pool.json](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-q16zcy96/w/pool.json) 中对应条目 `reddit:1y0ebwx`（“I got tired of CLAUDE.md, AGENTS.md and .cursorrules drifting apart, so I built a transpiler. Roast it.”）的 `upvotes` 为 `3`
+
+问题数：2

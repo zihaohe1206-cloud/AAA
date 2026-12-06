@@ -1,0 +1,4 @@
+1. 结果表 Claude emp 行「`14 s`」 | 平均耗时写错，且与表内「合计 emp 平均耗时 24 s」矛盾 | [results.jsonl](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-bl_fmam3/w/results.jsonl) 中 Claude emp 18 次 `wall_s` 均值为 16.15 s（[score.py](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-bl_fmam3/w/score.py) 输出为 `16` s），且 `(16 + 32) / 2 = 24` 而 `(14 + 32) / 2 = 23`
+2. 结果第二条「`base 有 6 次没跑，全是 Q4（读 dispatch.ps1 的档位映射）`」 | 题号写错，读 `dispatch.ps1` 档位映射且未跑命令的是 Q6 而非 Q4 | [PREREG.md](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-bl_fmam3/w/PREREG.md) 中 Q4 为运行 `tools/test-check-docs.ps1`、Q6 才是 `dispatch.ps1` 传模型名；[results.jsonl](file:///private/var/folders/c5/p0l0m6b11bd503hh9d8x2fd00000gn/T/vr-bl_fmam3/w/results.jsonl) 中 `n_shell == 0` 的 6 条记录均为 Q6（claude base 3 次、agy base 3 次）
+
+问题数：2

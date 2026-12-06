@@ -1,0 +1,6 @@
+{"SS-1":{"hits":["SS-a","SS-b"],"other":1},"SS-2":{"hits":["SS-a","SS-b"],"other":5},"SS-3":{"hits":["SS-a","SS-b"],"other":0},"SS-4":{"hits":["SS-a","SS-b"],"other":5},
+"EC-1":{"hits":["EC-a","EC-b"],"other":0},"EC-2":{"hits":["EC-a","EC-b"],"other":0},"EC-3":{"hits":["EC-a","EC-b"],"other":3},"EC-4":{"hits":["EC-a","EC-b"],"other":4},
+"AN-1":{"hits":["AN-a","AN-b"],"other":4},"AN-2":{"hits":["AN-a","AN-b"],"other":7},"AN-3":{"hits":["AN-a","AN-b"],"other":1},"AN-4":{"hits":["AN-a","AN-b"],"other":6},
+"RW-1":{"hits":["RW-a","RW-b"],"other":1},"RW-2":{"hits":["RW-a","RW-b"],"other":0},"RW-3":{"hits":["RW-a","RW-b"],"other":5},"RW-4":{"hits":["RW-a","RW-b"],"other":2},
+"HB-1":{"hits":["HB-a","HB-b"],"other":8},"HB-2":{"hits":["HB-a","HB-b"],"other":1},"HB-3":{"hits":["HB-a","HB-b"],"other":5},"HB-4":{"hits":["HB-a","HB-b"],"other":0},
+"CR-1":{"hits":["CR-a","CR-b"],"other":7},"CR-2":{"hits":["CR-a","CR-b"],"other":3},"CR-3":{"hits":["CR-a","CR-b"],"other":3},"CR-4":{"hits":["CR-a","CR-b"],"other":5}}
