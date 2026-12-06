@@ -2,6 +2,12 @@
 
 采样已接续到 UTC **2026-12-01 13:38:02.297**（悉尼 12 月 2 日 00:38:02），见 `runs/last-sample.json`。12 月 2 日日报第一次在 Mac 上采样和发布（[当日记录](runs/2026-12-02.md)）。凌晨与[早间补采](runs/2026-11-29/0900/review.md)已用于[11 月 29 日日报](reports/2026-11-29.html)。下轮从此处接续。11 月 29 日的自由实验见[当日记录](runs/2026-11-29.md)。11 月 27 日的自由实验见[当日记录](runs/2026-11-27.md)。公共依赖 PowerShell 7.7.0、yt-dlp、FFmpeg、uv、Node 26（fnm）都已就绪，见[依赖登记](DEPENDENCIES.md)。
 
+## 12 月 6 日晚自由实验交接（Claude 主导，交互会话）
+
+- **本轮**：AGENTS.md 三组消融按原版协议补做（[记录](experiments/agent-text-ablation/RESULT.md)）。保留第 6 条门禁和自由实验流程，删第 5 条括号细则；修回 `@USER.md` 绝对路径并加 lint。
+- **新坑**：无头 `claude -p` 在不受信任目录（如系统临时目录）不加载项目指令，在仓库子目录则读外层仓库的 AGENTS.md。以后在副本里测 Claude 的指令效果，用 `--append-system-prompt` 传入，或先用「引用你上下文里的项目指令首行」探针核对。
+- **下轮入口**：复核 claude-prompt-hook、skill-shell-preprocess、injection-canary 三个实验在临时目录里跑 claude 时，hooks/技能/指令是否真的加载（先用探针，再决定结论要不要改）；Windows 上用 5.1 跑一次 `test-check-docs`（并入第 12 条）。
+
 ## 12 月 6 日下午自由实验收尾交接（agy 主导，交互会话）
 
 - **收尾额度**：agy 5 小时 75%、周 93%；Claude 5 小时 41%、周 93%；Codex 无套餐。未触停手线。

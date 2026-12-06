@@ -46,3 +46,7 @@
 ## 撤回
 
 `git revert` 本次提交即可恢复 7,656 字符版 `AGENTS.md` 与原 `tools/check-docs.ps1`。
+
+## 更正（2026-12-06 稍后）
+
+本轮把 git worktree 建在系统临时目录（`tempfile.mkdtemp`），无头 `claude -p` 在不受信任的目录里不加载 AGENTS.md，所以表中 Claude 一行 A、B 两组实际都没有根指令，「Claude 输入 token 少 43%」不成立；agy 一行有效。另外这次提交把第 3 行的 `@USER.md` 改成了本机绝对路径，已修回。按原版协议的三组、各 3 次补做见 [agent-text-ablation](../agent-text-ablation/RESULT.md)。
