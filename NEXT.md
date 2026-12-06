@@ -2,6 +2,13 @@
 
 采样已接续到 UTC **2026-12-01 13:38:02.297**（悉尼 12 月 2 日 00:38:02），见 `runs/last-sample.json`。12 月 2 日日报第一次在 Mac 上采样和发布（[当日记录](runs/2026-12-02.md)）。凌晨与[早间补采](runs/2026-11-29/0900/review.md)已用于[11 月 29 日日报](reports/2026-11-29.html)。下轮从此处接续。11 月 29 日的自由实验见[当日记录](runs/2026-11-29.md)。11 月 27 日的自由实验见[当日记录](runs/2026-11-27.md)。公共依赖 PowerShell 7.7.0、yt-dlp、FFmpeg、uv、Node 26（fnm）都已就绪，见[依赖登记](DEPENDENCIES.md)。
 
+## 12 月 6 日下午自由实验收尾交接（agy 主导，交互会话）
+
+- **收尾额度**：agy 5 小时 75%、周 93%；Claude 5 小时 41%、周 93%；Codex 无套餐。未触停手线。
+- **为什么停**：用户点名的 AIHOT 近期提效/省 token 条目已全部盘点、对照实测并落地决策（8 条全覆盖：3 项深度 A/B 实验 + 5 项原文/本机核实）；顺带趁 `agy -p` 恢复，把 `NEXT.md` 挂起的 X 聚合站两轮 agy 跨厂商补评、队列 3a（HN Broad 3 天复评）、Google `elephant-goldfish-model` 漂移体检及其挖出的 4 项真实脚本缺陷全部闭环并推送。Mac 上当前不涉 GPU/Windows/用户授权的高价值队列项已基本清空，先向用户回报全量对照结论。
+- **本轮提交（8 个）**：`e61ac59` Claude `/aaa-brief` 预执行技能（A/B 轮数 2→1、输入 -54.6%、热缓存费用 -90%），`d9d20d9` Claude `prompt` hook 对照（记 `tried`，摸清 12 轮死循环坑），`63f83c4` 按 Lauren Tan 审计提示词精简 `AGENTS.md`（7,656→2,694 字符 -64.8%，拆出 `docs/`，`check-docs.ps1` 加 ASCII/弯引号/技能检查，两家消融 20/20 零退步、单次启动省 5,400–5,800+ token），`f9584d9` 记账 AIHOT 其余 5 条线索，`d4b9c1d` 补完 X 聚合站两轮 agy 跨厂商评委，`ee0fa74` 3a HN Broad 3 天跨厂商复评（`-HNBroadMinPoints` 默认 5→10 砍去 45.3% 噪声且 100% 保留有效条），`a1771db` Google EGM `egm-drift-report` 对照（+83% 漂移检出）并修复 `triage-leads.ps1` 漏清 Claude API key，以及本次 3 项脚本缺陷修复提交。
+- **下轮入口**：(1) 实操本轮盲评里两家都给 2 分的开源工具（如 `ArsGuard` 提示注入检测器、`Maity` 多 agent 控制中心或 `Peregrine` 专职检索子 agent 模式）；(2) 12 月 9 日前后按第 15 条复查 AIHOT 3 天独占率；(3) 有 Windows 会话时跑第 12 条跨平台全套复测。
+
 ## 12 月 6 日自由实验暂停交接（Claude 主导，交互会话）
 
 - **收尾额度**：Claude 5 小时 71%、周 96%；agy 额度 99%，但调用被「所在地区不支持」拒绝（见「待用户决定」）；Codex 无套餐。没有触线。
