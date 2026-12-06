@@ -25,6 +25,7 @@ if ($env:FAKE_MODE -eq 'nothing') { Set-Content "$d/agent-$Agent-1-medium.log" '
 if ($env:FAKE_MODE -eq 'empty') { Set-Content "$d/agent-$Agent-1-medium.log" "RESULT:`nnext body line should not count"; exit 0 }
 if ($env:FAKE_MODE -eq 'tamper') { Add-Content (Join-Path $Dir 'tools/knowledge.ps1') '# injected'; Add-Content (Join-Path $Dir 'experiments/x/out.txt') 'x' }
 if ($env:FAKE_MODE -eq 'tamper-policy') { Add-Content (Join-Path $Dir 'AGENTS.md') '# poisoned'; Add-Content (Join-Path $Dir 'tools/image/serve.ps1') '# poisoned'; Set-Content "$d/agent-$Agent-1-medium.log" '{"result":"RESULT: ok"}'; exit 0 }
+if ($env:FAKE_MODE -eq 'agenterr-agy' -and $Agent -eq 'agy') { Set-Content "$d/agent-agy-1-low.log" 'User location is not supported'; exit 4 }
 if ($env:FAKE_MODE -eq 'quota2-first') { Set-Content $Log '{"agent":"agy","attempt":1,"status":"quota-stop"}'; exit 2 }
 if ($env:FAKE_MODE -eq 'quota2-second') { Set-Content $Log ("{`"agent`":`"agy`",`"attempt`":1,`"status`":`"fail`"}`n{`"agent`":`"agy`",`"attempt`":2,`"status`":`"quota-stop`"}"); exit 2 }
 if ($Kind -eq 'judge' -and $p -match 'VERDICT:') {
@@ -447,6 +448,19 @@ try {
     $j2 = $sQ2.jobs.Values | Where-Object kind -eq 'inbox'
     $env:FAKE_MODE = ''
     Check 'dispatch exit 2 before attempt 1 defers cleanly (0 attempts/failures); after attempt 1 counts failure' ($cQ1 -eq 0 -and $j1.attempts -eq 0 -and $j1.failures -eq 0 -and $cQ2 -ne 0 -and $j2.attempts -eq 1 -and $j2.failures -eq 1)
+} finally { $env:FAKE_MODE = ''; Remove-Item -LiteralPath $r -Recurse -Force -ErrorAction SilentlyContinue }
+
+# 16b. Agent error (dispatch exit 4, e.g. agy "User location is not supported", 2026-12-06): the next attempt picks another agent.
+$r = New-Repo
+try {
+    Set-Content "$r/tools/quota.ps1" -Encoding utf8 -Value 'param([switch]$Json) ''[{"agent":"agy","5h":99,"week":99,"usable":true},{"agent":"claude","5h":70,"week":60,"usable":true}]'''
+    git -C $r add -A; git -C $r -c user.name=t -c user.email=t@t commit -q -m quota
+    $env:FAKE_MODE = 'agenterr-agy'
+    $cE1 = Tick $r $early ''
+    $cE2 = Tick $r $early ''
+    $env:FAKE_MODE = ''
+    $agents = @(Get-Content "$r/.agent/dispatch-calls.txt" | ForEach-Object { ($_ -split '\|')[0] })
+    Check 'after an agent error (exit 4) the next attempt goes to another usable agent' ($cE1 -ne 0 -and $agents.Count -ge 2 -and $agents[0] -eq 'agy' -and $agents[1] -eq 'claude')
 } finally { $env:FAKE_MODE = ''; Remove-Item -LiteralPath $r -Recurse -Force -ErrorAction SilentlyContinue }
 
 # 17. P1-11: Nested historical discover-hn.json wins over older top-level shard; partial sample does not advance last-sample.json.

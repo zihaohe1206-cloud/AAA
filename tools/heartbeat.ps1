@@ -337,7 +337,9 @@ function Select-Agent([string] $Exclude = '') {
     return $null
 }
 function Invoke-Woken([hashtable] $Job, [string] $TaskPrompt, [string] $Check) {
-    $who = Select-Agent
+    # Exit 4 is the agent CLI itself failing (2026-12-06: agy "User location is not supported" while its /usage still
+    # reads fine, so quota.ps1 keeps ranking it first). Retry with another usable agent instead of the same one.
+    $who = if ([string] $Job.error -match 'dispatch exit 4 \((\w+)\)') { Select-Agent -Exclude $Matches[1] } else { Select-Agent }
     if (!$who) { throw [System.OperationCanceledException]::new('no agent has usable quota (tools/quota.ps1)') }
     $Job.agent = $who
     $Job.attempts++

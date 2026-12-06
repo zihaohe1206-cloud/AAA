@@ -44,6 +44,8 @@
 
 15. **X 聚合站已盲评（12 月 6 日）。** 现有流程仍然最好；AIHOT 有开放接口，已作为 Feeds 的一项接入；xfeed 和 X榜单 AI 栏分数最高，但程序访问被 Cloudflare 挡住，列为每日用内置浏览器手动扫的渠道；SoPilot、XHunt、推楼1号丢弃（[记录](experiments/x-sources-1206/RESULT.md)）。12 月 9 日前后看 3 天的 `merged.json`：AIHOT 条目有多少只被它一家看到、进前 12 的有几条，在 Windows 的 Windows PowerShell 5.1 下它会不会因为压缩被拒（406）。
 
+16. **心跳在 agent 自身报错后换人（12 月 6 日已改）。** 上一次失败是 `dispatch exit 4 (X)` 时，`Invoke-Woken` 用 `Select-Agent -Exclude X`；只有一家可用时仍会选它。`test-heartbeat` 新增用例（假 agy exit 4，第二跳应派给 claude），先红后绿，Mac pwsh 45/45。剩：在 Windows 上复跑，已并入第 12 条。
+
 ## 已知缺口
 
 - Codex 可写沙箱起不动 MSIX 版 PowerShell 7，所以 `start.ps1` 在沙箱里失败，它要检查 pwsh。11 月 27 日用 `powershell.exe -File` 在沙箱里测过，以下通过：`check-docs`、`inventory`、`knowledge`、`test-discover`、`test-report-dates`、`read-video`。`publish-report.ps1` 去掉了 5.1 下不能用的写法：中文字面量、`[DateOnly]`、三参数 `File.Move`、沙箱里加载不到的 `Get-FileHash`。现在 5.1、7 和沙箱 5.1 都能通过日期测试，测试还会核对拒绝原因。
