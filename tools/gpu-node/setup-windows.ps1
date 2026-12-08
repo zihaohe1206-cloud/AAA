@@ -33,6 +33,13 @@ $strata = Join-Path $env:LOCALAPPDATA 'Strata\terminal\current\bin\strata.cmd'
 $backupDir = Join-Path $env:LOCALAPPDATA 'AAA-gpu'
 
 function Say([string] $m) { Write-Host $m }
+function Git-Read {
+    # Read-only git query. Windows PowerShell 5.1 turns native stderr into a terminating error under
+    # ErrorActionPreference=Stop (e.g. "this worktree is not sparse"), so run it under Continue and drop stderr.
+    $old = $ErrorActionPreference; $ErrorActionPreference = 'Continue'
+    try { $out = & git @args 2>$null } finally { $ErrorActionPreference = $old }
+    return $out
+}
 function Do-Step([string] $what, [scriptblock] $action) {
     if ($Apply) { Say "[do]   $what"; & $action } else { Say "[plan] $what" }
 }
@@ -49,25 +56,25 @@ $hb = @(Get-CimInstance Win32_Process | Where-Object { $_.CommandLine -like '*he
 foreach ($p in $hb) { Do-Step "end heartbeat process $($p.ProcessId) (started $($p.CreationDate))" { Stop-Process -Id $p.ProcessId -Force } }
 
 # 2. Git: back up local changes, discard, pull
-$ahead = (git rev-list --count '@{u}..HEAD' 2>$null)
+$ahead = (Git-Read rev-list --count '@{u}..HEAD')
 if ($ahead -and [int]$ahead -gt 0) { throw "$ahead unpushed commit(s): push them first, nothing changed" }
-$dirty = @(git status --porcelain)
+$dirty = @(Git-Read status --porcelain)
 if ($dirty.Count -gt 0) {
     Do-Step "save $($dirty.Count) local change(s) to a patch in $backupDir, then discard them" {
         New-Item -ItemType Directory -Force $backupDir | Out-Null
         $stamp = Get-Date -Format 'yyyyMMdd-HHmm'
-        git status --porcelain | Set-Content (Join-Path $backupDir "status-$stamp.txt") -Encoding utf8
-        git diff --binary | Set-Content (Join-Path $backupDir "changes-$stamp.patch") -Encoding utf8
-        git checkout -- .
+        Git-Read status --porcelain | Set-Content (Join-Path $backupDir "status-$stamp.txt") -Encoding utf8
+        Git-Read diff --binary | Set-Content (Join-Path $backupDir "changes-$stamp.patch") -Encoding utf8
+        $null = Git-Read checkout -- .
     }
 } else { Say '[ok]   no local changes' }
-Do-Step 'git pull --ff-only' { git pull --ff-only; if ($LASTEXITCODE -ne 0) { throw 'git pull failed' } }
+Do-Step 'git pull --ff-only' { $null = Git-Read pull --ff-only; if ($LASTEXITCODE -ne 0) { throw 'git pull failed' } }
 
 # 3. Sparse checkout
-$cur = @(git sparse-checkout list 2>$null)
+$cur = @(if ((Git-Read config --get core.sparseCheckout) -eq 'true') { Git-Read sparse-checkout list })
 if (($cur -join ',') -ne ($Keep -join ',')) {
     Do-Step "sparse checkout, keep: $($Keep -join ', ') (plus files at the root and directly in their parents)" {
-        git sparse-checkout set --cone @Keep
+        $null = Git-Read sparse-checkout set --cone @Keep
         if ($LASTEXITCODE -ne 0) { throw 'git sparse-checkout failed' }
     }
 } else { Say '[ok]   sparse checkout already set' }
@@ -82,13 +89,15 @@ if (!$rule) {
     }
 } else { Say '[ok]   firewall rule strata-tailscale exists' }
 
-# 5. Strata
+# 5. Strata. Native tools print progress on stderr, which 5.1 would turn into terminating errors under Stop;
+# from here on cmdlets that must stop say -ErrorAction Stop and native exit codes are checked by hand.
+$ErrorActionPreference = 'Continue'
 if ($SkipStrata) { Say '[skip] Strata'; return }
 if (!(Test-Path $strata)) {
     Do-Step "install Strata from $StrataRelease (install.ps1, SHA256 checked; no admin, adds itself to the user PATH)" {
         $tmp = Join-Path ([IO.Path]::GetTempPath()) 'strata-install.ps1'
-        Invoke-WebRequest -UseBasicParsing -TimeoutSec 120 "$StrataRelease/install.ps1" -OutFile $tmp
-        $sha = (Get-FileHash $tmp -Algorithm SHA256).Hash.ToLower()
+        Invoke-WebRequest -UseBasicParsing -TimeoutSec 120 "$StrataRelease/install.ps1" -OutFile $tmp -ErrorAction Stop
+        $sha = (Get-FileHash $tmp -Algorithm SHA256 -ErrorAction Stop).Hash.ToLower()
         if ($sha -ne $StrataInstallSha) { throw "install.ps1 SHA256 mismatch: $sha" }
         $env:STRATA_FEED = $StrataRelease
         & powershell -NoProfile -ExecutionPolicy Bypass -File $tmp
