@@ -7,6 +7,7 @@
 - 采样截止：UTC 2026-12-01 13:38:02（`runs/last-sample.json`）。一周没前移：arctic-shift 偶发 422 让 Reddit 每天 `partial`。2026-12-08 已加每页重试 2 次，并把原因写进 `sample-summary.json` 的 `partialNotes`；实采复跑 `complete=True`。下次日报核对截止已前移（队列 1）。
 - 待用户决定：FLUX.3 Klein 要用户在 HF 登录接受许可并配令牌；桌面端关掉本项目用不到的连接器（见队列 2）。
 - 下轮首选：12 月 9 日前后看 AIHOT 3 天独占条数（队列 5）；核对员能否抓判断类错误（队列 6）。
+- 2026-12-08 代码画图：两张 p5.js 壁纸已在 [code-art](experiments/code-art/RESULT.md)，等用户导入 AWall（或授权复制进它的素材库）后实播并测资源占用。
 - 2026-12-08 重构：开工改为 brief 一条命令，METHOD/NEXT 压缩，依据 [overhaul-1208](experiments/overhaul-1208/RESULT.md)。
 
 ## 队列

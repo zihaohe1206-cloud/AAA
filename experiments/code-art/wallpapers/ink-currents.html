@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>墨流 Ink Currents</title>
+<style>
+  html, body { margin: 0; padding: 0; overflow: hidden; width: 100vw; height: 100vh; background: #0b0d14; }
+  canvas { display: block; }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.min.js"></script>
+</head>
+<body>
+<script type="application/json" id="awall-properties">
+{
+  "speed":      { "type": "slider", "label": "流速", "min": 0.2, "max": 3, "step": 0.1, "value": 1 },
+  "turbulence": { "type": "slider", "label": "湍流（噪声倍频）", "min": 1, "max": 6, "step": 1, "value": 4 },
+  "warp":       { "type": "slider", "label": "域扭曲强度", "min": 0, "max": 2.5, "step": 0.1, "value": 1.2 },
+  "density":    { "type": "slider", "label": "墨丝数量（千）", "min": 1, "max": 8, "step": 0.5, "value": 2.5 },
+  "palette":    { "type": "combo", "label": "色系", "options": [
+                    { "value": "dusk", "label": "暮色金蓝" },
+                    { "value": "jade", "label": "青玉" },
+                    { "value": "ember", "label": "余烬" }], "value": "dusk" }
+}
+</script>
+<script>
+// Concept: ink threads carried by a domain-warped current over a dark paper.
+// Invented element: each thread's hue is chosen by which "basin" of the warp field
+// it was born in, so colour regions drift slowly like separate water masses.
+const P = {};
+const schema = JSON.parse(document.getElementById('awall-properties').textContent);
+for (const k in schema) P[k] = schema[k].value;
+if (window.awall) {
+  Object.assign(P, awall.properties);
+  awall.onProperty = (k, v) => { P[k] = v; if (k === 'density' || k === 'palette') rebuild(); };
+}
+
+const SEED = 20261208;
+const PALETTES = {
+  // [hue, sat, bri] in HSB 360/100/100; first entry is the paper tone
+  dusk:  { paper: [228, 45, 7],  inks: [[38, 70, 98], [205, 60, 92], [222, 35, 80], [14, 55, 90], [190, 25, 96]] },
+  jade:  { paper: [190, 50, 6],  inks: [[160, 55, 85], [175, 35, 95], [45, 40, 92], [200, 50, 80], [140, 20, 98]] },
+  ember: { paper: [350, 40, 6],  inks: [[18, 85, 98], [36, 75, 96], [350, 65, 85], [8, 30, 95], [50, 30, 99]] }
+};
+
+p5.disableFriendlyErrors = true;
+let paper, trail, grain, threads = [], zt = 0, simFrame = 0;
+
+function fbm(x, y, z, oct) {
+  let v = 0, a = 1, f = 1, s = 0;
+  for (let i = 0; i < oct; i++) { v += noise(x * f, y * f, z) * a; s += a; a *= 0.5; f *= 2.03; }
+  return v / s;
+}
+// Domain warping: noise sampled at coordinates displaced by noise.
+function fieldAngle(x, y) {
+  const sc = 0.0016, oct = Math.round(P.turbulence);
+  const qx = fbm(x * sc, y * sc, zt, oct);
+  const qy = fbm(x * sc + 5.2, y * sc + 1.3, zt, oct);
+  const w = P.warp * 4;
+  return fbm(x * sc + w * qx, y * sc + w * qy, zt * 0.5, oct) * Math.PI * 4;
+}
+function basin(x, y) { return fbm(x * 0.0007 + 9.1, y * 0.0007 - 3.7, zt * 0.3, 2); }
+
+// Performance: cache the field on a coarse grid; refresh a slice of rows per frame
+// so a full refresh takes ~1 s. Threads only do a table lookup.
+const CELL = 16;
+let gw = 0, gh = 0, grid = null, gRow = 0;
+function buildGrid() {
+  gw = Math.ceil(width / CELL) + 1; gh = Math.ceil(height / CELL) + 1;
+  grid = new Float32Array(gw * gh);
+  for (let j = 0; j < gh; j++) for (let i = 0; i < gw; i++) grid[j * gw + i] = fieldAngle(i * CELL, j * CELL);
+  gRow = 0;
+}
+function refreshGridSlice(rows) {
+  for (let r = 0; r < rows; r++) {
+    const j = gRow; gRow = (gRow + 1) % gh;
+    for (let i = 0; i < gw; i++) grid[j * gw + i] = fieldAngle(i * CELL, j * CELL);
+  }
+}
+function angleAt(x, y) {
+  const i = Math.max(0, Math.min(gw - 1, (x / CELL) | 0));
+  const j = Math.max(0, Math.min(gh - 1, (y / CELL) | 0));
+  return grid[j * gw + i];
+}
+
+function makeThread() {
+  const x = random(width), y = random(height);
+  const pal = PALETTES[P.palette].inks;
+  const b = basin(x, y);
+  const c = pal[Math.min(pal.length - 1, Math.floor(b * pal.length * 1.4) % pal.length)];
+  return { x, y, px: x, py: y, life: random(80, 260), c,
+           w: random() < 0.08 ? random(2.4, 3.4) : random(0.9, 1.6), // stroke vocabulary: fine + rare bold
+           sp: random(0.6, 1.4) };
+}
+function rebuild() {
+  randomSeed(SEED); noiseSeed(SEED);
+  buildGrid();
+  threads = [];
+  const n = Math.round(P.density * 1000 * (width * height) / (1920 * 1080));
+  for (let i = 0; i < n; i++) threads.push(makeThread());
+  paintPaper();
+}
+function makeLayers() {
+  // paper: opaque gradient, painted once. trail: transparent ink layer that fades
+  // toward transparency (destination-out), so the paper tone never turns grey.
+  paper = createGraphics(width, height); paper.pixelDensity(1);
+  trail = createGraphics(width, height); trail.pixelDensity(1);
+  trail.colorMode(HSB, 360, 100, 100, 100);
+  trail.clear();
+}
+function paintPaper() {
+  const p = PALETTES[P.palette].paper;
+  paper.colorMode(HSB, 360, 100, 100, 100);
+  paper.noStroke();
+  for (let y = 0; y < height; y += 4) {
+    const t = y / height;
+    paper.fill(p[0] + t * 12, p[1], p[2] + 3 * Math.sin(t * Math.PI), 100);
+    paper.rect(0, y, width, 4);
+  }
+  trail.clear();
+}
+function makeGrain() {
+  grain = createGraphics(width, height);
+  grain.pixelDensity(1);
+  grain.loadPixels();
+  for (let i = 0; i < grain.pixels.length; i += 4) {
+    const v = random(255);
+    grain.pixels[i] = grain.pixels[i + 1] = grain.pixels[i + 2] = v;
+    grain.pixels[i + 3] = 10;
+  }
+  grain.updatePixels();
+  // soft vignette baked into the grain layer
+  const ctx = grain.drawingContext;
+  const g = ctx.createRadialGradient(width / 2, height / 2, Math.min(width, height) * 0.3,
+                                     width / 2, height / 2, Math.max(width, height) * 0.75);
+  g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0.55)');
+  ctx.fillStyle = g; ctx.fillRect(0, 0, width, height);
+}
+
+function setup() {
+  pixelDensity(Math.min(window.devicePixelRatio || 1, 1.5));
+  createCanvas(windowWidth, windowHeight);
+  makeLayers();
+  colorMode(HSB, 360, 100, 100, 100);
+  makeGrain();
+  rebuild();
+}
+
+let last = 0, warmed = false;
+function draw() {
+  if (!warmed) {
+    warmed = true;
+    // ?warm=N pre-simulates N frames so a still capture shows mature trails;
+    // as a wallpaper it defaults to a short 90-frame warm-up so first load is not empty.
+    const w = parseInt(new URLSearchParams(location.search).get('warm') || '90', 10);
+    for (let i = 0; i < w; i++) simulate(1 / 30);
+    last = millis();
+  }
+  const now = millis();
+  simulate(Math.min(0.1, (now - last) / 1000 || 0.033)); last = now;
+  image(paper, 0, 0, width, height);
+  image(trail, 0, 0, width, height);
+  image(grain, 0, 0, width, height);
+}
+
+function simulate(dt) {
+  zt += dt * 0.02 * P.speed;              // ambient field drift (0.1x layer)
+  refreshGridSlice(Math.max(1, Math.ceil(gh / 30)));
+
+  // slow fade keeps long silky trails without ever saturating
+  // 8-bit alpha cannot fade below ~0.5/a, so every 30th step uses a stronger cut
+  // to clear the residue that would otherwise build into a haze over hours.
+  const ctx = trail.drawingContext;
+  ctx.save();
+  ctx.globalCompositeOperation = 'destination-out';
+  ctx.fillStyle = (++simFrame % 30 === 0) ? 'rgba(0,0,0,0.12)' : 'rgba(0,0,0,0.025)';
+  ctx.fillRect(0, 0, ctx.canvas.width, ctx.canvas.height);
+  ctx.restore();
+
+  trail.blendMode(ADD);
+  const step = 60 * dt * P.speed;
+  for (let i = 0; i < threads.length; i++) {
+    const t = threads[i];
+    const a = angleAt(t.x, t.y);
+    t.px = t.x; t.py = t.y;
+    t.x += Math.cos(a) * t.sp * step;
+    t.y += Math.sin(a) * t.sp * step;
+    t.life -= step;
+    const fade = Math.min(1, t.life / 60);
+    trail.stroke(t.c[0], t.c[1], t.c[2], 42 * fade);
+    trail.strokeWeight(t.w);
+    trail.line(t.px, t.py, t.x, t.y);
+    if (t.life <= 0 || t.x < -10 || t.y < -10 || t.x > width + 10 || t.y > height + 10) threads[i] = makeThread();
+  }
+  trail.blendMode(BLEND);
+}
+
+function windowResized() {
+  if (windowWidth === width && windowHeight === height) return;
+  resizeCanvas(windowWidth, windowHeight);
+  makeLayers(); makeGrain(); rebuild();
+  warmed = false;                   // re-run the warm-up so the new canvas is not empty
+}
+</script>
+</body>
+</html>

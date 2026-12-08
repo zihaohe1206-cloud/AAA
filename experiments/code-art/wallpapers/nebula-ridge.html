@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>星云山脊 Nebula Ridge</title>
+<style>
+  html, body { margin: 0; padding: 0; overflow: hidden; width: 100vw; height: 100vh; background: #05060c; }
+  canvas { display: block; }
+</style>
+<script src="https://cdn.jsdelivr.net/npm/p5@1.11.3/lib/p5.min.js"></script>
+</head>
+<body>
+<script type="application/json" id="awall-properties">
+{
+  "speed":  { "type": "slider", "label": "流动速度", "min": 0.1, "max": 3, "step": 0.1, "value": 1 },
+  "warp":   { "type": "slider", "label": "星云扭曲", "min": 0, "max": 3, "step": 0.1, "value": 1.6 },
+  "stars":  { "type": "slider", "label": "星点密度", "min": 0, "max": 2, "step": 0.1, "value": 1 },
+  "tint":   { "type": "color",  "label": "星云主色", "value": "#7a5cff" },
+  "glow":   { "type": "color",  "label": "地平线辉光", "value": "#ff8a5c" },
+  "ridges": { "type": "bool",   "label": "显示山脊", "value": true }
+}
+</script>
+<script>
+// Concept: a domain-warped nebula breathing over layered mountain ridges.
+// Invented element: the ridge silhouettes are lit from behind by the nebula itself:
+// rim light strength is sampled from the same warp field, so bright gas makes the
+// ridge edge glow where it sits.
+const P = {};
+const schema = JSON.parse(document.getElementById('awall-properties').textContent);
+for (const k in schema) P[k] = schema[k].value;
+if (window.awall) { Object.assign(P, awall.properties); awall.onProperty = (k, v) => { P[k] = v; }; }
+
+const vert = `
+attribute vec3 aPosition;
+void main() { vec4 p = vec4(aPosition, 1.0); p.xy = p.xy * 2.0 - 1.0; gl_Position = p; }`;
+
+const frag = `
+precision highp float;
+uniform vec2 uRes; uniform float uTime; uniform float uWarp; uniform float uStars;
+uniform vec3 uNebColor; uniform vec3 uHorizonColor; uniform float uRidges;
+
+float hash(vec2 p) { p = fract(p * vec2(123.34, 456.21)); p += dot(p, p + 45.32); return fract(p.x * p.y); }
+float noise(vec2 p) {
+  vec2 i = floor(p), f = fract(p); vec2 u = f * f * (3.0 - 2.0 * f);
+  return mix(mix(hash(i), hash(i + vec2(1, 0)), u.x), mix(hash(i + vec2(0, 1)), hash(i + vec2(1, 1)), u.x), u.y);
+}
+float fbm(vec2 p) {
+  float v = 0.0, a = 0.5; mat2 r = mat2(0.8, -0.6, 0.6, 0.8);
+  for (int i = 0; i < 6; i++) { v += a * noise(p); p = r * p * 2.02 + 3.1; a *= 0.5; }
+  return v;
+}
+float nebula(vec2 p, float t) {
+  vec2 q = vec2(fbm(p + vec2(0.0, t * 0.05)), fbm(p + vec2(5.2, 1.3) - t * 0.04));
+  vec2 r = vec2(fbm(p + uWarp * q + vec2(1.7, 9.2) + t * 0.03), fbm(p + uWarp * q + vec2(8.3, 2.8)));
+  return fbm(p + uWarp * r);
+}
+float ridge(float x, float seed, float amp, float base) {
+  float h = 0.0, a = amp, f = 1.0;
+  for (int i = 0; i < 5; i++) { h += a * (1.0 - abs(noise(vec2(x * f * 3.0 + seed, seed)) * 2.0 - 1.0)); f *= 2.1; a *= 0.45; }
+  return base + h;
+}
+void main() {
+  vec2 uv = gl_FragCoord.xy / uRes;
+  float asp = uRes.x / uRes.y;
+  vec2 p = vec2(uv.x * asp, uv.y);
+  float t = uTime;
+
+  // sky gradient: deep indigo to warm horizon
+  vec3 col = mix(uHorizonColor * 0.35, vec3(0.02, 0.025, 0.06), smoothstep(0.0, 0.75, uv.y));
+
+  // nebula
+  float n = nebula(p * 1.6, t);
+  float dens = smoothstep(0.35, 0.85, n);
+  vec3 gas = mix(uNebColor, uHorizonColor, smoothstep(0.55, 0.95, n));
+  gas = mix(gas, vec3(0.6, 0.9, 1.0), pow(dens, 4.0) * 0.5);   // hot cores lean cyan-white
+  col += gas * dens * 0.9 * smoothstep(0.05, 0.6, uv.y);
+
+  // stars: two layers, the far one twinkles slower
+  for (int l = 0; l < 2; l++) {
+    float s = float(l);
+    vec2 g = p * (180.0 + s * 140.0);
+    vec2 id = floor(g); vec2 f = fract(g) - 0.5;
+    float h = hash(id + s * 17.0);
+    float on = step(1.0 - 0.012 * uStars, h);
+    float tw = 0.6 + 0.4 * sin(t * (0.6 + s) + h * 40.0);
+    col += on * tw * (1.0 - smoothstep(0.0, 0.08, length(f))) * (1.0 - dens * 0.7) * (0.9 - s * 0.4);
+  }
+
+  // ridges, back to front, with nebula-driven rim light
+  if (uRidges > 0.5) {
+    for (int k = 0; k < 3; k++) {
+      float fk = float(k);
+      float h = ridge(p.x * (0.6 + fk * 0.35) + t * 0.004 * (fk + 1.0), 11.0 + fk * 7.3, 0.09 + fk * 0.03, 0.12 - fk * 0.045);
+      float d = uv.y - h;
+      vec3 rc = mix(uHorizonColor * 0.08, vec3(0.008, 0.01, 0.02), fk / 2.0);
+      float rim = (1.0 - smoothstep(0.0, 0.012, abs(d))) * (0.25 + 1.2 * dens) * (1.0 - fk * 0.3);
+      float haze = exp(-max(d, 0.0) * 40.0) * 0.18 * (1.0 - fk * 0.3);
+      col += uHorizonColor * haze;
+      col = mix(col, rc, step(d, 0.0));
+      col += mix(uHorizonColor, uNebColor, 0.4) * rim * step(-0.002, d) * 0.6;
+    }
+  }
+
+  // filmic tone map, vignette, dither grain
+  col = 1.0 - exp(-clamp(col, 0.0, 8.0) * 1.4);
+  col *= 1.0 - 0.35 * pow(length(uv - 0.5) * 1.3, 2.0);
+  col += (hash(gl_FragCoord.xy + t) - 0.5) / 180.0;
+  gl_FragColor = vec4(col, 1.0);
+}`;
+
+p5.disableFriendlyErrors = true;
+let sh, elapsed = 0, last = 0;
+function hexToVec(h) { const n = parseInt(h.slice(1), 16); return [(n >> 16 & 255) / 255, (n >> 8 & 255) / 255, (n & 255) / 255]; }
+
+function setup() {
+  pixelDensity(Math.min(window.devicePixelRatio || 1, 1.5));
+  createCanvas(windowWidth, windowHeight, WEBGL);
+  noStroke();
+  sh = createShader(vert, frag);
+}
+function draw() {
+  const now = millis();
+  elapsed += Math.min(0.1, (now - last) / 1000 || 0.033) * P.speed; last = now;
+  shader(sh);
+  sh.setUniform('uRes', [width * pixelDensity(), height * pixelDensity()]);
+  sh.setUniform('uTime', elapsed);
+  sh.setUniform('uWarp', P.warp);
+  sh.setUniform('uStars', P.stars);
+  sh.setUniform('uNebColor', hexToVec(P.tint));
+  sh.setUniform('uHorizonColor', hexToVec(P.glow));
+  sh.setUniform('uRidges', P.ridges ? 1 : 0);
+  rect(0, 0, width, height);
+}
+function windowResized() { resizeCanvas(windowWidth, windowHeight); }
+</script>
+</body>
+</html>
