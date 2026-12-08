@@ -1,0 +1,179 @@
+{
+  "source": "Show HN",
+  "since": "2026-11-28T21:56:42.1540000+00:00",
+  "until": "2026-11-30T03:46:00.5372268+00:00",
+  "fetchedUtc": "2026-11-30T03:46:02.2417607+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-30T03:29:14Z",
+      "Title": "Show HN: TulaDB – a ledger database with holds, limits and idempotent retries",
+      "Url": "https://news.ycombinator.com/item?id=50695421",
+      "Project": "https://tuladb.com/docs/quick-eval/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-30T03:26:16Z",
+      "Title": "Show HN: Record a Playwright test in a cloud browser, then watch it run",
+      "Url": "https://news.ycombinator.com/item?id=50695404",
+      "Project": "https://blendra.app/try"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-30T03:26:08Z",
+      "Title": "Show HN: Sibuna – A FOSS easy clustered load balancer to protect from AI bots",
+      "Url": "https://news.ycombinator.com/item?id=50695403",
+      "Project": "https://github.com/insanai/sibuna"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-30T02:51:38Z",
+      "Title": "Show HN: An early-warning system for when RSA kicks the bucket",
+      "Url": "https://news.ycombinator.com/item?id=50695186",
+      "Project": "https://fucked.natey.sh"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-30T02:38:45Z",
+      "Title": "Show HN: InkFolio – Handwritten notes app with AI for iPad and iPhone",
+      "Url": "https://news.ycombinator.com/item?id=50695103",
+      "Project": "https://apps.apple.com/us/app/inkfolio-handwritten-notes/id6830744573"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-30T02:36:28Z",
+      "Title": "Show HN: Genie – any model, at any text box",
+      "Url": "https://news.ycombinator.com/item?id=50695083",
+      "Project": "https://github.com/Lazarus-931/genie"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-30T01:40:21Z",
+      "Title": "Show HN: Zero-retention pre-payment IBAN/VAT/LEI CSV checker and XDR-1 receipts",
+      "Url": "https://news.ycombinator.com/item?id=50694651",
+      "Project": "https://hcrb.in/shield"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-30T01:39:00Z",
+      "Title": "Show HN: Teaching agents your secure development practices over MCP",
+      "Url": "https://news.ycombinator.com/item?id=50694644",
+      "Project": "https://zeroquarry.com/research/skills-over-mcp/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-30T00:45:09Z",
+      "Title": "Show HN: Ask for anything, we'll find the person who can help",
+      "Url": "https://news.ycombinator.com/item?id=50694246",
+      "Project": "https://www.matchclick.ai/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-29T21:35:26Z",
+      "Title": "Show HN: Supalock – Open-source security scanner and agent skills for Supabase",
+      "Url": "https://news.ycombinator.com/item?id=50692441",
+      "Project": "https://github.com/hermes-lekkas/supalock"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-29T19:08:37Z",
+      "Title": "Show HN: Agents Director, an alpha app for assembling AGENTS.md files",
+      "Url": "https://news.ycombinator.com/item?id=50691041",
+      "Project": "https://github.com/candiun/agents-director"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-29T18:01:44Z",
+      "Title": "Show HN: Verify what an AI agent decided, offline, without trusting the vendor",
+      "Url": "https://news.ycombinator.com/item?id=50690382",
+      "Project": "https://github.com/policygate-ai/evidence-verifier"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-29T17:30:27Z",
+      "Title": "Show HN: Agentic trading on Solana without exposing private keys",
+      "Url": "https://news.ycombinator.com/item?id=50690087",
+      "Project": "https://docs.beluga.financial/guides/agent-advisor/"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-29T16:18:45Z",
+      "Title": "Show HN: Demo of a must have Google nano based chrome extension [video]",
+      "Url": "https://news.ycombinator.com/item?id=50689328",
+      "Project": "https://www.youtube.com/watch?v=s8Tsjf5jEho"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-29T16:15:26Z",
+      "Title": "Show HN: Multi Agent Orchestration Setup",
+      "Url": "https://news.ycombinator.com/item?id=50689297",
+      "Project": "https://github.com/robertodf99/fde-toolkit"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-29T15:27:11Z",
+      "Title": "Show HN: Omfp – Emacs philosophy in the age of agent orchestrators",
+      "Url": "https://news.ycombinator.com/item?id=50688843",
+      "Project": "https://github.com/aciceri/omfp"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-29T15:10:35Z",
+      "Title": "Show HN: OpenTimeline – a shared timeline for people and AI agents",
+      "Url": "https://news.ycombinator.com/item?id=50688654",
+      "Project": "https://github.com/mateonunez/opentimeline"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-29T14:33:00Z",
+      "Title": "Show HN: TradeGate – Deterministic pre-trade firewall for AI trading agents",
+      "Url": "https://news.ycombinator.com/item?id=50688262",
+      "Project": "https://github.com/hkedia08/tradegate"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-29T14:03:27Z",
+      "Title": "Show HN: Break the 8 Mirror Maze – trick a guarded AI agent (no sign-up)",
+      "Url": "https://news.ycombinator.com/item?id=50687990",
+      "Project": "https://arachnode-gateway.onrender.com/challenge"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-29T13:45:10Z",
+      "Title": "Show HN: Bunshin – fork() a running Linux desktop in 100ms, for AI agents",
+      "Url": "https://news.ycombinator.com/item?id=50687835",
+      "Project": "https://github.com/JustVugg/bunshin"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-29T13:12:44Z",
+      "Title": "Show HN: Overdrive, an agent and terminal multiplexer in beta",
+      "Url": "https://news.ycombinator.com/item?id=50687607",
+      "Project": "https://on-overdrive.github.io"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-29T12:59:52Z",
+      "Title": "Show HN: RIL – A 6ms policy, state-machine, and proof verifier for AI agents",
+      "Url": "https://news.ycombinator.com/item?id=50687518",
+      "Project": "https://github.com/retvest/RIL"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-29T12:57:42Z",
+      "Title": "Show HN: Veto 0.5 – Ring-0 language with compile-time verification",
+      "Url": "https://news.ycombinator.com/item?id=50687493",
+      "Project": "https://github.com/veto-programming-language/VETO-Programming-Code/releases/tag/v0.5.0"
+    },
+    {
+      "Source": "Show HN",
+      "TimeUtc": "2026-11-29T11:44:34Z",
+      "Title": "Show HN: I built my own DAW so Friends, Agents and I can jam together",
+      "Url": "https://news.ycombinator.com/item?id=50687058",
+      "Project": "https://ramigb.github.io/ramiwebdaw/"
+    }
+  ]
+}

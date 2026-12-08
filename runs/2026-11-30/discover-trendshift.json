@@ -1,0 +1,179 @@
+{
+  "source": "Trendshift",
+  "since": "2026-11-28T21:56:42.1540000+00:00",
+  "until": "2026-11-30T03:46:00.5372268+00:00",
+  "fetchedUtc": "2026-11-30T03:47:56.6106590+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "Nwflower/Reims-Go: Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机 [Trendshift #1]",
+      "Url": "https://trendshift.io/repositories/385884",
+      "Project": "https://github.com/Nwflower/Reims-Go"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "huaotem-bot/GeZi-downloader: 鸽子下载 —— Windows 上的四网盘下载器，支持夸克、UC、阿里云盘、迅雷云盘，可分享链接解析、免转存直链、多连接并发、边下边播与断点续传。 [Trendshift #2]",
+      "Url": "https://trendshift.io/repositories/283094",
+      "Project": "https://github.com/huaotem-bot/GeZi-downloader"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "Folkbench/folkbench: AI API 中转站推荐与评测：中转站排行榜、中转站检测、Claude / GPT / Gemini 中转站对比 · AI API relay rankings · Folkbench Switch for Claude Code, Codex & Gemini CLI [Trendshift #3]",
+      "Url": "https://trendshift.io/repositories/292816",
+      "Project": "https://github.com/Folkbench/folkbench"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "CloakHQ/CloakBrowser: Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed. [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/23163",
+      "Project": "https://github.com/CloakHQ/CloakBrowser"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "clipy-recorder/clipy: The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it. [Trendshift #5]",
+      "Url": "https://trendshift.io/repositories/381120",
+      "Project": "https://github.com/clipy-recorder/clipy"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "nihui/h3-ncnn-vulkan: ncnn implementation of MiniMax-H3 for video and stereo audio generation from text, keyframes or multimodal references [Trendshift #6]",
+      "Url": "https://trendshift.io/repositories/382339",
+      "Project": "https://github.com/nihui/h3-ncnn-vulkan"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "Reukix/Reloc: iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA) [Trendshift #7]",
+      "Url": "https://trendshift.io/repositories/379705",
+      "Project": "https://github.com/Reukix/Reloc"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "readmet3xt-lab/foxhound: VIctory fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, Series X at native 1440p, fewer stalls. Bring your own copy of the title. [Trendshift #8]",
+      "Url": "https://trendshift.io/repositories/382464",
+      "Project": "https://github.com/readmet3xt-lab/foxhound"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. [Trendshift #9]",
+      "Url": "https://trendshift.io/repositories/26256",
+      "Project": "https://github.com/stablyai/orca"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "viante-ai/face-recognition-sdk: face recognition, face recognition sdk [Trendshift #10]",
+      "Url": "https://trendshift.io/repositories/385221",
+      "Project": "https://github.com/viante-ai/face-recognition-sdk"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "VUILabsAI/Luna-Translator: Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API. [Trendshift #11]",
+      "Url": "https://trendshift.io/repositories/379533",
+      "Project": "https://github.com/VUILabsAI/Luna-Translator"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "gary23w/f-ck_data_brokers [Trendshift #12]",
+      "Url": "https://trendshift.io/repositories/380888",
+      "Project": "https://github.com/gary23w/f-ck_data_brokers"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "trustno1-coder/VIctory-NVIDIA: VIctory (Xbox Series compatibility layer) made to draw everything on NVIDIA cards: no skipped draws on capped descriptor heaps, Series S interface plane, half-scale Series S at about 20-22 fps on an RTX 5070. Fork of VIctory-7900XTX. No game files. [Trendshift #13]",
+      "Url": "https://trendshift.io/repositories/380324",
+      "Project": "https://github.com/trustno1-coder/VIctory-NVIDIA"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "n0de-sudo/Perfect-Rules: V2rayN，Clash系列，Karing等主流代理软件的完美分流规则源文件，下载直接使用。 [Trendshift #14]",
+      "Url": "https://trendshift.io/repositories/230105",
+      "Project": "https://github.com/n0de-sudo/Perfect-Rules"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "Koimsurai/Arke: A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI. [Trendshift #15]",
+      "Url": "https://trendshift.io/repositories/358399",
+      "Project": "https://github.com/Koimsurai/Arke"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "gokayfem/glsl-studies [Trendshift #16]",
+      "Url": "https://trendshift.io/repositories/385552",
+      "Project": "https://github.com/gokayfem/glsl-studies"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "nexu-io/opengame: The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more. [Trendshift #17]",
+      "Url": "https://trendshift.io/repositories/379696",
+      "Project": "https://github.com/nexu-io/opengame"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "oxydizer/rediwm: RediWM is a Wayland compositor written in Zig (OpenGL ES) that includes everything in one process [Trendshift #18]",
+      "Url": "https://trendshift.io/repositories/282210",
+      "Project": "https://github.com/oxydizer/rediwm"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "WhiteBr1ck/agy-powertools: Antigravity 2.0 原生界面增强插件：界面汉化、类 Codex 紧凑排版与阶段汇报、上下文与缓存监控、会话分支及本地用量面板 [Trendshift #19]",
+      "Url": "https://trendshift.io/repositories/370708",
+      "Project": "https://github.com/WhiteBr1ck/agy-powertools"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "google-gemini/demolab: Skills, prompts, and scripts used to build and reproduce Gemini model demos [Trendshift #20]",
+      "Url": "https://trendshift.io/repositories/353510",
+      "Project": "https://github.com/google-gemini/demolab"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "Xanerix/guoapp: Flutter 多端独立影视应用 [Trendshift #21]",
+      "Url": "https://trendshift.io/repositories/298317",
+      "Project": "https://github.com/Xanerix/guoapp"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "t8y2/motty: SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview. [Trendshift #22]",
+      "Url": "https://trendshift.io/repositories/324140",
+      "Project": "https://github.com/t8y2/motty"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "Red2076-arch/waifu2x-image-upscaler-windows: Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks. [Trendshift #23]",
+      "Url": "https://trendshift.io/repositories/384062",
+      "Project": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-11-30T03:46:00Z",
+      "Title": "XiaoYouChR/Ghost-Downloader-3: The only downloader you need. 下载器的集大成者。 [Trendshift #24]",
+      "Url": "https://trendshift.io/repositories/13847",
+      "Project": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+    }
+  ]
+}

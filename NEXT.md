@@ -13,12 +13,11 @@
 
 1. **采样截止（12-08 已修，待观察）。** 原因是 arctic-shift 偶发 422（同一请求几秒后就成功），已在 `discover.ps1` 加重试和 `partialNotes`（agy 审查后补了定向重跑时保留旧原因），`test-discover` 29/29。「partial 不前移」的规则不变。下次日报后看 `runs/<日>/sample-summary.json`：仍 partial 就读 `partialNotes` 再定。另：12-05、12-07 两期日报卡在发布前没送达（12-05 agy 核对 exit 4；12-07 `via` 写成 `reddit:<id>` 被拒连败 3 次），草稿仍在工作区未提交；`knowledge.ps1` 已改为接受规范键作 `via`（2026-12-08）。
 2. **主会话 token。** 交互会话首轮 7–9.5 万 token 主要是桌面端连接器的工具定义（浏览器、电脑操控、文档、可视化等），项目文件只占约 2.4K。用户可在桌面端为本项目关闭用不到的连接器（agent 不改设置）；关后用 `experiments/overhaul-1208/measure.py` 复测首轮上下文。
-3. **心跳首周观察。** Windows 那台心跳日志没看过；两台都不推送，可能各写一份当天日报，Windows 上 `git pull` 时留意 reports/ 冲突。反馈攒到 10 条后 `feedback.ps1 -Summary`。
-4. **Windows 复跑。** 用 pwsh 和 powershell 各跑 `test-discover`、`test-heartbeat`、`test-start`、`test-notify`、`test-knowledge`、`test-dispatch`、`test-check-docs`，含 2026-12-08 改动（`test-brief`、heartbeat 路径分隔符与 hooksPath、knowledge 规范键 via）。全过删本条。
-5. **AIHOT 复查（12 月 9 日前后）。** 3 天 `merged.json` 里 AIHOT 独占条数、进前 12 几条；Windows PS 5.1 下会不会 406（[记录](experiments/x-sources-1206/RESULT.md)）。
-6. **自由实验候选。** `dispatch.ps1` 给 Claude 长任务加 `--advisor opus` 对照（[官方文档](https://code.claude.com/docs/en/advisor)）；容器里试 `microsoft/FreeHand` 对照 `claude -p --tools`；核对员能否抓判断类错误（先设计埋点）。改 `tools/` 只在有人值守时做。
-7. **生图续做（要 GPU，用户不用电脑时；GPU 一次只跑一件事）。** 二次元 LoRA 第二版与 SeedVR2 放大对比，断点在 [anime RESULT](experiments/anime/RESULT.md) 文末；Krea 2 是否替换 local-image-gen 默认模型未定（[记录](experiments/krea2/RESULT.md)）。
-8. **跟踪。** pstack 新提交：`gh api 'repos/cursor/plugins/commits?path=pstack'`；排序只在改 Score 时复测（[记录](experiments/rank-signal/RESULT.md)）；同类关系标记与联网搜索 4 题预筛未做。
+3. **Windows 心跳卡死（2026-12-08 发现）。** 12-04 至 12-07 Windows 那台每天 3 次 `discover.ps1 exited 1` 封顶（旧代码，与 Reddit 422 同因，已修）。12-08 11:08（本机时间）起的 `pwsh … heartbeat.ps1` 卡在 sample 步骤 5 小时以上、没有子进程，一直占着互斥锁，之后每次定时都记 `locked`。agent 结束它被自动模式拒绝，要用户结束该进程或重启；之后下一次定时会用新代码从断点续跑。待做：给心跳的采样步骤加整步超时（单个请求有 `-TimeoutSec`，整步没有）。两台都不推送，`git pull` 时留意 reports/ 冲突。反馈攒到 10 条后 `feedback.ps1 -Summary`。
+4. **AIHOT 复查（12 月 9 日前后）。** 3 天 `merged.json` 里 AIHOT 独占条数、进前 12 几条；Windows PS 5.1 下会不会 406（[记录](experiments/x-sources-1206/RESULT.md)）。
+5. **自由实验候选。** `dispatch.ps1` 给 Claude 长任务加 `--advisor opus` 对照（[官方文档](https://code.claude.com/docs/en/advisor)）；容器里试 `microsoft/FreeHand` 对照 `claude -p --tools`；核对员能否抓判断类错误（先设计埋点）。改 `tools/` 只在有人值守时做。
+6. **生图续做（要 GPU，用户不用电脑时；GPU 一次只跑一件事）。** 二次元 LoRA 第二版与 SeedVR2 放大对比，断点在 [anime RESULT](experiments/anime/RESULT.md) 文末；Krea 2 是否替换 local-image-gen 默认模型未定（[记录](experiments/krea2/RESULT.md)）。
+7. **跟踪。** pstack 新提交：`gh api 'repos/cursor/plugins/commits?path=pstack'`；排序只在改 Score 时复测（[记录](experiments/rank-signal/RESULT.md)）；同类关系标记与联网搜索 4 题预筛未做。
 
 ## 已知缺口
 

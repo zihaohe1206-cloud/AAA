@@ -1,0 +1,179 @@
+{
+  "source": "HN",
+  "since": "2026-11-28T21:56:42.1540000+00:00",
+  "until": "2026-11-30T03:46:00.5372268+00:00",
+  "fetchedUtc": "2026-11-30T03:46:06.3468135+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-30T03:16:59Z",
+      "Title": "Ask HN: Founders who shut down a company, what did you do with the code? [3]",
+      "Url": "https://news.ycombinator.com/item?id=50695351",
+      "Project": null
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-30T02:48:11Z",
+      "Title": "Small plugin for the PI agent – you might be able to say goodbye to your IDE [5]",
+      "Url": "https://news.ycombinator.com/item?id=50695167",
+      "Project": "https://github.com/examplecode/pi-coderef"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-30T01:12:24Z",
+      "Title": "Production is no place for raw code [5]",
+      "Url": "https://news.ycombinator.com/item?id=50694453",
+      "Project": "https://engmanager.substack.com/p/production-is-no-place-for-code"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T21:45:02Z",
+      "Title": "Google's Failure to Make Google Maps Work for Palestinians [3]",
+      "Url": "https://news.ycombinator.com/item?id=50692553",
+      "Project": "https://www.wired.com/story/inside-googles-failure-to-make-google-maps-work-for-palestinians/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T21:41:19Z",
+      "Title": "On formalizing The Music of the Primes [3]",
+      "Url": "https://news.ycombinator.com/item?id=50692506",
+      "Project": "https://patel.codes/words/formalizing_masullos_riemann_proof.html"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T21:17:55Z",
+      "Title": "Software Is Dead, Dying, or on Notice [40]",
+      "Url": "https://news.ycombinator.com/item?id=50692234",
+      "Project": "https://www.codevoid.net/ruminations/2026/11/29/software-is-dead.html"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T20:53:39Z",
+      "Title": "How Abdul El-Sayed Pulled It Off [5]",
+      "Url": "https://news.ycombinator.com/item?id=50691999",
+      "Project": "https://www.thebulwark.com/p/inside-story-the-making-of-a-brash-divisive-groundbreaking-senator-el-sayed-mcmorrow-stevens-michigan-2026"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T20:16:21Z",
+      "Title": "How the US Economy Works – an interactive map [123]",
+      "Url": "https://news.ycombinator.com/item?id=50691676",
+      "Project": "https://economy.fogpier.com/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T20:15:17Z",
+      "Title": "Only 1 in 500 Visitors Is an AI Agent (So Far) [3]",
+      "Url": "https://news.ycombinator.com/item?id=50691666",
+      "Project": "https://www.quantable.com/analytics/how-much-agentic-traffic/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T19:15:18Z",
+      "Title": "I let free LLMs improve my AI's code 24/7. They learned to fake improvements [3]",
+      "Url": "https://news.ycombinator.com/item?id=50691099",
+      "Project": "https://github.com/onlychaos420/Evolve-guardian"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T18:35:17Z",
+      "Title": "Show HN: Flat fee inference limited by speed, not tokens [25]",
+      "Url": "https://news.ycombinator.com/item?id=50690687",
+      "Project": "https://wideband.dev/app?promo=HACKERNEWS"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T17:34:59Z",
+      "Title": "Show HN: Learn Japanese kanji by understanding their parts [5]",
+      "Url": "https://news.ycombinator.com/item?id=50690132",
+      "Project": "https://p.migdal.pl/kanly/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T16:12:12Z",
+      "Title": "Code-driven AI illustrations more useful than images from dedicated image models [3]",
+      "Url": "https://news.ycombinator.com/item?id=50689270",
+      "Project": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T15:30:28Z",
+      "Title": "Show HN: Interactive GTA 6 Map – casinos, racing and cash-out spots in Leonida [3]",
+      "Url": "https://news.ycombinator.com/item?id=50688872",
+      "Project": "https://interactivegta6map.com/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T15:19:58Z",
+      "Title": "Show HN: M3llo – voice, streams and a crew feed. Rust/C++, 80MB RAM [4]",
+      "Url": "https://news.ycombinator.com/item?id=50688754",
+      "Project": "https://m3llo.app"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T14:46:54Z",
+      "Title": "How much should you let AI code for you in 2026? [3]",
+      "Url": "https://news.ycombinator.com/item?id=50688388",
+      "Project": "https://dmitryfrank.com/articles/ai_for_coding_in_2026"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T14:30:51Z",
+      "Title": "ETH robot hiked 10 km down from the Matterhorn alone [3]",
+      "Url": "https://news.ycombinator.com/item?id=50688233",
+      "Project": "https://roboticsweekly.news/stories/eth-anymal-matterhorn-autonomous-hike-vlm-risk-map"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T13:54:01Z",
+      "Title": "The Tao of Coding with Agent Harnesses [13]",
+      "Url": "https://news.ycombinator.com/item?id=50687907",
+      "Project": "https://www.vivekchopra.com/posts/tao-of-coding-with-agent-harnesses"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T13:45:10Z",
+      "Title": "Show HN: Bunshin – fork() a running Linux desktop in 100ms, for AI agents [4]",
+      "Url": "https://news.ycombinator.com/item?id=50687835",
+      "Project": "https://github.com/JustVugg/bunshin"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T13:43:04Z",
+      "Title": "Crowdsourcing AI Agents to Solve P Equals NP [92]",
+      "Url": "https://news.ycombinator.com/item?id=50687817",
+      "Project": "https://pequalnp.com/pnp"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T13:02:00Z",
+      "Title": "Your family should have a shared two-factor authentication code [357]",
+      "Url": "https://news.ycombinator.com/item?id=50687538",
+      "Project": "https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T11:37:24Z",
+      "Title": "So you want to build a mainstream formally verifiable language [102]",
+      "Url": "https://news.ycombinator.com/item?id=50687017",
+      "Project": "https://danilafe.com/blog/verifiable_language/"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T10:46:31Z",
+      "Title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token [617]",
+      "Url": "https://news.ycombinator.com/item?id=50686688",
+      "Project": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+    },
+    {
+      "Source": "HN",
+      "TimeUtc": "2026-11-29T02:52:45Z",
+      "Title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp) [28]",
+      "Url": "https://news.ycombinator.com/item?id=50684551",
+      "Project": "https://github.com/webbrain-one/webbrain"
+    }
+  ]
+}

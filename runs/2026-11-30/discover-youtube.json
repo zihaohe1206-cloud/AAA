@@ -1,0 +1,46 @@
+{
+  "source": "YouTube",
+  "since": "2026-11-28T21:56:42.1540000+00:00",
+  "until": "2026-11-30T03:46:00.5372268+00:00",
+  "fetchedUtc": "2026-11-30T03:47:50.8752049+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-30T02:50:01Z",
+      "Title": "OpenAI's Codex CLI Now Opens Saved Chats Without Leaving the Terminal (Cyber A.I. Pros)",
+      "Url": "https://www.youtube.com/watch?v=G4rZ5jTesdA",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-29T16:00:16Z",
+      "Title": "The Most Valuable Claude Code Training You'll Ever Watch (Duncan Rogoff | Learn Claude Code)",
+      "Url": "https://www.youtube.com/watch?v=7fQU-3e7zh0",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-29T15:03:06Z",
+      "Title": "Stop Vibe Coding! Make AI Follow Test Driven Development (Python Simplified)",
+      "Url": "https://www.youtube.com/watch?v=YMGPttdQF8U",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-29T14:49:17Z",
+      "Title": "Claude Ship, Skills over MCP and Codex CLI 0.172: AI News for Developers (proflead | AI Coding & Tools)",
+      "Url": "https://www.youtube.com/watch?v=bI7SFAht4pU",
+      "Project": null
+    },
+    {
+      "Source": "YouTube",
+      "TimeUtc": "2026-11-29T12:22:23Z",
+      "Title": "Claude Code vs Codex vs Gemini CLI vs OpenCode: Which AI Coding CLI Should You Use? (StackWhiz)",
+      "Url": "https://www.youtube.com/watch?v=E76iR1RpfJM",
+      "Project": null
+    }
+  ]
+}

@@ -1,0 +1,179 @@
+{
+  "source": "Reddit",
+  "since": "2026-11-28T21:56:42.1540000+00:00",
+  "until": "2026-11-30T03:46:00.5372268+00:00",
+  "fetchedUtc": "2026-11-30T03:46:32.4311427+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-30T01:12:27Z",
+      "Title": "Is anyone actually still paying for Claude Code / Anthropic API out of pocket right now? [r/ChatGPTCoding 4]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y8uwtt/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T21:22:11Z",
+      "Title": "spent 2 hours arguing with an ai about a bug. turns out i was running the old file the whole time [r/ChatGPTCoding 2]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y8pvsa/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T18:27:12Z",
+      "Title": "I’m in the clear…possibly [r/ClaudeCode 99]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y8ln9t/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T17:53:44Z",
+      "Title": "I'm blind and can't write code. Claude Code built my app, now used in 50+ countries [r/ClaudeAI 117]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y8ktn8/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T16:18:20Z",
+      "Title": "My workplace is now literally a loop of Claude writing code and reviewing it itself through human proxies [r/ClaudeCode 195]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y8ih1i/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T16:16:52Z",
+      "Title": "Qwat's happening? Qwhy the qwait? [r/LocalLLaMA 322]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y8ifrq/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T14:21:39Z",
+      "Title": "Small experiment: devs finished ~10 min faster with an LLM chat, then took ~60% longer to find planted bugs in that same code (arXiv 2611.24216) [r/ChatGPTCoding 6]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y8ft3o/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T11:05:40Z",
+      "Title": "Comparing multi-protocol LLM API gateways for AI coding agents (OpenAI / Anthropic / Gemini) [r/ChatGPTCoding 3]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y8c74l/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T10:55:00Z",
+      "Title": "1/3 of worldwide Claude usage is just Anthropic internal use. Claude building the next Claude. [r/ClaudeAI 150]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y8c0on/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T10:25:20Z",
+      "Title": "This PCIe 5.0 Expansion Card Turns A Single x16 Slot Into Four GPU Connections, Opening Up New Possibilities For Local AI Rigs [r/LocalLLaMA 452]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y8bk3b/",
+      "Project": "https://wccftech.com/this-pcie-5-0-expansion-card-turns-a-single-x16-slot-into-four-gpu-connections-opening-up-new-possibilities-for-local-ai-rigs/"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T09:48:08Z",
+      "Title": "Opus 5.5 is not doing okay lately [r/ClaudeCode 263]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y8az8h/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T09:34:24Z",
+      "Title": "im pretty mid at building in minecraft and hate copying youtube tutorials, so i made a fabric mod that uses claude + my survival inventory + what im looking at to project custom blueprints [r/ClaudeAI 486]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y8arm9/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T07:48:08Z",
+      "Title": "Hugging Face disables five poisoned models but a copy stayed on Ollama [r/LocalLLaMA 316]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y8939x/",
+      "Project": "https://maccus.fr/en/gguf-malware-ollama-copy/"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T05:46:48Z",
+      "Title": "Cursor's agent wrote a script instead of reading my 516 passages [r/ChatGPTCoding 5]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y871lw/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T05:36:34Z",
+      "Title": "Neon/Carbon auditing Claude and finding a lot of issues [r/ClaudeCode 180]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y86v51/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T02:06:20Z",
+      "Title": "Why free LLM APIs hit 429 on turn two in Cline / Claude Code (and which no-card tiers still work in Nov 2026) [r/ChatGPTCoding 6]",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1y82vuf/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T02:05:33Z",
+      "Title": "[Inkling-2-Mini-3D-Coder] Better 3D scenes with up to 86.8% fewer tokens [r/LocalLLaMA 584]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y82vb1/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T01:42:13Z",
+      "Title": "I'm a construction worker, not a developer. A month ago I started building a construction sim using Claude, ChatGPT and Gemini Carbon and this is how far I've got. Should I keep going? [r/ClaudeAI 172]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y82f0g/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T01:11:24Z",
+      "Title": "My Claude opus 5.5 has become… dumb [r/ClaudeCode 105]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y81tbc/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-29T00:28:39Z",
+      "Title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400+ Victims [r/LocalLLaMA 373]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y80yjf/",
+      "Project": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T23:40:12Z",
+      "Title": "​HR really never changes. Time travel is now a required skill for Senior Software Engineers. [r/ClaudeAI 5360]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y7zx67/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T22:40:19Z",
+      "Title": "Crowd-v1.5 - The collaborative & datacenter-less LLM [r/LocalLLaMA 310]",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1y7ynay/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T22:30:41Z",
+      "Title": "I hung this on my wall [r/ClaudeAI 871]",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1y7yfw4/",
+      "Project": null
+    },
+    {
+      "Source": "Reddit",
+      "TimeUtc": "2026-11-28T22:03:29Z",
+      "Title": "Me asking Claude if it lied to me about sabotaging my AI research [r/ClaudeCode 390]",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1y7xull/",
+      "Project": null
+    }
+  ]
+}

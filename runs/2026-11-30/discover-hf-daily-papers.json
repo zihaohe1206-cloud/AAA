@@ -1,0 +1,109 @@
+{
+  "source": "HF Daily Papers",
+  "since": "2026-11-28T21:56:42.1540000+00:00",
+  "until": "2026-11-30T03:46:00.5372268+00:00",
+  "fetchedUtc": "2026-11-30T03:46:02.9827939+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-30T00:00:00Z",
+      "Title": "SuperNav-1.5: Structured Spatial Memory For Agentic Navigation Systems",
+      "Url": "https://huggingface.co/papers/2611.29912",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-30T00:00:00Z",
+      "Title": "MediaStormBench-CameraLog: Can Multimodal Models Identify a Camera's Log Curve?",
+      "Url": "https://huggingface.co/papers/2611.32172",
+      "Project": "https://github.com/MediaStorm-Tech/MediaStormBench"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-30T00:00:00Z",
+      "Title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "Url": "https://huggingface.co/papers/2611.24578",
+      "Project": "https://github.com/beita6969/BaseRSI"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-30T00:00:00Z",
+      "Title": "Maco-RL: Scaling Agent Capabilities with Mixed-Task Reinforcement Learning",
+      "Url": "https://huggingface.co/papers/2611.34703",
+      "Project": "https://github.com/LiberCoders/Maco-RL"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-30T00:00:00Z",
+      "Title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+      "Url": "https://huggingface.co/papers/2611.36088",
+      "Project": "https://github.com/NJU-LINK/LongWM-Bench"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-30T00:00:00Z",
+      "Title": "RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation",
+      "Url": "https://huggingface.co/papers/2611.32016",
+      "Project": "https://github.com/aim-uofa/RoboHarness-RL"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-30T00:00:00Z",
+      "Title": "Endogenous and Exogenous Memory for World Action Models",
+      "Url": "https://huggingface.co/papers/2611.35690",
+      "Project": "https://github.com/PAWTeam-EAI/em-wam"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-30T00:00:00Z",
+      "Title": "Agent Learning from Single-Feedback Deployment Experience",
+      "Url": "https://huggingface.co/papers/2611.35765",
+      "Project": "https://github.com/trxcc/SRE"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-30T00:00:00Z",
+      "Title": "Steering Automated Scientific Discovery via Audited Epistemic Exploration",
+      "Url": "https://huggingface.co/papers/2611.25214",
+      "Project": "https://github.com/tianyi-lab/EpiCompass"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-30T00:00:00Z",
+      "Title": "RawMoment: Recovering the Sharp Moment via Generative RAW-to-RGB Deblurring",
+      "Url": "https://huggingface.co/papers/2611.35700",
+      "Project": "https://github.com/script-Yang/rawmoment"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-30T00:00:00Z",
+      "Title": "LeanWAM: Learning Latent World Action Models from Frozen Video Models",
+      "Url": "https://huggingface.co/papers/2611.31740",
+      "Project": "https://github.com/shaolonl-16/LeanWAM-code"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-30T00:00:00Z",
+      "Title": "TACO-Zero: Zero-Shot Multi-Reference Compositional Video Editing",
+      "Url": "https://huggingface.co/papers/2611.35430",
+      "Project": null
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-30T00:00:00Z",
+      "Title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+      "Url": "https://huggingface.co/papers/2611.35375",
+      "Project": "https://github.com/Yui010206/VideoCoS-code"
+    },
+    {
+      "Source": "HF Daily Papers",
+      "TimeUtc": "2026-11-30T00:00:00Z",
+      "Title": "Same Seed, Different Picture? Deciding Early at Low Resolution for Seed-Faithful Few-Step Flow Sampling",
+      "Url": "https://huggingface.co/papers/2611.30728",
+      "Project": null
+    }
+  ]
+}
