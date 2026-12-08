@@ -15,9 +15,19 @@
 - `gpu.ps1 gen`：1344x768 的 Z-Image nvfp4 一张，含冷启动加载模型共 24 秒，图片已取回 Mac，便签上的文字 "GPU @ HOME" 渲染正确。之后执行 `stop` 释放 GPU。
 - 用户自己在 Windows 窗口里手动启动两次都没起来（窗口下没有 python 进程，原因不明），改由 `gpu.ps1 start` 远程启动后一次成功。
 
+## Windows 端整理和 Strata 接入（2026-12-09）
+用户同意的方案，由 `tools/gpu-node/setup-windows.ps1` 执行（用户在 Windows 的管理员 PowerShell 里运行；默认只预览，加 `-Apply` 才执行；可重复运行）：
+- 停用计划任务「AAA heartbeat」（不删除），结束卡住的心跳进程。项目日常只在 Mac 上跑。
+- 本地改动先存成补丁放到 `%LOCALAPPDATA%\AAA-gpu\`，再放弃，然后 `git pull --ff-only`；有未推送的提交就停下。整理前清点到的本地改动：263 个文件是本地误删（`experiments/video-remotion/film/.claude/skills/`），另有 code-art `.gitignore` 多一行 `gallery/`，这一行已在 Mac 上补进仓库。
+- 稀疏检出只保留 `tools/image`、`tools/gpu-node`、`tools/video`、`experiments/krea2`、`experiments/anime`，以及根目录和这些目录各级父目录下的直属文件（cone 模式的规则）。被忽略的数据不动：生图模型 138.7GB、LoRA 训练环境、whisper。恢复全部文件：`git sparse-checkout disable`。
+- 原计划删掉 `.uv-cache`，实测它和 `.venv` 是硬链接（`fsutil hardlink list` 显示同一个文件两个路径），删了腾不出空间，取消。两个训练环境统计出来 23.8GB，实际占用大约是一半。
+- 防火墙规则 `strata-tailscale`：8080 端口只放行 100.64.0.0/10。
+- Strata：固定用 v0.2.29 的官方 `install.ps1`（SHA256 `231b6323…`，agent 已读过：装到 `%LOCALAPPDATA%\Strata`，不要管理员权限，只改用户 PATH）。模型用 Qwen3.8-Flash-Next IQ3_XXS（官方数据：内存加显存 47GB、常驻内存 43GB，质量 great；用户在 IQ2_XS 39GB 和它之间选了它），`--access tailscale --port 8080`，开 API 密钥，存为 preset `aaa`。
+- `gpu.ps1` 新增 `llm-status`、`llm-start`、`llm-stop`、`llm-chat`。密钥留在 Windows 上，需要时经 SSH 读取，不落盘也不打印。16GB 显存放不下两个服务，所以 `start` 会先停 Strata，`llm-start` 会先停 ComfyUI。
+
 ## 下一步
 - 热启动下的单张耗时（预计约 4 秒）；refine 远程上传那条路径还没跑过真机。
 - 空闲检测：用户在 Windows 前时一直读到 0 分钟，用户离开后能否读到正确的分钟数还没验证。
 - 在外地用手机热点加代理复测一次，看是否退化成走中继。
 - Windows 降级：停掉那边的心跳计划任务（NEXT 队列 3 那个卡死的心跳也要先结束），只保留模型服务。读抖音移植到 Mac 后，Windows 列可以整体标退役。
-- 大语言模型：Strata 或 llama.cpp 开兼容 OpenAI 的接口，同样只监听 Tailscale 地址，加进 `gpu.ps1`。
+- Strata 首次实跑：`llm-start` 加载要多久、`llm-chat` 的速度、`--show-key` 的输出格式与 `Get-LlmKey` 的解析是否对得上（还没验证）。

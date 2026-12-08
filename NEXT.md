@@ -8,7 +8,7 @@
 - 待用户决定：FLUX.3 Klein 要用户在 HF 登录接受许可并配令牌；桌面端关掉本项目用不到的连接器（见队列 2）。
 - 下轮首选：12 月 9 日前后看 AIHOT 3 天独占条数（队列 5）；核对员能否抓判断类错误（队列 6）。
 - 2026-12-08 代码画图：两张 p5.js 壁纸已在 AWall 实播验收（[code-art](experiments/code-art/RESULT.md)），下一步可试「代码草图 + Z-Image 补质感」（要 GPU）。
-- 2026-12-09 Mac 主机加 Windows GPU 节点：端到端已通（`gpu.ps1 start/gen/stop`，冷启动一张 24 秒）。下一步：停掉 Windows 心跳只留模型服务、在外地复测、加大语言模型服务（[gpu-node](experiments/gpu-node/RESULT.md)）。
+- 2026-12-09 Windows GPU 节点：生图端到端已通。整理和 Strata 接入脚本已写好（`tools/gpu-node/setup-windows.ps1`），等用户在 Windows 上 `-Apply`，并把 `gpu.ps1 llm-start/llm-stop` 加进放行规则。之后 agent 实测 `llm-start`/`llm-chat`（[gpu-node](experiments/gpu-node/RESULT.md)）。
 - 2026-12-08 重构：开工改为 brief 一条命令，METHOD/NEXT 压缩，依据 [overhaul-1208](experiments/overhaul-1208/RESULT.md)。
 
 ## 队列
