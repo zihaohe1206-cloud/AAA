@@ -32,6 +32,11 @@
 - Mac 上 `gpu.ps1 llm-chat`：密钥解析（`--show-key`）一次成功；一条中文提问生成 213 个 token 用 3.0 秒，约 70 token/秒（含读入提示词）；加上 SSH 取密钥，整条命令 5 秒。
 - 用户在 Windows 上手动 `strata launch --stop` 和 `--preset aaa` 都正常（启动没有 `--start` 参数）。
 
+## 实验数据搬到 Mac（2026-12-09）
+- 用户定：Windows 上大体只留模型和运行环境，实验数据放 Mac。LoRA 训练环境和 whisper 环境保留（用户选保留，约 13GB），训练数据集也留在 Windows（不到 0.1GB）。
+- 从 Windows 经 scp 只读复制了 `experiments/krea2`、`experiments/anime` 下被 git 忽略、又不属于运行环境的数据，共 72 项。两边按同一规则计数：1150 个文件、5,141,717,932 字节，完全一致。在 Mac 上用 `rsync --ignore-existing` 放进对应位置（没有冲突），git 状态没有新增。
+- Windows 上的删除由 `setup-windows.ps1 -PruneData` 完成：移到回收站，不直接删除。只在待删集合恰好是 1060 个文件、5,077,210,261 字节（上面那批去掉 90 个未跟踪的数据集文件）时才执行，否则拒绝。
+
 ## 下一步
 - 热启动下的单张耗时（预计约 4 秒）；refine 远程上传那条路径还没跑过真机。
 - 空闲检测：用户在 Windows 前时一直读到 0 分钟，用户离开后能否读到正确的分钟数还没验证。

@@ -13,6 +13,10 @@
 #      working tree but stay in git; undo with:  git sparse-checkout disable
 #      Ignored data (models, venvs, outputs) is never deleted by this script.
 #   4. Firewall rule: Strata port only from Tailscale (100.64.0.0/10).
+#   6. -PruneData (2026-12-09, user said delete): move the experiment outputs that were copied to the Mac (verified
+#      byte for byte: 1150 files, 5141717932 bytes) to the Recycle Bin. Kept: training datasets (lora/dataset), the
+#      LoRA training and whisper environments, everything tracked. Refuses unless the set is exactly the one copied
+#      minus the datasets ($PruneFiles / $PruneBytes), so nothing created since can be lost.
 #   5. Install Strata (official install.ps1, pinned release, SHA256 checked), print the model plan, download the model
 #      and serve it on the Tailscale address with an API key, saved as preset "aaa" for tools/gpu.ps1 llm-start.
 # Record: experiments/gpu-node/RESULT.md
@@ -22,7 +26,8 @@ param(
     [string] $Model = 'iq3_xxs',
     [int] $LlmPort = 8080,
     [switch] $SkipStrata,
-    [switch] $SkipModel
+    [switch] $SkipModel,
+    [switch] $PruneData
 )
 $ErrorActionPreference = 'Stop'
 $repo = (Resolve-Path (Join-Path $PSScriptRoot '..\..')).Path
@@ -31,6 +36,8 @@ $StrataRelease = 'https://github.com/Niko1221/Strata/releases/download/v0.2.29'
 $StrataInstallSha = '231b6323ecd99b42ac645056a9c5d162b2e1610ad6d4a8956b24de996c86dde9'
 $strata = Join-Path $env:LOCALAPPDATA 'Strata\terminal\current\bin\strata.cmd'
 $backupDir = Join-Path $env:LOCALAPPDATA 'AAA-gpu'
+$PruneFiles = 1060; $PruneBytes = 5077210261
+$PruneSkip = '\.uv-cache|/\.python|\.venv|/musubi-tuner/|/sd-scripts/|/\.tmp/|__pycache__|/lora/dataset/'
 
 function Say([string] $m) { Write-Host $m }
 function Git-Read {
@@ -88,6 +95,32 @@ if (!$rule) {
             -Protocol TCP -LocalPort $LlmPort -RemoteAddress 100.64.0.0/10 -Action Allow | Out-Null
     }
 } else { Say '[ok]   firewall rule strata-tailscale exists' }
+
+# 6. Prune experiment data already copied to the Mac (only with -PruneData)
+if ($PruneData) {
+    $tracked = @{}; Git-Read ls-files -- experiments/krea2 experiments/anime | ForEach-Object { $tracked[$_] = 1 }
+    $victims = @(Get-ChildItem experiments\krea2, experiments\anime -Recurse -File -Force | Where-Object {
+        $rel = $_.FullName.Substring($repo.Length + 1).Replace('\', '/')
+        $rel -notmatch $PruneSkip -and -not $tracked.ContainsKey($rel) })
+    $bytes = ($victims | Measure-Object Length -Sum).Sum
+    Say "[info] prune set: $($victims.Count) files, $bytes bytes (expected $PruneFiles, $PruneBytes)"
+    if ($victims.Count -eq 0) { Say '[ok]   nothing left to prune' }
+    elseif ($victims.Count -ne $PruneFiles -or $bytes -ne $PruneBytes) {
+        throw 'prune set differs from what was copied to the Mac; nothing deleted. Ask the Mac agent to copy again.'
+    } else {
+        Do-Step "move $($victims.Count) files ($([math]::Round($bytes/1GB,2)) GB) to the Recycle Bin" {
+            Add-Type -AssemblyName Microsoft.VisualBasic
+            foreach ($f in $victims) {
+                [Microsoft.VisualBasic.FileIO.FileSystem]::DeleteFile($f.FullName, 'OnlyErrorDialogs', 'SendToRecycleBin')
+            }
+            # drop folders the move left empty (deepest first)
+            Get-ChildItem experiments\krea2, experiments\anime -Recurse -Directory -Force |
+                Sort-Object { $_.FullName.Length } -Descending |
+                Where-Object { $_.FullName.Replace('\', '/') -notmatch $PruneSkip -and -not (Get-ChildItem $_.FullName -Force) } |
+                ForEach-Object { Remove-Item $_.FullName -Force }
+        }
+    }
+}
 
 # 5. Strata. Native tools print progress on stderr, which 5.1 would turn into terminating errors under Stop;
 # from here on cmdlets that must stop say -ErrorAction Stop and native exit codes are checked by hand.
