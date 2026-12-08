@@ -25,9 +25,17 @@
 - Strata：固定用 v0.2.29 的官方 `install.ps1`（SHA256 `231b6323…`，agent 已读过：装到 `%LOCALAPPDATA%\Strata`，不要管理员权限，只改用户 PATH）。模型用 Qwen3.8-Flash-Next IQ3_XXS（官方数据：内存加显存 47GB、常驻内存 43GB，质量 great；用户在 IQ2_XS 39GB 和它之间选了它），`--access tailscale --port 8080`，开 API 密钥，存为 preset `aaa`。
 - `gpu.ps1` 新增 `llm-status`、`llm-start`、`llm-stop`、`llm-chat`。密钥留在 Windows 上，需要时经 SSH 读取，不落盘也不打印。16GB 显存放不下两个服务，所以 `start` 会先停 Strata，`llm-start` 会先停 ComfyUI。
 
+## Strata 实跑（2026-12-09）
+- 下载量实际约 78GB（模型 75.8GB，含一个 47GB 分片和约 29GB 的查找表；看图组件 0.9GB；DFlash2 草稿模型 1.2GB），不是官方表里的 47GB（那是运行时的内存加显存占用）。第一次 `-Apply` 在第二个分片断了一次（huggingface.co WinError 10054，连接被对方重置），重跑后接着下完。
+- 默认配置：128K 上下文，看图开（看图组件在 CPU 上跑），用 DFlash2 草稿，不调优。preset `aaa` 已保存。
+- 实际监听在 `0.0.0.0:8080`，不是只绑 Tailscale 地址。Windows 上没有任何放行 Strata 或 python 的程序规则，入站只有 `strata-tailscale`（100.64.0.0/10）一条能进；局域网那块网卡是 Public 配置。从 Mac 不带密钥访问得到 401。
+- Mac 上 `gpu.ps1 llm-chat`：密钥解析（`--show-key`）一次成功；一条中文提问生成 213 个 token 用 3.0 秒，约 70 token/秒（含读入提示词）；加上 SSH 取密钥，整条命令 5 秒。
+- 用户在 Windows 上手动 `strata launch --stop` 和 `--preset aaa` 都正常（启动没有 `--start` 参数）。
+
 ## 下一步
 - 热启动下的单张耗时（预计约 4 秒）；refine 远程上传那条路径还没跑过真机。
 - 空闲检测：用户在 Windows 前时一直读到 0 分钟，用户离开后能否读到正确的分钟数还没验证。
 - 在外地用手机热点加代理复测一次，看是否退化成走中继。
 - Windows 降级：停掉那边的心跳计划任务（NEXT 队列 3 那个卡死的心跳也要先结束），只保留模型服务。读抖音移植到 Mac 后，Windows 列可以整体标退役。
-- Strata 首次实跑：`llm-start` 加载要多久、`llm-chat` 的速度、`--show-key` 的输出格式与 `Get-LlmKey` 的解析是否对得上（还没验证）。
+- `gpu.ps1 llm-start` 从冷启动到能响应要多久（还没测）。
+- 用过去几天的 `merged.json` 对比 Strata 和云端模型的 triage 前 12 条，重合度高就给 `triage-leads.ps1`、`dispatch.ps1` 加 `strata` 选项。
