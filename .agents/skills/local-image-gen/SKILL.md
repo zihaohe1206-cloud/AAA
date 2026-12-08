@@ -26,4 +26,6 @@ Measured in `experiments/image-gen/RESULT.md` (2026-11-27, RTX 5080 Laptop 16 GB
 6. **Refine (optional; skip when the user says so).** Do it when the user wants a large, print or final version, or by default for a single final image. Copy it into `tools/image/base/input/`, then run `{"name": "x_2k", "kind": "refine", "image": "<file>.png", "prompt": "<same caption>", "seed": 1, "unet": "z_image_turbo_nvfp4.safetensors"}`. Output is twice the 1 MP side (2048x2048 from a square, 2704x1544 from 1344x768). Delete the copy in `base/input/` afterwards.
 7. Hand the user the file path (SendUserFile when available).
 
+**From the Mac (2026-12-08):** the GPU is on the Windows PC. Run `pwsh -NoProfile -File tools/gpu.ps1 status`, then `start` if ComfyUI is down, then `gen jobs.json` (same job format; a refine `image` may be a local file path, it is uploaded). Images land in `tools/image/out/comfy/` on the Mac. `gen`/`start` refuse while the Windows user is at the keyboard (USER.md); do not pass `-Force` unless the user says so.
+
 Offline / no agent: `"kind": "textgen"` with `system` = `tools/image/prompts/upsampler_flux3_template.txt` runs the Qwen3-4B text encoder as an upsampler (~7 s). Weaker, and it can contradict itself (e.g. "black cat with brown fur").

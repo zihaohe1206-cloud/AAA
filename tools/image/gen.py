@@ -4,7 +4,10 @@ Builds API-format graphs (settings copied from ComfyUI's bundled templates, comf
 0.1.131: image_z_image_turbo, image_flux2_klein_text_to_image, utility_z_image_turbo_2k_upscaler) and runs a job
 list against a running server. Stdlib only, so the portable python_embeded can run it with -I.
 
-  python -I gen.py jobs.json [--server http://127.0.0.1:8189] [--out out/]
+  python -I gen.py jobs.json [--server http://127.0.0.1:8189] [--out out/] [--fetch]
+--fetch: download every output image over HTTP into <out>/comfy/ (for a remote server, e.g. the Windows GPU
+box reached from the Mac over Tailscale; see tools/gpu.ps1). A job "image" that names an existing local file
+is uploaded to the server's input folder first and replaced by the uploaded name.
 jobs.json: [{"name": "...", "kind": "zimage|klein|refine|upscale|textgen|t2i", ...params}]
 Appends one row per job to <out>/results.jsonl (name, kind, params, seconds, files, text).
 """
@@ -190,7 +193,36 @@ def call(server, path, data=None):
         return json.loads(r.read())
 
 
-def run(server, job):
+def upload(server, path):
+    """POST a local image to /upload/image (multipart, stdlib only); returns the server-side name."""
+    b = uuid.uuid4().hex
+    name = os.path.basename(path)
+    with open(path, "rb") as fh:
+        data = fh.read()
+    body = (f"--{b}\r\nContent-Disposition: form-data; name=\"image\"; filename=\"{name}\"\r\n"
+            f"Content-Type: application/octet-stream\r\n\r\n").encode() + data + \
+           f"\r\n--{b}\r\nContent-Disposition: form-data; name=\"overwrite\"\r\n\r\ntrue\r\n--{b}--\r\n".encode()
+    req = urllib.request.Request(server + "/upload/image", data=body,
+                                 headers={"Content-Type": f"multipart/form-data; boundary={b}"})
+    with urllib.request.urlopen(req, timeout=120) as r:
+        res = json.loads(r.read())
+    return os.path.join(res.get("subfolder", ""), res["name"]) if res.get("subfolder") else res["name"]
+
+
+def fetch(server, im, dest):
+    """Download one output image via /view into dest/<subfolder>/<filename>; returns the local path."""
+    q = urllib.parse.urlencode({"filename": im["filename"], "subfolder": im.get("subfolder", ""),
+                                "type": im.get("type", "output")})
+    local = os.path.join(dest, im.get("subfolder", ""), im["filename"])
+    os.makedirs(os.path.dirname(local), exist_ok=True)
+    with urllib.request.urlopen(f"{server}/view?{q}", timeout=120) as r, open(local, "wb") as fh:
+        fh.write(r.read())
+    return local
+
+
+def run(server, job, dest=None):
+    if isinstance(job.get("image"), str) and os.path.isfile(job["image"]):
+        job = dict(job, image=upload(server, job["image"]))
     g = BUILD[job["kind"]](job)
     cid = uuid.uuid4().hex
     t0 = time.time()
@@ -212,7 +244,7 @@ def run(server, job):
     files, text = [], None
     for out in rec["outputs"].values():
         for im in out.get("images", []):
-            files.append(os.path.join(im.get("subfolder", ""), im["filename"]))
+            files.append(fetch(server, im, dest) if dest else os.path.join(im.get("subfolder", ""), im["filename"]))
         if "text" in out:
             text = out["text"][0] if isinstance(out["text"], list) else out["text"]
     return dt, files, text
@@ -223,12 +255,13 @@ def main():
     ap.add_argument("jobs")
     ap.add_argument("--server", default="http://127.0.0.1:8189")
     ap.add_argument("--out", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "out"))
+    ap.add_argument("--fetch", action="store_true", help="download output images into <out>/comfy/")
     a = ap.parse_args()
     jobs = json.load(open(a.jobs, encoding="utf-8"))
     os.makedirs(a.out, exist_ok=True)
     with open(os.path.join(a.out, "results.jsonl"), "a", encoding="utf-8") as f:
         for job in jobs:
-            dt, files, text = run(a.server, job)
+            dt, files, text = run(a.server, job, os.path.join(a.out, "comfy") if a.fetch else None)
             row = dict(name=job["name"], kind=job["kind"], params=job, seconds=round(dt, 2), files=files, text=text,
                        at=time.strftime("%Y-%m-%dT%H:%M:%S"))
             f.write(json.dumps(row, ensure_ascii=False) + "\n"); f.flush()
