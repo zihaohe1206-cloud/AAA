@@ -4,14 +4,14 @@
 
 ## 现在
 
-- 采样截止：UTC 2026-12-01 13:38:02（`runs/last-sample.json`）。**已一周没前移**：Reddit 每天 `partial`，按规则不前移，日报窗口被封顶在 5 天。见队列 1。
+- 采样截止：UTC 2026-12-01 13:38:02（`runs/last-sample.json`）。一周没前移：arctic-shift 偶发 422 让 Reddit 每天 `partial`。2026-12-08 已加每页重试 2 次，并把原因写进 `sample-summary.json` 的 `partialNotes`；实采复跑 `complete=True`。下次日报核对截止已前移（队列 1）。
 - 待用户决定：FLUX.3 Klein 要用户在 HF 登录接受许可并配令牌；桌面端关掉本项目用不到的连接器（见队列 2）。
-- 下轮首选：队列 1（采样截止卡住）；其次 12 月 9 日前后看 AIHOT 3 天独占条数（队列 5）。
+- 下轮首选：12 月 9 日前后看 AIHOT 3 天独占条数（队列 5）；核对员能否抓判断类错误（队列 6）。
 - 2026-12-08 重构：开工改为 brief 一条命令，METHOD/NEXT 压缩，依据 [overhaul-1208](experiments/overhaul-1208/RESULT.md)。
 
 ## 队列
 
-1. **采样截止卡住。** Reddit 某些版块翻页失败就整源记 `partial`（`tools/discover.ps1` 的 `partFail`），失败原因没落盘，日报按规则不前移截止。要做：把失败版块和 HTTP 码写进 `sample-summary.json`；改规则为「完整的源照常前移，partial 源只补它自己」或「同一源连续 2 天 partial 就接受并在日报注明」。改前先跑 `test-discover`。另：12-05、12-07 两期日报卡在发布前没送达（12-05 agy 核对 exit 4；12-07 `via` 写成 `reddit:<id>` 被拒连败 3 次），草稿仍在工作区未提交；`knowledge.ps1` 已改为接受规范键作 `via`（2026-12-08）。
+1. **采样截止（12-08 已修，待观察）。** 原因是 arctic-shift 偶发 422（同一请求几秒后就成功），已在 `discover.ps1` 加重试和 `partialNotes`（agy 审查后补了定向重跑时保留旧原因），`test-discover` 29/29。「partial 不前移」的规则不变。下次日报后看 `runs/<日>/sample-summary.json`：仍 partial 就读 `partialNotes` 再定。另：12-05、12-07 两期日报卡在发布前没送达（12-05 agy 核对 exit 4；12-07 `via` 写成 `reddit:<id>` 被拒连败 3 次），草稿仍在工作区未提交；`knowledge.ps1` 已改为接受规范键作 `via`（2026-12-08）。
 2. **主会话 token。** 交互会话首轮 7–9.5 万 token 主要是桌面端连接器的工具定义（浏览器、电脑操控、文档、可视化等），项目文件只占约 2.4K。用户可在桌面端为本项目关闭用不到的连接器（agent 不改设置）；关后用 `experiments/overhaul-1208/measure.py` 复测首轮上下文。
 3. **心跳首周观察。** Windows 那台心跳日志没看过；两台都不推送，可能各写一份当天日报，Windows 上 `git pull` 时留意 reports/ 冲突。反馈攒到 10 条后 `feedback.ps1 -Summary`。
 4. **Windows 复跑。** 用 pwsh 和 powershell 各跑 `test-discover`、`test-heartbeat`、`test-start`、`test-notify`、`test-knowledge`、`test-dispatch`、`test-check-docs`，含 2026-12-08 改动（`test-brief`、heartbeat 路径分隔符与 hooksPath、knowledge 规范键 via）。全过删本条。
