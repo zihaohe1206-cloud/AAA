@@ -44,7 +44,7 @@ $date = $local.ToString('yyyy-MM-dd')
 $statePath = Join-Path $agentDir "state/$date.json"
 $utf8 = [Text.UTF8Encoding]::new($false)
 [Console]::OutputEncoding = $utf8   # git prints UTF-8 paths; the console default here is the ANSI code page
-$git = @('-C', $Root, '--literal-pathspecs', '-c', 'core.quotepath=false', '-c', 'core.hooksPath=NUL')   # no hooks, no glob pathspecs
+$git = @('-C', $Root, '--literal-pathspecs', '-c', 'core.quotepath=false', '-c', "core.hooksPath=$(if ($IsWindows -or $PSVersionTable.PSEdition -eq 'Desktop') { 'NUL' } else { '/dev/null' })")   # no hooks, no glob pathspecs
 
 function Write-Log([string] $Event, [hashtable] $Data = @{}) {
     if ($Plan) { return }
@@ -81,10 +81,10 @@ function Get-FileSha256([string] $Path) {
 }
 function Get-ProtectedHash {
     # Files this script itself executes or that govern agent behavior and git outside any sandbox. A woken agent must
-    # not change them: tools/ (except large model/output dirs), .agents/, .git/hooks, .git/config, and core policy docs.
+    # not change them: tools/ (except large model/output dirs), .agents/, .claude/skills/, .git/hooks, .git/config, and core policy docs.
     # inbox.md is guarded separately by Protect-InboxAfterAgent so user appends during a run are quarantined cleanly.
     $h = [ordered]@{}
-    $files = @(foreach ($d in 'tools', '.agents', '.git/hooks') { $p = Join-Path $Root $d; if (Test-Path -LiteralPath $p) { Get-ChildItem -LiteralPath $p -Recurse -File -Force } })
+    $files = @(foreach ($d in 'tools', '.agents', '.claude/skills', '.git/hooks') { $p = Join-Path $Root $d; if (Test-Path -LiteralPath $p) { Get-ChildItem -LiteralPath $p -Recurse -File -Force } })
     foreach ($sf in '.git/config', 'AGENTS.md', 'USER.md', 'METHOD.md', 'CATALOG.md', 'runs/last-sample.json') {
         $p = Join-Path $Root $sf
         if (Test-Path -LiteralPath $p) { $files += Get-Item -LiteralPath $p -Force }
@@ -308,7 +308,7 @@ try {
     if (!$NoNotify -and !$nowPinned) {
         $qrScript = Join-Path $tools 'check-quota-reset.ps1'
         if (Test-Path -LiteralPath $qrScript) {
-            try { & pwsh -NoProfile -File $qrScript -Root $Root | Out-Null }
+            try { & pwsh -NoProfile -File $qrScript -Root $Root | Out-Null; if ($LASTEXITCODE) { Write-Log 'quota-reset-error' @{ exit = $LASTEXITCODE } } }
             catch { Write-Log 'quota-reset-error' @{ error = $_.Exception.Message } }
         }
     }
@@ -443,7 +443,7 @@ function Get-LastSampleCheckpoint([string] $TodayRunDir) {
         try { $c = Get-Content -Raw -LiteralPath $cpFile | ConvertFrom-Json; if ($c.until) { $cands.Add($c) } } catch { }
     }
     $runsRoot = Join-Path $Root 'runs'
-    $todayPrefix = $TodayRunDir.TrimEnd('\', '/') + '\'
+    $todayPrefix = $TodayRunDir.TrimEnd('\', '/') + [IO.Path]::DirectorySeparatorChar
     if (Test-Path -LiteralPath $runsRoot -PathType Container) {
         foreach ($f in @(Get-ChildItem -LiteralPath $runsRoot -Filter 'discover-hn.json' -Recurse -File -ErrorAction SilentlyContinue)) {
             if ($f.Directory.FullName -eq $TodayRunDir -or $f.FullName.StartsWith($todayPrefix, [StringComparison]::OrdinalIgnoreCase)) { continue }
