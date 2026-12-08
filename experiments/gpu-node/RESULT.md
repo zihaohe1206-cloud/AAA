@@ -9,15 +9,15 @@
 - **`tools/image/gen.py`**：新增 `--fetch`，经 `/view` 把输出图片取回本地 `tools/image/out/comfy/`；job 的 `image` 如果是本地文件，先经 `/upload/image` 上传。用模拟 ComfyUI 的假服务器测过：上传、改名、取回三项都通过。
 - **`tools/image/serve.ps1`**：新增 `-Listen`，默认仍是 127.0.0.1，Windows 本机的用法不变。
 
-## 卡住的（要用户来做）
-在 Windows 上新建防火墙规则（8189 端口只放行 100.64.0.0/10），以及经 SSH 远程启动 ComfyUI：这两步被 Mac 上 Claude Code 的自动模式拒绝（判为 Undermining Oversight）。agent 没有绕过。所以端到端生图还没跑。用户的两个选项：
-1. 在 Windows 管理员 PowerShell 里自己执行：
-   `New-NetFirewallRule -Name comfyui-tailscale -DisplayName "ComfyUI 8189 (Tailscale only)" -Direction Inbound -Protocol TCP -LocalPort 8189 -RemoteAddress 100.64.0.0/10 -Action Allow`
-   然后在 Windows 上 `git pull`，再执行 `pwsh -NoProfile -File tools/image/serve.ps1 -Listen <Windows 的 Tailscale IP>`。
-2. 用户在 Claude Code 设置里为 `tools/gpu.ps1` 加放行规则，之后由 agent 执行 `gpu.ps1 start`。
+## 端到端（2026-12-08 23:1x 本机时间）
+- 用户在 Windows 上加了 8189 端口的防火墙规则（只放行 100.64.0.0/10），并在 `.claude/settings.local.json`（已加入 git 忽略）里只放行 `gpu.ps1 start` 和 `gpu.ps1 stop` 两条命令。之前由 agent 经 SSH 直接改防火墙、启动服务被自动模式拒绝，agent 没有绕过。
+- `gpu.ps1 start -Force`：8 秒后 ComfyUI 有响应（用户当时在 Windows 前，所以加了 `-Force`）。修了一个 bug：在 Mac 上不能用 Join-Path 拼 Windows 路径。
+- `gpu.ps1 gen`：1344x768 的 Z-Image nvfp4 一张，含冷启动加载模型共 24 秒，图片已取回 Mac，便签上的文字 "GPU @ HOME" 渲染正确。之后执行 `stop` 释放 GPU。
+- 用户自己在 Windows 窗口里手动启动两次都没起来（窗口下没有 python 进程，原因不明），改由 `gpu.ps1 start` 远程启动后一次成功。
 
 ## 下一步
-- 端到端：`gpu.ps1 status` → `start` → `gen`，实测从 Mac 生一张图的耗时（含冷启动）。
+- 热启动下的单张耗时（预计约 4 秒）；refine 远程上传那条路径还没跑过真机。
+- 空闲检测：用户在 Windows 前时一直读到 0 分钟，用户离开后能否读到正确的分钟数还没验证。
 - 在外地用手机热点加代理复测一次，看是否退化成走中继。
 - Windows 降级：停掉那边的心跳计划任务（NEXT 队列 3 那个卡死的心跳也要先结束），只保留模型服务。读抖音移植到 Mac 后，Windows 列可以整体标退役。
 - 大语言模型：Strata 或 llama.cpp 开兼容 OpenAI 的接口，同样只监听 Tailscale 地址，加进 `gpu.ps1`。

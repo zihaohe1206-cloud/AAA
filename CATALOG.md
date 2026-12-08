@@ -37,7 +37,7 @@
 | 通知 `notify.ps1` | 采用 | 可用 | Mac 用 `osascript` 通知中心，不能点开链接，链接写进正文。2026-12-01 Mac 实测：通知弹出，用户确认看到，不用另开权限。`test-notify` 2026-12-02 移植：Mac 上检查 osascript 文本（转义、换行、链接、跨进程中文），6 项全过。 |
 | 额度重置日历提醒 `calendar.ps1`、`check-quota-reset.ps1` | 跳过（无 Calendar.app） | 采用 | 2026-12-06 接入 `heartbeat.ps1`（0 token）：监测本机周额度跳升（≥20pp）与 AIHOT/V2EX 重置公告，将美国/UTC 时间自动换算为本机时区，按 `EventKey` 幂等写入 macOS「个人」日历（30 分钟分段日程，不标全天）并配合 `notify.ps1`。`test-calendar` 7/7、`test-heartbeat` 45/45 通过。 |
 | 心跳定时 `schedule.ps1` | 采用 | 可用 | Mac 用 launchd（`~/Library/LaunchAgents/com.aaa.heartbeat.plist`），安装前先 `-Install -DryRun`。2026-12-01 首次 Mac DryRun 发现 plist 写死带版本号的 `Cellar/powershell/7.7.0` 路径，已改用 `/opt/homebrew/bin/pwsh`；修复后 `test-heartbeat` 40/40 通过。2026-12-01 23:55 经用户同意 `-Install`：launchd 加载成功，RunAtLoad 首跑退出码 0，`.agent/heartbeat.jsonl` 记 `idle`。卸载：`./tools/schedule.ps1 -Uninstall`。 |
-| 本地生图 local-image-gen、Krea 2 | 采用（GPU 节点） | 远程调用，待端到端 | 依赖 RTX + CUDA + 便携 ComfyUI。2026-12-08 起 Mac 经 Tailscale 远程调用 Windows：`tools/gpu.ps1 gen jobs.json`（gen.py `--fetch` 取回图片）。`status` 已实跑；端到端生图卡在 Windows 防火墙和启动这两步要用户来做。[记录](experiments/gpu-node/RESULT.md) |
+| 本地生图 local-image-gen、Krea 2 | 采用（GPU 节点） | 采用（远程调用） | 依赖 RTX + CUDA + 便携 ComfyUI。2026-12-08 起 Mac 经 Tailscale 远程调用 Windows：`tools/gpu.ps1 gen jobs.json`（gen.py `--fetch` 取回图片）。2026-12-08 端到端跑通：`start` 8 秒起服务，一张 1344x768 冷启动共 24 秒。[记录](experiments/gpu-node/RESULT.md) |
 | 视频转写 read-video | 采用 | 未测 | 字幕路径应可用；whisper 走 CUDA，Mac 上需改设备；可执行文件按 winget 路径查找，要补 brew 路径。 |
 | 读抖音 read-douyin | 采用 | 不适用 | `tools/douyin` 装的是 win32 原生包，Chrome 路径也只写了 Windows；Mac 上要重新 `npm ci` 并补路径。 |
 | 读飞书 feishu-reader | 未测 | 可用 | 纯 Python 标准库，应能在 Windows 跑，但凭据目录和 `localhost:8765` 回调未在 Windows 试过。2026-12-02 用户在 Mac 上实际导出过。 |
