@@ -1,0 +1,491 @@
+{
+  "source": "Feeds",
+  "since": "2026-12-03T03:06:33.8729820+00:00",
+  "until": "2026-12-08T03:06:33.8729820+00:00",
+  "fetchedUtc": "2026-12-08T03:13:46.8578940+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T02:57:12Z",
+      "Title": "[OpenAI Codex Releases] rust-v0.176.0-alpha.39",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.39",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.39",
+      "Snippet": "Release 0.176.0-alpha.39"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-08T01:17:11Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.38",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.38",
+      "Snippet": "Release 0.176.0-alpha.38"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T23:57:32Z",
+      "Title": "[Simon Willison Weblog] The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "Url": "https://simonwillison.net/2026/Dec/7/llm/",
+      "Project": "https://simonwillison.net/2026/Dec/7/llm/",
+      "Snippet": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7) I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM . I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August . Th..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T23:56:00Z",
+      "Title": "[AIHOT] 卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流",
+      "Url": "https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ",
+      "Project": "https://mp.weixin.qq.com/s/1Ba9eTDe6_FeLZMoarSNqQ",
+      "Snippet": "作者分享近期社区流行的100倍优化Prompt，核心是给出妄想式目标让Agent跳出原有架构思考，并附上可复制的万能模板。作者用Gemini 4 Neon探索、Claude Fable 5.2独立验证、Codex实现的固定工作流优化AIHOT，合并9个PR上线；并提醒Gemini幻觉多，验证时须让模型直接查看原始代码和数据。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T22:42:28Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.37",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.37",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.37",
+      "Snippet": "Release 0.176.0-alpha.37"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T21:46:56Z",
+      "Title": "[Simon Willison Weblog] A web app for running live transcription through Cohere Transcribe 2",
+      "Url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "Project": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "Snippet": "Cohere released their new Transcribe 2 family of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription. The new models score well on the Hugging Face OpenASR leade..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T21:23:46Z",
+      "Title": "[Claude Code Releases] v2.1.339",
+      "Url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "Project": "https://github.com/anthropics/claude-code/releases/tag/v2.1.339",
+      "Snippet": "What's changed Added Haiku 5.5 to /model on Bedrock, Vertex and Foundry Added a prompt in the terminal before a conversation continues on a different account or organization than it started on, with options to exit, change login or continue in a copy Added a \"don't ask again\" choice to the \"This session belongs to another account\" dialog, and CLAUD..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T21:23:35Z",
+      "Title": "[AIHOT] Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
+      "Url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "Project": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "Snippet": "TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。 🔗 阅读原文 via AIHOT · https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T21:08:43Z",
+      "Title": "[AIHOT] Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单",
+      "Url": "https://x.com/poteto/status/2130046873268334977",
+      "Project": "https://x.com/poteto/status/2130046873268334977",
+      "Snippet": "Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正改善 Agent 效果的技术。 🔗 阅读原文 via AIHOT · https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T20:24:30Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.36",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.36",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.36",
+      "Snippet": "Release 0.176.0-alpha.36"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T17:35:53Z",
+      "Title": "[AIHOT] Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议",
+      "Url": "https://x.com/adocomplete/status/2129993310014222790",
+      "Project": "https://x.com/adocomplete/status/2129993310014222790",
+      "Snippet": "Anthropic 的 Ado Kukic 介绍 Claude Code 新的 advisor 功能：用户指定顾问模型，Claude 在选择方案前、同一错误反复出现时、说 done 之前等时机调用它，顾问能看到完整对话和工具调用结果并返回建议；若建议与证据冲突，Claude 会说明而不盲从。 🔗 阅读原文 via AIHOT · https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T16:58:30Z",
+      "Title": "[AIHOT] 蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型",
+      "Url": "https://x.com/AntLingAGI/status/2129983905034100982",
+      "Project": "https://x.com/AntLingAGI/status/2129983905034100982",
+      "Snippet": "蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。该模型在 Artificial Analysis Intelligence Index v5.0.2 得分 33，较 Ling-3.1-flash-1019 的 30 分提升 3 分。 🔗 阅读原文 via AIHOT · https://aihot.news/items/z2t73byvtylpl830uom6uk14p"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T16:54:29Z",
+      "Title": "[AIHOT] GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
+      "Url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "Project": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "Snippet": "GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T16:00:00Z",
+      "Title": "[AIHOT] Preferred Networks 推出翻译专用 LLM PLaMo 3 Translate 8B API，价格低至海外翻译 API 的 1/30 以下",
+      "Url": "https://www.preferred.jp/ja/news/pr2026208",
+      "Project": "https://www.preferred.jp/ja/news/pr2026208",
+      "Snippet": "Preferred Networks 于当日开放翻译特化型 LLM PLaMo 3 Translate 8B 的 API，开发者无需自备 GPU 即可通过 PLaMo 服务器对网站、应用、游戏等实现 53 种语言的高质量自动翻译。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hknqa4a6he7eogo0c6113vbmf"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T15:47:33Z",
+      "Title": "[AIHOT] OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录",
+      "Url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "Project": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "Snippet": "OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。 🔗 阅读原文 via AIHOT · https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T14:16:38Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.35",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.35",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.35",
+      "Snippet": "Release 0.176.0-alpha.35"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T13:05:51Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.34",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.34",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.34",
+      "Snippet": "Release 0.176.0-alpha.34"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T10:57:11Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.33",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.33",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.33",
+      "Snippet": "Release 0.176.0-alpha.33"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T08:40:35Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.32",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.32",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.32",
+      "Snippet": "Release 0.176.0-alpha.32"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T08:00:00Z",
+      "Title": "[AIHOT] Ai2 开源发布 Vernier 模型，将 NOAA 预报降尺度到 100 米分辨率",
+      "Url": "https://allenai.org/blog/weather-downscaling",
+      "Project": "https://allenai.org/blog/weather-downscaling",
+      "Snippet": "Ai2 开源发布 AI 模型 Vernier，把 NOAA 未来两天预报细化 30 倍至 100 米网格，覆盖美国本土及加拿大、墨西哥部分地区，输出风速、温度和露点地图及置信区间。 🔗 阅读原文 via AIHOT · https://aihot.news/items/eekcf18ngib653b02wbk1r3me"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T07:11:44Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.31",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.31",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.31",
+      "Snippet": "Release 0.176.0-alpha.31"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T07:03:41Z",
+      "Title": "[Simon Willison Weblog] datasette-llm 0.3a0",
+      "Url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "Project": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "Snippet": "Release: datasette-llm 0.3a0 Users with the new manage-llm-models permission can choose the default model for each purpose, and which models are allowed or blocked, at /-/llm . Settings in datasette.yaml take priority. Changes are stored in Datasette's internal database, and the page shows a history of who changed what. #14 Today's advent calendar ..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T05:33:18Z",
+      "Title": "[Simon Willison Weblog] LLM UI Smells & How to Avoid Them",
+      "Url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "Project": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "Snippet": "LLM UI Smells & How to Avoid Them Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", etc . The more you lean into tools like Claude to help with UI design the more you start to notice the tells that show up in that context as well. Taylor Finley collected a bunch of these in this handy..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T04:32:22Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.30",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30",
+      "Snippet": "Release 0.176.0-alpha.30"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T00:00:00Z",
+      "Title": "[AIHOT] OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
+      "Url": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+      "Project": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+      "Snippet": "OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T00:00:00Z",
+      "Title": "[AIHOT] Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法",
+      "Url": "https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "Project": "https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents",
+      "Snippet": "Anthropic 的前向部署工程师团队分享企业级智能体从想法到生产的完整方法论，分为五个阶段共 13 步，覆盖用例优先级、发现与设计、构建与评估、上线和持续维护。 🔗 阅读原文 via AIHOT · https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T23:56:00Z",
+      "Title": "[AIHOT] AI与密码学危机始末：OpenAI与Anthropic联合声明确认发现底层数学弱点",
+      "Url": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw",
+      "Project": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw",
+      "Snippet": "卡兹克用近万字梳理近期AI与密码学危机时间线。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T23:00:00Z",
+      "Title": "[AIHOT] 英国 AISI 总结 AI 系统影响人类能力的研究发现",
+      "Url": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+      "Project": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people",
+      "Snippet": "英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。 🔗 阅读原文 via AIHOT · https://aihot.news/items/f24tjrazygquprqcrny55k7ih"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T22:56:58Z",
+      "Title": "[AIHOT] 消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+      "Url": "https://www.ithome.com/1/037/798.htm",
+      "Project": "https://www.ithome.com/1/037/798.htm",
+      "Snippet": "据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。 🔗 阅读原文 via AIHOT · https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T21:40:29Z",
+      "Title": "[Simon Willison Weblog] Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "Url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "Project": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "Snippet": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app agai..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T21:21:56Z",
+      "Title": "[AIHOT] Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
+      "Url": "https://x.com/adocomplete/status/2129687810810724826",
+      "Project": "https://x.com/adocomplete/status/2129687810810724826",
+      "Snippet": "Anthropic 开发者关系的 Ado Kukic 讲解 Claude 在聊天中生成的交互式 HTML 可视化：由 Claude 根据问题从零生成、非模板套用，可点击图内元素触发下一步提示，也可直接要求“画成图”“加个滑块”或上传 CSV 让 Claude 出图。 🔗 阅读原文 via AIHOT · https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T19:05:28Z",
+      "Title": "[AIHOT] Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
+      "Url": "https://x.com/adocomplete/status/2129653467438624817",
+      "Project": "https://x.com/adocomplete/status/2129653467438624817",
+      "Snippet": "Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。 🔗 阅读原文 via AIHOT · https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T17:26:36Z",
+      "Title": "[AIHOT] YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成",
+      "Url": "https://x.com/mustafasuleyman/status/2129628585657094295",
+      "Project": "https://x.com/mustafasuleyman/status/2129628585657094295",
+      "Snippet": "Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。同时推出帮助艺人查找并要求下架模仿其嗓音的 AI 歌曲、在推荐中优先真人音乐并减少低质 AI 曲目。 🔗 阅读原文 via AIHOT · https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T17:10:26Z",
+      "Title": "[AIHOT] Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
+      "Url": "https://x.com/ClementDelangue/status/2129624519023469036",
+      "Project": "https://x.com/ClementDelangue/status/2129624519023469036",
+      "Snippet": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xxoh229389ls5p4v77o8sx32a"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T16:00:00Z",
+      "Title": "[AIHOT] Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
+      "Url": "https://www.anthropic.com/research/social-science-rct",
+      "Project": "https://www.anthropic.com/research/social-science-rct",
+      "Snippet": "Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。 🔗 阅读原文 via AIHOT · https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T16:00:00Z",
+      "Title": "[AIHOT] Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统",
+      "Url": "https://www.goodfire.com/research/kimi-k3-1-monitors",
+      "Project": "https://www.goodfire.com/research/kimi-k3-1-monitors",
+      "Snippet": "Goodfire Research 发布一套针对 Kimi K3.1 Pro 的安全监控器，基于读取模型内部激活的 activation probes，覆盖 misuse、越权操作、reward hacking、prompt injection 等四类行为，性能对标闭源前沿模型的安全防护。 🔗 阅读原文 via AIHOT · https://aihot.news/items/akb92r29d71pr0h6pi4b90j6w"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T13:00:23Z",
+      "Title": "[AIHOT] Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
+      "Url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "Project": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "Snippet": "Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。 🔗 阅读原文 via AIHOT · https://aihot.news/items/is5kvohl0trevkcn7y0exjn48"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T00:00:14Z",
+      "Title": "[AIHOT] Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
+      "Url": "https://x.com/adocomplete/status/2129365260142551501",
+      "Project": "https://x.com/adocomplete/status/2129365260142551501",
+      "Snippet": "Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T23:57:34Z",
+      "Title": "[Simon Willison Weblog] Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "Url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "Project": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "Snippet": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T23:12:52Z",
+      "Title": "[Simon Willison Weblog] datasette-llm 0.2a0",
+      "Url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "Project": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "Snippet": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key he..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T18:43:28Z",
+      "Title": "[AIHOT] François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
+      "Url": "https://x.com/fchollet/status/2129285542634570186",
+      "Project": "https://x.com/fchollet/status/2129285542634570186",
+      "Snippet": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T18:13:53Z",
+      "Title": "[Simon Willison Weblog] Quoting Joint statement from OpenAI and Anthropic",
+      "Url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "Project": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "Snippet": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the pub..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T09:00:00Z",
+      "Title": "[OpenAI News] Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "Url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "Project": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "Snippet": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T06:20:01Z",
+      "Title": "[Antigravity CLI Releases] 1.5.25",
+      "Url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.25",
+      "Project": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.25",
+      "Snippet": "Added opt-in Kitty graphics protocol passthrough inside tmux (3.3+ with set -g allow-passthrough on ) when AGY_CLI_GRAPHICS=kitty is set, enabling inline artifact images, diagrams, math, and /swarm board images locally and over SSH. Added an optional Setup Script step when creating or editing cloud projects in /projects during --remote-agent sessio..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T06:14:18Z",
+      "Title": "[Simon Willison Weblog] Quoting Lawrence Lessig",
+      "Url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "Project": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "Snippet": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people ..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T01:29:08Z",
+      "Title": "[AIHOT] 英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+      "Url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "Project": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "Snippet": "英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在'重大缺陷'，原因是高管未能营造适当的'高层基调'。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T00:00:00Z",
+      "Title": "[Anthropic News (Mirror)] Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "Url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "Project": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "Snippet": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T00:00:00Z",
+      "Title": "[AIHOT] Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
+      "Url": "https://replit.com/blog/encryption-y2k-moment",
+      "Project": "https://replit.com/blog/encryption-y2k-moment",
+      "Snippet": "Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。 🔗 阅读原文 via AIHOT · https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T23:54:46Z",
+      "Title": "[Simon Willison Weblog] Talk Python: Hello Python 3.15, now we can use 3.11",
+      "Url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "Project": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "Snippet": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF ..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T23:34:10Z",
+      "Title": "[Simon Willison Weblog] Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "Url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "Project": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "Snippet": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those ..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T23:11:04Z",
+      "Title": "[AIHOT] OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
+      "Url": "https://www.ithome.com/1/037/328.htm",
+      "Project": "https://www.ithome.com/1/037/328.htm",
+      "Snippet": "彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T22:50:08Z",
+      "Title": "[AIHOT] Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+      "Url": "https://x.com/adocomplete/status/2128985231051120656",
+      "Project": "https://x.com/adocomplete/status/2128985231051120656",
+      "Snippet": "Ado Kukic 介绍 Claude 上下文管理的两行改动：添加 tool_search_tool_bm25_20251119（自然语言查询）或其 regex 变体，并对很少用的工具设置 defer_loading: true。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T22:19:30Z",
+      "Title": "[AIHOT] SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
+      "Url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+      "Project": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+      "Snippet": "SemiAnalysis 长文分析美国对华 AI 芯片政策升级，指出贸易统计显示经马来西亚、印尼中转的 AI 芯片走私规模巨大，中国自中国台湾地区进口服务器价值报为台湾地区出口的 75 倍，隐含 ASP 达 35 万至 45 万美元。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rdickp8zooc1r408faowh23p6"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T21:43:06Z",
+      "Title": "[AIHOT] Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
+      "Url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "Project": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "Snippet": "Amazon 发布 Chronos-3 时间序列基础模型，首次支持用自然语言上下文引导预测。Chronos-3 (Large) 在 fev-bench、GIFT-Eval 和 TIME 三个基准上排名第一，Base 版在 90% 任务上比 Chronos-2 更准，提供 Tiny 到 Large 五个尺寸。 🔗 阅读原文 via AIHOT · https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T20:27:32Z",
+      "Title": "[AIHOT] Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+      "Url": "https://x.com/ArtificialAnlys/status/2128949346867843393",
+      "Project": "https://x.com/ArtificialAnlys/status/2128949346867843393",
+      "Snippet": "Artificial Analysis 评测显示 MiniMax M4 在 Intelligence Index 得 47 分，较 M3 的 19 分提升 28 分，追平 Kimi K3.1 Pro (max)，为两家中国实验室模型中的最高分。 🔗 阅读原文 via AIHOT · https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T19:25:32Z",
+      "Title": "[Claude Code Releases] v2.1.337",
+      "Url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "Project": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "Snippet": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown Added /plugin install <git address> in the terminal: type or paste a git@ , https:// or owner/repo address to install a plugin and use it right away Added picture cards for mods: in the..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T19:04:15Z",
+      "Title": "[AIHOT] Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
+      "Url": "https://x.com/adocomplete/status/2128928384361394413",
+      "Project": "https://x.com/adocomplete/status/2128928384361394413",
+      "Snippet": "Anthropic 开发者关系的 Ado 分享 Claude Code 的 prompt hook 用法：当规则不是机械判断时，hook 输入加一句描述会发给一个小型 Claude 后台模型，返回 { ok, reason }。 🔗 阅读原文 via AIHOT · https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T18:48:52Z",
+      "Title": "[Simon Willison Weblog] November sponsors-only newsletter",
+      "Url": "https://simonwillison.net/2026/Dec/4/november/",
+      "Project": "https://simonwillison.net/2026/Dec/4/november/",
+      "Snippet": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hyp..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T18:04:24Z",
+      "Title": "[AIHOT] 纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
+      "Url": "https://x.com/satyanadella/status/2128913324612219128",
+      "Project": "https://x.com/satyanadella/status/2128913324612219128",
+      "Snippet": "Satya Nadella 宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数，在受测编码智能体中质量最高，单任务成本最多低 67%。引用的评测显示其在 Claude Code CLI 中得分 60、每任务成本 $4.13，Token 用量 7.7M 约为 Claude Opus 5.5（max）15.9M 的一半，并通过多模型家族编排请求。 🔗 阅读原文 via AIHOT · https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T16:35:14Z",
+      "Title": "[AIHOT] Comfy Agent 现已在本地 ComfyUI Desktop 可用",
+      "Url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+      "Project": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+      "Snippet": "Comfy 官方宣布 Comfy Agent 正式登陆本地 ComfyUI Desktop，与 Comfy Cloud 版一致，可用自己的 GPU、模型和自定义节点，本地运行工作流免费，聊天经 Comfy 在线模型计积分。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah"
+    }
+  ]
+}

@@ -1,0 +1,580 @@
+{
+  "triagedUtc": "2026-12-08T03:22:12.5671320+00:00",
+  "mergedUtc": "2026-12-08T03:13:55.1392770+00:00",
+  "mode": "llm",
+  "agent": "agy",
+  "poolBeforeCap": 769,
+  "droppedBarePrereleases": 10,
+  "inputCount": 400,
+  "validCount": 400,
+  "fallbackCount": 0,
+  "chunksTotal": 13,
+  "callsMade": 13,
+  "chunksBisected": 0,
+  "chunksFailed": 0,
+  "calls": [
+    {
+      "n": 1,
+      "items": 30,
+      "sec": 30.1,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 2,
+      "items": 31,
+      "sec": 45.9,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 3,
+      "items": 30,
+      "sec": 50.2,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 4,
+      "items": 31,
+      "sec": 32.9,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 5,
+      "items": 33,
+      "sec": 33.0,
+      "exit": 0,
+      "valid": 33,
+      "ok": true
+    },
+    {
+      "n": 6,
+      "items": 31,
+      "sec": 40.5,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 7,
+      "items": 31,
+      "sec": 34.0,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 8,
+      "items": 30,
+      "sec": 31.4,
+      "exit": 0,
+      "valid": 30,
+      "ok": true
+    },
+    {
+      "n": 9,
+      "items": 32,
+      "sec": 33.0,
+      "exit": 0,
+      "valid": 32,
+      "ok": true
+    },
+    {
+      "n": 10,
+      "items": 33,
+      "sec": 38.0,
+      "exit": 0,
+      "valid": 33,
+      "ok": true
+    },
+    {
+      "n": 11,
+      "items": 35,
+      "sec": 27.3,
+      "exit": 0,
+      "valid": 35,
+      "ok": true
+    },
+    {
+      "n": 12,
+      "items": 33,
+      "sec": 35.5,
+      "exit": 0,
+      "valid": 33,
+      "ok": true
+    },
+    {
+      "n": 13,
+      "items": 20,
+      "sec": 42.1,
+      "exit": 0,
+      "valid": 20,
+      "ok": true
+    }
+  ],
+  "top": [
+    {
+      "Id": "T299",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "GitHub launches Copilot Fusion GA with effort tiers and major cost claims.",
+      "Entities": [
+        "GitHub Copilot Fusion",
+        "Claude Code"
+      ],
+      "Key": "blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "TimeUtc": "2026-12-07T16:54:29Z",
+      "Title": "[AIHOT] GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
+      "Snippet": "GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh",
+      "Url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "Project": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T277",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Empirical OpenRouter coding cost and quality benchmark on real Claude Code sessions.",
+      "Entities": [
+        "OpenRouter",
+        "DeepSeek V4.1 Flash",
+        "Claude 5.5"
+      ],
+      "Key": "openrouter.ai/blog/insights/deepseek-vs-claude",
+      "TimeUtc": "2026-12-07T00:00:00Z",
+      "Title": "[AIHOT] OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
+      "Snippet": "OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
+      "Url": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+      "Project": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T025",
+      "Track": "tool",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Open-source training-free weight-space editing to suppress slop and sycophancy",
+      "Entities": [
+        "Heretic",
+        "Qwen4-35B-A3B"
+      ],
+      "Key": "gh:p-e-w/heretic",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "p-e-w/heretic: Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more [+2245 stars this week]",
+      "Snippet": "I ran Heretic (https://github.com/p-e-w/heretic) on Qwen4-35B-A3B, using the Vinay-Umrethe community fork with the new Arbitrary-Rank Ablation (ARA). It's training-free: no fine-tuning and no harmful data, just a weight-space edit applied to the original BF16 weights. **Results (Heretic's 104-prompt harmful eval set)** - Stock Qwen4-35B-A3B: 93/104 refused - Ludwig: 9/104 refus...",
+      "Url": "https://github.com/p-e-w/heretic",
+      "Project": "https://github.com/p-e-w/heretic",
+      "Sources": [
+        "GitHub Trending",
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T092",
+      "Track": "research",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Looped Qwen 4 achieves major LiveCodeBench and AIME gains with open weights.",
+      "Entities": [
+        "Qwen 4",
+        "Looped-Qwen4-35B-A3B"
+      ],
+      "Key": "blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth",
+      "TimeUtc": "2026-12-05T16:20:53Z",
+      "Title": "Qwen 4 Is Looped! +18.3 pts on LiveCodeBench, +6.7 pts on AIME, and Zero Regressions (With Zero LoRA Weights) [r/LocalLLaMA 517]",
+      "Snippet": "[https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B](https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B) [https://github.com/jasontitus/loopedqwen](https://github.com/jasontitus/loopedqwen) previous discussion about 27B: [https://www.reddit.com/r/LocalLLaMA/comments/1y8t2wh/looped\\_qwen3827b\\_retrofitting\\_recurrent\\_depth/](https://www.reddit.com/r/LocalLLaMA...",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydln4h/",
+      "Project": "https://blog.tiltastech.com/projects/looped-qwen4-35b-recurrent-depth/",
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T257",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Major joint Anthropic/OpenAI disclosure on AI-found cryptographic weaknesses.",
+      "Entities": [
+        "Anthropic",
+        "OpenAI"
+      ],
+      "Key": "anthropic.com/news/joint-statement-cryptography",
+      "TimeUtc": "2026-12-05T00:00:00Z",
+      "Title": "[Anthropic News (Mirror)] Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "Snippet": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+      "Url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "Project": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T156",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Head-to-head benchmark of BF16, FP8, Strata, and GGUF Qwen4-35B-A3B variants.",
+      "Entities": [
+        "Qwen4-35B-A3B",
+        "Unsloth"
+      ],
+      "Key": "reddit:1yedmpg",
+      "TimeUtc": "2026-12-06T16:09:37Z",
+      "Title": "Which Qwen4-35B-A3B should you run? I tested BF16, FP8, Strata and a Unsloth GGUF on the same benchmarks [r/LocalLLaMA 682]",
+      "Snippet": "Hi guys, I ran the same test suite on four versions of Qwen4-35B-A3B to answer one question: which one should you actually run? Hardware: Ryzen 9 9950X, RTX PRO 6000 Blackwell (96GB), capped at 400 W. Thinking on, sampler settings from each model card, MTP drafting with 2 draft tokens on all four. One model on the GPU at a time, one request at a time. https://i.redd.it/udv8r4ov...",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yedmpg/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 2
+    },
+    {
+      "Id": "T278",
+      "Track": "tool",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Open-source multimodal repo for real-time interactive video and editing.",
+      "Entities": [
+        "Vidu S3"
+      ],
+      "Key": "gh:shengshu-ai/vidu-s3",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "shengshu-ai/Vidu-S3: The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming. [Trendshift #4]",
+      "Snippet": "",
+      "Url": "https://trendshift.io/repositories/400709",
+      "Project": "https://github.com/shengshu-ai/Vidu-S3",
+      "Sources": [
+        "HF Daily Papers",
+        "Trendshift"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T223",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Empirical 2M-prompt test proving AI routers leak unique secrets.",
+      "Entities": [
+        "Dragos"
+      ],
+      "Key": "arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate",
+      "TimeUtc": "2026-12-07T17:53:35Z",
+      "Title": "AI Routers - prompts with unique, trackable secrets proves that data doesn’t stay private [r/LocalLLaMA 208]",
+      "Snippet": "“We sent nearly two million AI prompts containing unique, trackable secrets to AI providers, then watched where those secrets surfaced,” Moore, the chief research officer of security firm Dragos, [wrote Thursday](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens#how-do-canary-tokens-detect-prompt-leaks). “What we found revealed security breaches, prompt theft, ...",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1yf9q51/",
+      "Project": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/",
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 0
+    },
+    {
+      "Id": "T141",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Empirical report running 100 coding agents across 2,500 automated hardware-in-the-loop experiments.",
+      "Entities": [
+        "Claude"
+      ],
+      "Key": "reddit:1yf935q",
+      "TimeUtc": "2026-12-07T17:28:33Z",
+      "Title": "Claude Hardware Autoresearch [r/ClaudeCode 41]",
+      "Snippet": "I ran automated real2sim with 100 coding agents, 2,500 autoresearched experiments, and automated hardware-in-the-loop (HIL) testing. Automating real-world hardware experimentation for coding agents is going to enable an explosion of progress for hardware engineering teams, so we’re building open-source tools to make agent-automated HIL/SIL fast and reliable. GitHub Repo: [https...",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yf935q/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 1
+    },
+    {
+      "Id": "T281",
+      "Track": "tool",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Open-source local inference engine sharding models across GPU, RAM, and SSD.",
+      "Entities": [
+        "magnitude"
+      ],
+      "Key": "gh:magnitudedev/magnitude",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "magnitudedev/magnitude: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. [+1026 stars today]",
+      "Snippet": "",
+      "Url": "https://github.com/magnitudedev/magnitude",
+      "Project": "https://github.com/magnitudedev/magnitude",
+      "Sources": [
+        "GitHub Trending",
+        "Trendshift"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T283",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Anthropic adds advisor model feature to Claude Code for key decision checkpoints.",
+      "Entities": [
+        "Claude Code",
+        "Anthropic"
+      ],
+      "Key": "x.com/adocomplete/status/2129993310014222790",
+      "TimeUtc": "2026-12-07T17:35:53Z",
+      "Title": "[AIHOT] Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议",
+      "Snippet": "Anthropic 的 Ado Kukic 介绍 Claude Code 新的 advisor 功能：用户指定顾问模型，Claude 在选择方案前、同一错误反复出现时、说 done 之前等时机调用它，顾问能看到完整对话和工具调用结果并返回建议；若建议与证据冲突，Claude 会说明而不盲从。 🔗 阅读原文 via AIHOT · https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh",
+      "Url": "https://x.com/adocomplete/status/2129993310014222790",
+      "Project": "https://x.com/adocomplete/status/2129993310014222790",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 0
+    },
+    {
+      "Id": "T051",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "First-hand architecture breakdown of Claude Code /goal using Stop prompt hooks.",
+      "Entities": [
+        "Claude Code",
+        "Anthropic"
+      ],
+      "Key": "x.com/adocomplete/status/2129653467438624817",
+      "TimeUtc": "2026-12-06T19:05:28Z",
+      "Title": "[AIHOT] Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
+      "Snippet": "Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。 🔗 阅读原文 via AIHOT · https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
+      "Url": "https://x.com/adocomplete/status/2129653467438624817",
+      "Project": "https://x.com/adocomplete/status/2129653467438624817",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 0
+    }
+  ],
+  "crossSourceEntities": [
+    {
+      "entity": "claude code",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "trendshift",
+        "v2ex",
+        "youtube"
+      ],
+      "platformCount": 6
+    },
+    {
+      "entity": "codex",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "trendshift",
+        "v2ex",
+        "youtube"
+      ],
+      "platformCount": 6
+    },
+    {
+      "entity": "mcp",
+      "platforms": [
+        "github",
+        "hn",
+        "trendshift",
+        "v2ex",
+        "youtube"
+      ],
+      "platformCount": 5
+    },
+    {
+      "entity": "anthropic",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "antigravity",
+      "platforms": [
+        "github",
+        "reddit",
+        "v2ex"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "claude",
+      "platforms": [
+        "feeds",
+        "hn",
+        "reddit"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "archify",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "basalt",
+      "platforms": [
+        "github",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "claude artifacts",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "cohere transcribe 2",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "gemini",
+      "platforms": [
+        "reddit",
+        "v2ex"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "heretic",
+      "platforms": [
+        "github",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "icm-architect",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "magnitude",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "openai",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "orca",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "qwen4",
+      "platforms": [
+        "github",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "qwen4-35b-a3b",
+      "platforms": [
+        "github",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "strata",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "ui-ux-pro-max-skill",
+      "platforms": [
+        "github",
+        "skills.sh"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "unsloth",
+      "platforms": [
+        "github",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "vidu s3",
+      "platforms": [
+        "hf",
+        "trendshift"
+      ],
+      "platformCount": 2
+    }
+  ],
+  "suspiciousInstructions": []
+}

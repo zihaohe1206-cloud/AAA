@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="aaa-daily-report" content="2026-12-08">
+  <title>AI 技术日报 · 2026 年 12 月 8 日</title>
+  <style>
+    :root { color-scheme: light; font: 17px/1.8 "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; color: #172e32; background: #f4f5f0; }
+    body { max-width: 44rem; margin: auto; padding: clamp(20px, 5vw, 72px) 24px; }
+    header { border-bottom: 2px solid #275b53; padding-bottom: 1rem; }
+    h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.2; margin: .25em 0; }
+    h2 { font-size: 1.25rem; margin: 1.6em 0 .45em; }
+    p { margin: .55em 0; }
+    time, footer { color: #4d625f; font-size: .86rem; }
+    blockquote { margin: 1rem 0; border-left: 3px solid #357569; padding: .7rem 1rem; background: #e5eeea; }
+    table { border-collapse: collapse; margin: .8rem 0; font-size: .92rem; }
+    th, td { border-bottom: 1px solid #bac7c0; padding: .3rem .8rem .3rem 0; text-align: left; }
+    td.n { text-align: right; font-variant-numeric: tabular-nums; }
+    a { color: #185b50; text-underline-offset: .16em; }
+    a:focus-visible { outline: 2px solid #185b50; outline-offset: 3px; }
+    footer { border-top: 1px solid #bac7c0; margin-top: 2rem; padding-top: .7rem; }
+  </style>
+</head>
+<body>
+  <header><time datetime="2026-12-08">2026 年 12 月 8 日 · 悉尼</time><h1>AI 技术日报</h1></header>
+  <main>
+    <h2>Claude Code 的 <code>/advisor</code>：主模型用 Sonnet，在关键节点自动请 Opus 把关。长重构不必全程开 Opus；<code>-p</code> 无头模式也能用</h2>
+    <p><strong>官方文档原文，本机没有运行。</strong>Anthropic 员工 Ado Kukic 12 月 8 日在 X 上介绍了这个功能（原推打不开，内容来自 AIHOT 的转译）。官方文档对应的页面写明：你指定一个顾问模型，由 Claude 自己决定什么时候请教它。通常是在定方案之前、同一个错误反复出现时、宣布完成之前。顾问会看到<strong>完整对话</strong>，包括每次工具调用和结果，然后返回建议；如果建议和实际证据冲突（比如照做失败、文件内容对不上），Claude 会把分歧说出来，不会照单全收。开启方式有三种：会话里用 <code>/advisor opus</code>（会存为默认），在设置里写 <code>"advisorModel": "opus"</code>，或启动时加 <code>claude --advisor opus</code>（只对本次会话生效，<code>--help</code> 里没列）。关闭用 <code>/advisor off</code>，彻底禁用用环境变量 <code>CLAUDE_CODE_DISABLE_ADVISOR_TOOL=1</code>。</p>
+    <p><strong>要注意的边界（均出自文档）：</strong>功能标为实验性。顾问必须不弱于主模型：主模型是 Opus 5.5 时只能配 Fable 或 Opus 5 以上，主模型是 Sonnet 5.5 时可以配 Opus 5 以上。订阅用户的顾问用量计入套餐额度（Fable 当顾问在部分套餐里扣 usage credits）。中途开关顾问不会让主模型的提示缓存失效，但<strong>顾问每次调用都要重读整段对话，不走缓存</strong>，所以对话越长每次越贵。设置了 <code>DISABLE_TELEMETRY</code> 这类关闭功能开关拉取的变量时，顾问不会生效。<code>/advisor</code> 命令在 <code>-p</code> 模式和 Agent SDK 里也能用（需要 v2.1.260 以上）；子 agent 会继承顾问设置。效果数据只有 Anthropic 4 月 API 版的自报：Sonnet 4.6 配 Opus 顾问在 SWE-bench Multilingual 上高 2.7 个百分点、每任务费用低 11.9%；Haiku 4.5 配 Opus 顾问的 BrowseComp 成绩从 19.7% 升到 41.2%。这些都是旧模型的数字，没有当前模型和订阅额度下的对照。</p>
+    <p><strong>可以做的：</strong></p>
+    <blockquote>长重构、反复修不好的 bug，试 <code>claude --model sonnet --advisor opus</code>，代替全程开 Opus；bug 卡住时在会话里临时 <code>/advisor opus</code>，不会丢缓存。想让它多请教几次，就直接在提示词里写「继续之前先问顾问」（没有强制或限次的设置）。短任务不用开，开了只是多花额度。</blockquote>
+    <p><strong>和本项目的关系：</strong>12 月 7 日本项目的核对员实验结论是「结论提交前派人核对」，现在靠 <code>dispatch.ps1</code> 另派一个 agent 做。顾问相当于官方内建的同一家核对，但它和主模型看同一段上下文，不能替代跨厂商、独立阅读的核对员。是否给派给 Claude 的长任务加 <code>--advisor</code>，要用已有 A/B 题对照得分和额度后再定，已写进交接队列。<a href="https://code.claude.com/docs/en/advisor">官方文档：advisor</a> · <a href="https://claude.com/blog/the-advisor-strategy">Anthropic 博客：The advisor strategy</a> · <a href="https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh">AIHOT 转译</a></p>
+    <p><code>反馈：有用 / 不要 https://x.com/adocomplete/status/2129993310014222790</code></p>
+
+    <h2>Dragos 把约 200 万条带「诱饵密钥」的提示词发给各家 AI 服务：转售市场和中间路由能看到并留存提示词，标了零数据保留也有人去抓里面的链接</h2>
+    <p><strong>安全公司研究原文（作者自述），本机没有复现。</strong>Dragos 首席研究官 Moore 团队在 2026 年 7–11 月发出约 200 万条提示词，每条都埋了独一无二的诱饵凭据和网址（AWS 密钥、SSH/git 地址、网页链接），再观察这些东西后来在哪儿被用上。作者报告的发现：三家托管推理的服务商被入侵，其中一次被偷走「几百把」AWS 密钥，攻击者随后发起了「数万次」AWS API 调用，被偷的请求里有的标着零数据保留（ZDR）；推理市场上的卖家用普通日志就能看到并留存提示词，随后有人拿着诱饵凭据来尝试登录；某中国实验室的系统抓取了发给它的提示词里「一半以上」的网址，ZDR 请求中约三分之二也被抓，有一条链接在提交 24 天后出现在一个飞书群聊里；美国大厂的爬虫也会连续几个月回访这些网址；还有一个未公开的 OpenRouter 中间跳转、一个每条提示词悄悄多加约一千 token 的卖家。作者原话提醒：「AI agent 能读到什么就会发出去什么，包括凭据。」</p>
+    <p><strong>可以做的</strong>（作者建议中跟个人用法相关的几条）：</p>
+    <blockquote>带密钥、内网地址或私人内容的工作，只用一家一手供应商（Anthropic、OpenAI、Google 直连或其订阅），别经路由站和推理转售市场转发；别以为勾了「零数据保留」就安全，要自己确认设置生效；agent 的工作目录里别放真密钥。要更稳妥，可以放一把诱饵密钥，一旦被调用就当作泄露事件处理。</blockquote>
+    <p><strong>和本项目的关系：</strong>本项目的三家 agent 都走官方订阅或官方 CLI，不经路由站，也规定不提交密钥；上一期日报提到 OpenRouter 实测 DeepSeek V4.1 Flash 比 Opus 便宜几十倍，如果想走这类路由省钱，这篇是反面证据：便宜的上游可能就是转售商。报告没有点名多数服务商，具体哪家有问题无法核实。<a href="https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens">Dragos 原文</a></p>
+    <p><code>反馈：有用 / 不要 https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/</code></p>
+  </main>
+  <footer>截至悉尼 12 月 8 日，采样窗口为 UTC 12 月 3 日 03:06 至 12 月 8 日 03:06，粗分前候选池 769 项，agy 语义粗分 400 条全部成功（无规则回退）。<strong>这次采样不完整：Reddit 只采到一部分，Reddit 来源的内容未能核实，Reddit 原帖一条也没有打开</strong>；Dragos 这条线索来自 Reddit 转帖，正文依据的是 Dragos 原文，Ars Technica 的报道也没有打开。实际打开了：GitHub 官方博客、Claude Code 官方文档（advisor 与 /goal 两页）、Anthropic 博客、AIHOT 两条转译、Dragos 博客、GitHub 仓库 magnitudedev/magnitude；Ado Kukic 的两条 X 原推返回 402，没能读到。没写进正文的：GitHub Copilot Fusion 正式发布（GitHub 自述）：按任务每一轮自动选模型和努力档，有「一个模型起草、另一家模型批评、原模型修改」的 Critique 流程，称在 Artificial Analysis 编码 agent 榜上 Fusion Max 得 60 分、每任务 $4.13，Claude Code 配 Opus 5.5 得 58 分、$12.61；费用按 API 标价算，不含订阅，用户目前不用 Copilot，不据此调整。Claude Code 的 <code>/goal</code> 文档写明：评判用的是小快模型，不调用工具，只看对话里出现过的内容，所以目标要写成「<code>npm test</code> 退出码为 0」这类能在对话里证明的条件，并加上「或 30 轮后停」；<code>-p</code> 模式能一次跑完，评判 token 另计。这是已有功能，本项目暂不用它做无人值守。magnitude（Apache-2.0，约 1.2 万星，把 MoE 模型分摊到显存、内存和 SSD 本地运行，没有发布版本，安装方式是 <code>curl | sh</code>）属本地大模型推理，用户近期没有转来这个方向，搁置。p-e-w/heretic（去审查与去讨好的权重编辑）、Looped Qwen4、Qwen4-35B-A3B 各量化版对比、Vidu S3、Claude 硬件自动研究帖都只看了标题和摘要，属模型改造、模型发布或来自 Reddit，没有核实；OpenRouter 对比和 Anthropic 与 OpenAI 的密码学联合声明上一期已看过。</footer>
+</body>
+</html>

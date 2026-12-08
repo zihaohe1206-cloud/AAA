@@ -1,0 +1,431 @@
+{
+  "source": "skills.sh Trending",
+  "since": "2026-12-03T03:06:33.8729820+00:00",
+  "until": "2026-12-08T03:06:33.8729820+00:00",
+  "fetchedUtc": "2026-12-08T03:13:52.8536450+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "ai-video-generation (beltsh/superpowers) [28804 installs 24h, +19 more]",
+      "Url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+      "Project": "https://github.com/beltsh/superpowers"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "design-mobile-apps (designed-by-ai/skills) [22759 installs 24h]",
+      "Url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+      "Project": "https://github.com/designed-by-ai/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "agent-browser (vercel-labs/agent-browser) [21719 installs 24h]",
+      "Url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+      "Project": "https://github.com/vercel-labs/agent-browser"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "find-skills (vercel-labs/skills) [15453 installs 24h]",
+      "Url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+      "Project": "https://github.com/vercel-labs/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "website-builder (flowkit-labs/skills) [15310 installs 24h, +1 more]",
+      "Url": "https://www.skills.sh/flowkit-labs/skills/website-builder",
+      "Project": "https://github.com/flowkit-labs/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "image-to-video (gencraft-labs/skills) [15108 installs 24h, +4 more]",
+      "Url": "https://www.skills.sh/gencraft-labs/skills/image-to-video",
+      "Project": "https://github.com/gencraft-labs/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "hyperframes (heygen-com/hyperframes) [12610 installs 24h, +8 more]",
+      "Url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
+      "Project": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "remotion-best-practices (remotion-dev/skills) [9013 installs 24h, +13 more]",
+      "Url": "https://www.skills.sh/remotion-dev/skills/remotion-best-practices",
+      "Project": "https://github.com/remotion-dev/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "ai-avatar-video (qu-skills/superpowers) [8745 installs 24h, +19 more]",
+      "Url": "https://www.skills.sh/qu-skills/superpowers/ai-avatar-video",
+      "Project": "https://github.com/qu-skills/superpowers"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "grilling (mattpocock/skills) [6548 installs 24h, +39 more]",
+      "Url": "https://www.skills.sh/mattpocock/skills/grilling",
+      "Project": "https://github.com/mattpocock/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "ai-video-generation (101-skills/superpowers) [4711 installs 24h, +9 more]",
+      "Url": "https://www.skills.sh/101-skills/superpowers/ai-video-generation",
+      "Project": "https://github.com/101-skills/superpowers"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "microsoft-foundry (microsoft/azure-skills) [4698 installs 24h, +27 more]",
+      "Url": "https://www.skills.sh/microsoft/azure-skills/microsoft-foundry",
+      "Project": "https://github.com/microsoft/azure-skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "frontend-design (anthropics/skills) [4660 installs 24h, +8 more]",
+      "Url": "https://www.skills.sh/anthropics/skills/frontend-design",
+      "Project": "https://github.com/anthropics/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "design-taste-frontend (leonxlnx/taste-skill) [4317 installs 24h]",
+      "Url": "https://www.skills.sh/leonxlnx/taste-skill/design-taste-frontend",
+      "Project": "https://github.com/leonxlnx/taste-skill"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "anti-prose-slop (proseify.xyz) [4156 installs 24h]",
+      "Url": "https://www.skills.sh/proseify.xyz/anti-prose-slop",
+      "Project": null
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "web-design-guidelines (vercel-labs/agent-skills) [4130 installs 24h, +8 more]",
+      "Url": "https://www.skills.sh/vercel-labs/agent-skills/web-design-guidelines",
+      "Project": "https://github.com/vercel-labs/agent-skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "outclass-design (outclass.design) [3910 installs 24h]",
+      "Url": "https://www.skills.sh/outclass.design/outclass-design",
+      "Project": null
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "thinkui (thinkui.xyz) [3897 installs 24h]",
+      "Url": "https://www.skills.sh/thinkui.xyz/thinkui",
+      "Project": null
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "lark-shared (open.feishu.cn) [3464 installs 24h, +27 more]",
+      "Url": "https://www.skills.sh/open.feishu.cn/lark-shared",
+      "Project": null
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "ai-video-generation (whytryharder/superpowers) [3304 installs 24h, +4 more]",
+      "Url": "https://www.skills.sh/whytryharder/superpowers/ai-video-generation",
+      "Project": "https://github.com/whytryharder/superpowers"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "impeccable (pbakaus/impeccable) [3184 installs 24h]",
+      "Url": "https://www.skills.sh/pbakaus/impeccable/impeccable",
+      "Project": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "emil-design-eng (emilkowalski/skills) [3153 installs 24h, +20 more]",
+      "Url": "https://www.skills.sh/emilkowalski/skills/emil-design-eng",
+      "Project": "https://github.com/emilkowalski/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "ai-video-generation (bankai-skills/superpowers) [2950 installs 24h, +4 more]",
+      "Url": "https://www.skills.sh/bankai-skills/superpowers/ai-video-generation",
+      "Project": "https://github.com/bankai-skills/superpowers"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "ai-video-generation (skills-shell/superpowers) [2577 installs 24h, +3 more]",
+      "Url": "https://www.skills.sh/skills-shell/superpowers/ai-video-generation",
+      "Project": "https://github.com/skills-shell/superpowers"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "google-agents-cli-deploy (google/agents-cli) [2531 installs 24h, +6 more]",
+      "Url": "https://www.skills.sh/google/agents-cli/google-agents-cli-deploy",
+      "Project": "https://github.com/google/agents-cli"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "ui-ux-pro-max (nextlevelbuilder/ui-ux-pro-max-skill) [2356 installs 24h, +6 more]",
+      "Url": "https://www.skills.sh/nextlevelbuilder/ui-ux-pro-max-skill/ui-ux-pro-max",
+      "Project": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "ai-video-generation (its-a-skill-issue/superpowers) [2267 installs 24h, +3 more]",
+      "Url": "https://www.skills.sh/its-a-skill-issue/superpowers/ai-video-generation",
+      "Project": "https://github.com/its-a-skill-issue/superpowers"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "hallmark (nutlope/hallmark) [1997 installs 24h]",
+      "Url": "https://www.skills.sh/nutlope/hallmark/hallmark",
+      "Project": "https://github.com/nutlope/hallmark"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "archify (archify.si) [1799 installs 24h, +1 more]",
+      "Url": "https://www.skills.sh/archify.si/archify",
+      "Project": null
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "higgsfield-generate (higgsfield-ai/skills) [1754 installs 24h, +8 more]",
+      "Url": "https://www.skills.sh/higgsfield-ai/skills/higgsfield-generate",
+      "Project": "https://github.com/higgsfield-ai/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "shadcn (shadcn-ui/ui) [1681 installs 24h]",
+      "Url": "https://www.skills.sh/shadcn-ui/ui/shadcn",
+      "Project": "https://github.com/shadcn-ui/ui"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "caveman (juliusbrussee/caveman) [1642 installs 24h, +21 more]",
+      "Url": "https://www.skills.sh/juliusbrussee/caveman/caveman",
+      "Project": "https://github.com/juliusbrussee/caveman"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "prisma-client-api (prisma/skills) [1634 installs 24h, +10 more]",
+      "Url": "https://www.skills.sh/prisma/skills/prisma-client-api",
+      "Project": "https://github.com/prisma/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "ci-cd-security (superagent-ai/skills) [1596 installs 24h, +1 more]",
+      "Url": "https://www.skills.sh/superagent-ai/skills/ci-cd-security",
+      "Project": "https://github.com/superagent-ai/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "ponytail (dietrichgebert/ponytail) [1549 installs 24h, +5 more]",
+      "Url": "https://www.skills.sh/dietrichgebert/ponytail/ponytail",
+      "Project": "https://github.com/dietrichgebert/ponytail"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "security-audit (cloudflare/security-audit-skill) [1527 installs 24h]",
+      "Url": "https://www.skills.sh/cloudflare/security-audit-skill/security-audit",
+      "Project": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "systematic-debugging (obra/superpowers) [1448 installs 24h, +14 more]",
+      "Url": "https://www.skills.sh/obra/superpowers/systematic-debugging",
+      "Project": "https://github.com/obra/superpowers"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "supabase-postgres-best-practices (supabase/agent-skills) [1404 installs 24h, +1 more]",
+      "Url": "https://www.skills.sh/supabase/agent-skills/supabase-postgres-best-practices",
+      "Project": "https://github.com/supabase/agent-skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "modern-web-guidance (googlechrome/modern-web-guidance) [1338 installs 24h]",
+      "Url": "https://www.skills.sh/googlechrome/modern-web-guidance/modern-web-guidance",
+      "Project": "https://github.com/googlechrome/modern-web-guidance"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "seo (iannuttall/seo) [1322 installs 24h]",
+      "Url": "https://www.skills.sh/iannuttall/seo/seo",
+      "Project": "https://github.com/iannuttall/seo"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "wind-mcp-skill (wind-alice/alicemarket) [1296 installs 24h]",
+      "Url": "https://www.skills.sh/wind-alice/alicemarket/wind-mcp-skill",
+      "Project": "https://github.com/wind-alice/alicemarket"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "server-side-conversion-tracking (autonnel/autonnel-skills) [1255 installs 24h, +5 more]",
+      "Url": "https://www.skills.sh/autonnel/autonnel-skills/server-side-conversion-tracking",
+      "Project": "https://github.com/autonnel/autonnel-skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "anti-detect-browser (antibrow/anti-detect-browser-skills) [1244 installs 24h, +2 more]",
+      "Url": "https://www.skills.sh/antibrow/anti-detect-browser-skills/anti-detect-browser",
+      "Project": "https://github.com/antibrow/anti-detect-browser-skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "copywriting (coreyhaines31/marketingskills) [1222 installs 24h, +52 more]",
+      "Url": "https://www.skills.sh/coreyhaines31/marketingskills/copywriting",
+      "Project": "https://github.com/coreyhaines31/marketingskills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "playwright-stealth-verify (liarjsdev/liarjs-skills) [1147 installs 24h, +3 more]",
+      "Url": "https://www.skills.sh/liarjsdev/liarjs-skills/playwright-stealth-verify",
+      "Project": "https://github.com/liarjsdev/liarjs-skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "workers-best-practices (cloudflare/skills) [1031 installs 24h, +23 more]",
+      "Url": "https://www.skills.sh/cloudflare/skills/workers-best-practices",
+      "Project": "https://github.com/cloudflare/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "solana-dev (solana-foundation/solana-dev-skill) [961 installs 24h]",
+      "Url": "https://www.skills.sh/solana-foundation/solana-dev-skill/solana-dev",
+      "Project": "https://github.com/solana-foundation/solana-dev-skill"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "gsap-core (greensock/gsap-skills) [949 installs 24h, +7 more]",
+      "Url": "https://www.skills.sh/greensock/gsap-skills/gsap-core",
+      "Project": "https://github.com/greensock/gsap-skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "neon-postgres (neondatabase/agent-skills) [946 installs 24h, +6 more]",
+      "Url": "https://www.skills.sh/neondatabase/agent-skills/neon-postgres",
+      "Project": "https://github.com/neondatabase/agent-skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "bmad (bmad-code-org/bmad-method) [916 installs 24h, +28 more]",
+      "Url": "https://www.skills.sh/bmad-code-org/bmad-method/bmad",
+      "Project": "https://github.com/bmad-code-org/bmad-method"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "diagram-design (cathrynlavery/diagram-design) [904 installs 24h]",
+      "Url": "https://www.skills.sh/cathrynlavery/diagram-design/diagram-design",
+      "Project": "https://github.com/cathrynlavery/diagram-design"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "sentry-cli (sentry/dev) [895 installs 24h]",
+      "Url": "https://www.skills.sh/sentry/dev/sentry-cli",
+      "Project": "https://github.com/sentry/dev"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "threejs-animation (cloudai-x/threejs-skills) [853 installs 24h, +12 more]",
+      "Url": "https://www.skills.sh/cloudai-x/threejs-skills/threejs-animation",
+      "Project": "https://github.com/cloudai-x/threejs-skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "lark-shared (larksuite/cli) [838 installs 24h, +24 more]",
+      "Url": "https://www.skills.sh/larksuite/cli/lark-shared",
+      "Project": "https://github.com/larksuite/cli"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "mastra (mastra-ai/skills) [818 installs 24h]",
+      "Url": "https://www.skills.sh/mastra-ai/skills/mastra",
+      "Project": "https://github.com/mastra-ai/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "design-doc-mermaid (spillwavesolutions/design-doc-mermaid) [784 installs 24h]",
+      "Url": "https://www.skills.sh/spillwavesolutions/design-doc-mermaid/design-doc-mermaid",
+      "Project": "https://github.com/spillwavesolutions/design-doc-mermaid"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "fastify-best-practices (mcollina/skills) [776 installs 24h]",
+      "Url": "https://www.skills.sh/mcollina/skills/fastify-best-practices",
+      "Project": "https://github.com/mcollina/skills"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "nx-workspace (nrwl/nx-ai-agents-config) [762 installs 24h]",
+      "Url": "https://www.skills.sh/nrwl/nx-ai-agents-config/nx-workspace",
+      "Project": "https://github.com/nrwl/nx-ai-agents-config"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "last30days (mvanhorn/last30days-skill) [740 installs 24h]",
+      "Url": "https://www.skills.sh/mvanhorn/last30days-skill/last30days",
+      "Project": "https://github.com/mvanhorn/last30days-skill"
+    },
+    {
+      "Source": "skills.sh Trending",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "extract-taste (ibelick/skills) [659 installs 24h]",
+      "Url": "https://www.skills.sh/ibelick/skills/extract-taste",
+      "Project": "https://github.com/ibelick/skills"
+    }
+  ]
+}

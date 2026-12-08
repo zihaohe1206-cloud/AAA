@@ -1,0 +1,186 @@
+{
+  "source": "Trendshift",
+  "since": "2026-12-03T03:06:33.8729820+00:00",
+  "until": "2026-12-08T03:06:33.8729820+00:00",
+  "fetchedUtc": "2026-12-08T03:13:53.8404310+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "MiniMax-AI/MFlashKV [Trendshift #1]",
+      "Url": "https://trendshift.io/repositories/400003",
+      "Project": "https://github.com/MiniMax-AI/MFlashKV"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "JenkinWoo/sheeridVerify [Trendshift #2]",
+      "Url": "https://trendshift.io/repositories/341379",
+      "Project": "https://github.com/JenkinWoo/sheeridVerify"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "monid-ai/monid: Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8 [Trendshift #3]",
+      "Url": "https://trendshift.io/repositories/241546",
+      "Project": "https://github.com/monid-ai/monid"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "shengshu-ai/Vidu-S3: The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming. [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/400709",
+      "Project": "https://github.com/shengshu-ai/Vidu-S3"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "magnitudedev/magnitude: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. [Trendshift #5]",
+      "Url": "https://trendshift.io/repositories/79752",
+      "Project": "https://github.com/magnitudedev/magnitude"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "freedns-my/freedns: Free second-level domain registry - plain PHP 8.2 + MySQL [Trendshift #6]",
+      "Url": "https://trendshift.io/repositories/400740",
+      "Project": "https://github.com/freedns-my/freedns"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "twobirdsfly/Hentai-Park: 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls [Trendshift #7]",
+      "Url": "https://trendshift.io/repositories/358739",
+      "Project": "https://github.com/twobirdsfly/Hentai-Park"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "HKUDS/Game-Anything: Game-Anything: Play Games. Learn Anything [Trendshift #8]",
+      "Url": "https://trendshift.io/repositories/399204",
+      "Project": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "lukasz-madon/awesome-remote-job: A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python [Trendshift #9]",
+      "Url": "https://trendshift.io/repositories/11914",
+      "Project": "https://github.com/lukasz-madon/awesome-remote-job"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "Dpro-at/Girru: Open-source AI desktop assistant — run local or remote LLMs with privacy-first design and zero setup required. [Trendshift #10]",
+      "Url": "https://trendshift.io/repositories/314367",
+      "Project": "https://github.com/Dpro-at/Girru"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "liebridunin1973/meshmuse: AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect. [Trendshift #11]",
+      "Url": "https://trendshift.io/repositories/400980",
+      "Project": "https://github.com/liebridunin1973/meshmuse"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "MackHines/discord-utility: Discord — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v1.8.6). [Trendshift #12]",
+      "Url": "https://trendshift.io/repositories/387880",
+      "Project": "https://github.com/MackHines/discord-utility"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "covebitset/realistic-street-soccer-script: Realistic Street Soccer — Luau script hub, auto-farm configuration, ESP visual module, and teleport profiles for Windows 10/11 (v3.0.8). [Trendshift #13]",
+      "Url": "https://trendshift.io/repositories/388995",
+      "Project": "https://github.com/covebitset/realistic-street-soccer-script"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "nestor2260/winutil-windows-11-optimizer-pro: WinUtil Windows 11 Optimizer — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v3.6.6). [Trendshift #14]",
+      "Url": "https://trendshift.io/repositories/389882",
+      "Project": "https://github.com/nestor2260/winutil-windows-11-optimizer-pro"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "flectar/mail: Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle. [Trendshift #15]",
+      "Url": "https://trendshift.io/repositories/218031",
+      "Project": "https://github.com/flectar/mail"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "zacherysimpson605/zelda-64-recompiled-pc: Zelda 64 Recompiled — Standalone 64-bit Windows trainer, memory hotkey manager, and save editor utility for Steam & Epic (v1.4.5). [Trendshift #16]",
+      "Url": "https://trendshift.io/repositories/389120",
+      "Project": "https://github.com/zacherysimpson605/zelda-64-recompiled-pc"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "miuuyy/Octopus-SI-OS: A self-evolving agentic OS. A new architecture for agent execution, built on operating-system principles, with the harness as a path toward superintelligence. [Trendshift #17]",
+      "Url": "https://trendshift.io/repositories/295032",
+      "Project": "https://github.com/miuuyy/Octopus-SI-OS"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "larpcity/larp: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets. [Trendshift #18]",
+      "Url": "https://trendshift.io/repositories/398496",
+      "Project": "https://github.com/larpcity/larp"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "RinDig/icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one [Trendshift #19]",
+      "Url": "https://trendshift.io/repositories/87490",
+      "Project": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "microsoft/FreeHand [Trendshift #20]",
+      "Url": "https://trendshift.io/repositories/392718",
+      "Project": "https://github.com/microsoft/FreeHand"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "tt-a1i/archify: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. [Trendshift #21]",
+      "Url": "https://trendshift.io/repositories/31352",
+      "Project": "https://github.com/tt-a1i/archify"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "deemo0666/pallas-agent: A personal AI agent with phone calls, app control, and on-device Linux. Hand off tasks across iPhone, iPad, and Mac. [Trendshift #22]",
+      "Url": "https://trendshift.io/repositories/393740",
+      "Project": "https://github.com/deemo0666/pallas-agent"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "Niko1221/Strata: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. [Trendshift #23]",
+      "Url": "https://trendshift.io/repositories/259708",
+      "Project": "https://github.com/Niko1221/Strata"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "aporiafox/AI-Xue: 《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0） [Trendshift #24]",
+      "Url": "https://trendshift.io/repositories/400636",
+      "Project": "https://github.com/aporiafox/AI-Xue"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-08T03:06:33Z",
+      "Title": "stablyai/orca: Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime. [Trendshift #25]",
+      "Url": "https://trendshift.io/repositories/26256",
+      "Project": "https://github.com/stablyai/orca"
+    }
+  ]
+}

@@ -1,0 +1,375 @@
+{
+  "source": "V2EX",
+  "since": "2026-12-03T03:06:33.8729820+00:00",
+  "until": "2026-12-08T03:06:33.8729820+00:00",
+  "fetchedUtc": "2026-12-08T03:07:06.4109910+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T03:04:31Z",
+      "Title": "ccmax 0.6, gemini ultra 0.5, 自营号池, 0 注入非反代, 满智力, 人越多价格越便宜",
+      "Url": "https://www.v2ex.com/t/1262992",
+      "Project": null,
+      "Snippet": "自建了一个中转站, 都是自己养的号池, claude 都是 max, gemini 也都是 ultra 每个账号都内置有 5 元的体验金, 有兴趣的兄弟可以来体验一下, 支持国内直连 自带 harness, 目前是只支持 MyHarness 官网: https://www.myharnessai.com/ 可惜目前是只支持 windows, 如果反响不错的话, 后续也会推出 ios 以及 linux 感兴趣的用 ios 和 linux 的兄弟也可以先入群观望一下, 多多交流, 互利共赢 目前的价格是 claude 0.6x, gemini 0.5x, gpt 0.09x 然后人多起来的话, 后..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T03:02:48Z",
+      "Title": "非得 cli? 是 SaaS 版不香吗？还是只会跟桌面端去对比？",
+      "Url": "https://www.v2ex.com/t/1262991",
+      "Project": null,
+      "Snippet": "用 Agent 也不短时间了，从最早补全版 copilot 到 cline roocode 只留，再到 claude code、Codex，以及后来的 Codex 桌面版、pi 之类。最终停留在了 pi-web、dsh，以及最近用上的 Gemini 网页版上。 是的，最终停留的三个，都是网页版，都做了网络打通，都是任意设备可随时访问。特别是 [Gemini](https://gemini.google.com/app), 那是真的香，智力、速度都在线，特别是额度很高，中等强度用，那是根本用不完。 别陷入舒适区出不来了，cli 只是 claude code 在 Agent 早期为了试错、快速迭代..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T03:01:13Z",
+      "Title": "Vibe Coding 了一个 Lucky Cli，方便 Agent 管理 Lucky DDNS 配置",
+      "Url": "https://www.v2ex.com/t/1262990",
+      "Project": null,
+      "Snippet": "欢迎随意使用 fork/pr 魔改 * Repo：https://github.com/lrvy/lucky-cli"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:58:31Z",
+      "Title": "已经粉转黑向日葵了，隔三差五连接中断，莫名奇妙连不上",
+      "Url": "https://www.v2ex.com/t/1262989",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:57:34Z",
+      "Title": "给 AI 助手做了个 MCP：描述你的产品，它从 46 位独立开发者的 468 个生意里找最像的，看它们怎么获客、怎么定价",
+      "Url": "https://www.v2ex.com/t/1262988",
+      "Project": null,
+      "Snippet": "11 月底在这里发过 BizGut（研究独立开发者产品线的站，每个收入数字都标来源、日期和证据等级），谢谢当时的意见。这 10 天加到了 46 位创始人、468 个生意、3,089 个来源，也做了一个我自己更常用的东西：MCP 服务器。 接法，Claude Code 里一行： claude mcp add --transport http bizgut https://bizgut.com/mcp Codex、Cursor、ChatGPT 的接法：https://bizgut.com/zh-hans/agents/?utm_source=v2ex 不用注册、不用密钥，AI 助手就能读所有创始人..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:56:57Z",
+      "Title": "写了个把 Gemini 接进 Claude Code 的本地 MCP：多会话隔离、跨天续聊、发前预览",
+      "Url": "https://www.v2ex.com/t/1262987",
+      "Project": null,
+      "Snippet": "GitHub 地址：https://github.com/ummmme/acp-session-bridge （当前已发布 v0.5.0） 自从最近咕噜噜又站起来了之后， 日常用 GPT 写方案、审代码或改文档时，我习惯拉 Gemini 进行 review。最开始都是开两个窗口来回复制粘贴，上下文很碎；后来试过随手写一次性转发脚本或简单 MCP，又遇到几个绕不开的痛点： - 没法稳定续聊：隔天 `claude --resume` 回来，对应的 Gemini 讨论找不回来了，或者不同项目之间串会话； - 模型和思考档位悄悄漂移：恢复会话时下游默认切回了轻量模型，追问发出去才发现； - 不知道 C..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:56:20Z",
+      "Title": "今天的 Codex 不是在思考中，就是正在思考....",
+      "Url": "https://www.v2ex.com/t/1262986",
+      "Project": null,
+      "Snippet": "财报出来了？ gpt 这个公司要倒闭了？ plus 已经不当人了？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:52:38Z",
+      "Title": "腾讯云 CVM 的产品经理是不是数学不及格？",
+      "Url": "https://www.v2ex.com/t/1262985",
+      "Project": null,
+      "Snippet": "我在腾讯云有一台 CVM 服务器是按包年包月续费的，11 月 13 日到期后没有续费（自动停服了），11 月 30 日续费了一个月，那么我下一次续费的日期应该是 12 月 30 日，但是腾讯云后台显示的下次续费时间（停服时间）是 12 月 13 日，于是我联系了在线客服，客服告诉我应该 12 月 13 日续费。 那么我就有疑问了，把这个计算方式换成实体行业看一下，比如：我定了一个月酒店的房间从 10 月 13 日到 11 月 13 日，到期后我不住了，11 月 30 日我返回酒店再订一个月，腾讯云的 CVM 产品经理告诉我：我只能住到 12 月 13 日，但是收我一个月的费"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:50:38Z",
+      "Title": "做了个 mac 桌宠，欢迎大家试玩",
+      "Url": "https://www.v2ex.com/t/1262984",
+      "Project": null,
+      "Snippet": "[![moo-cover-3x4-xiaohongshu.png](https://i.postimg.cc/mkMLXGGt/moo-cover-3x4-xiaohongshu.png)](https://postimg.cc/K3Ghjwj2) 下载地址： 下载链接：https://wwbuq.lanzoum.com/b01jtlpt8j 提取码：1il7 首次打开如果提示「无法验证开发者」（个人内测版还没办苹果公证），把应用拖进「应用程序」后，去「系统设置 > 隐私与安全性」拉到底部点一下「仍要打开」就能正常用了，压缩包里也有使用说明。 后续更新和反馈可以进交流群：748933658，玩..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:47:39Z",
+      "Title": "这款机子你们在国内见过吗？",
+      "Url": "https://www.v2ex.com/t/1262983",
+      "Project": null,
+      "Snippet": "终于搞到了一台功能正常，配件齐全的。Macintosh Classic II 前几天又去博物錧看了一圈，比例太完美了，想与她睡觉。 回来睡不着，正好有个机会。弄到家了。是一个樱花 MM 的，买来后没怎么用，就封存至今，能看出极爱惜，一点痕迹都没有，三十多年过去了，依然完美。打算过几天带回国， https://i.imgur.com/9JmYu5i.jpeg ## 问一下 有没有人在国内见过，什么场景下见过？ 1991 版（那时国内还没有办事处，但据说有人用） 对这个机型有什么印象吗？ 它可以运行 System 7 和 Mac OS 7.6.1 可以在这里体验 https://8pc.net/#..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:45:00Z",
+      "Title": "GPT 在审美上真的是一言难尽，最近结婚让 GPT 做一些视频剪辑和图册，难看的要死",
+      "Url": "https://www.v2ex.com/t/1262982",
+      "Project": null,
+      "Snippet": "Gemini 最近完全打破我以前的刻板印象，用 antigravity 剪辑视频比 GPT sol 强不少，最强感觉还是 Claude，但是 antigravity 里 Opus 额度太少，一个视频没剪完就没额度了，太痛苦。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:35:33Z",
+      "Title": "坦诚说：哪些情况别用 Claude 中转，送 10 美元",
+      "Url": "https://www.v2ex.com/t/1262981",
+      "Project": null,
+      "Snippet": "直接说结论：aicoding.inc 不是所有人和所有场景都该用。 一个月就几十次请求的量，注册加群这套流程对你是负担，用官方订阅省事；公司有硬性合规要求、必须走官方采购链路，那更轮不到中转来顶。 适合的是另一拨人：每天拿 Claude Code、Cursor、Cline 真干活，网络一抖上下文全丢，时间比 token 贵。国内直连，改个 Base URL 接上就行，消耗按官方 1.9 折、2.9 折、4.9 折三档扣，支付宝微信都能充，后台每笔都对得上。 不确定自己算哪拨？进群 @ 我，先给 10 美元额度，拿你手上的活跑，别拿 demo 测。 https://aicoding.inc ![..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:34:59Z",
+      "Title": "高价收 Claude、GPT、Gemini、AWS、Azure 官方 API Key",
+      "Url": "https://www.v2ex.com/t/1262980",
+      "Project": null,
+      "Snippet": "长期收 OpenAI、Claude、Gemini 等平台的 API Key 和额度，按实际用量结算。有稳定货源请私聊我，附平台、模型和可供额度。 Looking for long-term suppliers of API keys and credits for OpenAI, Claude, Gemini, and other platforms. We pay based on actual usage. DM me with your platform, models, and available quota. TG：[@menglliyu](https://t.me/menglliy..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:33:20Z",
+      "Title": "[国内专线] 机场代理，券后¥3/月",
+      "Url": "https://www.v2ex.com/t/1262979",
+      "Project": null,
+      "Snippet": "注册免费试用 5 天，用券低至 3 元/月 真国内线路专线，真国内线路家宽 套餐不分线路等级： 最低套餐也能使用专线，低倍率适合大流量，高倍率适合低延迟、家宽及 AI 场景。 优惠时间： 2026.12.01 — 12.15 周期套餐 7.8 折：eZSdifeE 不限时套餐 8 折：disNPfez 跳板：https://m.vxcloud.cfd/coupon.html"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:32:59Z",
+      "Title": "自己创建了一个中转, claude 0.6x, gemini 0.5x, gpt 0.09x, 内置 5 元体验金, 想要向大家推荐一下",
+      "Url": "https://www.v2ex.com/t/1262978",
+      "Project": null,
+      "Snippet": "自建了一个中转站, 都是自己养的号池, claude 都是 max, gemini 也都是 ultra 每个账号都内置有 5 元的体验金, 有兴趣的兄弟可以来体验一下, 支持国内直连 官网: https://www.myharnessai.com/ qq 群聊: 1136907999 可惜目前是只支持 windows, 如果反响不错的话, 后续也会推出 ios 以及 linux 感兴趣的用 ios 和 linux 的兄弟也可以先入群观望一下, 多多交流, 互利共赢 目前的价格是 claude 0.6x, gemini 0.5x, gpt 0.09x 然后人多起来的话, 后续也也会继续降价 目前..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:29:18Z",
+      "Title": "[开源] Rofactory：把 Roblox Wiki 站从数据抓取到部署串成一条流水线",
+      "Url": "https://www.v2ex.com/t/1262977",
+      "Project": null,
+      "Snippet": "本人的小小 side project，现在开源：https://github.com/invzhi/rofactory 从抓取 Roblox 游戏数据，到一键 AI 上 wiki 站都囊括了。 一键上站做了些什么呢？ 1. 购买域名 2. 创建 GitHub 项目 3. codex 建站，push 4. 部署 Cloudflare Worker 5. 接入 Google Analytics 以上步骤全部自动化了。 就是提交 GSC 还没有自动化，理论上也是可以做的。 怎么赚钱：接 Adsterra 赚广告费。 赚得不多哈哈，就是有点费存储。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:25:05Z",
+      "Title": "今天 antigravity 的 neon carbon 怎么消耗这么快？",
+      "Url": "https://www.v2ex.com/t/1262974",
+      "Project": null,
+      "Snippet": "感觉偷偷降低额度了，pro5 小时 之前可以用很久，今天几个问题就没了"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:24:07Z",
+      "Title": "从一坨屎，到一个小程序。",
+      "Url": "https://www.v2ex.com/t/1262973",
+      "Project": null,
+      "Snippet": "从一坨屎，到一个小程序。 北极星打卡，最早是用来记我孩子拉屎的。 孩子拉屎不规律，有时候两天一坨，有时候三天一坨。家里三个大人，记性都不太好。孩子几天没拉，大家就开始焦虑，偏偏又记不清上次是什么时候。 那就做个小程序，拉了记一下。名字都想好了，叫「拉了吗」。 后来我健身，也想顺手记一记；车子加油，也想着记一下。想记的东西越来越多，「拉了吗」这个名字就有点兜不住了。 干脆认真做一做，做成一个大家都能用的打卡小程序。 于是，就有了现在的「北极星打卡」。 起点是一坨屎，后来装进了不少生活。 官网：https://daka.bbing.xyz/"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:21:06Z",
+      "Title": "为什么国外模型比国产模型便宜好用啊",
+      "Url": "https://www.v2ex.com/t/1262972",
+      "Project": null,
+      "Snippet": "为什么国产模型又笨还卖的贵，真就只靠墙？ 点名批评火山，包月的量 和别人按量付费差不多，缓存输入按照未缓存输入收取费用。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:17:42Z",
+      "Title": "[新用户福利] Proxy001 注册送 500M，6 个 1G CDK 限量领",
+      "Url": "https://www.v2ex.com/t/1262971",
+      "Project": null,
+      "Snippet": "🎁 Proxy001 新用户体验福利：注册送 500M，1G CDK 限量领 做跨境电商、数据采集、社媒矩阵、广告验证或海外业务测试，稳定的代理 IP 是第一步。Proxy001 本次为新用户准备了免费体验额度，先测试、再决定，不用一上来就盲目付费。 ✅ 本次福利 1. 新用户注册即送 500M 流量，可先免费试用； 2. 额外放出 6 个 1G 流量 CDK，先到先得，兑完即止； ✨ 为什么适合先试？ - 100M+ IP 资源，覆盖 200+ 国家和地区； - 支持住宅、静态、动态等代理类型，适配采集、运营、验证等场景； - 官网标注 99.8% 在线率，平均响应速度低于 0.3s； -..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:15:49Z",
+      "Title": "Gemini 4 Neon 最近很慢，小任务思考很久,首次吐字要很长时间。",
+      "Url": "https://www.v2ex.com/t/1262970",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:13:42Z",
+      "Title": "V 站可以改 ID 吗？有懂的老哥吗",
+      "Url": "https://www.v2ex.com/t/1262969",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:13:04Z",
+      "Title": "现在出海 saas 太卷，我准备做小众细分领域了",
+      "Url": "https://www.v2ex.com/t/1262968",
+      "Project": null,
+      "Snippet": "https://guitarcanvas.net/ 自己是 guitar 爱好者，有没有人愿意付费还不知道，搞着玩吧，不要指望太多。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:11:27Z",
+      "Title": "今天遇到一个用户使用 GPT Agent + 虚拟卡 来进行下单购买，这种是否会成为常态，对于网站设计是不是该迎合这种变化，又该如何避免这种",
+      "Url": "https://www.v2ex.com/t/1262967",
+      "Project": null,
+      "Snippet": "- 支付网关不认虚拟卡，导致他的卡被封，之后使用的借记卡才完成购买，现在用户居然都敢把信息给 AI 了 - 现在很多是通过 url 传参，之后这种是不是都该遗弃了，对于 AI 来说破解这种太容易了（失败次数多了之后 Agent 修改了链接参数进行重试） - 这种到底该不该限制，感觉之后代码安全更重要了 - 我做了失败次数太多，提醒第二天重试，第二天 AI 又帮他重试了"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:09:53Z",
+      "Title": "LiorUI 免费、本地化、AI ui 原型、 跨平台桌面端工具，star 2k 开始开源",
+      "Url": "https://www.v2ex.com/t/1262966",
+      "Project": null,
+      "Snippet": "#### 开发的初衷：项目开发时习惯先生成 ui 再进行开发，一直使用 blot.new,每月 20 刀，今年到期了，不想续费了，试用了 google stitch、v0 等工具都不是太满意，于是开发了这款软件，目前支持 web、desktop、APP 的原型构建，目前支持 react、react native、next.js 3 种框架,跨平台桌面端不需要部署、go 开发 20M 左右。希望大家提出宝贵意见. ### 核心理念：基于代码构建一切，而不是原型图的理念开发。 ### 项目地址：https://github.com/blue-idea/liorui ### 核心功能： - **免费..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:06:28Z",
+      "Title": "为了放心下楼摸鱼，我做了一个 macOS 离席锁屏小工具 Slipout：锁屏不黑屏 + 支持展示 Claude Code / Codex / Gemini 工作进度（送 20 个激活码）",
+      "Url": "https://www.v2ex.com/t/1262965",
+      "Project": null,
+      "Snippet": "刚上班那会儿还不理解，为什么公司的老同志每天都要下楼转几圈；现在人到中年自己也成了老同志，总算理解了——坐时间长了腰疼、背疼、颈椎不舒服、还有眼酸，就想下去透透气溜达一圈放松放松。 但长时间不在工位黑着一块大屏有时候不太好，直接把系统设成不息屏吧，人不在又怕别人误碰电脑或者瞄到微信和聊天窗口；再加上现在自己天天 vibe coding 跑任务，下楼前都要布置下任务，要防止系统自动休眠。 所以干脆自己用原生 SwiftUI 把这几件小事捏在了一起，做了 **[Slipout（栖屏）](https://slipout.app/zh/?ref=v2ex)**： 最开始功能很简单：防睡眠、磨砂/透明锁..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T02:00:20Z",
+      "Title": "生物爹 该何去何从？",
+      "Url": "https://www.v2ex.com/t/1262963",
+      "Project": null,
+      "Snippet": "https://blog.est.im/2026/stderr-35 有点长，但是读过的都说写得太短 😰"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:59:22Z",
+      "Title": "Antgravity 今天 pro 砍额度了？",
+      "Url": "https://www.v2ex.com/t/1262962",
+      "Project": null,
+      "Snippet": "早上起来蹬半个小时不到，居然把 5 小时用完了，是接着之前的对话跑的，明显只有昨天的 3 分之 1 了不到啊 你们是这样吗"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:58:45Z",
+      "Title": "印象笔记还安全吗？",
+      "Url": "https://www.v2ex.com/t/1262961",
+      "Project": null,
+      "Snippet": "AI 现在这么强大，担心印象笔记的安全性，毕竟大部分私人数据都是保存在这里面的。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:55:40Z",
+      "Title": "[官方公告] 1024proxy 免费试用活动开启 🎁 CDK 体验码发放中",
+      "Url": "https://www.v2ex.com/t/1262959",
+      "Project": null,
+      "Snippet": "各位社区伙伴大家好👋 这里是 1024proxy 官方。 为方便大家提前评估服务稳定性、网络质量与适配效果，本次开放免费试用 CDK 兑换活动 🚀 ✅ 活动说明 - 兑换后即可获取体验流量，零成本测试 - 支持住宅代理，高匿、支持城市粒度选择 - 面板操作简洁，配套文档齐全，适合跨境业务、数据合规采集、多账号运营等场景测试 - 24 小时在线技术支持，遇到问题可联系官方客服 ✅ CDK 兑换码 8Y88-HT3W-TAWM QZEN-HGLX-YW8F 2EAJ-TQNC-WFT9 HWDM-S2QT-DP9E UFT7-5AV3-EXMC YZ3X-TSRX-LDKC QV6T-M7H7..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:54:35Z",
+      "Title": "你们面试有遇到这样的问题吗？",
+      "Url": "https://www.v2ex.com/t/1262956",
+      "Project": null,
+      "Snippet": "就是平时做了很多事做了不少的亮点，但是面试之后就是对自己的表现不太满意，比如对方听不懂，或者说听懂了却没有被打动，自己的心态也不是很好，所以最终往往很吃亏这样？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:53:13Z",
+      "Title": "已经亏麻，来点 v 友到群里面抱头痛哭",
+      "Url": "https://www.v2ex.com/t/1262955",
+      "Project": null,
+      "Snippet": "欢迎 v2 的老哥 https://shimo.im/docs/0l3NMaOejpcp1vAR/"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:51:52Z",
+      "Title": "antigravity 报错",
+      "Url": "https://www.v2ex.com/t/1262954",
+      "Project": null,
+      "Snippet": "Failed to start conversation This service has been disabled in this account for violation of Terms of Service. Please submit an appeal to continue using this product: https://antigravity.google.com/appeal 用 antigravity 一直报错，我也没做啥，用的就是 antigravity 的 desktop，该怎么办呢？求助"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:48:41Z",
+      "Title": "现在对 谷歌全家桶，包括 谷歌 play 等安卓原生支持最好的手机是啥",
+      "Url": "https://www.v2ex.com/t/1262953",
+      "Project": null,
+      "Snippet": "想买一台用用，但是希望对谷歌原生支持要好"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:47:30Z",
+      "Title": "极搜 jisou 关停后，有哪些替代？15 个 Telegram 搜索机器人｜手动整理",
+      "Url": "https://www.v2ex.com/t/1262952",
+      "Project": null,
+      "Snippet": "看到有帖子提到了 3-4 个，整理了一下目前最全的。 使用方法：点击下方链接 → 点「开始 / Start」→ 发送关键词。 可以用同一个关键词换个多个机器人。 ▍月活 100 万以上 01 快搜（约 465 万月活用户） 👉 https://t.me/kuai?start=a_3447IN0 02 神马搜索（约 240 万月活用户） 👉 https://t.me/smss?start=spread_6779280813 03 SOSO 搜搜（约 196 万月活用户） 👉 https://t.me/soso?start=a_6779280813 04 超级引擎（约 181 万月活用户） ..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:40:33Z",
+      "Title": "iOS 上有什么好用的 V2EX 客户端啊",
+      "Url": "https://www.v2ex.com/t/1262950",
+      "Project": null,
+      "Snippet": "今早发现“伟途亦可思”闪退了，不知道为啥会这样。 大家还有别的好用的客户端么?"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:39:03Z",
+      "Title": "不知不觉来到 V 站这么久了",
+      "Url": "https://www.v2ex.com/t/1262949",
+      "Project": null,
+      "Snippet": "一次偶然的机会，得知了 V 站 https://i.imgur.com/hUii7ee.png 第一份好的工作也是在 V 站找的 好怀念那个时代 没想到已经过去那么久了"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:37:50Z",
+      "Title": "习惯用 cli 是原罪吗？",
+      "Url": "https://www.v2ex.com/t/1262948",
+      "Project": null,
+      "Snippet": "已经在 v 站看看到多次了，只要说到 cli 就要被扣上装逼的帽子。 不知道这些人曾经受到过什么心理创伤。 服务器、软路由很多都是没有 gui 环境的， 管理它们大部分都只能用 terminal，从而也就会想使用终端管理自己的电脑，这是很自然的习惯延续。 每个人都有自己的习惯，谁也没有强迫谁。 看到别人喜欢用 cli 直接就管你这的那的， 先扣个装逼的帽子再说。这类人，面目可憎。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:37:13Z",
+      "Title": "[开源] modao-d2c：把墨刀分享稿变成可复用的开发交付包，已上 npm",
+      "Url": "https://www.v2ex.com/t/1262947",
+      "Project": null,
+      "Snippet": "上次两张画板改稿，我又在做同一套动作：打开分享链接、切页找画板、存截图、复制研发模式代码、给图标切 PNG。交给开发时最容易说不清的不是「这张图怎么画」，而是「这张图和这份代码到底对应哪张画板」。如果还要把资料喂给 AI，散落在几个地方的截图和代码更难核对。 所以做了个本地 CLI：给它**墨刀分享链接＋画板 ID**，它会把同一个目标的 PNG、研发模式 JSX/CSS 和采集记录放到一起。多张画板写进 YAML 清单，下次改稿重跑同一批；图标可以单独切 PNG/SVG，需要看旧稿时可以留历史预览。它不替你写上线代码，主要是把「找对稿、把资料拿齐、让下一轮能重采」这段重复工作做掉。 **0...."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:33:21Z",
+      "Title": "apple 真黑啊。 光上架 app 就要 688 了。一点都不给个人开发者活路啊",
+      "Url": "https://www.v2ex.com/t/1262946",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:27:16Z",
+      "Title": "做了个 HappyWan（阿里新视频模型）在线工作台：单次最长 45 秒、支持 70 个多模态参考 + 原生音频",
+      "Url": "https://www.v2ex.com/t/1262945",
+      "Project": null,
+      "Snippet": "最近阿里正式放出了 HappyWan（之前在 Higgsfield Arena 盲测时叫 Black Falcon，社区也叫 Wan 4.0）。它主打的就是单次生成最长 45 秒的连续镜头，不需要再像以前那样拼短片段，同时支持最多 70 个多模态参考（50 图 + 10 视频 + 10 音频），并且原生带同步音频（对白、音效、环境音）。 官方入口和 API 用起来还是有点门槛，所以我做了一个浏览器里直接用的工作台： [HappyWan](https://happy-wan.pro/) 目前支持的主要能力： 文生视频 / 图生视频 / 参考生视频 / 视频编辑（Video-to-Video） 单..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:26:03Z",
+      "Title": "我是 ITV 的作者，请问哪里买到便宜的 200 以内包年的 4G 服务器？",
+      "Url": "https://www.v2ex.com/t/1262944",
+      "Project": null,
+      "Snippet": "http://itv.prisma.wiki/"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:24:10Z",
+      "Title": "申请了一张招行 VISA 信用卡，请问用来订阅 GPT 需要注意什么？",
+      "Url": "https://www.v2ex.com/t/1262943",
+      "Project": null,
+      "Snippet": "申请了一张招行 VISA 信用卡（卡还没到），打算在 Google Play 上绑定这张信用卡，然后订阅 GPT 走 Google Play，请问需要注意什么？ GPT 我打算用日区的节点，不用美区是因为作息时间跟那边不同，怕因此检测出来从而被封号。 我 Google 账号服务条款上的地区显示的是中国。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:15:45Z",
+      "Title": "开源自用的仅 4M 纯 Swift 原生 macOS 无限白板「诺达画板 Noda」：手绘/架构双风格、导图表格、本地优先、AI Skills",
+      "Url": "https://www.v2ex.com/t/1262941",
+      "Project": null,
+      "Snippet": "平时在 Mac 上画架构图和导图，总觉得网页版 Excalidraw 不好管本地文件，Electron 版 Draw.io 又偏重。于是用纯 Swift + SwiftUI + AppKit 写了个本地优先的原生画板 **诺达画板（Noda）**，MIT 开源，欢迎体验和提建议。 项目地址：https://github.com/woodti/noda ![演示效果](https://raw.githubusercontent.com/woodti/noda/main/docs/assets/hero-showcase.gif) ### 主要功能 - **双风格 + 多主题**：一键切换 Exc..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:09:18Z",
+      "Title": "嫌调 API 跑 Agent 太烧钱？我做了个 AI 堡垒机 WingGate，把服务器、Chrome 和手机用 MCP 接进了 Gemini 网页版",
+      "Url": "https://www.v2ex.com/t/1262936",
+      "Project": null,
+      "Snippet": "平时用 Claude Code、Cursor 按 Token 调 API 跑 Agent，花销确实不小；反观手里开的 Gemini 网页版会员，额度给得很宽裕，日常只是聊聊天、中强度使用根本用不完。 这个项目叫 **WingGate**（ https://winggate.wweir.fun ），前前后后打磨了半年多。最初是想做一个面向个人和小团队的 AI 原生堡垒机，把分散在各处的服务器、NAS 和本地设备收口到同一个受控网关里。最近自己日常用下来已经比较顺手，通过 MCP 接进 Gemini 网页版后，相当于直接把闲置的网页版额度变成了顺手的运维和自动化入口，发出来和大家交流一下。 ![W..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-08T01:03:40Z",
+      "Title": "[开源自荐]三个 dsh 插件,有没有适合你的一款",
+      "Url": "https://www.v2ex.com/t/1262934",
+      "Project": null,
+      "Snippet": "凑了三个 dsh 插件, 不赘述直接上图吧, 详细就看 readme 吧 ## dsh-antigravity-native 在 dsh 中不违反 tos 的情况下使用 agy 的 gemini 模型: [repo](https://github.com/vaspike/dsh-antigravity-native) ![](https://nyx.rivermao.com/img/Tmp/d3782e.png) ## dsh-usage-stat 提供更融合/原生感的 token 统计功能: [repo](https://github.com/vaspike/dsh-usage-stat) ..."
+    }
+  ]
+}
