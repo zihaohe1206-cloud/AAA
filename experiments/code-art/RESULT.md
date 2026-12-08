@@ -24,14 +24,20 @@
 4. **淡出残留发灰**：`ADD` 叠加，再加上 8 位 alpha 的淡出残留，会把底色糊成灰。改为透明墨层每帧 2.5% 的 `destination-out`，每 30 帧加强到 12%，清掉残留。
 5. **墨丝太暗**：0.4 到 1px 的线带抗锯齿后实际亮度很低。改为 0.9–1.6px，粗线 2.4–3.4px。
 
-## 没做成：放进 AWall 实际播放
+## AWall 实播（用户授权复制后，2026-12-08）
 
-- `AWallCmd wallpaper.apply` 只接受素材库里的素材，传绝对路径会报「素材库里没有」。
-- 把副本复制进 `AWall\library\wallpapers\html\` 这一步被自动模式拦下，与 AGENTS「不动本项目以外的文件」一致，没有绕过。
-- 用户自己操作：AWall 素材库右上角 + →「导入本地文件」，选两份 html，再点「设为动态桌面」。也可以授权 agent 复制后运行 `AWallCmd library.scan` 和 `wallpaper.apply file=ink-currents`。原壁纸是「光色练习Final 4K」，恢复用 `AWallCmd wallpaper.apply file="光色练习Final 4K"`。
-- 未验证：在 AWall 30 FPS 限帧下的 CPU/GPU 占用（墨流 2500 根墨丝走 Canvas2D，估计偏 CPU），以及 AWall 截预览图时预演是否已经完成。
+- 复制两份 html 到 `AWall\library\wallpapers\html\`（文件名 `ink-currents.html`、`nebula-ridge.html`），运行 `AWallCmd library.scan` 后用 `wallpaper.apply file=<标题>` 播放。两张都满屏正常显示，`wallpaper.snapshot` 截图和无头截图一致（本地 `shots/awall-*.png`）。
+- 资源占用：先等 15 秒稳定，再采样 20 秒，单次测量。CPU 是 AWall 加全部 msedgewebview2 进程合计，占全部核心的比例；GPU 是这些进程的 3D 引擎利用率；内存是这些进程的私有内存合计，可能包含其他程序的 WebView2：
 
+| 壁纸 | CPU | GPU 3D | 内存 |
+| --- | --- | --- | --- |
+| 墨流（Canvas2D，2500 根墨丝） | 1.2%（0.20 核） | 6.2% | 940 MB |
+| 星云山脊（着色器） | 0.4%（0.06 核） | 11.1% | 934 MB |
+| 原壁纸 光色练习Final 4K（PKG） | 0.6%（0.10 核） | 12.3% | 1607 MB |
+
+  结论：两张的占用都和原来的 PKG 壁纸同一量级，在 30 FPS 限帧下没有明显的 CPU 负担。星云的 GPU 占用接近原壁纸，墨流的 GPU 只有一半。
+- **坑**：从 pwsh 传中文标题 `file=光色练习Final 4K` 没有生效，但命令也没报错，壁纸停在上一张。改传完整 `.pkg` 路径才恢复。所以第一次「对照」测量作废，表中原壁纸一行是恢复后重测的结果。
+- 收尾状态：已恢复为「光色练习Final 4K」，两份 html 留在 AWall 素材库供用户以后选用。要删除就删掉上述两个文件，再运行 `library.scan`。
 ## 下一步
 
-- AWall 实际播放后，用 `AWallCmd wallpaper.snapshot` 截图，并用 `--test-library` 采样资源占用。
 - 试 GenClaw 的思路：用代码画构图草图，再用本机 Z-Image（`local-image-gen`）补质感，对照纯生图。
