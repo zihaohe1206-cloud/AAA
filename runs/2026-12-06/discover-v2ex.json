@@ -1,0 +1,418 @@
+{
+  "source": "V2EX",
+  "since": "2026-12-01T13:38:02.2969540+00:00",
+  "until": "2026-12-06T04:04:23.3235290+00:00",
+  "fetchedUtc": "2026-12-06T04:04:42.2301710+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T03:53:36Z",
+      "Title": "网页上只有网盘二维码，懒得掏手机，做了个 Chrome 扩展直接读链接",
+      "Url": "https://www.v2ex.com/t/1262501",
+      "Project": null,
+      "Snippet": "![拾码识别网页二维码的实际界面](https://raw.githubusercontent.com/60ke/shima-qr/main/docs/store/popup.png) 逛游戏分享站时会碰到这种下载入口：电脑上开的网页，百度网盘地址却放在一张二维码里。拿手机扫当然可以，可文件最后还是要在电脑上下。 所以做了个小扩展，叫「拾码」。把二维码滚到屏幕里，点一下工具栏图标，就能看到它指向的网址。想去网盘就点链接，想发给别人就点复制。同一屏有几个码，会分别列出来。 顺手也做了粘贴截图：别人扔过来一张带码的图，复制图片，在弹窗里按 Ctrl+V 或 ⌘V 就能读。解码在本机完成，免费、无广..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T03:53:18Z",
+      "Title": "做了个「来源写明、不虚标模型、可开票」的 AI API 中转站云舟 API（¥10 起充，不卖订阅，回帖送测 + 抽 3 份 $10）",
+      "Url": "https://www.v2ex.com/t/1262500",
+      "Project": null,
+      "Snippet": "先说在前头：本帖老老实实发在「推广」节点，不吹“全网最强”也不画大饼，把价格、渠道分层和限制都摊开写清楚，觉得合适再试。 之前自己重度跑 Claude Code 和 Codex，换过七八家中转，最烦的其实不是贵几分钱，而是信息不透明： - 列表挂着二十几个模型，建完 Key 一调一半报 `model not found`； - 标着高稳官转，跑长上下文突然变傻，或者缓存读取悄悄按原价算； - 强制买月卡，用不完作废，出问题连个工单入口都没有； - 团队/小公司想报销开不了票。 后来索性把手里长期在跑、验证过的 18 条上游整理成了 **云舟 API（ https://yzapi.dev ）**..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T03:33:33Z",
+      "Title": "写了个浏览器插件：B 站投稿标签一键批量填写（Chrome / Edge）",
+      "Url": "https://www.v2ex.com/t/1262498",
+      "Project": null,
+      "Snippet": "最近传 B 站视频比较多，每次投稿填标签都要手动一个个敲，输完一个按一次回车，等它变成蓝色胶囊再打下一个。十几个标签重复十几次，挺烦的，就自己写了个浏览器小工具：把一组标签一次性粘进去，点一下自动逐个填完。 **能做的事** - 粘贴整组标签，逗号、顿号、空格、分号、换行都能自动拆开 - 可选去重，相同标签不重复占位 - 按 B 站单稿最多 10 个标签的上限填，满了或超了不会硬塞 - 自动跳过页面上已有的同名标签 - 可选记住上次填的标签，去重、记忆这些开关本地保存 - 填完回显成功几个、跳过几个、哪个没填上 **运行环境** Chrome / Edge（Manifest V3），只在 B ..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T03:24:54Z",
+      "Title": "划线插件小小升级了一下，欢迎体验反馈",
+      "Url": "https://www.v2ex.com/t/1262497",
+      "Project": null,
+      "Snippet": "前情提要： [做了一个 ChatGPT 划线收藏插件 HighLights，把有价值的片段留下来，邀请大家试用] https://www.v2ex.com/t/1253962#reply0 只在 chatgpt 中保留划线内容还是有点局限了，日常浏览网页、论文、杂志都有可能需要划线和收藏的地方，所以现在支持在任意网页开启划线 ![演示 1](https://i.imgur.com/lB3MK9N.gif) ![演示 2](https://i.imgur.com/onfzBO7.gif) 同时也对工作台做了点优化（如果注册了的话就可以使用） ![演示 3](https://i.imgur.com..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T03:15:16Z",
+      "Title": "ChatGPT Dot 新玩法：在抖音/B 站收藏视频，自动触发 Dot 讨论",
+      "Url": "https://www.v2ex.com/t/1262496",
+      "Project": null,
+      "Snippet": "## 思路流程图 https://i.imgur.com/xeuMcsm.png ## 自用场景 以前：在抖音/B 站看完一个视频后，将视频内容重点转述给 Dot 来讨论 后来：自己开发了个 GPT 插件给 Dot 用，我丢个抖音/B 站链接，插件自动下载和转录，然后 Dot 就能拿到文字稿，还能抽帧看视频，继续讨论这个视频内容。 现在：在 抖音/B 站 收藏视频到指定收藏夹后，相关 CLI 插件监听到后进行下载和转录，然后主动触发 MCP Event 事件给 Dot 继续聊这个视频内容。 ## 我自己的体验 算是很大程度的解决了我的「收藏无用」情况，遇到感兴趣的即时收藏，即时讨论，即时让 A..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T03:07:28Z",
+      "Title": "做了个每日小游戏目录，除了 Wordle，还能按玩法找新题",
+      "Url": "https://www.v2ex.com/t/1262495",
+      "Project": null,
+      "Snippet": "喜欢 Wordle 这种每天更新一题的小游戏，就想做个地方，把同类游戏按玩法整理起来。午休打开挑一个，玩完一局刚好歇口气。 这个站叫 Daily Game，目前收录了 1000 多款浏览器游戏，分成 19 类。每个条目会先用一两句话讲清楚怎么玩，感兴趣再点进去到游戏原站玩。 举几个我觉得光看规则就想试试的： - **Krillion**：每天 7 道题，答对还不够，答案越少人想到，潜得越深。 - **Worldle**：看地图轮廓猜国家或地区，每次猜完会给你距离和方向。 - **Ghostlist**：把四位不同时代的人凑到同一张饭桌上，找出他们都还活着的那一年。 有明确想玩的类型，可以按分类..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T02:56:58Z",
+      "Title": "##[长沙招聘] 帮朋友公司招聘一名资深音频算法专家",
+      "Url": "https://www.v2ex.com/t/1262493",
+      "Project": null,
+      "Snippet": "# 音频算法岗位职责与薪酬说明 --- ## 一、资深音频算法专家 * **薪酬待遇**：月薪 **6–8 万**；年终 **15 个月**，标准情况下约为 **70%** 左右。 ### 核心职责 1. **多麦克风阵列语音前端算法** 负责波束成形（Beamforming）、声源定位（DOA）、多通道语音增强、盲源分离等阵列前端算法的设计与优化，支撑 **AI 双目相机**、**直播箱**、**Soundbar** 的多麦拾音。 2. **AI 语音降噪** 基于深度学习开展单通道/多通道降噪、噪声抑制、语音分离算法研发与落地，兼顾实时性与嵌入式算力约束。 3. **回声消除（AEC）与去..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T02:52:14Z",
+      "Title": "输入记录完全匹配，旁边的二进制却可能不是它构建的",
+      "Url": "https://www.v2ex.com/t/1262492",
+      "Project": null,
+      "Snippet": "两个文件都躺在预期路径上，不代表它们来自同一次构建。Revia 当前的 `.build-inputs` sidecar 就有这条缝：它记录受监视输入的指纹，却不记录自己所描述的二进制摘要。 我在 committed main `06a7819` 上，直接调用守卫的 `binaryBuildState` 与 `recordBuildInputFingerprint`，在合成 native 树里复现了两种情况： | 操作 | 实际结果 | | --- | --- | | 给二进制 A 写入输入记录，随后只把二进制换成 B | `fresh / build-input-matches` | | 保留..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T02:27:55Z",
+      "Title": "[godsagent-ace] 对标 Augment 核心上下文引擎（ACE）公益站",
+      "Url": "https://www.v2ex.com/t/1262491",
+      "Project": null,
+      "Snippet": "自建了一套面向 AI 编程助手的代码上下文检索 MCP 服务（godsagent-ace）， 对标 Augment ACE 语义检索（ace_codebase_search）：一句话定位核心业务链路、跨文件调用与真实实现 代码结构工具齐全：内置符号大纲（ace_symbol_outline）、引用追踪（ace_find_references）、关联文件（ace_related_files） 开箱即用：自动识别仓库根目录、只增量同步变更文件，全平台预编译客户端（macOS / Linux / Windows） 公益免费额度 每人 3 个代码库 · 单库最高 200,000 LOC 每日 50 次..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T02:10:22Z",
+      "Title": "年底要统计 ai 的使用量了，搓了一个跨平台的小工具",
+      "Url": "https://www.v2ex.com/t/1262490",
+      "Project": null,
+      "Snippet": "年底想复盘一下今年写代码到底用了多少 AI Token，但工具用得太杂了——Claude Code、Codex、Kimi Code、Antigravity、OpenCode 全都混着用，还分散在 Windows、WSL 和 Mac 上，根本算不清。干脆用 Tauri 2 + Rust 搓了个本地桌面看板 AgentPulse： • 直接读本地日志，纯离线不传云端，也不用配 Python • 统一统计这 5 款工具的 Token、缓存命中率、推理用量和项目分布 • Windows 能自动扫 WSL 里的日志 • 多台电脑（比如公司 Win + 家里 Mac）可以通过快照文件或网盘同步目录汇总到一..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T02:09:20Z",
+      "Title": "做了个小红书/抖音研究浏览器插件「红研」：侧栏筛选、转文字存飞书/Obsidian，还能接 Claude Code / Codex [送 20 枚体验码]",
+      "Url": "https://www.v2ex.com/t/1262489",
+      "Project": null,
+      "Snippet": "大家好，今天来 `/go/create` 交个作业，顺便送 20 枚 7 天专业版体验码。 平时自己做小红书和抖音研究的时候，经常被两件事折磨：一是网页端只按平台算法推，没法直接按照自己想要的需求筛选；二是好不容易找到几篇高赞视频，要口播逐字稿、扒几百条评论区需求，全靠手动切标签页复制粘贴，过两天就全忘在收藏夹里了。 最早我用 Codex 花 1 小时搓了个极简的侧栏脚本自己用，后来干脆一步步补成了现在的桌面浏览器扩展——**红研（Hongyan）**（支持 Chrome、Microsoft Edge、Dia）。 它不是跑在服务器上的脱机爬虫，就是嵌在你当前浏览器侧栏里的研究小工具。 官网和安..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T02:05:33Z",
+      "Title": "Apple 公司正在对礼品卡业务进行审核，期间暂停新卡销售与发行",
+      "Url": "https://www.v2ex.com/t/1262488",
+      "Project": null,
+      "Snippet": "Apple 公司正在对礼品卡业务进行审核，期间暂停新卡销售与发行 目前官网 也增加了帐单地址审核可能需要多试几次 https://www.apple.com/shop/buy-giftcard/giftcard"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T01:52:55Z",
+      "Title": "土区正常上车 Google AI Ultra 一周被封，申诉被拒且卡死验证循环，求支招",
+      "Url": "https://www.v2ex.com/t/1262487",
+      "Project": null,
+      "Snippet": "11 月 Google 推出 Gemini 4 的时候，跟风在土区正常订阅了 Google AI Ultra 5X 套餐（土区礼品卡非卡 bug）。正常用了差不多一周，11 月 26 号账号直接被封了。 到现在已经过去 9 天，折腾了一圈毫无进展，目前的情况如下： 申诉被拒：11 月 27 号提交了申诉，结果直接被拒。 验证死循环：现在尝试登录一直卡在发短信验证和 “Try another way” 之间无限循环，根本进不去。 多方联系无果：在 X 上把能找到的 Google 相关工作人员全 @ 了一遍，也发了私信，邮件也发了，但目前完全没有收到任何回复。 未收到退款：看网上不少卡 bug 买..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T01:41:14Z",
+      "Title": "codex cli 为什么会把 @文件名 搞到这么难用",
+      "Url": "https://www.v2ex.com/t/1262485",
+      "Project": null,
+      "Snippet": "我就要选个文件名,还要先按 右方向 按键 然后输入文件名称, 比 claude code 按下 @ 就能选文件 差好多啊"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T01:37:36Z",
+      "Title": "🇦🇺悉尼有打乒乓🏓的吗",
+      "Url": "https://www.v2ex.com/t/1262484",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T01:24:27Z",
+      "Title": "出一台 vps，qqg.net 的美西 cn2 小鸡",
+      "Url": "https://www.v2ex.com/t/1262483",
+      "Project": null,
+      "Snippet": "vps 太多了，出一台小鸡，2-027-12-4 日到期。价格 220 元 微信:aHVzbGRscQ== 具体看截图：https://img.lzlby.online/file/1796520126211_Shotnix_2026-12-06_at_09.17.34.png 性能测试：https://nodequality.com/r/6y0Y6lFRnangDk7omAm9KAEFxbEZ3Fpc"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T01:20:51Z",
+      "Title": "没想到我这个对苹果软件无感的人，居然买了两台二手的苹果电脑",
+      "Url": "https://www.v2ex.com/t/1262482",
+      "Project": null,
+      "Snippet": "主要是他家的硬件实在是太好了。目前买了一台 Macbook M1 Pro 16GB，还买了一台 Macbook Pro 2019 i7 64GB 的老机器，不知道能做啥，据说发热厉害。以后可能还会再买一台 Macbook Air，用来在通勤的时候写自己个人的代码。 要是公司配给的 M4 Pro 能够在离职的时候买下来就好了。。。可以玩 BG3 和 2077 了。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T01:12:01Z",
+      "Title": "Typora V2 版本真的很不错，可以升级了",
+      "Url": "https://www.v2ex.com/t/1262481",
+      "Project": null,
+      "Snippet": "v1 版本的许可证 v2 可以使用 --- 下载地址 https://v2.typora.io/download"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T01:10:34Z",
+      "Title": "使用 nx2apple 玩 switch 游戏遇到了手柄连接问题",
+      "Url": "https://www.v2ex.com/t/1262479",
+      "Project": null,
+      "Snippet": "买了国产三方手柄澳加狮 J20 joycon,蓝牙连接到 Macbook 后，nx2apple 只能识别到一个 JoyCon(L/R)，无法识别成左右两个，就无法分配给玩家 1 和玩家 2"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T00:47:15Z",
+      "Title": "求问大佬，有没有什么非实名的卡，能在国内使用的？主要用来接收短信，注册会员啥的",
+      "Url": "https://www.v2ex.com/t/1262478",
+      "Project": null,
+      "Snippet": "如题，主要用来接收短信、注册会员 之类的，非实名卡，一年的费用比较低的"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-06T00:06:39Z",
+      "Title": "程序员的你，会教自己的孩子编程吗",
+      "Url": "https://www.v2ex.com/t/1262476",
+      "Project": null,
+      "Snippet": "现在 ai 发展太快了，我觉得晚教和少教都没啥问题，但老婆看到其他小孩在学，想让我早点教，看我一直拖着，她想报个班。 你们有小孩的目前什么状态？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T23:49:57Z",
+      "Title": "大家是怎么治疗游戏阳痿的？",
+      "Url": "https://www.v2ex.com/t/1262475",
+      "Project": null,
+      "Snippet": "买了一堆主机掌机手柄，各类游戏下了一箩筐，最后拿着玩的时间屈指可数，老吃灰感觉不行啊。大家都是怎么治疗的呢？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T23:41:31Z",
+      "Title": "NAS 这玩意怎么感觉是和现在互联网发展趋势背道而行的东西？",
+      "Url": "https://www.v2ex.com/t/1262474",
+      "Project": null,
+      "Snippet": "现在个人 NAS 市场，绝大多数推荐的都是什么？纯照片、纯视频、纯音乐的场景吧。一些商品还用这个这类方向的优点做卖点。 但实际上现在互联网版权越来越严格，除非照片、视频和音乐，基本上所谓的下载下来的都是盗版的东西吧。而且下载也越来越难了吧？ 但是只管照片的话，现在开两个云盘服务不是也挺好？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T22:38:15Z",
+      "Title": "Antigravity 周活突破 500 万，全员重置额度",
+      "Url": "https://www.v2ex.com/t/1262473",
+      "Project": null,
+      "Snippet": "Varun Mohan 宣布 Antigravity 周活跃用户达到 500 万，并为此向所有用户重置 Gemini 配额。公告未提及任何档位限制，重置面向全平台。 AGY/Gemini 重置与更新动态追踪网站: https://agytracker.com/"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T21:59:51Z",
+      "Title": "盲测超过 Seedance 2.5！阿里即将发布 HappyWan 视频生成模型",
+      "Url": "https://www.v2ex.com/t/1262472",
+      "Project": null,
+      "Snippet": "根据近期海外科技媒体的多方爆料，阿里将在 12 月上旬至中旬推出全新 AI 视频生成模型 [**HappyWan**](https://happywana.io)，由旗下 Wan 视频团队与 HappyHorse 团队联合开发，是两条技术线的首次深度整合。 ### 已披露的核心规格 - **原生时长**：单镜头 45 秒（当前 Wan 3.0 为 15 秒，HappyHorse 1.1 为 30 秒），第三方推理平台将支持扩展至 90 秒 - **输入能力**：支持文本、图片、视频片段、音频作为输入，最多可同时参考 50 个素材 - **画质与输出**：官方原生最高 1080P，第三方平台将提..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T21:12:47Z",
+      "Title": "有小伙伴面基吗？",
+      "Url": "https://www.v2ex.com/t/1262471",
+      "Project": null,
+      "Snippet": "最近加入了一家 AI Startup，直接住在了城里。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T20:48:20Z",
+      "Title": "[godsagent-ace 公益站] 对标 Augment 核心上下文引擎（ACE）公益站",
+      "Url": "https://www.v2ex.com/t/1262470",
+      "Project": null,
+      "Snippet": "自建了一套面向 AI 编程助手的代码上下文检索 MCP 服务（godsagent-ace）， * 对标 Augment ACE 语义检索（ace_codebase_search）：一句话定位核心业务链路、跨文件调用与真实实现 * 代码结构工具齐全：内置符号大纲（ace_symbol_outline）、引用追踪（ace_find_references）、关联文件（ace_related_files） * 开箱即用：自动识别仓库根目录、只增量同步变更文件，全平台预编译客户端（macOS / Linux / Windows） #### **公益免费额度** * 支持 **Linux.do 快捷登录*..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T20:14:32Z",
+      "Title": "让小米 AI 眼镜接上任意大模型",
+      "Url": "https://www.v2ex.com/t/1262469",
+      "Project": null,
+      "Snippet": "## 项目与演示 - GitHub：[xiaomi-ai-glasses2grok-and-so-on](https://github.com/slchy/xiaomi-ai-glasses2grok-and-so-on) - B 站实机演示：[点击观看](https://www.bilibili.com/video/BV1jn456gEeQ/) --- ## 背景 今年年初觉得小米 AI 眼镜挺有意思就入了一副。刚到手那阵确实新鲜，出门走哪戴哪，拍了不少照片和视频；新鲜劲一过就基本只剩出门听歌了，自带小爱还是差点意思，日常打开率不高。 前段时间刷视频看到有人成功开了 ADB，跟着折腾了一通，..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T19:48:56Z",
+      "Title": "[新站推广] NatieAPI | 新人福利 | 多模型聚合 | 破限模型",
+      "Url": "https://www.v2ex.com/t/1262468",
+      "Project": null,
+      "Snippet": "新站引流 注册入口：https://api.natie.dev/register?promo=77E65BD719BCE20F 模型广场：https://api.natie.dev/model-plaza 网站程序开发，逆向渗透破解 多种模型可供选择： 包括正常多渠道 claude，gpt，gemini，自部署破限模型，prompt 破限模型 通过上方链接注册后，注册即送 1$ 测试额度，新人加客服再送 3$ 体验额度具体看公告 欢迎各位 v 友使用~"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T17:41:30Z",
+      "Title": "联通宽带无法连接到洛杉矶的服务器，但电信流量可以，这种情况怎么解决？",
+      "Url": "https://www.v2ex.com/t/1262466",
+      "Project": null,
+      "Snippet": "如题，发现这种情况是原先有一台洛杉矶 vps，本来都是只用宽带正常使用，后来有一天突然连不上了也没管。 直到最近服务器快过期，想着也连不上了就去另一家开了新的 vps，结果也连不上。 于是突发奇想用流量连接试试，结果发现两台都能连上，至此才发现是宽带问题。 刚发了工单请求换 ip，但如果是宽带问题，是不是无论怎么换 ip 都没有用？这种情况该怎么解决好呀。。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T17:27:14Z",
+      "Title": "Tapslate：免费安卓全屏 AI 翻译，点一下悬浮球整屏原位翻译，支持 35 种语言",
+      "Url": "https://www.v2ex.com/t/1262465",
+      "Project": null,
+      "Snippet": "自己做了个安卓屏幕翻译工具 Tapslate，免费下载使用。 **怎么用** - 屏幕边上有个小悬浮球，任何 App 里点一下 - 整屏文字直接翻译在原位置，布局不乱 - 长按看原文，点 × 关闭 **亮点** - 整屏一起交给 AI，按上下文翻，不是逐词硬翻 - 翻译成 35 种语言，能识别 30 多种文字（中日韩、泰文、阿拉伯文、俄文等） - 社交、购物、游戏、地图、聊天都能用 - 文字识别在手机本地完成，截图不上传，只发送文字 - 可接任意 OpenAI 兼容接口，模型自己选 要求：Android 8.0 及以上，需要悬浮窗和录屏两个权限。 官网与下载：https://tapslate...."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T16:30:30Z",
+      "Title": "做了个推送 + 监控的 App：curl 一下手机就响，iOS 公测开了",
+      "Url": "https://www.v2ex.com/t/1262464",
+      "Project": null,
+      "Snippet": "自己做的东西，iOS 公测刚过审，来求大家试用和挑毛病。 ## 是什么 注册后拿到一个专属推送地址，脚本、cron、CI、面板的 webhook 打一下，几秒内推到手机： curl https://opu.sh/你的KEY/备份完成 支持常见的推送 URL 格式，原来接过类似工具的脚本基本不用改。 ## 为什么做 我自己的服务器、定时备份、CI 散在好几个地方，通知也散在邮件、Telegram 和各家 App 里。真挂了的时候，常常是第二天才在一堆邮件里看到。所以想把「推送」「监控」「叫醒我」放在同一个地方。 ## 现在能做的 - 推送：标题、内容、分组、图片和附件、按钮、端到端加密（AES ..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T15:42:26Z",
+      "Title": "我靠，终于在新手机上登录上 talkatone 了",
+      "Url": "https://www.v2ex.com/t/1262463",
+      "Project": null,
+      "Snippet": "之前 iPhone15pro 直接用 dmit 的 ip 注册的 talkatone，上个月换 duo 之后，同样的 ip 一直登录不上，无论是改手机地区、shadowrocket 全局都不行，一直是 registration erroe 这会用动态住宅 ip（无法直连，需要设置“代理通过”选择 dmit 节点），然后开 shadowrocket 全局，一次就通过邮箱验证码登录上去了，也不出 registration error"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T15:38:02Z",
+      "Title": "微内核 .NET 框架 XiHan.Framework v5.0.0 正式发布",
+      "Url": "https://www.v2ex.com/t/1262462",
+      "Project": null,
+      "Snippet": "# 微内核 .NET 框架 XiHan.Framework v5.0.0 正式发布 > 2026 年 12 月 1 日，XiHan.Framework 5.0.0 推上了 nuget.org，代号「浴火」。 大家好，我是摘繁华。 版本号从 4 走到 5，看上去只是又一次升级。可这一回，我没有在 4.x 那座房子上再加盖一层，而是另择了一块空地，从地基开始重新浇筑。 一座还住着人的房子，为什么要另起一座？这事说来话长，得从很多年前讲起。 ## 一、高中，年少轻狂 一次偶然的机会，我在腾讯课堂刷到 HBuilder 的课。讲师手指一敲，十几行代码便快速铺满屏幕，他说：这个工具，可以让代码飞起来！ ..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T15:33:09Z",
+      "Title": "请问有大佬知道北京联通宽带有什么便宜的套餐吗？",
+      "Url": "https://www.v2ex.com/t/1262461",
+      "Project": null,
+      "Snippet": "xhs 上看了下好像有联通政企套餐 55 一个月，默认不带宽带，不知道能不能加钱加宽带，异地宽带 300 兆 60/月，其他千兆套餐最便宜 149，不知道大佬们还有没有其他路子，现在用北京移动网络质量有点拉，准备换了"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T15:32:34Z",
+      "Title": "现在 80%的重装软件工作都丢给 ai 了",
+      "Url": "https://www.v2ex.com/t/1262460",
+      "Project": null,
+      "Snippet": "以前重装电脑还是一个一个下载，然后下一步下一步。现在 80%的重装软件工作都丢给 ai 了。省了不少力。 就是需要在你觉得当前电脑已经基本满足工作和生活需求了。让 ai 给你提炼个 skill 放 git 上。下次换电脑，或者重装。直接拉回来。不保证 100%还原，起码 80%的能自动安装了。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T15:13:26Z",
+      "Title": "观隔壁周末计划矛盾贴有感",
+      "Url": "https://www.v2ex.com/t/1262458",
+      "Project": null,
+      "Snippet": "[源贴](https://www.v2ex.com/t/1262406) 里的矛盾是每周要出去玩，好奇有哪些地方可去么 城里就是商场、公园，郊区就是户外徒步，不购物或者没车郊区户外不便的话吸引力都不大 各位彦祖们有什么推荐的周末活动，如果地域性比较强的活动可以带上城市"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T15:05:25Z",
+      "Title": "双十二给自己的 pycharm 和 goland 续了三年，依然需要好用的 IDE 看代码",
+      "Url": "https://www.v2ex.com/t/1262457",
+      "Project": null,
+      "Snippet": "虽然现在 AI 写代码这么屌炸天 但是工作中，楼主依然有在认真 review AI 拉的代码 pycharm 和 goland 用好多年， 其他的都用不上 看公众号说，双十二有特殊优惠，买三年送一年，赶紧又上车了 不晓得是不是最后一次买了"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T15:03:08Z",
+      "Title": "公司提供的 AI 订阅成本管理归属什么部门？",
+      "Url": "https://www.v2ex.com/t/1262456",
+      "Project": null,
+      "Snippet": "运维，会计，还是 HR。 我认为归属运维，因为私有部署或者采购原厂主要给技术部门使用，行政及其他部门基本用白嫖额度就能满足使用需求，使用私有部署也能满足使用需求。从模型选择和用量管控来说，选运维部门可以做更专业的筛选和管控。 公司内领导认为归属会计，因为目前内部私有部署和外部采购的，大多不需要做调整优化，仅做成本管控即可。 公司上级单位的领导认为归属 HR，理由是 AI 订阅本质是内部人员指导 AI 干活，算作是 AI 员工，应该归属到员工管理。 各位怎么看这事。 顺带牢骚一下题外话：近期我用主流 agent+各家最新的大模型实战测试，发现只要给模型标准流程的文档，不需要给精确的操作步骤，AI..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T14:54:49Z",
+      "Title": "阿里新视频模型 Happy Wan（Wan 4.0 / Black Falcon？）最新爆料与 1173 Elo 盲测情报整理",
+      "Url": "https://www.v2ex.com/t/1262455",
+      "Project": null,
+      "Snippet": "最近外网和 X 社区关于阿里新一代视频模型的爆料挺密集，趁着大家都在蹲消息，把目前能核实到的情报和传闻边界整理了一下： ### 1. 两个集中爆发的信号 - **Happy Wan 发布窗口传闻**：近期多个海外信源传出阿里正在把通义万相（Wan 系列）和 HappyHorse 两条视频模型线合流，新版本叫 **Happy Wan**，网传 12 月初进入发布窗口，主打 30–45 秒长镜头叙事、物理光影与原生声画同步。 - **神秘模型 Black Falcon 冲榜**：TestingCatalog 等账号曝光，Higgsfield Arena 盲测榜上最近冒出一个叫 **Black Fa..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T14:50:27Z",
+      "Title": "生成的项目第一次检查通过，第一次编辑却过不去",
+      "Url": "https://www.v2ex.com/t/1262454",
+      "Project": null,
+      "Snippet": "项目生成器可以生成完全合法的产物，却仍然不是一个适合继续编写的起点。Revia 当前的 `project-init` 就把这条差别摆在了明面上：第一次检查通过，第一次编辑失败。 我在独立的 `06a7819` 工作树里离线构建 native workspace，写入构建输入记录后，重新跑了一遍完整序列，避免当前工作树里的其他开发改动进入测量。 ```bash revia project-init projects/seed-demo revia project-check projects/seed-demo ``` 原始 seed 返回 `0`，graph revision 是 `sha25..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T14:02:43Z",
+      "Title": "天天看黑灰极简的 AI 编程工具看麻了，我给 T3 Code 做了 9 套 QQ 怀旧主题",
+      "Url": "https://www.v2ex.com/t/1262451",
+      "Project": null,
+      "Snippet": "天天盯着清一色的黑灰极简 AI 工具写代码，看久了真有点麻。这几天手痒，干脆把平时用的 T3 Code 改回了 2008 年网吧风格，开源出来给大伙乐呵乐呵。 先看效果，直接上图 👇 **QQ2006 经典**（梦回包夜 5 块）： ![QQ2006 经典](https://y2k-agent-themes.hellokaton.me/shots/qq2006-classic-light.webp) **QQ 空间葬爱**（深色模式，`伱の上丅文裏，從來沒囿莪`）： ![QQ 空间 葬爱](https://y2k-agent-themes.hellokaton.me/shots/qq-qzo..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T13:47:03Z",
+      "Title": "搞了一个 mac 文件搜索工具",
+      "Url": "https://www.v2ex.com/t/1262448",
+      "Project": null,
+      "Snippet": "Windows Everything 好用, mac 上 finder 查找不好用 https://github.com/debugpro/AnyFile - 自建本地索引，不依赖 Spotlight，后台持续同步文件变化。 - 支持文件名包含匹配、* 和 ? 通配符。 在自己的 mac 上, 270w 文件建立索引大概 15 秒内, 后续搜索毫秒级, 内存占用最低不到 100MB"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T12:18:13Z",
+      "Title": "tibo 今天没发贴说重置，但是悄悄重置了",
+      "Url": "https://www.v2ex.com/t/1262437",
+      "Project": null,
+      "Snippet": "12 月到今天（5 号）已经重置三次了，这是来自 A/ 和 哈基咪的压力吗？😂 ![额度重置截图](https://cdn3.ldstatic.com/original/4X/2/9/0/29052c2080dca403cbdd91b554b6d4ebbf596e17.png)"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T10:17:22Z",
+      "Title": "ios 赠送兑换码的用户的评价不算，那怎么能刺激用户留下评价呢",
+      "Url": "https://www.v2ex.com/t/1262424",
+      "Project": null,
+      "Snippet": "大多数用户都是不愿意评价的，用用就完了 除了送 offer code（ios 现在送 code 的用户评价会被剔除），还有邀请评价，还有什么有效的办法吗？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T09:54:32Z",
+      "Title": "想知道 google 5x ultra 和 chatgpt 5X 用量相差多少",
+      "Url": "https://www.v2ex.com/t/1262421",
+      "Project": null,
+      "Snippet": "chatgpt 5X 没有 5 小时限额，奈何太磨叽了，干活也不行了最近。 google 5x ultra 难受的是 5 小时限额。目前是 pro 感觉用不了几下就限额了，而且周额度也就是 3 个 5 小时限额的样子。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T09:06:09Z",
+      "Title": "ai 额度用不完的时候就老想硬找个事",
+      "Url": "https://www.v2ex.com/t/1262409",
+      "Project": null,
+      "Snippet": "手上有好多平台的 coding 额度，最近要是哪天没用完硬编点事也要耗完 突然觉得这样好没意义呀，像是在给 ai 打工"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T07:43:48Z",
+      "Title": "亲测有效！Antigravity 无需短信与刷脸的替代方案实测",
+      "Url": "https://www.v2ex.com/t/1262398",
+      "Project": null,
+      "Snippet": "Antigravity 更新后需要进行认证。以下是我在认证过程中遇到的情况： **账号 1（Windows）** - 在 Windows 上登录账号 1，通过手机 A 刷脸完成认证。 **账号 2（Mac）** - 第二天在 Mac 上登录另一个账号 2 的 Antigravity。 - 在浏览器中选择刷脸进入页面时，提示服务器错误。 **尝试短信认证** - 改用手机 B 扫码发短信，使用日本节点时，获取到的收信号码是日本国内的短码地址，短信无法发送。 - 换成香港节点后，收件号码变为香港号码，短信发送成功且已扣费，但谷歌没有任何反应。 **换回手机 A** - 换用手机 A 扫码重新发短信..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T06:59:56Z",
+      "Title": "[开源] HexLM -- 新生代网络授权系统",
+      "Url": "https://www.v2ex.com/t/1262389",
+      "Project": null,
+      "Snippet": "我是一名桌面开发兼产品经理，过去用过很多网络授权，总是觉得哪里都差点意思，于是有了这个项目 项目曾经有过几次流产的风险，花费了许多精力时间，我不甘心，我要做的话就要做最好，最高，我要做赵高！！！ 起于 2025 年 12 月[一年前]，从一份“Hello world”开始，策略路线经过几轮变更，仓库也重建过两次， 刚开始时是用 iFlow CLI，一点点 Vibe Coding，后来 iFlow 改变策略后，我用 Codex CLI， 后来又转用 Claude Code 开发，我与 Claude 交流，花了半个月时间写开发计划。 又花了半个月对项目代码性能进行压测，直至国庆 9 号被封，项目开..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T06:03:27Z",
+      "Title": "做了一个签证照片处理网站",
+      "Url": "https://www.v2ex.com/t/1262378",
+      "Project": null,
+      "Snippet": "开始弄着玩，结果越搞越深入，这行水太深了。 visaphoto.org 勿喷，但是可以提意见。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-05T01:29:38Z",
+      "Title": "哪种 windows 触屏电脑支持从 iso 安装系统？",
+      "Url": "https://www.v2ex.com/t/1262337",
+      "Project": null,
+      "Snippet": "平板几乎都是厂商定制好的刷机包，可能夹带私货， 如果可以从 iso 装系统就好了， 有这样的触屏电脑么？"
+    }
+  ]
+}

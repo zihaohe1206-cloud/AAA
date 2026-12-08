@@ -1,0 +1,335 @@
+{
+  "source": "V2EX",
+  "since": "2026-12-02T03:32:43.4749780+00:00",
+  "until": "2026-12-07T03:32:43.4749780+00:00",
+  "fetchedUtc": "2026-12-07T03:33:16.1835520+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T03:32:37Z",
+      "Title": "大家要注意下，Antigravity 对 SSH 特别敏感，部署服务器会额外烧很多额度",
+      "Url": "https://www.v2ex.com/t/1262704",
+      "Project": null,
+      "Snippet": "## 简单点讲 用 Antigravity 部署服务器，尽管你开的是 Turbo（YOLO）全允许模式，它还是会在后台审核上下文，导致额外消耗特别多的额度（我实测一般多烧 **26%～31%**，重的时候甚至占到 **49%～71%**）。 --- ## 问题是什么 我去翻了本地运行日志，发现 Antigravity 底层有一套关不掉的三层后台自审机制。每次跑工具命令，都会走下面这三步： 1. **本地规则初筛**：门槛很低，命令里只要带管道或连接符（`|`、`&&`、`>`），或者用了 `ssh`、`docker` 这类命令，甚至改个本地文件，都会被送去下一步。 2. **小模型初审（约 1..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T03:32:27Z",
+      "Title": "Claude 打算弄新号，是用 cli 好，还是桌面端好？ 这个和封号有关联吗？ 有经验的大神来指导一下",
+      "Url": "https://www.v2ex.com/t/1262703",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T03:31:09Z",
+      "Title": "又来问了，大家适用哈吉米（Gemini）有啥得劲的支付方式？已经用了一段时间比较稳定没被封号的",
+      "Url": "https://www.v2ex.com/t/1262702",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T03:28:37Z",
+      "Title": "请问有人清楚掌阅的数据备份吗？",
+      "Url": "https://www.v2ex.com/t/1262701",
+      "Project": null,
+      "Snippet": "最近购买了掌阅，但是用了没多久，发现有一些硬件问题。目前进入换货流程，但是里面的手写笔记没办法完美迁移。换货流程貌似是：退回机器，检测，送出新机器。 目前掌阅提供的备份方式似乎是：整机备份。需要有两台机器。 另外，登录账号的同步貌似只是同步了阅读进度？这个目前不是特别肯定，因为我也看不到同步了什么东西在云端。而将笔记导出的话则成为一个有点独立的 epub 电子书，在掌阅机器里能够跳转到书籍的对应页面，可是我觉得如果直接复制出来备份很可能就会失去关联。 我可能想寻找的一种方式是：导出(即便是加密数据)，脱机备份，新机器来，导入。恢复原始的阅读进度和笔记。导入的书籍部分倒是可以直接插数据线复制出来..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T03:23:12Z",
+      "Title": "gpt 土区半价，如果长期不续费会变成正常价吗",
+      "Url": "https://www.v2ex.com/t/1262700",
+      "Project": null,
+      "Snippet": "rt，最近开了 2 个日区 pro gemini，2 个 gpt 土区有点闲置，但是号又不想出，长期不续费会恢复原价吗？有佬知道吗？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T03:19:36Z",
+      "Title": "在办公室钓鱼，已经变得越来越有意思了",
+      "Url": "https://www.v2ex.com/t/1262699",
+      "Project": null,
+      "Snippet": "# 湖岸探索与随机彩蛋：这次更新让钓鱼多了一点期待 访问链接：https://fish.dagunr.com 我觉得这次更新比较有意思的地方，是把湖岸的探索空间放开了。 不同的地点、不同的钓位，让整个游戏多了一点探索的乐趣。 以前可能是打开游戏就开始钓。 现在还可以先逛一逛，看看有没有自己喜欢的位置。 ![湖岸边的木栈道与钓位](https://fishing-article-assets.app.workbuddy.host/lakeside-exploration.png?sharecode=YHYNCMKCRR) 对于这种休闲小游戏来说，这种变化其实挺重要的。 因为如果一直待在同一个地方..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T03:17:41Z",
+      "Title": "买 V 友的橙子，评测一下。",
+      "Url": "https://www.v2ex.com/t/1262698",
+      "Project": null,
+      "Snippet": "![IMG_20261207_110035422.jpg](https://picui.ogmua.cn/s1/2026/12/07/6b1623b98f807.webp) ![IMG_20261207_105926882.jpg](https://picui.ogmua.cn/s1/2026/12/07/6b1623bb15c09.webp) ![IMG_20261207_110014238.jpg](https://picui.ogmua.cn/s1/2026/12/07/6b1623b9f3a03.webp) ![IMG_20261207_105959970.jpg](https://p..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T03:16:20Z",
+      "Title": "千万不要用无痕模式访问搜索，一访问 IP 直接送中",
+      "Url": "https://www.v2ex.com/t/1262697",
+      "Project": null,
+      "Snippet": "之前时不时被网上邻居牵连导致 IP 送中，用 IP 养护工具大概一周能拉回来。 然后不知是因为最近 AI 被薅太狠导致风控升级还是，当我想测试下不登录状态下 IP 定位是否恢复正常，打开浏览器无痕模式访问 Google 时，一看左下角，是正常 VPS 定位，一刷新页面，立马又变成我的真实地址。。。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T03:08:37Z",
+      "Title": "微信小游戏《点点合数》周报（11.30–12.06）：广告收入 48.22 元，翻了一倍，新用户次日留存却不到 5%",
+      "Url": "https://www.v2ex.com/t/1262696",
+      "Project": null,
+      "Snippet": "第二篇周报。上周一在这里发了第一篇（广告收入 24.26 元），这周接着记，看一个只靠激励视频的单机小游戏能走到哪一步。 数据都来自微信公众平台后台，时间是 11 月 30 日（周一）到 12 月 6 日（周日）。 ## 一句话 一周广告收入 48.22 元，日均 6.89 元，比上周翻了一倍；新增用户 94 人，累计 1208 人；日活 13 到 55，平均 26 人，和上周一样。 ## 收入 ![流量主账户收入：近 7 日 48.22 元，累计 95.51 元](https://i.imgur.com/0RbbQ3i.png) - 一周 48.22 元。从 11 月 15 日开通流量主算起..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T03:03:33Z",
+      "Title": "Apple 官网 Gift 卡购买，用的招行全币种，走 Apple pay 会被拒绝，大家是怎么买的？",
+      "Url": "https://www.v2ex.com/t/1262694",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T03:03:09Z",
+      "Title": "gemini 学生优惠又出来了，现在怎么验证啊？",
+      "Url": "https://www.v2ex.com/t/1262693",
+      "Project": null,
+      "Snippet": "https://i.imgur.com/ogiqkGc.png"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T03:02:14Z",
+      "Title": "墨雪飘影远程——没写一行代码的 AI 软件",
+      "Url": "https://www.v2ex.com/t/1262692",
+      "Project": null,
+      "Snippet": "[原创开源] 墨雪飘影远程——一行代码我都没写，全部指挥 AI 编写。（图片、官网、readme、宣传视频均由 AI 生成） ![https://pic.mxpy.cn/i/2026/12/04/120000.jpg](https://pic.mxpy.cn/i/2026/12/04/120000.jpg) 因为自己要用加上网上都开始收费，我自己一直也想做一个远程软件，所以指挥 AI 一行行写出了这套工具，现在 Windows、安卓、macOS、网页都能用，服务端也能自己搭，全部 GPL-3.0 开源。 ## 一、部分介绍 单文件：不用安装，双击打开，本机 ID 和一次性密码就出来了。（会释放..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:58:18Z",
+      "Title": "做了一个免费的桌面宠物应用 DeskSprite（Win/Mac/Chrome 扩展），还能用 AI 把你家的猫变成桌宠，欢迎吐槽和提需求",
+      "Url": "https://www.v2ex.com/t/1262691",
+      "Project": null,
+      "Snippet": "独立开发者一枚，做了大半年桌面宠物应用 DeskSprite，今天来分享创造求拍砖。 [![DeskSprite](https://p3-volc-community-sign.byteimg.com/tos-cn-i-tlddhu82om/7a341100592e40a7bb4dc3e16e6160c2~tplv-tlddhu82om-image.image?=&rk3s=8031ce6d&x-expires=1796698372&x-signature=P7bXs4In30Qt0GfkDFkSNhAaXPE%3D \"Shiprock\")](https://desksprite.com/) ..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:55:24Z",
+      "Title": "有人能和我讲讲 orca 的优势在哪呢，我怎么感觉和 codex、Claude code 没啥区别呢",
+      "Url": "https://www.v2ex.com/t/1262688",
+      "Project": null
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:53:56Z",
+      "Title": "Claude CVP + Mythos 5.1 / 5.2 Ultra",
+      "Url": "https://www.v2ex.com/t/1262687",
+      "Project": null,
+      "Snippet": "Claude CVP + Mythos 5.1 / 5.2 + Ultra 提供包含 Mythos 5.1 和 5.2 的 Claude CVP 访问权限，外加有效的 Ultra 订阅。 — CVP 控制面板访问权限 — Mythos 5.1 和 5.2 — 均可正常使用 — Ultra 套餐 telegram t.me/andeliexin"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:49:55Z",
+      "Title": "2026 年底了，Android 架构是否已经彻底变成勾史了",
+      "Url": "https://www.v2ex.com/t/1262686",
+      "Project": null,
+      "Snippet": "https://i.imgur.com/ga8jmew.png"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:49:45Z",
+      "Title": "Codex 自建池｜平价使用企业线路，双 12 福利送不完",
+      "Url": "https://www.v2ex.com/t/1262685",
+      "Project": null,
+      "Snippet": "• 纯 Pro 池，多线路稳定供应，成功率长期 99.9+ • Codex 全模型可用， 高 RPM / 高并发，适合长时间持续跑 • 超高缓存，整体 95%上下，最高纪录 99% • 按量全场 0.2 ，充值立享 0.17 优惠，月度阶梯最低 0.15 • 充值倍率 1:5，线路倍率 1，模型价格与官方同价 • 包月多档可选，共享官方重置。综合最低 0.13，超值平替 plus • 源头站，可接下游 [双 12 福利送送送] 活动持续 6 天！12 月 7 日至 12 日 ① 在线充值余额，原有优惠照享，额外赠送基础额度的 10%。 ② 在售订阅套餐，新购、续费均享 9 折。 ③ 12 月 ..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:46:50Z",
+      "Title": "技术与 AI 岗位招聘｜研发、算法、运维安全、数据及 AI 视频方向",
+      "Url": "https://www.v2ex.com/t/1262681",
+      "Project": null,
+      "Snippet": "技术与 AI 岗位招聘，欢迎投递或推荐合适的人选。 - 高级 Java 工程师 - 高级 Golang 开发工程师 - 高级服务器开发工程师 - 高级后端架构师 - 高级 Web 前端工程师 - 高级 Flutter 开发工程师 - 游戏 Mod 适配工程师 - AI 研发工程师 - 全栈工程师（后端 GO） - AI 全栈开发工程师（后端 Go 方向） - AI 全栈开发工程师（产品方向） - 高级算法工程师 - 算法工程师（偏重 TTS 真人语音合成方向） - 算法工程师（偏重生图生视频 & 人物一致性方向） - Devops 工程师 - 运维工程师（台湾） - 运维工程师（欧洲） - 高..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:46:29Z",
+      "Title": "让浏览器来处理日常图片编辑",
+      "Url": "https://www.v2ex.com/t/1262680",
+      "Project": null,
+      "Snippet": "周末做了个最常用的几个图片编辑功能，主打浏览器本地操作，全程不需要图片上传到服务器，欢迎提意见或建议和需求： https://photoz.cc/"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:39:08Z",
+      "Title": "做的产品开始有人付费了，但也有奇怪的东西出现了，异常的付费用户",
+      "Url": "https://www.v2ex.com/t/1262678",
+      "Project": null,
+      "Snippet": "最近做的产品开始慢慢有人付费了，虽然人还不多，但有个非常 非常 非常奇怪的支付用户，我非常怀疑是搞诈骗的 这个哥们只充钱，不用钱，而且每笔支付的金额都是奇怪的非整数，比如 198,261 这种，已经充了快一千了 最重要的是，每次付款的微信用户还是同一个人，我真是服了 我就想好好做产品，挣点良心钱，怎么开头就碰到这种烦人事，就贼无语；关键是这钱都是直接进到我的商户里，我想不明白这种除了事后找我退款来获利，还能咋样呢，但我肯定直接原路退款呀 有没有懂行的帮我分析分析 主要是前面懒，只做了邮箱注册，我怀疑它是直接用接口和它自己的 token 然后自动生成付款码给别个用户去付款； 现在只能老老实实的把..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:35:13Z",
+      "Title": "大佬们油车换电瓶哪家靠谱点？",
+      "Url": "https://www.v2ex.com/t/1262675",
+      "Project": null,
+      "Snippet": "RT，因降温缘故，遂打算开车去上班，结果打不着火，上次也是报蓄电池电压不足找保险搭电过一次，这次只放了一个星期，4 年多的油车，大佬们你们是哪里买的蓄电池？真诚发问"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:35:02Z",
+      "Title": "早上起来发现两个 PT 站都无法登录了，有遇到同样情况的兄弟么？",
+      "Url": "https://www.v2ex.com/t/1262674",
+      "Project": null,
+      "Snippet": "Btschool 和馒头 都是好几年的老号，PTCHSCHOOL 登录输入密码的时候提示账户被封禁，然后通过邮箱找回密码的时候也能收到生成新密码，你可以从这里登录： 这里 这里两个字没有链接可点。而馒头就提示密码不正确，查询封号的账户列表，里面没有我的，感觉心凉了。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:34:40Z",
+      "Title": "[LinkAGI] Codex 0.08 倍率起，新用户 5 元体验，附安卓手机接入教程",
+      "Url": "https://www.v2ex.com/t/1262673",
+      "Project": null,
+      "Snippet": "各位 V 友好，我是 LinkAGI 站长。继续给有需要的朋友送点体验额度。 本站可以接 Codex、Claude Code，也可以用安卓客户端 RikkaHub 聊天。RikkaHub 是开源的安卓聊天客户端，手机接入的逐步截图在这里：https://docs.linktoagi.com/#mobile 主要提供 GPT / Codex，另有 Gemini、Claude、Grok、DeepSeek、智谱。Codex 分组倍率： | 分组 | 倍率 | | --- | ---: | | Sale | **0.08** | | Plus | 0.15 | | Pro | 0.25 | | Pro..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:33:48Z",
+      "Title": "Stashwick —— 一个 IDEA 用户可以无缝使用的 Git GUI",
+      "Url": "https://www.v2ex.com/t/1262672",
+      "Project": null,
+      "Snippet": "## 起因 Git 很好用，但是 Git 命令用起来很复杂。terminal 版本的解决方案是 lazygit，但是作为老 Java 人，我被 JetBrains 惯得太坏了，完全无法离开那套 Git GUI 体验。 这一切在过去的好几年里都没有任何问题，直到现在这个 AI 时代，我不再手写代码，对 IDE 的需求变成以打开大量 repository/worktree 进行查看和对比为主。这意味着， JetBrains IDEA 这类很好用的 IDE 已经不再适合我了——太重了。出于对性能的考虑，我需要的是更轻量化的解决方案。 在过去的几个月里我逐渐迁移到了 Zed 。Zed 不错，但是面对 ..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:32:25Z",
+      "Title": "有没有平替罗技 M720 的办公鼠标",
+      "Url": "https://www.v2ex.com/t/1262670",
+      "Project": null,
+      "Snippet": "OP 已经用坏了 N 个罗技 M720，最近这个又坏了，想换个新办公鼠标。 M720 的优势：有大拇指按键能做一些手势动作来模拟触控板的感觉；能够配合键盘（键盘也是罗技薄膜）就用一个接收器（U 联），切换设备也比较方便。 M720 的劣势：有点沉，不加电池 107g，加电池 130g；回报率低，祖传 125Hz；容易坏，每次都说不上哪里就突然坏了。 为什么不用 Master：小手用不了那么大的那么沉的鼠标；拇指按键好评但是有点够不着。 我的核心需求其实就想要一个带拇指按键、轻便，且高回报率的鼠标，有没有推荐呢？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:32:16Z",
+      "Title": "企业本地算力中心能用来做啥。",
+      "Url": "https://www.v2ex.com/t/1262669",
+      "Project": null,
+      "Snippet": "现在企业规模一想要扩大，就要搭建本地算力中心。企业本地算力中心能用来做啥，领导对算力很感兴趣，也是专业的，搞过算力。 想问问，本地要搞 4090 8 卡的，还要加 gb10（128G） 分布式的 4 台，这样的一个算力基础能用来做啥呢？ 代替不了编程用的 AI 订阅吧。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:30:59Z",
+      "Title": "有没有大佬推荐一下桌面 PC 立式的麦克风",
+      "Url": "https://www.v2ex.com/t/1262668",
+      "Project": null,
+      "Snippet": "背景信息：十年前买的 G933 麦克风接触不良 导致需要调好久到位置上才可以收音，其他都好好的，就不想扔了，家里还有个森海塞尔 HD650 准备单独买个桌面立式麦克风，开黑用 耳机倒是研究过，但是桌面麦克风就不太入门了 需求如下： 1. 收音距离 30-50cm 2. 杂音过滤 机械键盘敲击声、室内背景声 3. 购买预算 200 内 使用频率也不高 4. 不要无线、不要充电"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:30:27Z",
+      "Title": "短剧太上头了，有没有爽剧推荐",
+      "Url": "https://www.v2ex.com/t/1262667",
+      "Project": null,
+      "Snippet": "红果短剧太上头了。周末在家闲的没事看了几个红果短剧，一个是纨绔当状元，一个九恶妃，就是纯无脑爽剧的那种，一看就忘记时间熬了个通宵。晚上一看手机屏幕使用时长，一天 22.5 小时，一天 17 小时，太恐怖了... 不过这俩我都看完了，后面就要等更新了。还有没有其他类似的推荐？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:29:47Z",
+      "Title": "原生 Mac 监控工具 Ebb 更新到 v0.15：能抓「更新后变重」的 App 了，还补了 SSD 写入榜、空间透镜和僵尸自启审计（6 折最后 7 天）",
+      "Url": "https://www.v2ex.com/t/1262666",
+      "Project": null,
+      "Snippet": "距离上次发帖又过了十来天，跟着大家的反馈连更了 `v0.12`、`v0.13`、`v0.14`、`v0.15` 四个版本。趁着之前给 V 友开的 **6 折优惠码还剩最后 7 天**，集中汇报一下最近加的功能。 没看过的 V 友可以先翻一下前两帖： - 初版发布：https://v2ex.com/t/1256714 - 磁盘清理更新：https://v2ex.com/t/1259642 简单回顾下，Ebb 是一个 SwiftUI 原生写的 macOS 系统监控工具（macOS 13+，Apple 芯片和 Intel 通用，数据全部存在本地不上传），除了看实时指标和 24 小时时间环回放，一直在..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:29:23Z",
+      "Title": "[开源项目推荐] EasyShell 2.x，开源自托管的 AI 运维工作台，支持多台 Linux VM 跨主机编排",
+      "Url": "https://www.v2ex.com/t/1262665",
+      "Project": null,
+      "Snippet": "之前在 V2EX 发过一次 EasyShell v1.x，那时候主要做了主机管理、批量脚本、AI 巡检和 Web SSH。最近把 2.0 的底座做出来了，已经发到 2.0.5，来更新一下这个项目。它用 MIT 协议开源，部署在自己的机器上，主要给手上有多台 Linux 服务器的人用。[之前的帖子](https://www.v2ex.com/t/1196405) 我管着几台 Linux VM。拿一次发布来说，我希望先在 A 机跑检查，把结果拿来判断 B 机能不能发版。检查不通过就停下来，把输出留给我看。通过了，我也想先确认目标是不是 B 机、准备跑哪份发布脚本。做完以后，两台机器分别跑了什么、返..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:28:26Z",
+      "Title": "开发了一个网站，真实订阅付费率只有 2%左右正常吗？",
+      "Url": "https://www.v2ex.com/t/1262664",
+      "Project": null,
+      "Snippet": "做了一个投研的网站，主要就是实时研报的结构化提取，使用 Agent 提取标的的投研画像，以及财务数据等的分析和 投研 Agent。 功能上来讲，是相当不错的，用户的评价也不错。但是真实的付费率低的有点超出我预期了，全用户来看只有 2%左右，一开始有一批精准用户大概是 5%左右。当前定价是 29/59/99 三挡，大部分订阅是 59 的档位（这个也符合我预期），不知道大家做订阅类产品的付费率是多少？我这个正常吗？ 以及如果要找用户的话，有哪些推广经验。"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:26:50Z",
+      "Title": "前面模仿《转运军团》开发游戏上架到 taptap，被骂惨了，但是广告收益还行。",
+      "Url": "https://www.v2ex.com/t/1262663",
+      "Project": null,
+      "Snippet": "前段时间使用 codex 复刻 steam 上很火的一个游戏《转运军团》，上架到 taptap 后被很多人骂抄袭狗，但是都觉得这个玩法挺有意思的，最近又开发了一个老虎机类型的游戏，换了另外一种老虎机玩法，小时候在街机厅里玩的那种，欢迎大家体验。https://www.taptap.cn/app/1125340 下面是上线到现在的广告收益，完全可以覆盖 AI 开发费用 《命运转轮：无尽军团》广告历史累计预估收益 394.69 元（统计区间 2020-01-01 至 2026-12-05，个人主体按税前口径展示）。 有收益的天数共 17 天，集中在最近：最近 7 天（11-29 至 12-05）合..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:24:04Z",
+      "Title": "这两天折腾抖音兴趣卡，上架了 4 个兴趣卡，今天把 skill 开源出来",
+      "Url": "https://www.v2ex.com/t/1262661",
+      "Project": null,
+      "Snippet": "最近在折腾抖音的兴趣卡，就是刷信息流的时候偶尔能划到的那种轻互动小卡片，几秒内就能直接开玩，点进去还有个完整的落地页。官方给了个 interest-card-cli，本地开发、跑校验、送审一整套都能在终端里走完，链路其实挺顺的。 https://i.imgur.com/6ZWoKdb.png 五张卡做完，发现每次新开一个都得把这些规矩重新念叨一遍，挺费劲的， 就顺手把这套经验打包成了一个开源的 Agent Skill。 本质上就是一份写得比较细的 SKILL.md， MIT 协议， 仓库放在 https://github.com/monster-echo/douyin-interest-car..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:23:50Z",
+      "Title": "FSD 值 6.4 万么？",
+      "Url": "https://www.v2ex.com/t/1262660",
+      "Project": null,
+      "Snippet": "FSD 上周五推送了，各位彦祖看完各种测评，觉得如何？"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:22:49Z",
+      "Title": "做了个把 PPT/架构图截图转成原生可编辑 .pptx 和 SVG 的在线工具",
+      "Url": "https://www.v2ex.com/t/1262658",
+      "Project": null,
+      "Snippet": "最近用 NotebookLM 做汇报 PPT，排版确实挺好看，但导出来全是死图，改个错别字或者换下公司配色都得重画。看论文里的架构图也是同理，想借用结构改几个模块名特别费劲。 这两周抽空基于百度开源的 Unlimited-SVG 模型，搭了个 Serverless 的小工具 SlideSVG： https://slidesvg.com/?utm_source=v2ex 前端放 Cloudflare Workers，推理挂在 Modal Serverless L4 上（闲时零成本，冷启动大概等一两分钟）。主要补了几个我自己的痛点： 1. 转出来后直接在网页里就能双击改字、换色、拖动、缩放和展开图..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:19:24Z",
+      "Title": "LeanCloud 终止了，感慨啊十年前一直是买他们的套餐做后端 Bass",
+      "Url": "https://www.v2ex.com/t/1262657",
+      "Project": null,
+      "Snippet": "LeanCloud 服务终止提醒 [重要提醒] LeanCloud 将于 2027 年 1 月 12 日全面终止服务，届时所有数据将依法销毁且无法恢复。请于此日期前尽快完成数据备份与迁移，迁移后可申请账户余额退款。 详情：https://url.leanapp.cn/nNm1bBd The LeanCloud Team"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:12:54Z",
+      "Title": "大家一起来发布关于 V2EX 的看法吧",
+      "Url": "https://www.v2ex.com/t/1262651",
+      "Project": null,
+      "Snippet": "[![Yesaas rating](https://yesaas.com/badge/website/v2ex.com.svg)](https://yesaas.com/website/v2ex.com?utm_medium=yesaas_widget&utm_source=Badge)"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T02:11:37Z",
+      "Title": "Anycon：通过 Web 连接多台电脑的 Agents，给器上的 Claude Code / Codex 点「允许」（开源，可自建）",
+      "Url": "https://www.v2ex.com/t/1262648",
+      "Project": null,
+      "Snippet": "之前用 Paseo 在手机上管 coding agent。Paseo 的服务在国外，我这边不挂 VPN 连不上。每次想看一眼 agent 做到哪了、点一下「允许」，都得先把 VPN 连上。 我想要一个中继可以自己部署、手机上打开网页就能用的东西，于是做了 Anycon。 **它是什么** 三个部分： - 跑 agent 的那台机器上装一个 `anycon`（Rust 写的单个二进制，daemon 和 CLI 是同一个） - 一个叫 hub 的小中继 - 一个网页 daemon 主动连出去接到 hub，所以不需要公网 IP、VPN 或端口转发。手机上不用装任何东西，浏览器打开网页就能看会话、批准..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T01:52:50Z",
+      "Title": "给 Google Antigravity 写了三个月开源原生手机端，上架三周跑到 55 国 680+ 日活，聊一下从 IPv6 到 12 节点 E2EE 的踩坑",
+      "Url": "https://www.v2ex.com/t/1262640",
+      "Project": null,
+      "Snippet": "昨天看了一眼自己搭的中继监控，全天去重日活跑到 683，峰值同时在线的电脑网关有 610 台，一天转发了 65.5 万多条流，单日覆盖 47 个国家和地区。今天上午九点多，去重日活已经到了 663，实时在线网关 561 台，累计脱敏地域统计覆盖到 55 个国家和地区。放在成熟产品里这点量连零头都算不上，不过这个叫 Multigravity 的项目 11 月 17 号才刚过苹果审核，18 号才陆续在 App Store 搜到，满打满算公开跑了将近三周。11 月 20 号晚上注册的 V2EX 新号刚熬满十四天，趁周一早上，把从 9 月 9 号写下第一行代码到今天的工程取舍、踩过的坑和这三周看到的数..."
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T01:52:45Z",
+      "Title": "我是第一个开源项目感谢 V 站的吗？",
+      "Url": "https://www.v2ex.com/t/1262639",
+      "Project": null,
+      "Snippet": "开源项目第一篇宣传，就是在 V 站发的帖，获得了一百多个 star，让我有了继续做下去的动力。 也看到许多其他开源项目在 V 站宣传，但没看到有声明感谢的，所以我认为这么纯粹的社区（没有拒绝开源的推广、没有硬性的约束条件），太值得点赞了。所以我在项目 README 中对 V 站 进行了感谢，也算反馈下社区的托举。 如今项目已经到达了 1K star ⭐ ，大量 issue 出现，也在不断地完善，希望有志之士加入一起来继续优化，也欢迎其他朋友来试下这个 AI 编程工作台，提提意见。 地址： https://github.com/flyhero/antumi"
+    },
+    {
+      "Source": "V2EX",
+      "TimeUtc": "2026-12-07T01:51:44Z",
+      "Title": "备案怎么这么折腾？",
+      "Url": "https://www.v2ex.com/t/1262638",
+      "Project": null,
+      "Snippet": "在公安部的“互联网+政务服务”平台上备案，怎么老是人脸识别不了，这个“一网通办”App 做的怎么这么垃圾？谁有经验怎么解决的？"
+    }
+  ]
+}

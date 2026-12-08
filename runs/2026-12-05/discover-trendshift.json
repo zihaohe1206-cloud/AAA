@@ -1,0 +1,186 @@
+{
+  "source": "Trendshift",
+  "since": "2026-12-01T13:38:02.2969540+00:00",
+  "until": "2026-12-04T21:07:15.8493310+00:00",
+  "fetchedUtc": "2026-12-06T01:00:10.5675970+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "gamingwithhomie/larp: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets. [Trendshift #1]",
+      "Url": "https://trendshift.io/repositories/398496",
+      "Project": "https://github.com/gamingwithhomie/larp"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "RadianAnbuCompact79/GTA-6-KytyPS5-GTA6: GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5 [Trendshift #2]",
+      "Url": "https://trendshift.io/repositories/397039",
+      "Project": "https://github.com/RadianAnbuCompact79/GTA-6-KytyPS5-GTA6"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "RinDig/icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one [Trendshift #3]",
+      "Url": "https://trendshift.io/repositories/87490",
+      "Project": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "canivel/dynolab: Dyno Lab — an AI safety, alignment and interpretability research workbench for Apple Silicon. Explore activations, probes, SAEs and interventions with local inference, a Python SDK, APIs and MCP. [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/251798",
+      "Project": "https://github.com/canivel/dynolab"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "Ocean-Industries-Concept-Lab/openbridge-webcomponents: OpenBridge design system implemented as Lit-based web components with support for all major frontend frameworks. [Trendshift #5]",
+      "Url": "https://trendshift.io/repositories/121584",
+      "Project": "https://github.com/Ocean-Industries-Concept-Lab/openbridge-webcomponents"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "metadist/synaplan-nextcloud: Synaplan AI integration into nextcloud for RAG powered discussions, translations and summaries. Run your own AI platform next to your nextcloud! [Trendshift #6]",
+      "Url": "https://trendshift.io/repositories/318475",
+      "Project": "https://github.com/metadist/synaplan-nextcloud"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "actionhero/keryx: Keryx: The Fullstack TypeScript Framework for MCP and APIs [Trendshift #7]",
+      "Url": "https://trendshift.io/repositories/350543",
+      "Project": "https://github.com/actionhero/keryx"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "xerj-org/xerj: AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora. [Trendshift #8]",
+      "Url": "https://trendshift.io/repositories/116361",
+      "Project": "https://github.com/xerj-org/xerj"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "superdurable/dex: Durable Execution(D-EX). No Replay, Zero Dependencies. Forked from iWF of IndeedEng by the creator. [Trendshift #9]",
+      "Url": "https://trendshift.io/repositories/244986",
+      "Project": "https://github.com/superdurable/dex"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "VoltAgent/awesome-design-md: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. [Trendshift #10]",
+      "Url": "https://trendshift.io/repositories/25016",
+      "Project": "https://github.com/VoltAgent/awesome-design-md"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "Alishahryar1/free-claude-code: Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly) [Trendshift #11]",
+      "Url": "https://trendshift.io/repositories/22971",
+      "Project": "https://github.com/Alishahryar1/free-claude-code"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "okimesem1983/blender-ai-mcp-addon: AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. [Trendshift #12]",
+      "Url": "https://trendshift.io/repositories/397798",
+      "Project": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "thesysdev/openui: The Open Standard for Generative UI [Trendshift #13]",
+      "Url": "https://trendshift.io/repositories/22357",
+      "Project": "https://github.com/thesysdev/openui"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "rinbayconra1977/mit-institute-free-ai-api: Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever. [Trendshift #14]",
+      "Url": "https://trendshift.io/repositories/398082",
+      "Project": "https://github.com/rinbayconra1977/mit-institute-free-ai-api"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "openai/mcpfs: MCP Filesystem Tools [Trendshift #15]",
+      "Url": "https://trendshift.io/repositories/392590",
+      "Project": "https://github.com/openai/mcpfs"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory. [Trendshift #16]",
+      "Url": "https://trendshift.io/repositories/21589",
+      "Project": "https://github.com/mattpocock/skills"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "Infisical/infisical: Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents. [Trendshift #17]",
+      "Url": "https://trendshift.io/repositories/4044",
+      "Project": "https://github.com/Infisical/infisical"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "tt-a1i/archify: Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more. [Trendshift #18]",
+      "Url": "https://trendshift.io/repositories/31352",
+      "Project": "https://github.com/tt-a1i/archify"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "VUILabsAI/Luna-Translator: Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API. [Trendshift #19]",
+      "Url": "https://trendshift.io/repositories/379533",
+      "Project": "https://github.com/VUILabsAI/Luna-Translator"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "openclaw/wacrawl: 🧾 WhatsApp archaeology with encrypted receipts [Trendshift #20]",
+      "Url": "https://trendshift.io/repositories/115158",
+      "Project": "https://github.com/openclaw/wacrawl"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "MisaZhu/ewokos: A microkernel os for ARM, well ported on Raspberry Pi(s) [Trendshift #21]",
+      "Url": "https://trendshift.io/repositories/115694",
+      "Project": "https://github.com/MisaZhu/ewokos"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "openclaw/imsgcrawl: it crawls your imessages. crawlkit-pilled repo [Trendshift #22]",
+      "Url": "https://trendshift.io/repositories/398852",
+      "Project": "https://github.com/openclaw/imsgcrawl"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server [Trendshift #23]",
+      "Url": "https://trendshift.io/repositories/394093",
+      "Project": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "andrewyng/openworker [Trendshift #24]",
+      "Url": "https://trendshift.io/repositories/91434",
+      "Project": "https://github.com/andrewyng/openworker"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "unslothai/unsloth: Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more. [Trendshift #25]",
+      "Url": "https://trendshift.io/repositories/5561",
+      "Project": "https://github.com/unslothai/unsloth"
+    }
+  ]
+}

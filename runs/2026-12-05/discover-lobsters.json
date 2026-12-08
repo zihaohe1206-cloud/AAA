@@ -1,0 +1,32 @@
+{
+  "source": "Lobsters",
+  "since": "2026-12-01T13:38:02.2969540+00:00",
+  "until": "2026-12-04T21:07:15.8493310+00:00",
+  "fetchedUtc": "2026-12-06T00:19:59.0048540+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Lobsters",
+      "TimeUtc": "2026-12-03T19:45:25Z",
+      "Title": "The Riemann Hypothesis for humans [5]",
+      "Url": "https://lobste.rs/s/yeiued/riemann_hypothesis_for_humans",
+      "Project": "https://arxiv.org/html/2612.03144v1"
+    },
+    {
+      "Source": "Lobsters",
+      "TimeUtc": "2026-12-03T19:21:28Z",
+      "Title": "Ephyra: A new agentic property-based testing library to find the bugs you missed [10]",
+      "Url": "https://lobste.rs/s/qinm2c/ephyra_new_agentic_property_based",
+      "Project": "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/"
+    },
+    {
+      "Source": "Lobsters",
+      "TimeUtc": "2026-12-02T18:31:50Z",
+      "Title": "Amber Eye: a Slay the Spire engine approaching top-level play [18]",
+      "Url": "https://lobste.rs/s/bi3qf0/amber_eye_slay_spire_engine_approaching",
+      "Project": "https://8e9f.github.io/amber_eye/"
+    }
+  ]
+}

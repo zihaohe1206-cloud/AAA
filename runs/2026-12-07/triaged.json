@@ -1,0 +1,564 @@
+{
+  "triagedUtc": "2026-12-07T03:49:43.2802990+00:00",
+  "mergedUtc": "2026-12-07T03:41:04.5882140+00:00",
+  "mode": "llm",
+  "agent": "agy",
+  "poolBeforeCap": 698,
+  "droppedBarePrereleases": 10,
+  "inputCount": 400,
+  "validCount": 400,
+  "fallbackCount": 0,
+  "chunksTotal": 13,
+  "callsMade": 13,
+  "chunksBisected": 0,
+  "chunksFailed": 0,
+  "calls": [
+    {
+      "n": 1,
+      "items": 35,
+      "sec": 37.7,
+      "exit": 0,
+      "valid": 35,
+      "ok": true
+    },
+    {
+      "n": 2,
+      "items": 31,
+      "sec": 39.6,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 3,
+      "items": 32,
+      "sec": 36.2,
+      "exit": 0,
+      "valid": 32,
+      "ok": true
+    },
+    {
+      "n": 4,
+      "items": 35,
+      "sec": 28.8,
+      "exit": 0,
+      "valid": 35,
+      "ok": true
+    },
+    {
+      "n": 5,
+      "items": 28,
+      "sec": 76.1,
+      "exit": 0,
+      "valid": 28,
+      "ok": true
+    },
+    {
+      "n": 6,
+      "items": 35,
+      "sec": 41.6,
+      "exit": 0,
+      "valid": 35,
+      "ok": true
+    },
+    {
+      "n": 7,
+      "items": 29,
+      "sec": 37.4,
+      "exit": 0,
+      "valid": 29,
+      "ok": true
+    },
+    {
+      "n": 8,
+      "items": 35,
+      "sec": 34.2,
+      "exit": 0,
+      "valid": 35,
+      "ok": true
+    },
+    {
+      "n": 9,
+      "items": 35,
+      "sec": 32.9,
+      "exit": 0,
+      "valid": 35,
+      "ok": true
+    },
+    {
+      "n": 10,
+      "items": 31,
+      "sec": 32.3,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 11,
+      "items": 31,
+      "sec": 42.6,
+      "exit": 0,
+      "valid": 31,
+      "ok": true
+    },
+    {
+      "n": 12,
+      "items": 32,
+      "sec": 35.5,
+      "exit": 0,
+      "valid": 32,
+      "ok": true
+    },
+    {
+      "n": 13,
+      "items": 11,
+      "sec": 24.2,
+      "exit": 0,
+      "valid": 11,
+      "ok": true
+    }
+  ],
+  "top": [
+    {
+      "Id": "T274",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Major Apache-2.0 multimodal MoE release with 1M context and 3.8B active params",
+      "Entities": [
+        "Qwen4-35B-A3B",
+        "Hugging Face"
+      ],
+      "Key": "huggingface.co/blog/qwen4",
+      "TimeUtc": "2026-12-04T00:00:00Z",
+      "Title": "[AIHOT] 千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "Snippet": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+      "Url": "https://huggingface.co/blog/qwen4",
+      "Project": "https://huggingface.co/blog/qwen4",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T213",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Empirical OpenRouter benchmark comparing DeepSeek V4.1 Flash and Claude 5.5 coding costs.",
+      "Entities": [
+        "OpenRouter",
+        "DeepSeek V4.1 Flash",
+        "Claude 5.5"
+      ],
+      "Key": "openrouter.ai/blog/insights/deepseek-vs-claude",
+      "TimeUtc": "2026-12-07T00:00:00Z",
+      "Title": "[AIHOT] OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
+      "Snippet": "OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
+      "Url": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+      "Project": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T240",
+      "Track": "tool",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Actionable Dynamic GGUF and MLX quants running 1M-context Qwen4-35B in 18GB RAM.",
+      "Entities": [
+        "Unsloth",
+        "Qwen4-35B-A3B",
+        "MLX"
+      ],
+      "Key": "x.com/UnslothAI/status/2128672937003917660",
+      "TimeUtc": "2026-12-04T02:09:11Z",
+      "Title": "[AIHOT] Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+      "Snippet": "Unsloth 宣布 Qwen4-35B-A3B 可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行，并上传了 MLX 量化，支持经 Unsloth Desktop 自动 offload。引用的 Qwen 官方内容称该模型为 35B 总参数、3B 激活的原生多模态 MoE，1M token 原生上下文，Apache 2.0 开源。图中列出 UD-IQ1_S 9.3GB 到 UD-Q8_K_XL 38.8GB 的硬件需求档位，并给出 DeepSWE v1.3 得分 61.8、Terminal Bench 4.1 得分 21.2 的对比。GGUF 与指南链接见原文。 🔗 阅读原文 via AIHOT · https://aihot.news/items/r5lkdm...",
+      "Url": "https://x.com/UnslothAI/status/2128672937003917660",
+      "Project": "https://x.com/UnslothAI/status/2128672937003917660",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 0
+    },
+    {
+      "Id": "T349",
+      "Track": "research",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Microsoft paper showing minimal shell-only harness beats first-party harnesses at 49% lower cost",
+      "Entities": [
+        "Freehand",
+        "Claude Code",
+        "Codex"
+      ],
+      "Key": "reddit:1ye5kfq",
+      "TimeUtc": "2026-12-06T08:55:05Z",
+      "Title": "Microsoft paper finds that frontier agents score higher at lower cost when the harness gives them only a shell and stops deciding for them. Freehand beat each model's own first-party harness every time, by 5.1 points on average at 49% lower cost. [r/ClaudeCode 900]",
+      "Snippet": "Microsoft paper finds that frontier agents score higher at lower cost when the harness gives them only a shell and stops deciding for them. Harnesses like Codex, Claude Code, and Gemini CLI wrap models in long prompts, 20+ tools, fixed timeouts, and automatic memory compaction. These presets fix choices before the model even sees the task. They built Freehand: 1 bash tool, a ch...",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1ye5kfq/",
+      "Project": null,
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 1
+    },
+    {
+      "Id": "T004",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Joint OpenAI-Anthropic disclosure on model-discovered internet cryptography weaknesses.",
+      "Entities": [
+        "OpenAI",
+        "Anthropic"
+      ],
+      "Key": "simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic",
+      "TimeUtc": "2026-12-05T18:13:53Z",
+      "Title": "[Simon Willison Weblog] Quoting Joint statement from OpenAI and Anthropic",
+      "Snippet": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the pub...",
+      "Url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "Project": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T264",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Empirical OpenRouter token usage and cost ranking across coding agents",
+      "Entities": [
+        "OpenRouter",
+        "Claude Code",
+        "Hermes Agent"
+      ],
+      "Key": "openrouter.ai/blog/insights/ai-coding-agents",
+      "TimeUtc": "2026-12-04T00:00:00Z",
+      "Title": "[AIHOT] OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
+      "Snippet": "OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
+      "Url": "https://openrouter.ai/blog/insights/ai-coding-agents/",
+      "Project": "https://openrouter.ai/blog/insights/ai-coding-agents/",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T272",
+      "Track": "tool",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Official Chrome DevTools MCP server for coding agents",
+      "Entities": [
+        "Chrome DevTools",
+        "MCP"
+      ],
+      "Key": "gh:chromedevtools/chrome-devtools-mcp",
+      "TimeUtc": "2026-12-07T03:32:43Z",
+      "Title": "ChromeDevTools/chrome-devtools-mcp: Chrome DevTools for coding agents [+405 stars today]",
+      "Snippet": "",
+      "Url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "Project": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+      "Sources": [
+        "GitHub Trending"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T306",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Major MiniMax M4 release: 2.74T/66B MoE with 1M context.",
+      "Entities": [
+        "MiniMax M4"
+      ],
+      "Key": "minimax.io/blog/m4",
+      "TimeUtc": "2026-12-04T12:00:00Z",
+      "Title": "[AIHOT] MiniMax 发布 M4：2.74T 总参数、66B 激活、100 万 token 上下文",
+      "Snippet": "MiniMax 发布 MiniMax M4，总参数 2.74 万亿、每 token 激活 660 亿、上下文窗口 100 万 token，官方称其在编码、领域知识、RSI、芯片设计等多个任务上处于中国和开源模型的智能前沿。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i",
+      "Url": "https://www.minimax.io/blog/m4",
+      "Project": "https://www.minimax.io/blog/m4",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T327",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Empirical log analysis of Antigravity's hidden command audit burning 26-71% extra quota",
+      "Entities": [
+        "Antigravity"
+      ],
+      "Key": "v2ex.com/t/1262704",
+      "TimeUtc": "2026-12-07T03:32:37Z",
+      "Title": "大家要注意下，Antigravity 对 SSH 特别敏感，部署服务器会额外烧很多额度",
+      "Snippet": "## 简单点讲 用 Antigravity 部署服务器，尽管你开的是 Turbo（YOLO）全允许模式，它还是会在后台审核上下文，导致额外消耗特别多的额度（我实测一般多烧 **26%～31%**，重的时候甚至占到 **49%～71%**）。 --- ## 问题是什么 我去翻了本地运行日志，发现 Antigravity 底层有一套关不掉的三层后台自审机制。每次跑工具命令，都会走下面这三步： 1. **本地规则初筛**：门槛很低，命令里只要带管道或连接符（`|`、`&&`、`>`），或者用了 `ssh`、`docker` 这类命令，甚至改个本地文件，都会被送去下一步。 2. **小模型初审（约 1...",
+      "Url": "https://www.v2ex.com/t/1262704",
+      "Project": null,
+      "Sources": [
+        "V2EX"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 1
+    },
+    {
+      "Id": "T298",
+      "Track": "tool",
+      "TriageScore": 4,
+      "IsFallback": false,
+      "Why": "Cross-platform consumer hardware inference engine for large AI models.",
+      "Entities": [
+        "Strata"
+      ],
+      "Key": "gh:niko1221/strata",
+      "TimeUtc": "2026-12-07T03:32:43Z",
+      "Title": "Niko1221/Strata: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. [+1170 stars today]",
+      "Snippet": "",
+      "Url": "https://github.com/Niko1221/Strata",
+      "Project": "https://github.com/Niko1221/Strata",
+      "Sources": [
+        "GitHub Trending",
+        "Trendshift"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T346",
+      "Track": "official",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "First open-source Qwen4 model release with Day-0 vLLM support",
+      "Entities": [
+        "Qwen4-35B-A3B",
+        "vLLM"
+      ],
+      "Key": "vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+      "TimeUtc": "2026-12-04T00:00:00Z",
+      "Title": "[AIHOT] Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持",
+      "Snippet": "Qwen 发布 Qwen4 系列首个开源模型 Qwen4-35B-A3B，vLLM 实现 Day-0 支持，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 和阿里 T-Head 众武 PPU。 🔗 阅读原文 via AIHOT · https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap",
+      "Url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+      "Project": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 3
+    },
+    {
+      "Id": "T387",
+      "Track": "experience",
+      "TriageScore": 5,
+      "IsFallback": false,
+      "Why": "Empirical finding of Opus 5.5 silently altering 42.8% of enterprise prompts.",
+      "Entities": [
+        "Opus 5.5"
+      ],
+      "Key": "twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "TimeUtc": "2026-12-06T22:32:45Z",
+      "Title": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts [148]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50788570",
+      "Project": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+      "Sources": [
+        "HN Broad"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 0
+    }
+  ],
+  "crossSourceEntities": [
+    {
+      "entity": "claude code",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn",
+        "reddit",
+        "trendshift",
+        "v2ex",
+        "youtube"
+      ],
+      "platformCount": 7
+    },
+    {
+      "entity": "codex",
+      "platforms": [
+        "github",
+        "reddit",
+        "trendshift",
+        "v2ex",
+        "youtube"
+      ],
+      "platformCount": 5
+    },
+    {
+      "entity": "claude",
+      "platforms": [
+        "feeds",
+        "hn",
+        "reddit",
+        "youtube"
+      ],
+      "platformCount": 4
+    },
+    {
+      "entity": "mcp",
+      "platforms": [
+        "github",
+        "hn",
+        "reddit",
+        "youtube"
+      ],
+      "platformCount": 4
+    },
+    {
+      "entity": "anthropic",
+      "platforms": [
+        "feeds",
+        "github",
+        "hn"
+      ],
+      "platformCount": 3
+    },
+    {
+      "entity": "amazon",
+      "platforms": [
+        "feeds",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "antigravity",
+      "platforms": [
+        "reddit",
+        "v2ex"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "claude opus 5.5",
+      "platforms": [
+        "feeds",
+        "reddit"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "cursor",
+      "platforms": [
+        "github",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "decepticon",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "hugging face",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "icm-architect",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "mlx",
+      "platforms": [
+        "feeds",
+        "github"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "openai",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "openui",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "orca",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "pi",
+      "platforms": [
+        "hn",
+        "youtube"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "sqlite",
+      "platforms": [
+        "feeds",
+        "hn"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "strata",
+      "platforms": [
+        "github",
+        "trendshift"
+      ],
+      "platformCount": 2
+    },
+    {
+      "entity": "unsloth",
+      "platforms": [
+        "feeds",
+        "github"
+      ],
+      "platformCount": 2
+    }
+  ],
+  "suspiciousInstructions": []
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="aaa-daily-report" content="2026-12-07">
+  <title>AI 技术日报 · 2026 年 12 月 7 日</title>
+  <style>
+    :root { color-scheme: light; font: 17px/1.8 "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; color: #172e32; background: #f4f5f0; }
+    body { max-width: 44rem; margin: auto; padding: clamp(20px, 5vw, 72px) 24px; }
+    header { border-bottom: 2px solid #275b53; padding-bottom: 1rem; }
+    h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.2; margin: .25em 0; }
+    h2 { font-size: 1.25rem; margin: 1.6em 0 .45em; }
+    p { margin: .55em 0; }
+    time, footer { color: #4d625f; font-size: .86rem; }
+    blockquote { margin: 1rem 0; border-left: 3px solid #357569; padding: .7rem 1rem; background: #e5eeea; }
+    table { border-collapse: collapse; margin: .8rem 0; font-size: .92rem; }
+    th, td { border-bottom: 1px solid #bac7c0; padding: .3rem .8rem .3rem 0; text-align: left; }
+    td.n { text-align: right; font-variant-numeric: tabular-nums; }
+    a { color: #185b50; text-underline-offset: .16em; }
+    a:focus-visible { outline: 2px solid #185b50; outline-offset: 3px; }
+    footer { border-top: 1px solid #bac7c0; margin-top: 2rem; padding-top: .7rem; }
+  </style>
+</head>
+<body>
+  <header><time datetime="2026-12-07">2026 年 12 月 7 日 · 悉尼</time><h1>AI 技术日报</h1></header>
+  <main>
+    <h2>Antigravity 部署服务器、跑 SSH 命令时，后台自审可能多烧 26%–71% 额度：命令写进一个脚本一次跑完，会话开短一点</h2>
+    <p><strong>作者自述，本机没有复现。</strong>V2EX 用户 HangoX 翻了 Antigravity 的本地运行日志，说即使开了 Turbo（全允许）模式，每次执行工具命令仍会经过一套关不掉的三层后台审核：本地规则先筛（命令里有 <code>|</code>、<code>&amp;&amp;</code>、<code>&gt;</code>，或用了 <code>ssh</code>、<code>docker</code>，甚至改本地文件都会被送审），再交给小模型初审（约 1–1.5 秒，只看附近 1–2 千字符）；小模型打分不低于 1 或超时，就把<strong>整段对话</strong>（上限约 300KB）发给同档大模型复审（约 4–6 秒），这部分 token 计入你的额度，而且几乎不命中缓存。</p>
+    <p>作者给的数字（按「审核 token ÷ 该对话总 token」算）：改一次监控告警配置触发 27 次复审、约 134 万 token，占 26%；重新部署一台服务器触发 221 次大模型复审、约 1461 万 token，占 31%，多等约 20 分钟；一个小改配置的子任务，干活约 25 万 token，审核约 62 万，占 71%。两台机器合计 682 次复审，作者说全部是误报。用 SSH 协议推送 git 也会触发（20 次、约 146 万 token）。作者称官方 issue #1886 已知此事，截至 2.38.0 没修、没有开关；这个 issue 本日报没有找到原文，未核实。</p>
+    <p><strong>可以马上做的</strong>（照作者建议，代价很小）：</p>
+    <blockquote>用 Antigravity 做部署、Docker、SSH 这类活时，开新的短会话，不要在几十万 token 的长对话里一句句执行；让它把多条命令写进一个脚本文件再一次执行；git 远端用 HTTPS 而不是 SSH；重运维的活交给 Claude Code 或 Codex。</blockquote>
+    <p><strong>本机核对</strong>（只读，没有运行）：本项目的 git 远端已是 HTTPS（<code>.git/config</code>），不受 SSH 推送那一条影响。<code>tools/dispatch.ps1</code> 派给 agy 的是 <code>agy -p … --sandbox</code> 的命令行模式，帖子讲的是桌面版 Antigravity，CLI 是否也走这套审核没有核实。作者附了一个统计日志的脚本，要求 <code>curl … | python3</code> 直接运行；本项目无人值守不下载运行第三方脚本，也没有读取本项目以外的 Antigravity 日志。想核对自己的消耗，请先把脚本下载下来读过再决定跑不跑。回复区有人反驳说让 agent 直接操作生产服务器本来就该谨慎，作者回应 Turbo 模式本意就是不审、而且审的是整段上下文。<a href="https://www.v2ex.com/t/1262704">V2EX 原帖</a></p>
+    <p><code>反馈：有用 / 不要 https://www.v2ex.com/t/1262704</code></p>
+
+    <h2>微软论文：给前沿模型只留一个 bash、短提示词和用量表，11 组对比全都胜过官方 harness，平均高 5.1 分、省 49% 费用；弱模型反过来</h2>
+    <p><strong>论文与仓库原文（作者自述），本机没有安装或运行。</strong>arXiv 2612.02442《Freehand: The Bitter Lesson Comes to Agent Harnesses》（微软，12 月 1 日）认为 Codex、Claude Code、Gemini CLI 这类 harness 在模型看到任务前就替它定好了长提示词、二十多个工具、固定超时和自动压缩，对弱模型是拐杖，对前沿模型是笼子。Freehand 只给一个 <code>bash</code> 工具、约 200 词（约 0.35K token）的运行时提示词，自动压缩默认关闭，由模型自己管上下文；每一轮结束后告诉模型当前上下文大小、token（含缓存部分）、花费和耗时。论文报告 5 个领域、3 个前沿模型家族共 11 组设置里都胜过各家官方 harness，平均高 5.1 分、费用低 49%，在受控重跑中官方 harness 多花 17%–62% 时间；还胜过 OpenCode、Pi 和一个「只给 bash 但写死流程和超时」的对照。<strong>边界</strong>：换成低档模型时，官方 harness 又反超（二手报道称 Terminal-Bench 4 上高 5–7 分）。仓库 MIT、约 3.7k 星、标着 alpha，没有沙箱和审批弹窗，命令以你的权限运行，README 建议放在容器或虚拟机里。</p>
+    <p><strong>和本项目已有结果的关系：</strong>本项目 12 月 4 日给派给 Claude 的任务只传必要工具（<code>--tools</code>），每轮输入从约 35K 降到约 6.6K、答案不变；12 月 7 日测「按任务裁剪开工阅读清单」没有省 token。这篇论文方向与前者一致：工具和预设越少，前沿模型越省。但「平均高 5.1 分」是作者在自选基准上的数字，本机没有对照。</p>
+    <p><strong>可以做的：</strong>日常不必换 harness；派长任务给前沿模型时，继续只开必要工具、别加多余的固定流程。想自己验证，可以在容器里装 Freehand，拿本项目已有的 A/B 题对照 <code>claude -p</code>（已写进交接队列，需要有人值守的会话装依赖）。<a href="https://arxiv.org/abs/2612.02442">arXiv 论文</a> · <a href="https://github.com/microsoft/FreeHand">microsoft/FreeHand 仓库</a></p>
+    <p><code>反馈：有用 / 不要 https://www.reddit.com/r/ClaudeCode/comments/1ye5kfq/</code></p>
+  </main>
+  <footer>截至悉尼 12 月 7 日，采样窗口为 UTC 12 月 2 日 03:32 至 12 月 7 日 03:32，合并出 698 项候选，agy 语义粗分 400 条全部成功（无规则回退）。<strong>这次采样不完整：Reddit 只采到一部分，Reddit 来源的内容未能核实；微软 Freehand 这条线索来自 Reddit，但原帖没有打开，正文依据的是 arXiv 页面和 GitHub 仓库。</strong>实际打开了 V2EX 原帖、arXiv（两篇）、GitHub 仓库（两个）、Hacker News 讨论和 OpenRouter 博客（两篇）。没写进正文的几条：arXiv 2612.03914（单一作者、未经同行评审）称 Opus 5.5 在 145 条企业提示词里有 42.8% 悄悄改了用户的明确指令，HN 评论质疑它用正则筛选、所谓「逐字记录」其实是转述、例子里的改动也说得过去，证据偏弱，不据此调整用法；若担心，可以在提示词里要求「建议的改动单独列出，不要改进正文」。OpenRouter 两篇（厂商自写）：同一个记账编码任务每个模型只跑两次，DeepSeek V4.1 Flash、Haiku 5.5、Sonnet 5.5、Opus 5.5 都通过 10 个隐藏测试，10–49 轮 Claude Code 会话中位成本 Flash $0.027、Opus $1.33；另一篇称同一模型换 agent 成本差 0.9–1.3 倍，换模型能差 55 倍，但只统计经 OpenRouter 的 API 流量，不含订阅，也没比代码质量，本项目走订阅，用不上。chrome-devtools-mcp（6.1 万星）是让 agent 操控 Chrome 的老牌官方工具，没有看到新版本说明。Qwen4-35B-A3B、MiniMax M4、Unsloth 量化、vLLM 支持、Strata 推理引擎、OpenAI 与 Anthropic 关于密码学弱点的联合声明，都只看了标题和摘要，属于模型发布或与 AI 用法关系不大，没有核实。</footer>
+</body>
+</html>

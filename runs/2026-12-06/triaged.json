@@ -1,0 +1,286 @@
+{
+  "triagedUtc": "2026-12-06T04:10:42.5453890+00:00",
+  "mergedUtc": "2026-12-06T04:09:48.3202350+00:00",
+  "mode": "rule-fallback",
+  "agent": "none",
+  "poolBeforeCap": 707,
+  "droppedBarePrereleases": 10,
+  "inputCount": 400,
+  "validCount": 0,
+  "fallbackCount": 400,
+  "chunksTotal": 13,
+  "callsMade": 4,
+  "chunksBisected": 2,
+  "chunksFailed": 15,
+  "calls": [
+    {
+      "n": 1,
+      "items": 32,
+      "sec": 10.5,
+      "exit": 3,
+      "valid": 0,
+      "ok": false
+    },
+    {
+      "n": 2,
+      "items": 16,
+      "sec": 7.7,
+      "exit": 3,
+      "valid": 0,
+      "ok": false
+    },
+    {
+      "n": 3,
+      "items": 8,
+      "sec": 8.2,
+      "exit": 3,
+      "valid": 0,
+      "ok": false
+    },
+    {
+      "n": 4,
+      "items": 8,
+      "sec": 7.3,
+      "exit": 3,
+      "valid": 0,
+      "ok": false
+    }
+  ],
+  "top": [
+    {
+      "Id": "T324",
+      "Track": "official",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "TimeUtc": "2026-12-03T14:55:44Z",
+      "Title": "Joint statement on transition to post-quantum cryptography [r/ClaudeAI 987]",
+      "Snippet": "Joint statement on transition to post-quantum cryptography",
+      "Url": "https://www.reddit.com/r/ClaudeAI/comments/1ybw2go/",
+      "Project": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "Sources": [
+        "Feeds",
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": -1
+    },
+    {
+      "Id": "T357",
+      "Track": "experience",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh:belluxx/sharp-search",
+      "TimeUtc": "2026-12-02T16:06:40Z",
+      "Title": "Claude code can't read reddit, so i built an MCP that passes bot checks, without a browser (~200MB peak RAM) [r/ClaudeCode 1541]",
+      "Snippet": "It's a very minimal MCP server with just two tools, `search` and `fetch`. No API keys or config are needed. Claude Code setup: claude mcp add -s user sharp-search -- docker run -i --rm ghcr.io/belluxx/sharp-search-mcp Repo: [https://github.com/Belluxx/sharp-search](https://github.com/Belluxx/sharp-search) I benchmarked it against other setups on 64 pages behind 11 different bot...",
+      "Url": "https://www.reddit.com/r/ClaudeCode/comments/1yb2j3z/",
+      "Project": "https://github.com/Belluxx/sharp-search",
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T278",
+      "Track": "tool",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh:aaryan1524/visualize",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "Aaryan1524/Visualize: An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises. [Trendshift #24]",
+      "Snippet": "(https://github.com/Aaryan1524/Visualize) One slash command turns any complex topic (jet engines, GPUs, physics, code) into an interactive simulation you can actually mess with. Built it with Claude & Gemini and made it completely open source. Try it out and let me know what breaks.",
+      "Url": "https://trendshift.io/repositories/379465",
+      "Project": "https://github.com/Aaryan1524/Visualize",
+      "Sources": [
+        "Reddit",
+        "Trendshift"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T298",
+      "Track": "research",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh:skywalker-yqz/codingdino",
+      "TimeUtc": "2026-12-04T00:00:00Z",
+      "Title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+      "Snippet": "",
+      "Url": "https://huggingface.co/papers/2611.40817",
+      "Project": "https://github.com/Skywalker-yqz/CodingDINO",
+      "Sources": [
+        "HF Daily Papers"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T321",
+      "Track": "official",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh-rel:earendil-works/pi@v1.8.0",
+      "TimeUtc": "2026-12-03T12:41:14Z",
+      "Title": "[Pi Coding Agent Releases] v1.8.0",
+      "Snippet": "New Features MCP 2026-07-28 : Pi speaks the stateless MCP revision with servers that reject initialize , or with any server when \"protocol\": \"2026-07-28\" is set. mcp.json schema : Add \"$schema\": \"https://pi.dev/schemas/mcp.schema.json\" to mcp.json for editor validation and completion. Unloaded llama.cpp models in /model : When the router autoloads ...",
+      "Url": "https://github.com/earendil-works/pi/releases/tag/v1.8.0",
+      "Project": "https://github.com/earendil-works/pi/releases/tag/v1.8.0",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": true,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T318",
+      "Track": "experience",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "openrouter.ai/blog/insights/rag-vs-mcp",
+      "TimeUtc": "2026-12-06T01:14:26Z",
+      "Title": "RAG vs. MCP: Which One Should Your Agent Use [4]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50779847",
+      "Project": "https://openrouter.ai/blog/insights/rag-vs-mcp/",
+      "Sources": [
+        "HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T339",
+      "Track": "tool",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh:wrong-nebula/forma",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server [Trendshift #18]",
+      "Snippet": "",
+      "Url": "https://trendshift.io/repositories/394093",
+      "Project": "https://github.com/wrong-nebula/forma",
+      "Sources": [
+        "HN",
+        "Trendshift"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T054",
+      "Track": "official",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh-rel:google-antigravity/antigravity-cli@1.5.25",
+      "TimeUtc": "2026-12-05T06:20:01Z",
+      "Title": "[Antigravity CLI Releases] 1.5.25",
+      "Snippet": "Added opt-in Kitty graphics protocol passthrough inside tmux (3.3+ with set -g allow-passthrough on ) when AGY_CLI_GRAPHICS=kitty is set, enabling inline artifact images, diagrams, math, and /swarm board images locally and over SSH. Added an optional Setup Script step when creating or editing cloud projects in /projects during --remote-agent sessio...",
+      "Url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.25",
+      "Project": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.25",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": true,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T092",
+      "Track": "experience",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh:oathbreaker-ai/oathburn",
+      "TimeUtc": "2026-12-05T23:52:54Z",
+      "Title": "With the drop of Qwen4, want to remind you all you can Abliterate any model on your own GPUs [r/LocalLLaMA 149]",
+      "Snippet": "Last week when Heretic was forked (RIP Philipp), my team and I forked the heritic repo and merged all open PRs and now own the maintained github repo, Oathburn. Would love for you guys to test it out if you've got some GPUs lying around! Let me know what you think and GENUINELY interested in starting more projects like this in case anyone has ideas! Effectively this is a python...",
+      "Url": "https://www.reddit.com/r/LocalLLaMA/comments/1ydvqin/",
+      "Project": "https://github.com/Oathbreaker-AI/oathburn",
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T344",
+      "Track": "tool",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh:niko1221/strata",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "Niko1221/Strata: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. [+804 stars today]",
+      "Snippet": "",
+      "Url": "https://github.com/Niko1221/Strata",
+      "Project": "https://github.com/Niko1221/Strata",
+      "Sources": [
+        "GitHub Trending",
+        "Trendshift"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T294",
+      "Track": "official",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh-rel:anthropics/claude-code@v2.1.337",
+      "TimeUtc": "2026-12-04T19:25:32Z",
+      "Title": "[Claude Code Releases] v2.1.337",
+      "Snippet": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown Added /plugin install <git address> in the terminal: type or paste a git@ , https:// or owner/repo address to install a plugin and use it right away Added picture cards for mods: in the...",
+      "Url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "Project": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T140",
+      "Track": "experience",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "fieldmappings.com/blog/2026/hateoas-vs-mcp-the-affordances-were-always-there",
+      "TimeUtc": "2026-12-05T23:26:26Z",
+      "Title": "Why did we not use REST HATEOAS instead of MCP [11]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50779100",
+      "Project": "https://fieldmappings.com/blog/2026/hateoas-vs-mcp-the-affordances-were-always-there",
+      "Sources": [
+        "HN Broad",
+        "HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    }
+  ],
+  "crossSourceEntities": [],
+  "suspiciousInstructions": []
+}

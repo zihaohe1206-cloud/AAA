@@ -1,0 +1,282 @@
+{
+  "triagedUtc": "2026-12-06T03:29:51.2363370+00:00",
+  "mergedUtc": "2026-12-06T01:00:11.9614710+00:00",
+  "mode": "rule-fallback",
+  "agent": "none",
+  "poolBeforeCap": 384,
+  "droppedBarePrereleases": 0,
+  "inputCount": 384,
+  "validCount": 0,
+  "fallbackCount": 384,
+  "chunksTotal": 15,
+  "callsMade": 4,
+  "chunksBisected": 2,
+  "chunksFailed": 17,
+  "calls": [
+    {
+      "n": 1,
+      "items": 28,
+      "sec": 120.2,
+      "exit": -1,
+      "valid": 0,
+      "ok": false
+    },
+    {
+      "n": 2,
+      "items": 14,
+      "sec": 8.3,
+      "exit": 3,
+      "valid": 0,
+      "ok": false
+    },
+    {
+      "n": 3,
+      "items": 7,
+      "sec": 7.7,
+      "exit": 3,
+      "valid": 0,
+      "ok": false
+    },
+    {
+      "n": 4,
+      "items": 7,
+      "sec": 9.5,
+      "exit": 3,
+      "valid": 0,
+      "ok": false
+    }
+  ],
+  "top": [
+    {
+      "Id": "T134",
+      "Track": "official",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh-rel:earendil-works/pi@v1.8.0",
+      "TimeUtc": "2026-12-03T12:41:14Z",
+      "Title": "[Pi Coding Agent Releases] v1.8.0",
+      "Snippet": "New Features MCP 2026-07-28 : Pi speaks the stateless MCP revision with servers that reject initialize , or with any server when \"protocol\": \"2026-07-28\" is set. mcp.json schema : Add \"$schema\": \"https://pi.dev/schemas/mcp.schema.json\" to mcp.json for editor validation and completion. Unloaded llama.cpp models in /model : When the router autoloads ...",
+      "Url": "https://github.com/earendil-works/pi/releases/tag/v1.8.0",
+      "Project": "https://github.com/earendil-works/pi/releases/tag/v1.8.0",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": true,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T328",
+      "Track": "experience",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh:lucien-script/repotalk",
+      "TimeUtc": "2026-12-03T20:43:03Z",
+      "Title": "I got tired of cloning repos and copy-pasting files into ChatGPT just to understand a codebase, so I built RepoTalk (free and BYOK and opensource) [r/ChatGPTCoding 0]",
+      "Snippet": "This is a chrome extension that injects a chat in github webpages. Default model is Nemotron (free on OpenRouter), can be changed with an openrouter api key. There is also Gitingest that is similar but the Repotalk chat integrated in the webpage, seems more intuitive to me. It is opensource at: [https://github.com/Lucien-Script/Repotalk](https://github.com/Lucien-Script/Repotal...",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yc4vjx/",
+      "Project": "https://github.com/Lucien-Script/Repotalk",
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T108",
+      "Track": "tool",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh:voltagent/awesome-design-md",
+      "TimeUtc": "2026-12-04T21:07:15Z",
+      "Title": "VoltAgent/awesome-design-md: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. [+4625 stars this week]",
+      "Snippet": "",
+      "Url": "https://github.com/VoltAgent/awesome-design-md",
+      "Project": "https://github.com/VoltAgent/awesome-design-md",
+      "Sources": [
+        "GitHub Trending",
+        "Trendshift"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T064",
+      "Track": "official",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh-rel:google-antigravity/antigravity-cli@1.5.24",
+      "TimeUtc": "2026-12-04T06:02:58Z",
+      "Title": "[Antigravity CLI Releases] 1.5.24",
+      "Snippet": "Added the /theme slash command to open the Color Scheme picker directly with live preview, or switch schemes immediately with /theme <scheme> and tab completion. Added voice dictation support ( /voice , /record , and dictation shortcuts) in --remote-agent sessions. Added Kitty graphics protocol (inline images) and 24-bit truecolor support for the R...",
+      "Url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.24",
+      "Project": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.24",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": true,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T252",
+      "Track": "experience",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh:iyazir/khatt-predict3",
+      "TimeUtc": "2026-12-02T13:45:55Z",
+      "Title": "I built a 46-line zero-dependency skill (khatt-predict3) so coding agents generate & visually verify English/Arabic images without opening a browser [r/GoogleGeminiAI 2]",
+      "Snippet": "I'm the solo open-source author (MIT) of khatt-predict3 (v1.0.0): https://github.com/iYazir/khatt-predict3 When coding agents (Cursor, Claude Code, Codex CLI, Antigravity) need to generate UI assets, social cards, or bilingual English/Arabic graphics, many workflows spin up headless browsers or heavy SDKs. I wanted a minimal, inspectable alternative that runs purely over the Ge...",
+      "Url": "https://www.reddit.com/r/GoogleGeminiAI/comments/1yayyha/",
+      "Project": "https://github.com/iYazir/khatt-predict3",
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T308",
+      "Track": "tool",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh:theblixguy/warm-worktrees",
+      "TimeUtc": "2026-12-03T22:19:48Z",
+      "Title": "Show HN: I cut build time and disk use for coding agents in Git worktrees",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50753293",
+      "Project": "https://github.com/theblixguy/warm-worktrees",
+      "Sources": [
+        "Show HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 6
+    },
+    {
+      "Id": "T288",
+      "Track": "official",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh-rel:anthropics/claude-code@v2.1.337",
+      "TimeUtc": "2026-12-04T19:25:32Z",
+      "Title": "[Claude Code Releases] v2.1.337",
+      "Snippet": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown Added /plugin install <git address> in the terminal: type or paste a git@ , https:// or owner/repo address to install a plugin and use it right away Added picture cards for mods: in the...",
+      "Url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "Project": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T066",
+      "Track": "experience",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh:aattaran/subagents-mcp",
+      "TimeUtc": "2026-12-02T01:19:32Z",
+      "Title": "Open source MCP server to use Gemini, Codex, and Claude subscriptions together without API bills [r/ChatGPTCoding 1]",
+      "Snippet": "After I made deepclaude to cut Claude Code API costs, I kept running into a simpler annoyance. I already pay for Google AI, ChatGPT, and Claude subscriptions every month, and I did not want separate per token API bills just to ask Gemini or Codex for a second opinion inside Claude. So I put together subagents-mcp: https://github.com/aattaran/subagents-mcp It wraps your locally ...",
+      "Url": "https://www.reddit.com/r/ChatGPTCoding/comments/1yal6ht/",
+      "Project": "https://github.com/aattaran/subagents-mcp",
+      "Sources": [
+        "Reddit"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T265",
+      "Track": "tool",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "gh:srbryers/sinter",
+      "TimeUtc": "2026-12-04T19:19:42Z",
+      "Title": "Show HN: Sinterl 4 persistent LLM engine in Rust (3.1x mlx-lm on Qwen4)",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50765511",
+      "Project": "https://github.com/srbryers/sinter",
+      "Sources": [
+        "Show HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    },
+    {
+      "Id": "T269",
+      "Track": "official",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "openai.com/index/how-we-measure-alignment",
+      "TimeUtc": "2026-12-03T12:00:00Z",
+      "Title": "[OpenAI News] How we measure alignment",
+      "Snippet": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "Url": "https://openai.com/index/how-we-measure-alignment",
+      "Project": "https://openai.com/index/how-we-measure-alignment",
+      "Sources": [
+        "Feeds"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T148",
+      "Track": "experience",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
+      "TimeUtc": "2026-12-04T20:23:20Z",
+      "Title": "AI may not be a bubble. But the way we're financing it might be [9]",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50766296",
+      "Project": "https://finance.yahoo.com/technology/ai/articles/ai-may-not-bubble-way-052200550.html",
+      "Sources": [
+        "HN Broad"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 4
+    },
+    {
+      "Id": "T262",
+      "Track": "tool",
+      "TriageScore": 3,
+      "IsFallback": true,
+      "Why": "rule-fallback",
+      "Entities": [],
+      "Key": "endwork.ai/why",
+      "TimeUtc": "2026-12-04T19:12:31Z",
+      "Title": "Show HN: My attempt to make legible the emotion of AI Displacement",
+      "Snippet": "",
+      "Url": "https://news.ycombinator.com/item?id=50765408",
+      "Project": "https://endwork.ai/why",
+      "Sources": [
+        "Show HN"
+      ],
+      "KnownRepoUpdate": false,
+      "RuleScore": 5
+    }
+  ],
+  "crossSourceEntities": [],
+  "suspiciousInstructions": []
+}

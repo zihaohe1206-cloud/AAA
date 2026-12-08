@@ -1,0 +1,186 @@
+{
+  "source": "Trendshift",
+  "since": "2026-12-01T13:38:02.2969540+00:00",
+  "until": "2026-12-06T04:04:23.3235290+00:00",
+  "fetchedUtc": "2026-12-06T04:09:46.6893420+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "gamingwithhomie/larp: larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets. [Trendshift #1]",
+      "Url": "https://trendshift.io/repositories/398496",
+      "Project": "https://github.com/gamingwithhomie/larp"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "open-embodied/deephand: DeepHand: 开源触觉灵巧手平台（UCLA RoMeLa MIDAS Hand 一比一复刻中文社区版）— 直驱低阻抗 · 283 三轴触觉 · 全栈软件开源 [Trendshift #2]",
+      "Url": "https://trendshift.io/repositories/397434",
+      "Project": "https://github.com/open-embodied/deephand"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "xerj-org/xerj: AI search engine and MCP server for bots and agents. One Rust binary indexes code, docs, logs, JSONL/CSV and PDFs for BM25 full-text, vector and hybrid search, code search without grep, agent memory and RAG. Elasticsearch-compatible API; Corpus Hub serves hundreds of reference memory corpora. [Trendshift #3]",
+      "Url": "https://trendshift.io/repositories/116361",
+      "Project": "https://github.com/xerj-org/xerj"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "open-embodied/open-embodied: open-embodied The open source robot system for embodied time [Trendshift #4]",
+      "Url": "https://trendshift.io/repositories/328127",
+      "Project": "https://github.com/open-embodied/open-embodied"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "superdurable/dex: Durable Execution(D-EX). No Replay, Zero Dependencies. Forked from iWF of IndeedEng by the creator. [Trendshift #5]",
+      "Url": "https://trendshift.io/repositories/244986",
+      "Project": "https://github.com/superdurable/dex"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "okimesem1983/blender-ai-mcp-addon: AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. [Trendshift #6]",
+      "Url": "https://trendshift.io/repositories/397798",
+      "Project": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "rinbayconra1977/mit-institute-free-ai-api: Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever. [Trendshift #7]",
+      "Url": "https://trendshift.io/repositories/398082",
+      "Project": "https://github.com/rinbayconra1977/mit-institute-free-ai-api"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "bilalgursen/liquid-glass: Open-source glass controls for React: every button, switch and slider is a refracting WebGL lens with spring physics. [Trendshift #8]",
+      "Url": "https://trendshift.io/repositories/373023",
+      "Project": "https://github.com/bilalgursen/liquid-glass"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "Ray-lea/Argus: 现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit. [Trendshift #9]",
+      "Url": "https://trendshift.io/repositories/310031",
+      "Project": "https://github.com/Ray-lea/Argus"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "openai/mcpfs: MCP Filesystem Tools [Trendshift #10]",
+      "Url": "https://trendshift.io/repositories/392590",
+      "Project": "https://github.com/openai/mcpfs"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "RinDig/icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one [Trendshift #11]",
+      "Url": "https://trendshift.io/repositories/87490",
+      "Project": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "zheznanohana/nekodrop: 用笔记本自带无线网卡在 Windows 上原生收发 AirDrop（Intel、Realtek RTL8852CE、MediaTek MT7902），Wi-Fi 照常上网，无需 USB 网卡、虚拟机或 Mac ｜ AirDrop on Windows with your laptop's built-in Wi-Fi card (Intel, Realtek RTL8852CE, MediaTek MT7902) — no dongle, no VM, no Mac [Trendshift #12]",
+      "Url": "https://trendshift.io/repositories/374013",
+      "Project": "https://github.com/zheznanohana/nekodrop"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "google-deepmind/formal-papers: Open collection of machine-checked mathematical and computer science formalizations in Lean 4 [Trendshift #13]",
+      "Url": "https://trendshift.io/repositories/398679",
+      "Project": "https://github.com/google-deepmind/formal-papers"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "ZiChuanLan/freebie-radar: 白嫖与资讯资源聚合雷达：100+个源定时采集 + AI 二审过滤假福利 + 获取方式分级隔离抽奖/试用/推广 + Telegram 即时推送 [Trendshift #14]",
+      "Url": "https://trendshift.io/repositories/356297",
+      "Project": "https://github.com/ZiChuanLan/freebie-radar"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "dougallj/applegpu: Apple G13 GPU architecture docs and tools [Trendshift #15]",
+      "Url": "https://trendshift.io/repositories/285192",
+      "Project": "https://github.com/dougallj/applegpu"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "Donglai-Wang/scholar-board: 懂你课程的 AI 学习副驾 · AI study copilot for Canvas students: GPA, timetable, notes, practice and college planning (Windows & macOS) [Trendshift #16]",
+      "Url": "https://trendshift.io/repositories/398546",
+      "Project": "https://github.com/Donglai-Wang/scholar-board"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "GS-ZeroHook/ZeroHook: Free Windows tool that blocks overlay hooks and background bloat for smoother gaming, and shows which DLLs a game has loaded, live. Every change can be undone. [Trendshift #17]",
+      "Url": "https://trendshift.io/repositories/398283",
+      "Project": "https://github.com/GS-ZeroHook/ZeroHook"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server [Trendshift #18]",
+      "Url": "https://trendshift.io/repositories/394093",
+      "Project": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "thesysdev/openui: The Open Standard for Generative UI [Trendshift #19]",
+      "Url": "https://trendshift.io/repositories/22357",
+      "Project": "https://github.com/thesysdev/openui"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "VUILabsAI/Luna-Translator: Self-hosted real-time speech-to-speech translation with live captions and translated audio. Web community edition and a Go quickstart for the VUI Labs v3 API. [Trendshift #20]",
+      "Url": "https://trendshift.io/repositories/379533",
+      "Project": "https://github.com/VUILabsAI/Luna-Translator"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "Niko1221/Strata: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware. [Trendshift #21]",
+      "Url": "https://trendshift.io/repositories/259708",
+      "Project": "https://github.com/Niko1221/Strata"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "andrewyng/openworker [Trendshift #22]",
+      "Url": "https://trendshift.io/repositories/91434",
+      "Project": "https://github.com/andrewyng/openworker"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "VoltAgent/awesome-design-md: A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI. [Trendshift #23]",
+      "Url": "https://trendshift.io/repositories/25016",
+      "Project": "https://github.com/VoltAgent/awesome-design-md"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "Aaryan1524/Visualize: An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises. [Trendshift #24]",
+      "Url": "https://trendshift.io/repositories/379465",
+      "Project": "https://github.com/Aaryan1524/Visualize"
+    },
+    {
+      "Source": "Trendshift",
+      "TimeUtc": "2026-12-06T04:04:23Z",
+      "Title": "microsoft/vscode: Visual Studio Code [Trendshift #25]",
+      "Url": "https://trendshift.io/repositories/1002",
+      "Project": "https://github.com/microsoft/vscode"
+    }
+  ]
+}

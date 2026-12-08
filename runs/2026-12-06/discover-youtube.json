@@ -1,0 +1,10 @@
+{
+  "source": "YouTube",
+  "since": "2026-12-01T13:38:02.2969540+00:00",
+  "until": "2026-12-06T04:04:23.3235290+00:00",
+  "fetchedUtc": "2026-12-06T04:09:22.4388720+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": []
+}

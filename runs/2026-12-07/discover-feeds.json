@@ -1,0 +1,475 @@
+{
+  "source": "Feeds",
+  "since": "2026-12-02T03:32:43.4749780+00:00",
+  "until": "2026-12-07T03:32:43.4749780+00:00",
+  "fetchedUtc": "2026-12-07T03:40:55.4964000+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T03:17:27Z",
+      "Title": "[OpenAI Codex Releases] rust-v0.176.0-alpha.30",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.30",
+      "Snippet": "Release 0.176.0-alpha.30"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T02:14:16Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.29",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.29",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.29",
+      "Snippet": "Release 0.176.0-alpha.29"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T00:05:27Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.28",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.28",
+      "Snippet": "Release 0.176.0-alpha.28"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-07T00:00:00Z",
+      "Title": "[AIHOT] OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
+      "Url": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+      "Project": "https://openrouter.ai/blog/insights/deepseek-vs-claude/",
+      "Snippet": "OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T23:56:00Z",
+      "Title": "[AIHOT] AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
+      "Url": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw",
+      "Project": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw",
+      "Snippet": "作者梳理了近期AI与密码学危机的完整时间线。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T22:56:58Z",
+      "Title": "[AIHOT] 消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+      "Url": "https://www.ithome.com/1/037/798.htm",
+      "Project": "https://www.ithome.com/1/037/798.htm",
+      "Snippet": "据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。 🔗 阅读原文 via AIHOT · https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T21:54:49Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.27",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.27",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.27",
+      "Snippet": "Release 0.176.0-alpha.27"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T21:40:29Z",
+      "Title": "[Simon Willison Weblog] Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "Url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "Project": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "Snippet": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6) Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases. In this video demo I use Datasette Apps to build a custom dashboard app agai..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T21:21:56Z",
+      "Title": "[AIHOT] Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
+      "Url": "https://x.com/adocomplete/status/2129687810810724826",
+      "Project": "https://x.com/adocomplete/status/2129687810810724826",
+      "Snippet": "Anthropic 开发者关系的 Ado Kukic 讲解 Claude 在聊天中生成的交互式 HTML 可视化：由 Claude 根据问题从零生成、非模板套用，可点击图内元素触发下一步提示，也可直接要求“画成图”“加个滑块”或上传 CSV 让 Claude 出图。 🔗 阅读原文 via AIHOT · https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T19:05:28Z",
+      "Title": "[AIHOT] Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
+      "Url": "https://x.com/adocomplete/status/2129653467438624817",
+      "Project": "https://x.com/adocomplete/status/2129653467438624817",
+      "Snippet": "Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。 🔗 阅读原文 via AIHOT · https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T18:35:08Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.26",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.26",
+      "Snippet": "Release 0.176.0-alpha.26"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T17:26:36Z",
+      "Title": "[AIHOT] YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成",
+      "Url": "https://x.com/mustafasuleyman/status/2129628585657094295",
+      "Project": "https://x.com/mustafasuleyman/status/2129628585657094295",
+      "Snippet": "Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。同时推出帮助艺人查找并要求下架模仿其嗓音的 AI 歌曲、在推荐中优先真人音乐并减少低质 AI 曲目。 🔗 阅读原文 via AIHOT · https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T17:10:26Z",
+      "Title": "[AIHOT] Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
+      "Url": "https://x.com/ClementDelangue/status/2129624519023469036",
+      "Project": "https://x.com/ClementDelangue/status/2129624519023469036",
+      "Snippet": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xxoh229389ls5p4v77o8sx32a"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T13:00:23Z",
+      "Title": "[AIHOT] Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
+      "Url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "Project": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "Snippet": "Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。 🔗 阅读原文 via AIHOT · https://aihot.news/items/is5kvohl0trevkcn7y0exjn48"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T07:37:08Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.25",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.25",
+      "Snippet": "Release 0.176.0-alpha.25"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T04:50:57Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.24",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.24",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.24",
+      "Snippet": "Release 0.176.0-alpha.24"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T02:38:26Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.23",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.23",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.23",
+      "Snippet": "Release 0.176.0-alpha.23"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T01:02:37Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.22",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.22",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.22",
+      "Snippet": "Release 0.176.0-alpha.22"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T00:00:14Z",
+      "Title": "[AIHOT] Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
+      "Url": "https://x.com/adocomplete/status/2129365260142551501",
+      "Project": "https://x.com/adocomplete/status/2129365260142551501",
+      "Snippet": "Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T23:57:34Z",
+      "Title": "[Simon Willison Weblog] Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "Url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "Project": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "Snippet": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T23:12:52Z",
+      "Title": "[Simon Willison Weblog] datasette-llm 0.2a0",
+      "Url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "Project": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "Snippet": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key he..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T20:52:03Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.21",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21",
+      "Snippet": "Release 0.176.0-alpha.21"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T18:43:28Z",
+      "Title": "[AIHOT] François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
+      "Url": "https://x.com/fchollet/status/2129285542634570186",
+      "Project": "https://x.com/fchollet/status/2129285542634570186",
+      "Snippet": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T18:13:53Z",
+      "Title": "[Simon Willison Weblog] Quoting Joint statement from OpenAI and Anthropic",
+      "Url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "Project": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "Snippet": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the pub..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T09:00:00Z",
+      "Title": "[OpenAI News] Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "Url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "Project": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "Snippet": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T06:20:01Z",
+      "Title": "[Antigravity CLI Releases] 1.5.25",
+      "Url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.25",
+      "Project": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.25",
+      "Snippet": "Added opt-in Kitty graphics protocol passthrough inside tmux (3.3+ with set -g allow-passthrough on ) when AGY_CLI_GRAPHICS=kitty is set, enabling inline artifact images, diagrams, math, and /swarm board images locally and over SSH. Added an optional Setup Script step when creating or editing cloud projects in /projects during --remote-agent sessio..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T06:14:18Z",
+      "Title": "[Simon Willison Weblog] Quoting Lawrence Lessig",
+      "Url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "Project": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "Snippet": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people ..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T01:29:08Z",
+      "Title": "[AIHOT] 英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+      "Url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "Project": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "Snippet": "英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在'重大缺陷'，原因是高管未能营造适当的'高层基调'。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T00:00:00Z",
+      "Title": "[Anthropic News (Mirror)] Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "Url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "Project": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "Snippet": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T00:00:00Z",
+      "Title": "[AIHOT] Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
+      "Url": "https://replit.com/blog/encryption-y2k-moment",
+      "Project": "https://replit.com/blog/encryption-y2k-moment",
+      "Snippet": "Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。 🔗 阅读原文 via AIHOT · https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T23:54:46Z",
+      "Title": "[Simon Willison Weblog] Talk Python: Hello Python 3.15, now we can use 3.11",
+      "Url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "Project": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "Snippet": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF ..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T23:34:10Z",
+      "Title": "[Simon Willison Weblog] Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "Url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "Project": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "Snippet": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those ..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T23:11:04Z",
+      "Title": "[AIHOT] OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
+      "Url": "https://www.ithome.com/1/037/328.htm",
+      "Project": "https://www.ithome.com/1/037/328.htm",
+      "Snippet": "彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T22:50:08Z",
+      "Title": "[AIHOT] Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+      "Url": "https://x.com/adocomplete/status/2128985231051120656",
+      "Project": "https://x.com/adocomplete/status/2128985231051120656",
+      "Snippet": "Ado Kukic 介绍 Claude 上下文管理的两行改动：添加 tool_search_tool_bm25_20251119（自然语言查询）或其 regex 变体，并对很少用的工具设置 defer_loading: true。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T22:19:30Z",
+      "Title": "[AIHOT] SemiAnalysis 分析美国会听证后中美 AI 芯片政策升级与走私数据",
+      "Url": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+      "Project": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things",
+      "Snippet": "SemiAnalysis 长文分析美国对华 AI 芯片政策升级，指出贸易统计显示经马来西亚、印尼中转的 AI 芯片走私规模巨大，中国自中国台湾地区进口服务器价值报为台湾地区出口的 75 倍，隐含 ASP 达 35 万至 45 万美元。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rdickp8zooc1r408faowh23p6"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T21:43:06Z",
+      "Title": "[AIHOT] Amazon 发布 Chronos-3：用自然语言引导时间序列预测",
+      "Url": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "Project": "https://www.amazon.science/blog/introducing-chronos-3-steering-forecasts-with-natural-language",
+      "Snippet": "Amazon 发布 Chronos-3 时间序列基础模型，首次支持用自然语言上下文引导预测。Chronos-3 (Large) 在 fev-bench、GIFT-Eval 和 TIME 三个基准上排名第一，Base 版在 90% 任务上比 Chronos-2 更准，提供 Tiny 到 Large 五个尺寸。 🔗 阅读原文 via AIHOT · https://aihot.news/items/arkg6payphdrjnlot6nq4h5bp"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T20:27:32Z",
+      "Title": "[AIHOT] Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+      "Url": "https://x.com/ArtificialAnlys/status/2128949346867843393",
+      "Project": "https://x.com/ArtificialAnlys/status/2128949346867843393",
+      "Snippet": "Artificial Analysis 评测显示 MiniMax M4 在 Intelligence Index 得 47 分，较 M3 的 19 分提升 28 分，追平 Kimi K3.1 Pro (max)，为两家中国实验室模型中的最高分。 🔗 阅读原文 via AIHOT · https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T19:25:32Z",
+      "Title": "[Claude Code Releases] v2.1.337",
+      "Url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "Project": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "Snippet": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown Added /plugin install <git address> in the terminal: type or paste a git@ , https:// or owner/repo address to install a plugin and use it right away Added picture cards for mods: in the..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T19:04:15Z",
+      "Title": "[AIHOT] Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
+      "Url": "https://x.com/adocomplete/status/2128928384361394413",
+      "Project": "https://x.com/adocomplete/status/2128928384361394413",
+      "Snippet": "Anthropic 开发者关系的 Ado 分享 Claude Code 的 prompt hook 用法：当规则不是机械判断时，hook 输入加一句描述会发给一个小型 Claude 后台模型，返回 { ok, reason }。 🔗 阅读原文 via AIHOT · https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T18:48:52Z",
+      "Title": "[Simon Willison Weblog] November sponsors-only newsletter",
+      "Url": "https://simonwillison.net/2026/Dec/4/november/",
+      "Project": "https://simonwillison.net/2026/Dec/4/november/",
+      "Snippet": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hyp..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T18:04:24Z",
+      "Title": "[AIHOT] 纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
+      "Url": "https://x.com/satyanadella/status/2128913324612219128",
+      "Project": "https://x.com/satyanadella/status/2128913324612219128",
+      "Snippet": "Satya Nadella 宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数，在受测编码智能体中质量最高，单任务成本最多低 67%。引用的评测显示其在 Claude Code CLI 中得分 60、每任务成本 $4.13，Token 用量 7.7M 约为 Claude Opus 5.5（max）15.9M 的一半，并通过多模型家族编排请求。 🔗 阅读原文 via AIHOT · https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T16:35:14Z",
+      "Title": "[AIHOT] Comfy Agent 正式登陆 ComfyUI Desktop 本地端",
+      "Url": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+      "Project": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop",
+      "Snippet": "ComfyUI Desktop 本地端现已可用 Comfy Agent，与 Comfy Cloud 同一智能体，可同时处理最多 5 个工作流、边聊边编辑。新增能力包括现场编写并安装自定义节点、读取本机 GPU 与已装模型以匹配硬件、运行前显示 credit 估算、跨 6 个垂直领域超 100 项能力与 1000 个专业术语的模型推荐，以及可保存的 Skills。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T16:00:00Z",
+      "Title": "[OpenAI News] Expanding AI access for California’s public servants",
+      "Url": "https://openai.com/index/expanding-ai-access-california-government",
+      "Project": "https://openai.com/index/expanding-ai-access-california-government",
+      "Snippet": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T12:00:00Z",
+      "Title": "[AIHOT] MiniMax 发布 M4：2.74T 总参数、66B 激活、100 万 token 上下文",
+      "Url": "https://www.minimax.io/blog/m4",
+      "Project": "https://www.minimax.io/blog/m4",
+      "Snippet": "MiniMax 发布 MiniMax M4，总参数 2.74 万亿、每 token 激活 660 亿、上下文窗口 100 万 token，官方称其在编码、领域知识、RSI、芯片设计等多个任务上处于中国和开源模型的智能前沿。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ggjutsnq1o0mtfu2i441hgt6i"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T11:23:35Z",
+      "Title": "[AIHOT] 据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%",
+      "Url": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+      "Project": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/",
+      "Snippet": "据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T06:02:58Z",
+      "Title": "[Antigravity CLI Releases] 1.5.24",
+      "Url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.24",
+      "Project": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.24",
+      "Snippet": "Added the /theme slash command to open the Color Scheme picker directly with live preview, or switch schemes immediately with /theme <scheme> and tab completion. Added voice dictation support ( /voice , /record , and dictation shortcuts) in --remote-agent sessions. Added Kitty graphics protocol (inline images) and 24-bit truecolor support for the R..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T03:37:40Z",
+      "Title": "[AIHOT] 腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
+      "Url": "https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A",
+      "Project": "https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A",
+      "Snippet": "腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。 🔗 阅读原文 via AIHOT · https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T03:13:04Z",
+      "Title": "[AIHOT] Artificial Analysis 评测：Qwen4-35B-A3B 成为 150B 参数以下最智能模型",
+      "Url": "https://x.com/Alibaba_Qwen/status/2128689014370918506",
+      "Project": "https://x.com/Alibaba_Qwen/status/2128689014370918506",
+      "Snippet": "Qwen 官方转发 Artificial Analysis 对 Qwen4-35B-A3B 的评测，称其为 150B 参数以下最智能的模型。该模型是 Qwen4 家族首个小尺寸开放权重 MoE 模型，Apache 2.0 协议，35B 总参数、3B 激活，含 20B n-gram embedding 和 2B MTP，总计 57B。Intelligence Index 得分 25，领先同尺寸的 Inkling 2 Mini（20）5 分；每任务成本 $0.55，约为 Qwen3.8 27B（$3.53）的 1/6；上下文窗口 1M tokens，定价 $0.06/$0.36 per 1M input/output tokens，缓存命中 $0.003。 🔗 阅读原文 via AIHOT ·..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T02:53:54Z",
+      "Title": "[AIHOT] Qwen4-35B-A3B 支持 SGLang 本地运行，RTX 5090 解码速度达 512.1 tok/s",
+      "Url": "https://x.com/Alibaba_Qwen/status/2128684188610261276",
+      "Project": "https://x.com/Alibaba_Qwen/status/2128684188610261276",
+      "Snippet": "千问官方转发 SGLang 的支持公告，确认 Qwen4-35B-A3B 继承 Qwen3.8-Flash-Next 的 QSA + HC + PLE 架构，可本地运行。SGLang 在 cc=1 下实测解码速度为 RTX 5090 512.1 tok/s、RTX PRO 6000 435.7 tok/s、DGX Spark 104.1 tok/s；另通过 Paged Experts 让 16 GB NVIDIA GPU 也能运行，16 GB Blackwell 上达 102 tok/s，建议搭配 64 GB 主机内存。 🔗 阅读原文 via AIHOT · https://aihot.news/items/kpfau9nz82dhl4016wab9t01u"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T02:09:11Z",
+      "Title": "[AIHOT] Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+      "Url": "https://x.com/UnslothAI/status/2128672937003917660",
+      "Project": "https://x.com/UnslothAI/status/2128672937003917660",
+      "Snippet": "Unsloth 宣布 Qwen4-35B-A3B 可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行，并上传了 MLX 量化，支持经 Unsloth Desktop 自动 offload。引用的 Qwen 官方内容称该模型为 35B 总参数、3B 激活的原生多模态 MoE，1M token 原生上下文，Apache 2.0 开源。图中列出 UD-IQ1_S 9.3GB 到 UD-Q8_K_XL 38.8GB 的硬件需求档位，并给出 DeepSWE v1.3 得分 61.8、Terminal Bench 4.1 得分 21.2 的对比。GGUF 与指南链接见原文。 🔗 阅读原文 via AIHOT · https://aihot.news/items/r5lkdm..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T00:35:52Z",
+      "Title": "[AIHOT] Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+      "Url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "Project": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "Snippet": "Nvidia CEO 黄仁勋在参议院银行委员会接受约三小时质询，议员指责其为利润牺牲国家安全，他承认芯片走私存在但否认知情出售，并首次确认与前 Megaspeed CEO Alice Huang 的关系，后者公司因涉嫌向中国转移 AI 芯片正受联邦调查。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T00:00:00Z",
+      "Title": "[OpenAI News] Sierra completes 3 months of work in 2 days with Codex",
+      "Url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "Project": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "Snippet": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T00:00:00Z",
+      "Title": "[AIHOT] 千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+      "Url": "https://huggingface.co/blog/qwen4",
+      "Project": "https://huggingface.co/blog/qwen4",
+      "Snippet": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T00:00:00Z",
+      "Title": "[AIHOT] Recraft 实测 FLUX 3.1 Image：与 FLUX 3 Image 和 Recraft V4.1 Pro 对比",
+      "Url": "https://www.recraft.ai/blog/flux-3-1-image",
+      "Project": "https://www.recraft.ai/blog/flux-3-1-image",
+      "Snippet": "Black Forest Labs 的 FLUX 3.1 Image 已上线 Recraft Studio，Recraft 用八个新提示词将其与 FLUX 3 Image 和 Recraft V4.1 Pro 并排对比，并测试了官方主打的编辑功能。 🔗 阅读原文 via AIHOT · https://aihot.news/items/oc3bmsuf0nogeb0ov3mvxmhha"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T00:00:00Z",
+      "Title": "[AIHOT] OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
+      "Url": "https://openrouter.ai/blog/insights/ai-coding-agents/",
+      "Project": "https://openrouter.ai/blog/insights/ai-coding-agents/",
+      "Snippet": "OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T00:00:00Z",
+      "Title": "[AIHOT] OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
+      "Url": "https://openrouter.ai/blog/tutorials/agent-memory/",
+      "Project": "https://openrouter.ai/blog/tutorials/agent-memory/",
+      "Snippet": "OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。 🔗 阅读原文 via AIHOT · https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T00:00:00Z",
+      "Title": "[AIHOT] Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持",
+      "Url": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+      "Project": "https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b",
+      "Snippet": "Qwen 发布 Qwen4 系列首个开源模型 Qwen4-35B-A3B，vLLM 实现 Day-0 支持，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 和阿里 T-Head 众武 PPU。 🔗 阅读原文 via AIHOT · https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-03T23:59:21Z",
+      "Title": "[Simon Willison Weblog] Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "Url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "Project": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "Snippet": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table..."
+    }
+  ]
+}

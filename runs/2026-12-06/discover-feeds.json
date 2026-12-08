@@ -1,0 +1,442 @@
+{
+  "source": "Feeds",
+  "since": "2026-12-01T13:38:02.2969540+00:00",
+  "until": "2026-12-06T04:04:23.3235290+00:00",
+  "fetchedUtc": "2026-12-06T04:09:37.2552220+00:00",
+  "interest": [
+    "agent,skill,video,search,verification,workflow"
+  ],
+  "leads": [
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T03:47:58Z",
+      "Title": "[OpenAI Codex Releases] rust-v0.176.0-alpha.24",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.24",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.24",
+      "Snippet": "Release 0.176.0-alpha.24"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T02:38:26Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.23",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.23",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.23",
+      "Snippet": "Release 0.176.0-alpha.23"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-06T01:02:37Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.22",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.22",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.22",
+      "Snippet": "Release 0.176.0-alpha.22"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T23:57:34Z",
+      "Title": "[Simon Willison Weblog] Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "Url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "Project": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "Snippet": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4) A video introduction to Datasette Agent , the AI assistant for Datasette that can help analyze and explore data held in a SQLite database. This demo also shows Datasette Agent's integration with Datasette Charts , including asking the agent to add annotations to..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T23:12:52Z",
+      "Title": "[Simon Willison Weblog] datasette-llm 0.2a0",
+      "Url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "Project": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "Snippet": "Release: datasette-llm 0.2a0 Installing Datasette Agent always pulls in the datasette-llm dependency, which itself pulls in LLM . datasette-llm now adds a datasette llm sub-command to Datasette which makes all of the standard LLM commands available. This means that you can configure an API key like this: datasette llm keys set openai # Paste key he..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T20:52:03Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.21",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.21",
+      "Snippet": "Release 0.176.0-alpha.21"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T18:13:53Z",
+      "Title": "[Simon Willison Weblog] Quoting Joint statement from OpenAI and Anthropic",
+      "Url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "Project": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+      "Snippet": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the pub..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T17:39:46Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.20",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.20",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.20",
+      "Snippet": "Release 0.176.0-alpha.20"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T17:13:05Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.19",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.19",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.19",
+      "Snippet": "Release 0.176.0-alpha.19"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T14:34:07Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.18",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.18",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.18",
+      "Snippet": "Release 0.176.0-alpha.18"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T12:18:34Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.17",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.17",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.17",
+      "Snippet": "Release 0.176.0-alpha.17"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T09:00:00Z",
+      "Title": "[OpenAI News] Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "Url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "Project": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "Snippet": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T06:20:01Z",
+      "Title": "[Antigravity CLI Releases] 1.5.25",
+      "Url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.25",
+      "Project": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.25",
+      "Snippet": "Added opt-in Kitty graphics protocol passthrough inside tmux (3.3+ with set -g allow-passthrough on ) when AGY_CLI_GRAPHICS=kitty is set, enabling inline artifact images, diagrams, math, and /swarm board images locally and over SSH. Added an optional Setup Script step when creating or editing cloud projects in /projects during --remote-agent sessio..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T06:14:18Z",
+      "Title": "[Simon Willison Weblog] Quoting Lawrence Lessig",
+      "Url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "Project": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "Snippet": "The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understand these important people ..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T06:12:38Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.16",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.16",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.16",
+      "Snippet": "Release 0.176.0-alpha.16"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T04:01:06Z",
+      "Title": "[OpenAI Codex Releases] 0.176.0-alpha.15",
+      "Url": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.15",
+      "Project": "https://github.com/openai/codex/releases/tag/rust-v0.176.0-alpha.15",
+      "Snippet": "Release 0.176.0-alpha.15"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-05T00:00:00Z",
+      "Title": "[Anthropic News (Mirror)] Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "Url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "Project": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "Snippet": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T23:54:46Z",
+      "Title": "[Simon Willison Weblog] Talk Python: Hello Python 3.15, now we can use 3.11",
+      "Url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "Project": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "Snippet": "Talk Python: Hello Python 3.15, now we can use 3.11 I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - Datasette Lite and Datasette Agent , my post about why Python 3.15 means I can start using Python 3.11 , and plenty of other fun tangents. I got a plug in for the PSF ..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T23:34:10Z",
+      "Title": "[Simon Willison Weblog] Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+      "Url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "Project": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "Snippet": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4) Datasette Lite at lite.datasette.io runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and Pyodide . Here's a video intro to what that can do and why it's useful. Also features data from the 2019 Squirrel Census ! Here are those ..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T19:25:32Z",
+      "Title": "[Claude Code Releases] v2.1.337",
+      "Url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "Project": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
+      "Snippet": "What's changed Added overflowY=\"scroll\" for a mod's pane, unbound chords in ui.key , a spinner for a running Progress , and clickable file paths in a mod's Markdown Added /plugin install <git address> in the terminal: type or paste a git@ , https:// or owner/repo address to install a plugin and use it right away Added picture cards for mods: in the..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T18:48:52Z",
+      "Title": "[Simon Willison Weblog] November sponsors-only newsletter",
+      "Url": "https://simonwillison.net/2026/Dec/4/november/",
+      "Project": "https://simonwillison.net/2026/Dec/4/november/",
+      "Snippet": "I just sent the November edition of my sponsors-only monthly newsletter . If you are a sponsor (or start a sponsorship now) you can access it here . This month: LLM inflection points at AIE Code Summit Engineering impact of LLMs on Lenny's Podcast My month of Claude Fable 5.2 External sandboxing for coding agents Claude helped solve the Riemann hyp..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T16:00:00Z",
+      "Title": "[OpenAI News] Expanding AI access for California’s public servants",
+      "Url": "https://openai.com/index/expanding-ai-access-california-government",
+      "Project": "https://openai.com/index/expanding-ai-access-california-government",
+      "Snippet": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T06:02:58Z",
+      "Title": "[Antigravity CLI Releases] 1.5.24",
+      "Url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.24",
+      "Project": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.24",
+      "Snippet": "Added the /theme slash command to open the Color Scheme picker directly with live preview, or switch schemes immediately with /theme <scheme> and tab completion. Added voice dictation support ( /voice , /record , and dictation shortcuts) in --remote-agent sessions. Added Kitty graphics protocol (inline images) and 24-bit truecolor support for the R..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-04T00:00:00Z",
+      "Title": "[OpenAI News] Sierra completes 3 months of work in 2 days with Codex",
+      "Url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "Project": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "Snippet": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-03T23:59:21Z",
+      "Title": "[Simon Willison Weblog] Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "Url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "Project": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+      "Snippet": "Creating tables and data entry in Datasette (Datasette Advent Day 3) Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table ( added in Datasette 1.0a47 ), so that when that table..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-03T20:16:11Z",
+      "Title": "[Claude Code Releases] v2.1.336",
+      "Url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "Project": "https://github.com/anthropics/claude-code/releases/tag/v2.1.336",
+      "Snippet": "What's changed Added hooks and a status line to the settings that Claude Code applies from an organization managed in Anthropic's Enterprise Admin Console, including hooks already saved in the console Added support for a base URL on Amazon Bedrock, Mantle, Google Cloud's Agent Platform and Microsoft Foundry connections in organizations managed in A..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-03T19:04:57Z",
+      "Title": "[Simon Willison Weblog] datasette-graphql 3.1a0",
+      "Url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "Project": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+      "Snippet": "Release: datasette-graphql 3.1a0 The most notable features in this release for the Datasette GraphQL API endpoint plugin: GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or an API token. #97 Upgraded the bundled GraphiQL from 1.5.1 to 4.1.2...."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-03T14:00:00Z",
+      "Title": "[OpenAI News] Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "Url": "https://openai.com/business/customer-stories/intuit",
+      "Project": "https://openai.com/business/customer-stories/intuit",
+      "Snippet": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-03T12:41:14Z",
+      "Title": "[Pi Coding Agent Releases] v1.8.0",
+      "Url": "https://github.com/earendil-works/pi/releases/tag/v1.8.0",
+      "Project": "https://github.com/earendil-works/pi/releases/tag/v1.8.0",
+      "Snippet": "New Features MCP 2026-07-28 : Pi speaks the stateless MCP revision with servers that reject initialize , or with any server when \"protocol\": \"2026-07-28\" is set. mcp.json schema : Add \"$schema\": \"https://pi.dev/schemas/mcp.schema.json\" to mcp.json for editor validation and completion. Unloaded llama.cpp models in /model : When the router autoloads ..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-03T12:00:00Z",
+      "Title": "[OpenAI News] How we measure alignment",
+      "Url": "https://openai.com/index/how-we-measure-alignment",
+      "Project": "https://openai.com/index/how-we-measure-alignment",
+      "Snippet": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-03T08:00:00Z",
+      "Title": "[OpenAI News] Pillsbury is rethinking access to its collective legal knowledge",
+      "Url": "https://openai.com/business/customer-stories/pillsbury",
+      "Project": "https://openai.com/business/customer-stories/pillsbury",
+      "Snippet": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-03T07:46:12Z",
+      "Title": "[Antigravity CLI Releases] 1.5.23",
+      "Url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.23",
+      "Project": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.23",
+      "Snippet": "Added an adaptive option to Color Scheme in /config (and colorScheme: \"adaptive\" in settings.json ) that automatically switches between configurable Light and Dark color schemes ( lightColorScheme and darkColorScheme , defaulting to light and dark ) when your terminal's background changes. Added support for the standard ACP session/fork method in a..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-03T05:06:41Z",
+      "Title": "[Simon Willison Weblog] Quoting Matthew Prince",
+      "Url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "Project": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "Snippet": "Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards. — Matthew Prince , Cloudflare CEO, on the Joint statement from Amazon, Anthropic, Apple, Clou..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-03T00:17:36Z",
+      "Title": "[Claude Code Releases] v2.1.335",
+      "Url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "Project": "https://github.com/anthropics/claude-code/releases/tag/v2.1.335",
+      "Snippet": "What's changed Added claude mcp add --web to add a remote MCP server as a claude.ai connector from your terminal, on paid plans Added Tab completion for /model , /effort , /mcp , /advisor , /tui and /color arguments; in these and the /plugin and /config menus, Enter runs what you typed unless you arrow to a row Added click to view: in fullscreen ou..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-02T23:59:03Z",
+      "Title": "[Simon Willison Weblog] Datasette Charts: Datasette Advent Day 2",
+      "Url": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "Project": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "Snippet": "Datasette Charts: Datasette Advent Day 2 Datasette Charts is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data. I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using maps, line charts, bar charts, calendar heatmaps and box charts. Tags: visualizati..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-02T20:09:05Z",
+      "Title": "[Simon Willison Weblog] datasette 1.0a47",
+      "Url": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "Project": "https://simonwillison.net/2026/Dec/2/datasette/",
+      "Snippet": "Release: datasette 1.0a47 Several neat new features in today's Datasette alpha: Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in Datasette 1.046 . You can now re-arrange the order in which columns are shown on the table in a way that mixes the relationship columns with the regular table content..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-02T20:00:00Z",
+      "Title": "[OpenAI News] The demand for frontier intelligence",
+      "Url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "Project": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "Snippet": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-02T20:00:00Z",
+      "Title": "[OpenAI News] How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "Url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "Project": "https://openai.com/business/customer-stories/leave-a-nest",
+      "Snippet": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-02T08:00:00Z",
+      "Title": "[OpenAI News] Joint statement on transition to post-quantum cryptography",
+      "Url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "Project": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "Snippet": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-02T07:20:34Z",
+      "Title": "[Antigravity CLI Releases] 1.5.22",
+      "Url": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.22",
+      "Project": "https://github.com/google-antigravity/antigravity-cli/releases/tag/1.5.22",
+      "Snippet": "Added the agy usage subcommand to check account quota from the command line without starting a conversation, matching agy -p \"/usage\" across terminal, piped, and structured output with --output-format ( text , json , stream-json ) and --json . Improved the built-in edit_file tool to apply multiple non-overlapping edits to a file in a single atomic ..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-02T01:05:00Z",
+      "Title": "[OpenAI News] OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "Url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "Project": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "Snippet": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-02T00:00:00Z",
+      "Title": "[OpenAI News] How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "Url": "https://openai.com/business/customer-stories/godaddy",
+      "Project": "https://openai.com/business/customer-stories/godaddy",
+      "Snippet": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-02T00:00:00Z",
+      "Title": "[OpenAI News] Momentic builds software tests that adapt as products change",
+      "Url": "https://openai.com/business/customer-stories/momentic",
+      "Project": "https://openai.com/business/customer-stories/momentic",
+      "Snippet": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-02T00:00:00Z",
+      "Title": "[OpenAI News] Bringing dots to more people in ChatGPT",
+      "Url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "Project": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "Snippet": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-02T00:00:00Z",
+      "Title": "[Anthropic News (Mirror)] Joint statement on transition to post-quantum cryptography",
+      "Url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "Project": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "Snippet": "Joint statement on transition to post-quantum cryptography"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-01T23:59:01Z",
+      "Title": "[Simon Willison Weblog] Large CSV imports in Datasette (Datasette Advent Day 1)",
+      "Url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "Project": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+      "Snippet": "Large CSV imports in Datasette (Datasette Advent Day 1) My open source project Datasette has accumulated a lot of new features this year that I haven't done a great job in explaining. I've decided to fix that this December through an advent calendar format: every day up to Christmas I'll be publishing a short video demonstrating a new feature of Da..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-01T23:08:10Z",
+      "Title": "[Simon Willison Weblog] datasette 1.0a46",
+      "Url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "Project": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+      "Snippet": "Release: datasette 1.0a46 The big new feature in this alpha is large CSV imports, which I demonstrate in the first video in a new advent calendar series that I'm planning on running up to Christmas. Also in this release: row pages now list incoming many-to-one foreign key rows, in a similar format to the new many-to-many feature , e.g. at the botto..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-01T22:12:28Z",
+      "Title": "[Claude Code Releases] v2.1.334",
+      "Url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "Project": "https://github.com/anthropics/claude-code/releases/tag/v2.1.334",
+      "Snippet": "What's changed Added a search box to /model when the list has more than 25 models, matching names and model IDs; press ↓ for s and number keys ( #99239 ) ( #107237 ) Windows: Added /desktop and claude --desktop on Arm computers Added an Auto-compact window row to /config to see and change the size that /autocompact sets Self-hosted runner: Added --..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-01T21:53:09Z",
+      "Title": "[Simon Willison Weblog] ty 1.0",
+      "Url": "https://simonwillison.net/2026/Dec/1/ty/",
+      "Project": "https://simonwillison.net/2026/Dec/1/ty/",
+      "Snippet": "ty 1.0 Astral's fast type checker for Python has hit 1.0, and they now \"recommend it for production use\". ty is now the default and most widely-deployed type checker at OpenAI, providing coverage for many millions of lines of critical Python. Internally, migrating to ty resulted in a median 24x speedup and 73% reduction in peak memory usage . It ha..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-01T20:48:54Z",
+      "Title": "[Simon Willison Weblog] AT Protocol: The Spaces Public Beta is Now Live",
+      "Url": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "Project": "https://simonwillison.net/2026/Dec/1/at-protocol-spaces/",
+      "Snippet": "AT Protocol: The Spaces Public Beta is Now Live Huge new feature for AT Protocol, the open protocol standard and network used by Bluesky. Up until now everything you publish on AT Protocol has been public (and extensively mirrored across the public network). This new work introduces a model for private and selectively shared data: Spaces expands th..."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-01T17:01:46Z",
+      "Title": "[Google DeepMind Blog] CellGemma: Predicting cell responses to help accelerate cancer research",
+      "Url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "Project": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-01T16:58:29Z",
+      "Title": "[Google DeepMind Blog] Accurate scientific data curation and citation verification with Google Antigravity",
+      "Url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "Project": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "Snippet": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-01T16:30:00Z",
+      "Title": "[OpenAI News] OpenAI and AWS expand partnership at re:Invent",
+      "Url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "Project": "https://openai.com/index/openai-aws-reinvent-2026",
+      "Snippet": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production."
+    },
+    {
+      "Source": "Feeds",
+      "TimeUtc": "2026-12-01T16:10:18Z",
+      "Title": "[Simon Willison Weblog] Quoting Josh Dunsterville",
+      "Url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "Project": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+      "Snippet": "Grok Build (previously Cursor, not to be confused with the previous Grok Build, now the Grok Build terminal) by SpaceXSI (previously SpaceXAI, previously xAI, aka XAI Corp, owner of X (previously Twitter) by X Corp) by SpaceX — Josh Dunsterville , responding to Cursor is now Grok Build Tags: grok , ai , cursor"
+    }
+  ]
+}

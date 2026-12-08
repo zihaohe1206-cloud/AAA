@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="aaa-daily-report" content="2026-12-05">
+  <title>AI 技术日报 · 2026 年 12 月 5 日</title>
+  <style>
+    :root { color-scheme: light; font: 17px/1.8 "Microsoft YaHei", "PingFang SC", system-ui, sans-serif; color: #172e32; background: #f4f5f0; }
+    body { max-width: 44rem; margin: auto; padding: clamp(20px, 5vw, 72px) 24px; }
+    header { border-bottom: 2px solid #275b53; padding-bottom: 1rem; }
+    h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.2; margin: .25em 0; }
+    h2 { font-size: 1.25rem; margin: 1.6em 0 .45em; }
+    p { margin: .55em 0; }
+    time, footer { color: #4d625f; font-size: .86rem; }
+    blockquote { margin: 1rem 0; border-left: 3px solid #357569; padding: .7rem 1rem; background: #e5eeea; }
+    table { border-collapse: collapse; margin: .8rem 0; font-size: .92rem; }
+    th, td { border-bottom: 1px solid #bac7c0; padding: .3rem .8rem .3rem 0; text-align: left; }
+    td.n { text-align: right; font-variant-numeric: tabular-nums; }
+    a { color: #185b50; text-underline-offset: .16em; }
+    a:focus-visible { outline: 2px solid #185b50; outline-offset: 3px; }
+    footer { border-top: 1px solid #bac7c0; margin-top: 2rem; padding-top: .7rem; }
+  </style>
+</head>
+<body>
+  <header><time datetime="2026-12-05">2026 年 12 月 5 日 · 悉尼</time><h1>AI 技术日报</h1></header>
+  <main>
+    <h2>用脚本调用 <code>claude -p</code> 时，环境里只要有 API 密钥，就会悄悄按 token 计费，不走订阅</h2>
+    <p><strong>官方文档原文。</strong>Claude Code 的认证文档写明了凭据的优先顺序：环境变量 <code>ANTHROPIC_AUTH_TOKEN</code>、<code>ANTHROPIC_API_KEY</code> 都排在订阅登录（<code>/login</code>）前面。交互模式下，第一次遇到 <code>ANTHROPIC_API_KEY</code> 会问你用不用；而<strong>非交互模式（<code>-p</code>）下「只要有这个变量，就一定用它」</strong>，不会提示。也就是说，哪天你为了别的项目在 shell 配置里 export 了这个密钥，所有后台派活、定时任务里的 <code>claude -p</code> 都会改走 API 计费，订阅额度看起来没动，账单却在涨。</p>
+    <p><strong>线索来源（作者自述）：</strong>Reddit 上有人发了 <code>subagents-mcp</code>，让 Claude Code 把问题转给本机已登录的 Gemini CLI、Codex、agy、Kimi 等订阅 CLI。它在启动每个子进程前，先清掉所有 <code>*_API_KEY</code> 和 <code>GOOGLE_APPLICATION_CREDENTIALS</code>，保证走订阅登录；子进程在一个空的临时目录里跑，并给每家都加上只读或计划模式的参数（Codex 用 <code>--sandbox read-only</code>，Claude 用 <code>--permission-mode plan</code>，Gemini CLI 用 <code>--approval-mode plan</code>）。这个仓库只有 6 颗星，这些安全保证是作者自己说的，页面上没有测试，本项目没装也没跑，这里只借它「派活前清环境变量」这个做法。</p>
+    <p><strong>可以马上做的：</strong>自己写脚本派活给 <code>claude -p</code> 时，在启动子进程前先去掉这两个变量。zsh / bash 里这样写：</p>
+    <blockquote><code>env -u ANTHROPIC_API_KEY -u ANTHROPIC_AUTH_TOKEN claude -p "…"</code><br>PowerShell 里在调用前加：<code>Remove-Item Env:ANTHROPIC_API_KEY, Env:ANTHROPIC_AUTH_TOKEN -ErrorAction SilentlyContinue</code>（只影响当前进程）。<br>交互会话里想确认现在用的是哪种凭据，输入 <code>/status</code>：同时配了登录和密钥时，它会标出没在用的那个。</blockquote>
+    <p><strong>本机核对</strong>（只读代码，没有运行，也没有查看本机的环境变量）：本项目派活用的 <code>tools/dispatch.ps1</code>（第 116–118 行）直接用当前进程的环境启动 <code>claude -p</code>，没有清除这两个变量。目前项目里没有任何地方设置过它们（全仓搜索不到 <code>ANTHROPIC_API_KEY</code>），而且 macOS 的计划任务一般不读 shell 配置文件，所以暂时应该没有多花钱；但只要以后在终端里设过这个变量，再从同一个终端手动派活，就会改走 API 计费。改动脚本已写进交接队列，等有人值守的会话来做。</p>
+    <p><strong>适用边界：</strong>文档里这条规则只说的是 Claude Code。Codex、Gemini CLI、agy 遇到各自的 API 密钥时会怎样，今天没有查到原文，没有核实，不能套用。云端会话不受影响：文档写明云端始终用订阅。如果你本来就是有意用 API 密钥，这条可以忽略。<a href="https://code.claude.com/docs/en/iam">Claude Code 认证文档「Authentication precedence」</a> · <a href="https://github.com/aattaran/subagents-mcp">subagents-mcp 仓库</a></p>
+    <p><code>反馈：有用 / 不要 https://github.com/aattaran/subagents-mcp</code></p>
+  </main>
+  <footer>截至悉尼 12 月 6 日，采样窗口为 UTC 12 月 1 日 13:38 至 12 月 4 日 21:07，合并出 384 项候选。<strong>这次采样不完整：HF Daily Papers 和 V2EX 完全没采到，HN、HN Broad、Reddit、YouTube、GitHub Trending 只采到一部分，这些来源的内容未能核实；语义粗分也全部失败，前 12 条是按规则排的，没有经过语义评审。</strong>实际打开了 GitHub 发布页和仓库、Hacker News 讨论和 Claude Code 官方文档；Reddit 原帖这次没有打开，两条 Reddit 线索（RepoTalk、khatt-predict3）只看了标题和摘要。没写进正文的几条：Claude Code v2.1.337 修了 2.1.333 引入的问题（<code>--tools</code> 或 <code>--allowedTools</code> 里有旧工具名或单独一个 <code>*</code> 时启动失败），本项目派活只传 <code>Read,Write,Edit,Glob,Grep</code> 等现行工具名，不受影响；同一版里，<code>claude -p</code> 在 auto 模式下没法检查某个动作时，现在会以 <code>is_error: true</code>、退出码 1 结束，本项目无人值守时用的是 <code>dontAsk</code> 模式，不涉及。Antigravity CLI 1.5.24 主要是界面和远程会话的改进；值得留意的一条是非严格模式不再绕过敏感路径保护和显式的「询问」规则。Pi 1.8.0 支持了新的无状态 MCP 协议（2026-07-28 版）。<code>warm-worktrees</code> 让多个 Git worktree 共享编译产物（macOS 靠 APFS 写时复制），作者测出切换 worktree 后构建时间少 64%–78%，没写测试硬件，仓库 9 颗星；同时开几个 agent 各占一个 worktree 编大项目时可以考虑，本项目基本不编译，用不上。<code>awesome-design-md</code> 一周涨了 4600 多颗星，收了 134 份按品牌网站公开 CSS 推断出的 DESIGN.md，并非品牌官方出的，准确性要自己核对。Sinter（Rust 写的本地推理引擎，自称比 mlx-lm 快 3.1 倍）没有打开核实。OpenAI 的《How we measure alignment》、一篇谈 AI 融资的文章、一个讲 AI 替代焦虑的网站，都只看了标题和摘要，与 AI 用法关系不大，没有收录。</footer>
+</body>
+</html>
